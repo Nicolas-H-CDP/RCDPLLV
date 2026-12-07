@@ -3,240 +3,125 @@
   "sousTitre": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
   "categories": [
     {
-      "id": "gestion-projet",
-      "nom": "Gestion Projet",
-      "keywords": [
-        "Cadrage, périmètre, planning & jalons",
-        "Risques, coûts, gouvernance & livrables"
-      ],
-      "description": "Cadrage, périmètre, planning & jalons\nRisques, coûts, gouvernance & livrables",
+      "id": "cat-geop-gop",
       "slug": "geop-gop",
+      "nom": "Gestion de Projet (GEOP-GOP)",
+      "keywords": [
+        "Cadrage",
+        "Périmètre",
+        "WBS",
+        "Planning",
+        "Risques",
+        "Gouvernance"
+      ],
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/geop-gop",
+      "supports": [
+        {
+          "id": "geop-j1",
+          "titre": "Gestion de projet-j1.pdf",
+          "fichier": "assets/supports/geop-gop/Gestion de projet-j1.pdf",
+          "type": "pdf"
+        }
+      ],
       "modules": [
         {
           "id": "geop-01",
           "numero": "01",
-          "titre": "Profils comportementaux, communication et posture du chef de projet",
-          "file": "data/geop-gop/01-profils-comportementaux-communication-et-posture-chef-de-projet.json"
-        },
-        {
-          "id": "geop-02",
-          "numero": "02",
-          "titre": "Cadrage, causes d'échec et approches prédictif vs agile",
-          "file": "data/geop-gop/02-cadrage-causes-echec-et-approches-predictif-vs-agile.json"
-        },
-        {
-          "id": "geop-03",
-          "numero": "03",
-          "titre": "Architecture du projet prédictif, WBS et gouvernance",
-          "file": "data/geop-gop/03-architecture-du-projet-predictif-wbs-et-gouvernance.json"
-        },
-        {
-          "id": "geop-04",
-          "numero": "04",
-          "titre": "Parties prenantes, matrice pouvoir-intérêt et gouvernance",
-          "file": "data/geop-gop/04-parties-prenantes-matrice-pouvoir-interet-et-gouvernance.json"
-        },
-        {
-          "id": "geop-05",
-          "numero": "05",
-          "titre": "Analyse SWOT, matrice RASCI et valeur du projet",
-          "file": "data/geop-gop/05-analyse-swot-matrice-rasci-et-valeur-du-projet.json"
-        },
-        {
-          "id": "geop-06",
-          "numero": "06",
-          "titre": "Bénéfices, gouvernance multi-projets et analyse des besoins",
-          "file": "data/geop-gop/06-benefices-gouvernance-multi-projets-et-analyse-des-besoins.json"
-        },
-        {
-          "id": "geop-07",
-          "numero": "07",
-          "titre": "Cadrage budget, analyse des besoins et charte de projet",
-          "file": "data/geop-gop/07-cadrage-budget-analyse-des-besoins-et-charte-de-projet.json"
-        },
-        {
-          "id": "geop-08",
-          "numero": "08",
-          "titre": "Entretien de cadrage et structuration par WBS",
-          "file": "data/geop-gop/08-entretien-de-cadrage-et-structuration-par-wbs.json"
+          "titre": "Profils comportementaux, communication en projet et posture du chef de projet",
+          "file": "data/geop-gop/01-profils-comportementaux-communication-posture.json"
         }
       ]
     },
     {
-      "id": "methode-agile",
-      "nom": "Methode Agile",
-      "keywords": [
-        "Itérations, sprints, backlog & incréments",
-        "Rôles, rituels, flux Kanban & valeur"
-      ],
-      "description": "Itérations, sprints, backlog & incréments\nRôles, rituels, flux Kanban & valeur",
+      "id": "cat-agile",
       "slug": "agile",
-      "modules": [
+      "nom": "Méthode Agile",
+      "keywords": [
+        "Manifeste Agile",
+        "Scrum",
+        "Product Backlog",
+        "Sprint",
+        "Empirisme",
+        "Priorisation"
+      ],
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/agile",
+      "supports": [
         {
-          "id": "agile-01",
-          "numero": "01",
-          "titre": "Introduction à l'Agilité, rôles et Personal Map",
-          "file": "data/agile/01-introduction-agilite-roles-personal-map.json"
+          "id": "agile-j1",
+          "titre": "agile-j1.pdf",
+          "fichier": "assets/supports/agile/agile-j1.pdf",
+          "type": "pdf"
         },
         {
-          "id": "agile-02",
-          "numero": "02",
-          "titre": "Origines de l'Agilité, Lean et manifeste",
-          "file": "data/agile/02-origines-agilite-lean-manifeste.json"
-        },
-        {
-          "id": "agile-03",
-          "numero": "03",
-          "titre": "Facteurs de succès d'équipe et modèle de Lencioni",
-          "file": "data/agile/03-facteurs-succes-equipe-lencioni.json"
-        },
-        {
-          "id": "agile-04",
-          "numero": "04",
-          "titre": "Manifeste Agile et vision produit",
-          "file": "data/agile/04-manifeste-agile-et-vision-produit.json"
-        },
-        {
-          "id": "agile-05",
-          "numero": "05",
-          "titre": "Oignon agile et cinq couches",
-          "file": "data/agile/05-oignon-agile-et-cinq-couches.json"
-        },
-        {
-          "id": "agile-06",
-          "numero": "06",
-          "titre": "Itération et fondements de Scrum",
-          "file": "data/agile/06-iteration-et-fondements-de-scrum.json"
-        },
-        {
-          "id": "agile-07",
-          "numero": "07",
-          "titre": "Événements Scrum et culture d'équipe",
-          "file": "data/agile/07-evenements-scrum-et-culture-equipe.json"
-        },
-        {
-          "id": "agile-08",
-          "numero": "08",
-          "titre": "Événements, rôles et limites de Scrum",
-          "file": "data/agile/08-evenements-roles-et-limites-de-scrum.json"
-        },
-        {
-          "id": "agile-09",
-          "numero": "09",
-          "titre": "Scrum, LEGO Serious Play et contexte réel",
-          "file": "data/agile/09-scrum-lego-serious-play-et-contexte-reel.json"
-        },
-        {
-          "id": "agile-10",
-          "numero": "10",
-          "titre": "Sens du travail, backlog et estimation agile",
-          "file": "data/agile/10-sens-du-travail-backlog-et-estimation-agile.json"
-        },
-        {
-          "id": "agile-11",
-          "numero": "11",
-          "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
-          "file": "data/agile/11-estimation-agile-velocite-t-shirt-sizing-et-kanban.json"
-        },
-        {
-          "id": "agile-12",
-          "numero": "12",
-          "titre": "Planning Poker, suivi de sprint, Story Mapping et MVP",
-          "file": "data/agile/12-planning-poker-suivi-de-sprint-story-mapping-et-mvp.json"
+          "id": "agile-j2",
+          "titre": "agile-j2.pdf",
+          "fichier": "assets/supports/agile/agile-j2.pdf",
+          "type": "pdf"
         }
-      ]
+      ],
+      "modules": []
     },
     {
-      "id": "design-thinking-cps",
-      "nom": "Design Thinking & CPS",
-      "keywords": [
-        "Empathie, cadrage, divergence & idéation",
-        "Prototypage, tests utilisateurs & créativité"
-      ],
-      "description": "Empathie, cadrage, divergence & idéation\nPrototypage, tests utilisateurs & créativité",
+      "id": "cat-dt-creativite-ia",
       "slug": "dt-creativite-ia",
-      "modules": [
-        {
-          "id": "dt-01",
-          "numero": "01",
-          "titre": "Créativité appliquée, cadrage initial et animation d'ateliers créatifs (CPS)",
-          "file": "data/dt-creativite-ia/01-creativite-appliquee-cadrage-et-animation-cps.json"
-        },
-        {
-          "id": "dt-02",
-          "numero": "02",
-          "titre": "Étude de marché, divergence créative et radar créatif",
-          "file": "data/dt-creativite-ia/02-etude-de-marche-divergence-et-radar-creatif.json"
-        },
-        {
-          "id": "dt-03",
-          "numero": "03",
-          "titre": "Profils MBTI, complémentarité d'équipe et garde-fous de pilotage",
-          "file": "data/dt-creativite-ia/03-profils-mbti-et-garde-fous-de-pilotage.json"
-        },
-        {
-          "id": "dt-04",
-          "numero": "04",
-          "titre": "Creative Problem Solving (CPS) : rôles, étapes et implantation",
-          "file": "data/dt-creativite-ia/04-creative-problem-solving-etapes-roles-et-implantation.json"
-        },
-        {
-          "id": "dt-05",
-          "numero": "05",
-          "titre": "Design thinking et approche centrée sur l'utilisateur final",
-          "file": "data/dt-creativite-ia/05-design-thinking-et-approche-centree-utilisateur.json"
-        },
-        {
-          "id": "dt-06",
-          "numero": "06",
-          "titre": "Observation, insights et conduite du changement en design thinking",
-          "file": "data/dt-creativite-ia/06-observation-insights-et-conduite-du-changement.json"
-        },
-        {
-          "id": "dt-07",
-          "numero": "07",
-          "titre": "Étude de cas fil rouge et atelier Speedboat",
-          "file": "data/dt-creativite-ia/07-cas-fil-rouge-et-atelier-speedboat.json"
-        },
-        {
-          "id": "dt-08",
-          "numero": "08",
-          "titre": "Défi conceptuel et analyse des causes racines par les cinq pourquoi",
-          "file": "data/dt-creativite-ia/08-defi-conceptuel-et-cinq-pourquoi.json"
-        }
-      ]
+      "nom": "Design Thinking, Créativité & IA",
+      "keywords": [
+        "Empathie",
+        "Divergence / Convergence",
+        "CPS",
+        "Prototypage",
+        "Idéation",
+        "IA générative"
+      ],
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/dt-creativite-ia",
+      "supports": [],
+      "modules": []
     },
     {
-      "id": "soft-skills-communication",
-      "nom": "Soft-Skills & Communication",
-      "keywords": [
-        "Posture, écoute active, facilitation & feedbacks",
-        "Parties prenantes, conflit & leadership"
-      ],
-      "description": "Posture, écoute active, facilitation & feedbacks\nParties prenantes, conflit & leadership",
+      "id": "cat-soft-skills-com",
       "slug": "soft-skills-com",
+      "nom": "Soft Skills & Communication",
+      "keywords": [
+        "Écoute active",
+        "Facilitation",
+        "Parties prenantes",
+        "Gestion des conflits",
+        "Intelligence collective"
+      ],
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/soft-skills-com",
+      "supports": [],
       "modules": []
     },
     {
-      "id": "finance-budget",
-      "nom": "Finance & Budget",
-      "keywords": [
-        "Budget prévisionnel, coûts, marges & trésorerie",
-        "Suivi des écarts, rentabilité & arbitrages"
-      ],
-      "description": "Budget prévisionnel, coûts, marges & trésorerie\nSuivi des écarts, rentabilité & arbitrages",
+      "id": "cat-outils-financiers",
       "slug": "outils-financiers",
+      "nom": "Outils Financiers",
+      "keywords": [
+        "Budget",
+        "Coûts directs / indirects",
+        "Rentabilité",
+        "ROI",
+        "Suivi budgétaire",
+        "Trésorerie"
+      ],
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/outils-financiers",
+      "supports": [],
       "modules": []
     },
     {
-      "id": "coaching",
-      "nom": "Coaching",
-      "keywords": [
-        "Objectifs, questionnement, autonomie & cap",
-        "Leviers d'action, posture & progression"
-      ],
-      "description": "Objectifs, questionnement, autonomie & cap\nLeviers d'action, posture & progression",
+      "id": "cat-coaching-emploi",
       "slug": "coaching-emploi",
+      "nom": "Coaching & Emploi",
+      "keywords": [
+        "Projet professionnel",
+        "Positionnement",
+        "Pitch",
+        "Entretien",
+        "Réseau",
+        "Employabilité"
+      ],
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/coaching-emploi",
+      "supports": [],
       "modules": []
     }
   ]
