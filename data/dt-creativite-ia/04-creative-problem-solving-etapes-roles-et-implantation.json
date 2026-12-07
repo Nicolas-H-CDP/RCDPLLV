@@ -1,0 +1,191 @@
+{
+  "id": "dt-04",
+  "numero": "04",
+  "titre": "Creative Problem Solving (CPS) : rôles, étapes et implantation",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le [[Creative Problem Solving]] ([[CPS]]) structure la résolution de problèmes complexes et évolutifs jusqu'à l'action concrète, en s'appuyant sur trois rôles : **client**, **facilitateur** et **groupe ressource**.",
+      "La démarche s'articule en trois grandes étapes : **clarification** (diagnostic via [[Matrice SWOT]], vision / _visionning_, formulation du défi), **transformation** ([[Idéation]] en divergence puis convergence, consolidation des solutions via fiche concept ou [[PPCo]]) et **implantation**.",
+      "Pour éviter qu'une idée reste lettre morte, l'implantation analyse l'adhésion dans l'organisation (alliés, sponsors, freins) et déploie un plan d'action coopératif ([[Post-it]] et engagement volontaire sur les échéances)."
+    ],
+    "concepts": [
+      {
+        "terme": "Creative Problem Solving",
+        "definition": "Méthode structurée et ludique de résolution créative de problèmes (associée à Osborn et Parnes), utilisable de bout en bout, comme cadre de pensée ou comme boîte à outils modulaire."
+      },
+      {
+        "terme": "CPS",
+        "definition": "Acronyme de Creative Problem Solving, démarche guidant un groupe d'un problème flou ou complexe jusqu'à un plan d'action concret et approprié par l'équipe."
+      },
+      {
+        "terme": "Matrice SWOT",
+        "definition": "Outil de diagnostic croisant forces, faiblesses, opportunités et menaces, mobilisable pour objectiver la situation de départ."
+      },
+      {
+        "terme": "Visionning",
+        "definition": "Exercice de projection dans un futur daté où le problème est résolu afin d'aligner le groupe et de susciter l'élan collectif."
+      },
+      {
+        "terme": "Idéation",
+        "definition": "Étape de production et de tri d'idées alternant [[Divergence]] (quantité d'idées, y compris au-delà des évidences) et convergence (sélection et structuration)."
+      },
+      {
+        "terme": "PPCo",
+        "definition": "Outil d'évaluation et de consolidation d'une idée ou solution en examinant ses points positifs, ses points potentiels/opportunités, ses préoccupations/limites et comment surmonter ces freins."
+      },
+      {
+        "terme": "Post-it",
+        "definition": "Support visuel d'atelier utilisé pour matérialiser les idées, structurer les actions d'un plan coopératif et visualiser les engagements."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Clarifier le problème et l'horizon : conduire le diagnostic (avec appuis factuels comme la [[Matrice SWOT]]), bâtir la vision par le _visionning_ et formuler le défi (souvent en « Comment faire pour... ? »).",
+      "2. Transformer les pistes en solutions solides : pratiquer l'[[Idéation]] en séparant divergence et convergence, puis consolider les idées brutes (fiche concept, [[PPCo]]).",
+      "3. Préparer l'implantation et l'adhésion : cartographier soutiens, sponsors et résistances potentielles dans l'organisation avant le déploiement.",
+      "4. Construire un plan d'action coopératif : lister les actions (par exemple sur [[Post-it]]) et laisser chacun s'engager volontairement sur une action et une échéance."
+    ],
+    "exemples_et_cas": [
+      "Cycle complet vs usage modulaire : le [[CPS]] peut être déployé sur un format type d'environ deux jours pour lancer un projet avant un pilotage plus classique, ou utilisé de façon ciblée selon le besoin.",
+      "Consolidation avant exécution : passer d'une idée brute notée sur [[Post-it]] à une solution travaillée (via [[PPCo]] ou fiche concept) renforce sa faisabilité avant de chercher l'adhésion.",
+      "Engagement volontaire et équité : faire choisir librement des actions et échéances sur [[Post-it]] favorise l'implication, à condition de veiller à l'équilibre et à l'équité des rôles dans le groupe."
+    ],
+    "points_de_vigilance": [
+      "Ne pas brûler la phase de clarification pour foncer directement vers une solution.",
+      "Ne pas confondre divergence et convergence ni laisser une idée brute sans consolidation.",
+      "Ne pas sous-estimer les jeux d'acteurs, les résistances et l'engagement concret lors de l'implantation."
+    ],
+    "actions_pratiques": [
+      "Formuler des défis clairs et motivants (« Comment faire pour... ? ») reliant le diagnostic à la vision partagée.",
+      "Clore la démarche [[CPS]] par une analyse des acteurs et un plan d'action coopératif avec engagements volontaires datés."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quels sont les trois rôles principaux dans une démarche CPS ?",
+      "reponse": "Le client (qui porte le problème et a le levier d'action), le facilitateur (qui anime et garde le cadre méthodologique) et le groupe ressource (qui participe à la résolution et à la mise en œuvre)."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Les trois grandes étapes du ==cps== sont la clarification, la transformation et l'==implantation==."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelles sont les trois sous-phases de l'étape de clarification en CPS ?",
+      "reponse": "Le diagnostic (état des lieux et pertinence), la vision (projection une fois le problème résolu) et les défis (formulation de la question clé à résoudre)."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "L'outil ==ppco== aide à consolider une idée en examinant ses points positifs, ses potentialités, ses préoccupations et la manière de dépasser les freins."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Que comporte l'étape d'implantation dans le CPS ?",
+      "reponse": "L'analyse de l'adhésion dans l'organisation (alliés, sponsors, freins) et l'élaboration d'un plan d'action coopératif avec engagement volontaire sur les échéances."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Le ==visionning== consiste à se projeter dans un futur où le problème est résolu afin d'aligner et de mobiliser le groupe."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Pourquoi ne suffit-il pas de trouver une bonne idée en phase de transformation ?",
+      "reponse": "Parce qu'elle doit être consolidée puis confrontée aux réalités et acteurs de l'organisation et traduite en engagements concrets pour être réellement mise en œuvre."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "À quelle étape du CPS rattache-t-on le diagnostic, la vision et la formulation des défis ?",
+      "options": [
+        "La clarification",
+        "La transformation",
+        "L'implantation",
+        "La clôture administrative"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la clarification comprend le diagnostic, la vision et la formulation des défis avant de chercher des solutions.",
+        "La transformation porte sur l'idéation et la consolidation des solutions.",
+        "L'implantation concerne l'adhésion organisationnelle et le plan d'action.",
+        "Ce n'est pas une étape de la démarche CPS."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Qui est le « client » dans le vocabulaire du CPS ?",
+      "options": [
+        "La personne ou entité qui porte le problème, en subit l'impact et a la capacité d'agir pour le résoudre",
+        "Uniquement le prestataire externe qui vend du matériel",
+        "Le participant chargé de chronométrer les pauses",
+        "Une personne sans lien avec le problème ni sa mise en œuvre"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : en CPS, le client est propriétaire du problème et dispose du levier pour mettre en œuvre les actions.",
+        "Le rôle ne se limite pas à un fournisseur externe.",
+        "L'animation et le cadre relèvent du facilitateur.",
+        "L'implication dans le problème et la mise en œuvre est au cœur du rôle."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel est l'intérêt d'un plan d'action coopératif fondé sur l'engagement volontaire ?",
+      "options": [
+        "Favoriser l'appropriation réelle des actions et des échéances par chacun plutôt que de les imposer",
+        "Supprimer toute échéance dans le projet",
+        "Éviter d'identifier les alliés et résistances dans l'organisation",
+        "Se dispenser de transformer les idées en actions concrètes"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : choisir volontairement son action et son échéance renforce l'engagement et la responsabilisation.",
+        "Des échéances claires restent nécessaires pour suivre l'avancement.",
+        "L'analyse de l'adhésion organisationnelle reste essentielle pour réussir l'implantation.",
+        "Le plan d'action vise précisément à concrétiser les solutions retenues."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quand la méthode CPS est-elle particulièrement pertinente ?",
+      "options": [
+        "Face à un problème complexe ou évolutif nécessitant de l'innovation et l'adhésion de ceux qui mettront en œuvre",
+        "Uniquement pour exécuter une procédure répétitive déjà figée sans enjeu",
+        "Lorsque l'on refuse toute contribution collective",
+        "Uniquement après l'abandon complet du projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le CPS est particulièrement adapté aux situations complexes ou évolutives demandant créativité et mobilisation collective.",
+        "Une procédure simple et figée ne requiert pas un cycle complet de résolution créative.",
+        "Le CPS s'appuie sur l'intelligence collective et la coopération.",
+        "Il est conçu pour construire et mettre en œuvre des solutions viables."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Conduire un cycle CPS sur un défi organisationnel complexe",
+    "contexte": "Une équipe doit résoudre un problème transversal mal défini dans un contexte évolutif, impliquer les personnes qui appliqueront les solutions et éviter que les idées sélectionnées restent au stade de intentions.",
+    "questions": [
+      "Comment structurer la clarification et la transformation en CPS ?",
+      "Comment sécuriser la transition vers l'implantation ?"
+    ],
+    "pistes_analyse": [
+      "Enchaîner diagnostic, vision et défi (« Comment faire pour... ? »), puis alterner divergence et convergence avant de consolider les solutions (fiche concept, PPCo).",
+      "Analyser les soutiens, sponsors et freins dans l'organisation et bâtir un plan d'action coopératif avec engagements volontaires datés."
+    ]
+  }
+}

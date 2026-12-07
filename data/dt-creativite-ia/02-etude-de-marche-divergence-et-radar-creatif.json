@@ -1,0 +1,208 @@
+{
+  "id": "dt-02",
+  "numero": "02",
+  "titre": "Étude de marché, divergence créative et radar créatif",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "La recherche d'idées dissocie cadrage, [[Divergence]] ([[Brainstorming]] sans critique ni censure, en dépassant les premières idées banales et en favorisant la sérendipité) et sélection, en écartant la posture critique des [[Six chapeaux de Bono]] pendant l'idéation.",
+      "Une [[Étude de marché]] fiable combine une phase exploratoire qualitative (entretiens ouverts après filtrage de la cible) et une validation quantitative mesurant notamment le [[Prix psychologique]] (bornes de confiance et de rejet).",
+      "Le [[Radar créatif]] croise analyse rationnelle et lecture intuitive pour identifier ses forces et axes de vigilance opérationnels (gestion du temps, budget, [[Assertivité]], [[Matrice d'Eisenhower]]), soutenus par une posture de [[Servant Leader]]."
+    ],
+    "concepts": [
+      {
+        "terme": "Divergence",
+        "definition": "Phase de production abondante d'idées sans jugement ni censure, visant à dépasser les premières pistes évidentes pour faire émerger des idées plus originales."
+      },
+      {
+        "terme": "Brainstorming",
+        "definition": "Technique de génération d'idées fondée sur l'[[Intelligence collective]] ou la réflexion individuelle hors écran, où le jugement critique est suspendu."
+      },
+      {
+        "terme": "Six chapeaux de Bono",
+        "definition": "Dispositif de postures de réflexion séparant notamment l'analyse factuelle, la créativité, l'intuition/émotion et l'esprit critique (à tenir à l'écart durant la divergence)."
+      },
+      {
+        "terme": "Étude de marché",
+        "definition": "Démarche d'analyse d'une cible articulant une phase qualitative exploratoire (questions ouvertes sur échantillon filtré) et une phase quantitative de validation (questions fermées)."
+      },
+      {
+        "terme": "Prix psychologique",
+        "definition": "Fourchette de prix encadrée par une borne basse (en dessous de laquelle la qualité ou la confiance est mise en doute) et une borne haute (au-dessus de laquelle le produit est jugé trop cher)."
+      },
+      {
+        "terme": "Radar créatif",
+        "definition": "Outil d'auto-évaluation visuelle croisant des critères rationnels et une lecture symbolique intuitive pour cartographier ses compétences et points de vigilance."
+      },
+      {
+        "terme": "Assertivité",
+        "definition": "Capacité à exprimer ses besoins, poser ses limites et dire non de façon claire, ferme et respectueuse, sans agressivité ni effacement."
+      },
+      {
+        "terme": "Servant Leader",
+        "definition": "Posture de leadership centrée sur le soutien, la levée d'obstacles et l'alignement collectif afin de faire grandir l'équipe vers l'objectif."
+      },
+      {
+        "terme": "Matrice d'Eisenhower",
+        "definition": "Outil de priorisation croisant urgence et importance pour organiser les tâches et protéger le temps consacré aux enjeux de fond."
+      },
+      {
+        "terme": "Cold Reading",
+        "definition": "Procédé consistant à formuler des propositions suffisamment larges ou nuancées pour qu'un interlocuteur s'y reconnaisse spontanément."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Séparer cadrage, [[Divergence]] et sélection : poser le cadre, produire un grand volume d'idées sans censure (en dépassant les idées évidentes et en s'aérant hors écran pour favoriser les associations) avant de trier.",
+      "2. Filtrer la cible et mener l'[[Étude de marché]] : vérifier l'homogénéité du public, utiliser une question filtre, explorer en qualitatif (questions ouvertes et analyse thématique) puis valider en quantitatif (questions fermées et bornes de [[Prix psychologique]]).",
+      "3. Réaliser le [[Radar créatif]] : lister des compétences clés, évaluer les axes choisis, observer la forme et l'interprétation symbolique pour repérer forces et axes de progrès.",
+      "4. Sécuriser l'exécution : prioriser avec la [[Matrice d'Eisenhower]], affirmer ses limites avec [[Assertivité]] et adopter une posture de [[Servant Leader]]."
+    ],
+    "exemples_et_cas": [
+      "Question ouverte vs question fermée : combiner entretiens ouverts et questions ciblées permet de découvrir des usages ou idées imprévues tout en recueillant des retours ou contacts concrets.",
+      "Biais de cible et tarification : interroger des personnes hors cible ou sans cadrage tarifaire clair fausse l'estimation de valeur ou de prix (par exemple lorsqu'un accessoire est comparé à un autre usage).",
+      "Leadership par l'élan : inspirer et donner l'impulsion avec cohérence s'avère plus efficace que de forcer ou d'imposer mécaniquement."
+    ],
+    "points_de_vigilance": [
+      "Ne pas laisser la critique prématurée ou l'autocensure couper l'élan en phase de [[Divergence]].",
+      "Ne pas analyser les réponses d'une [[Étude de marché]] sans filtrer les répondants hors cible ni se contenter d'une moyenne brute sur un prix ouvert.",
+      "Ne pas confondre aisance verbale avec pilotage rigoureux des délais, du budget et des engagements."
+    ],
+    "actions_pratiques": [
+      "Repérer 1 à 2 axes de progression prioritaires sur son [[Radar créatif]] et les relier à des rituels concrets (cadrage, priorisation, [[Assertivité]]).",
+      "S'appuyer sur la complémentarité des profils en équipe pour équilibrer créativité, analyse et respect des contraintes."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Pourquoi faut-il éviter la critique pendant la phase de divergence d'un brainstorming ?",
+      "reponse": "Parce que le jugement prématuré freine l'émission d'idées et empêche d'aller au-delà des pistes évidentes pour atteindre des propositions plus originales."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Une ==étude de marché== rigoureuse associe une phase exploratoire qualitative (questions ouvertes) et une validation quantitative (questions fermées sur une cible filtrée)."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelles sont les deux bornes recherchées lors de l'évaluation d'un prix psychologique ?",
+      "reponse": "La borne basse (en dessous de laquelle on doute de la qualité ou de la confiance) et la borne haute (au-dessus de laquelle le produit est jugé trop cher)."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "La ==matrice d'Eisenhower== aide à hiérarchiser les tâches selon l'urgence et l'importance afin de préserver les actions à fort impact."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "En quoi consiste l'assertivité dans la posture d'un chef de projet ?",
+      "reponse": "À défendre ses positions, poser des limites et dire non de manière claire et constructive, sans agressivité ni passivité."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "La posture de ==servant leader== place le soutien à l'équipe, la levée d'obstacles et la clarté du cap au service de la réussite collective."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Pourquoi utilise-t-on une question filtre dans une étude de marché ?",
+      "reponse": "Pour vérifier que le répondant appartient bien à la cible concernée et éviter que des avis hors sujet ne faussent les résultats."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "S'éloigner de son écran et varier les contextes favorise la ==divergence== et les associations d'idées inattendues."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quel est l'intérêt d'associer une question ouverte à un questionnaire d'étude de marché ?",
+      "options": [
+        "Faire émerger des idées, usages ou pistes imprévues que des choix fermés ne suggèrent pas",
+        "Supprimer le besoin de définir une cible",
+        "Remplacer toute analyse des réponses",
+        "Garantir l'absence de toute nuance dans les retours"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : les questions ouvertes laissent place à l'inattendu et révèlent des besoins ou suggestions non envisagés au départ.",
+        "La définition de la cible et le filtrage restent indispensables pour interpréter les retours.",
+        "Les réponses ouvertes nécessitent une structuration ou analyse thématique pour être exploitées.",
+        "Les questions ouvertes produisent justement des réponses variées et nuancées."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Que risque-t-on si l'on interroge un public non filtré sur le prix d'un produit ?",
+      "options": [
+        "Obtenir des estimations biaisées par des références d'usage étrangères à la cible",
+        "Obtenir automatiquement un prix optimal incontestable",
+        "Éliminer toute variation entre les répondants",
+        "Rendre la phase qualitative inutile"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : des répondants hors cible évaluent souvent par analogie avec d'autres catégories, ce qui fausse la lecture du marché.",
+        "La fixation d'un prix repose sur l'analyse du marché cible et des contraintes économiques, pas sur un chiffre brut.",
+        "Les perceptions et budgets varient selon les profils et contextes.",
+        "La phase qualitative reste essentielle pour comprendre les attentes et perceptions."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel outil permet de croiser urgence et importance pour organiser ses priorités ?",
+      "options": [
+        "La matrice d'Eisenhower",
+        "Le prix psychologique",
+        "Le cold reading",
+        "La question filtre"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la matrice d'Eisenhower classe les actions selon leur degré d'urgence et d'importance.",
+        "Le prix psychologique concerne l'évaluation de l'acceptabilité tarifaire.",
+        "Le cold reading désigne des formulations générales auxquelles chacun peut rattacher du sens.",
+        "La question filtre sert à vérifier l'appartenance d'un répondant à la cible."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quelle attitude favorise une bonne phase de divergence créative ?",
+      "options": [
+        "Suspendre le jugement critique et multiplier les pistes avant de sélectionner",
+        "Critiquer immédiatement chaque idée pour gagner du temps",
+        "Ne retenir que la toute première idée exprimée",
+        "Interdire toute association inhabituelle"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la divergence vise d'abord l'ouverture et le volume d'idées avant le tri.",
+        "Critiquer trop tôt bloque l'élan et réduit l'exploration des pistes nouvelles.",
+        "La première idée est souvent la plus conventionnelle.",
+        "Les associations inhabituelles nourrissent l'originalité des propositions."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Valider une idée de service et structurer sa posture d'animation",
+    "contexte": "Un chef de projet souhaite tester l'intérêt pour une nouvelle offre de service tout en préparant l'animation d'ateliers avec une équipe pluridisciplinaire. Il dispose d'un premier diagnostic de ses forces et points de vigilance (créativité et écoute solides, mais gestion du temps et cadrage budgétaire à consolider).",
+    "questions": [
+      "Comment articuler l'étude de marché pour tester l'offre sans biais de cible ni de prix ?",
+      "Comment compenser les points de vigilance sur le temps et le cadre lors du pilotage ?"
+    ],
+    "pistes_analyse": [
+      "Filtrer la cible, croiser exploration qualitative ouverte et validation quantitative incluant les bornes de prix psychologique.",
+      "Poser des cadres clairs sur le temps et les priorités, exercer l'assertivité et s'appuyer sur la complémentarité de l'équipe."
+    ]
+  }
+}

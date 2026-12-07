@@ -1,0 +1,187 @@
+{
+  "id": "dt-03",
+  "numero": "03",
+  "titre": "Profils MBTI, complémentarité d'équipe et garde-fous de pilotage",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le fonctionnement à l'urgence peut mobiliser une forte énergie ponctuelle mais expose à la fatigue en collectif ; structurer en amont (découpage point par point, [[Timeboxing]], [[MoSCoW]], [[Prompt|prompts]]) et limiter le [[Scope creep]] sécurise la livraison.",
+      "Les axes du [[MBTI]] / [[16Personalities]] (`E/I`, `N/S`, `T/F`, `J/P` et variante `A/T`) éclairent les préférences de chacun comme des tendances graduées, sans hiérarchie de valeur entre profils.",
+      "Composer des équipes complémentaires — associant vision globale et souci du détail, logique des règles et sensibilité humaine, cadre et souplesse — renforce l'[[Intelligence collective]]."
+    ],
+    "concepts": [
+      {
+        "terme": "MBTI",
+        "definition": "Modèle d'introspection et d'observation des préférences comportementales autour de grands axes (énergie, perception/raisonnement, décision, organisation), à lire comme des tendances nuancées plutôt que des étiquettes figées."
+      },
+      {
+        "terme": "16Personalities",
+        "definition": "Approche populaire s'inspirant des dimensions du [[MBTI]] en exprimant des proportions et en ajoutant une nuance identitaire (`A` / `T`)."
+      },
+      {
+        "terme": "Timeboxing",
+        "definition": "Technique consistant à affecter une durée bornée et explicite à une activité, une exploration ou une prise de décision pour éviter la dispersion."
+      },
+      {
+        "terme": "MoSCoW",
+        "definition": "Méthode de priorisation distinguant l'indispensable, le souhaitable, le secondaire et l'exclu afin de protéger le périmètre et le budget."
+      },
+      {
+        "terme": "Scope creep",
+        "definition": "Glissement ou dérive progressive du périmètre d'un projet par ajout continu d'éléments ou de raffinements non cadrés initialement."
+      },
+      {
+        "terme": "Intelligence collective",
+        "definition": "Capacité d'un collectif à produire des résultats plus solides grâce à la complémentarité des profils, des rythmes et des compétences."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Cadrer en amont et contenir les dérives : poser une structure d'ensemble, découper point par point, utiliser le [[Timeboxing]] et la priorisation [[MoSCoW]] pour prévenir le [[Scope creep]].",
+      "2. Sélectionner et tester avant de déléguer : vérifier la fiabilité et l'alignement des contributeurs lorsque la responsabilité finale est engagée.",
+      "3. Lire les dynamiques avec [[MBTI]] / [[16Personalities]] : tenir compte des écarts sur `E/I`, `N/S`, `T/F`, `J/P` et `A/T` sans figer les personnes ni réduire l'empathie à un seul pôle.",
+      "4. Équilibrer rythme collectif et relecture : ménager des pauses pour les profils ayant besoin de calme et croiser vision globale et vérification détaillée."
+    ],
+    "exemples_et_cas": [
+      "Arbitrages `T/F` et `J/P` : des tensions peuvent apparaître entre l'application stricte d'une règle ou d'un plan (`T` / `J`) et la prise en compte des situations humaines ou des opportunités imprévues (`F` / `P`).",
+      "Travail à l'urgence vs structuration : reporter l'effort en fin d'échéance crée un pic de charge difficile à tenir dans un projet collectif ; préparer une trame ou des [[Prompt|prompts]] structurés en amont fluidifie l'exécution.",
+      "Complémentarité d'équipe : associer une personne orientée vue d'ensemble à une personne attentive aux détails et aux vérifications améliore la qualité finale."
+    ],
+    "points_de_vigilance": [
+      "Ne pas interpréter les dimensions [[MBTI]] / [[16Personalities]] comme des cases rigides ou une échelle de valeur entre personnes.",
+      "Ne pas négliger la fatigue des profils introvertis ou partagés lors de séquences collectives continues sans pause.",
+      "Ne pas laisser l'exploration ou l'envie d'ajouter des options faire dériver les délais et le budget."
+    ],
+    "actions_pratiques": [
+      "Poser un [[Timeboxing]] et un périmètre de référence avant chaque séquence de travail ou d'idéation.",
+      "Associer des profils complémentaires et prévoir une relecture structurée avant validation des livrables."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quel risque présente le fonctionnement à l'urgence dans un projet collectif ?",
+      "reponse": "Il concentre la charge en fin d'échéance et augmente le risque de fatigue ou de désynchronisation lorsqu'il faut coordonner plusieurs personnes."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Le ==timeboxing== consiste à fixer un cadre temporel précis à une étape ou une discussion afin d'éviter la dispersion et les retouches sans fin."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Qu'est-ce que le scope creep en gestion de projet ?",
+      "reponse": "L'extension progressive ou non maîtrisée du périmètre d'un projet au fil de l'avancement, menaçant les délais et le budget."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Dans les modèles inspirés du ==mbti== et de ==16personalities==, les axes décrivent des tendances et proportions plutôt que des étiquettes figées ou hiérarchisées."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi associer un profil orienté vision globale avec un profil orienté détail et contrôle ?",
+      "reponse": "Pour conjuguer l'ouverture stratégique et l'anticipation avec la rigueur d'exécution, la relecture et la maîtrise des points opérationnels."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Lors de la délégation d'une tâche engageant sa responsabilité, il est prudent de ==sélectionner et tester== en amont les personnes concernées."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Pourquoi faut-il prévoir des temps de respiration dans un travail collectif soutenu ?",
+      "reponse": "Pour permettre aux personnes introverties ou aux profils plus sensibles à la surcharge d'échanges de se ressourcer et de rester efficaces."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle pratique aide le mieux à limiter le scope creep lors d'une phase créative ou de conception ?",
+      "options": [
+        "Définir un périmètre de référence, des priorités claires et des timeboxes",
+        "Ajouter chaque nouvelle idée au périmètre sans évaluation d'impact",
+        "Reporter toute structuration à la toute fin du projet",
+        "Ignorer les contraintes de temps et de budget"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un périmètre cadré, des priorités explicites et des créneaux bornés contiennent les dérives.",
+        "Intégrer systématiquement tout nouvel ajout sans arbitrage fait glisser le périmètre.",
+        "Structurer en amont évite les reprises et pertes de temps ultérieures.",
+        "Les contraintes de temps et de budget font partie du pilotage réaliste d'un projet."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Comment convient-il d'interpréter les résultats d'un test de type 16Personalities / MBTI en équipe ?",
+      "options": [
+        "Comme des repères de préférence et de complémentarité, sans jugement de valeur ni rigidité absolue",
+        "Comme une preuve qu'un profil est supérieur aux autres",
+        "Comme une étiquette immuable valable dans toutes les situations",
+        "Comme une raison d'écarter systématiquement les profils différents"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : ces repères servent à mieux comprendre les modes de fonctionnement et à équilibrer les équipes.",
+        "Aucun type de personnalité n'est intrinsèquement supérieur à un autre.",
+        "Les proportions et comportements peuvent varier selon le contexte et l'évolution de chacun.",
+        "La diversité des profils nourrit la complémentarité et l'intelligence collective."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelle tension peut apparaître entre une approche très attachée au plan prévu et une approche très ouverte aux imprévus ?",
+      "options": [
+        "Le désir de respecter le calendrier et l'organisation établis face à l'envie de saisir une opportunité ou de s'adapter en cours de route",
+        "L'impossibilité de travailler en équipe",
+        "L'absence totale de besoin de communication",
+        "La disparition de tout objectif de projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la rigueur de planification peut entrer en tension avec la souplesse d'adaptation aux aléas ou opportunités.",
+        "Des profils aux préférences différentes peuvent collaborer efficacement avec des règles claires.",
+        "La communication reste essentielle pour aligner les attentes.",
+        "Le projet conserve ses objectifs à atteindre."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quel bénéfice apporte une préparation structurée en amont (découpage, trame ou prompts clairs) ?",
+      "options": [
+        "Réduire les allers-retours, gagner du temps et sécuriser la cohérence de l'ensemble",
+        "Supprimer toute nécessité de vérifier le résultat final",
+        "Empêcher toute adaptation en cas de besoin",
+        "Remplacer la collaboration par l'isolement"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : cadrer la structure et les consignes de départ rend l'exécution plus fluide et cohérente.",
+        "Une vérification de qualité et de cohérence reste toujours utile.",
+        "Un bon cadrage n'empêche pas des ajustements raisonnés si nécessaire.",
+        "Le cadrage soutient aussi bien le travail individuel que collectif."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Composer une équipe équilibrée et sécuriser la livraison d'un projet",
+    "contexte": "Une équipe projet réunit des profils très tournés vers l'exploration et les idées nouvelles ainsi que des profils très attentifs au cadre, aux règles et aux détails. Les délais sont serrés et le risque d'ajouter des améliorations en cours de route est élevé.",
+    "questions": [
+      "Comment organiser le pilotage et les rituels pour éviter la dispersion et le scope creep ?",
+      "Comment tirer parti des différences de profils au sein de l'équipe ?"
+    ],
+    "pistes_analyse": [
+      "Utiliser le timeboxing, prioriser clairement les attendus, découper le travail en amont et contrôler les écarts.",
+      "Répartir les rôles selon les forces complémentaires (vision globale, relecture détaillée, sensibilité humaine, cadre) et ménager des temps de pause."
+    ]
+  }
+}
