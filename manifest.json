@@ -1,178 +1,53 @@
 {
-  "titre": "COMPAS CPD LLV",
-  "sous_titre": "Préparation théorique Chef de projet",
-  "description_accueil": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
   "categories": [
     {
-      "slug": "agile",
-      "nom": "Méthode Agile",
-      "description": "Manifeste Agile, Scrum, rituels, rôles, priorisation et amélioration continue.",
-      "supports": [],
-      "modules": [
-        {
-          "id": "agile-01",
-          "numero": "01",
-          "titre": "Introduction à l'Agilité, rôles clés et Personal Map",
-          "file": "data/agile/01-introduction-agilite-roles-personal-map.json"
-        },
-        {
-          "id": "agile-02",
-          "numero": "02",
-          "titre": "Aux origines de l'Agilité : du Lean au Manifeste Agile",
-          "file": "data/agile/02-origines-agilite-lean-manifeste.json"
-        },
-        {
-          "id": "agile-03",
-          "numero": "03",
-          "titre": "Facteurs de succès d'une équipe et modèle de Lencioni",
-          "file": "data/agile/03-facteurs-succes-equipe-lencioni.json"
-        },
-        {
-          "id": "agile-04",
-          "numero": "04",
-          "titre": "Le Manifeste Agile et la Vision Produit",
-          "file": "data/agile/04-manifeste-agile-et-vision-produit.json"
-        },
-        {
-          "id": "agile-05",
-          "numero": "05",
-          "titre": "L'Oignon Agile et les 5 couches de l'Agilité",
-          "file": "data/agile/05-oignon-agile-et-cinq-couches.json"
-        },
-        {
-          "id": "agile-06",
-          "numero": "06",
-          "titre": "Mise en pratique de l'itération et fondements de Scrum",
-          "file": "data/agile/06-iteration-et-fondements-de-scrum.json"
-        },
-        {
-          "id": "agile-07",
-          "numero": "07",
-          "titre": "Événements Scrum, planification et culture d'équipe",
-          "file": "data/agile/07-evenements-scrum-et-culture-equipe.json"
-        },
-        {
-          "id": "agile-08",
-          "numero": "08",
-          "titre": "Événements, rôles et limites de Scrum",
-          "file": "data/agile/08-evenements-roles-et-limites-de-scrum.json"
-        },
-        {
-          "id": "agile-09",
-          "numero": "09",
-          "titre": "Cadre Scrum, Lego Serious Play et gestion de projet en contexte réel",
-          "file": "data/agile/09-scrum-lego-serious-play-et-contexte-reel.json"
-        },
-        {
-          "id": "agile-10",
-          "numero": "10",
-          "titre": "Sens du travail, structuration du backlog et estimation agile",
-          "file": "data/agile/10-sens-du-travail-backlog-et-estimation-agile.json"
-        },
-        {
-          "id": "agile-11",
-          "numero": "11",
-          "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
-          "file": "data/agile/11-estimation-agile-velocite-t-shirt-sizing-et-kanban.json"
-        },
-        {
-          "id": "agile-12",
-          "numero": "12",
-          "titre": "Planning Poker, suivi de Sprint, Story mapping et MVP",
-          "file": "data/agile/12-planning-poker-suivi-de-sprint-story-mapping-et-mvp.json"
-        }
-      ]
-    },
-    {
-      "slug": "geop-gop",
-      "nom": "Gestion de Projet",
-      "description": "Cadrage, WBS, planification, jalons, risques, RACI et pilotage opérationnel.",
-      "supports": [],
-      "modules": [
-        {
-          "id": "geop-gop-01",
-          "numero": "01",
-          "titre": "Profils comportementaux, communication en projet et posture du chef de projet",
-          "file": "data/geop-gop/01-profils-comportementaux-communication-et-posture-chef-de-projet.json"
-        },
-        {
-          "id": "geop-gop-02",
-          "numero": "02",
-          "titre": "Cadrage, causes d'échec et approches prédictif vs agile",
-          "file": "data/geop-gop/02-cadrage-causes-echec-et-approches-predictif-vs-agile.json"
-        },
-        {
-          "id": "geop-gop-03",
-          "numero": "03",
-          "titre": "Architecture du projet prédictif (WBS), gouvernance et dynamique d'équipe",
-          "file": "data/geop-gop/03-architecture-du-projet-predictif-wbs-et-gouvernance.json"
-        },
-        {
-          "id": "geop-gop-04",
-          "numero": "04",
-          "titre": "Parties prenantes, matrice pouvoir / intérêt et gouvernance de projet",
-          "file": "data/geop-gop/04-parties-prenantes-matrice-pouvoir-interet-et-gouvernance.json"
-        },
-        {
-          "id": "geop-gop-05",
-          "numero": "05",
-          "titre": "Analyse SWOT, matrice RASCI et valeur du projet",
-          "file": "data/geop-gop/05-analyse-swot-matrice-rasci-et-valeur-du-projet.json"
-        },
-        {
-          "id": "geop-gop-06",
-          "numero": "06",
-          "titre": "Bénéfices, gouvernance multi-projets et analyse des besoins",
-          "file": "data/geop-gop/06-benefices-gouvernance-multi-projets-et-analyse-des-besoins.json"
-        },
-        {
-          "id": "geop-gop-07",
-          "numero": "07",
-          "titre": "Cadrage, budget, analyse des besoins et charte de projet",
-          "file": "data/geop-gop/07-cadrage-budget-analyse-des-besoins-et-charte-de-projet.json"
-        },
-        {
-          "id": "geop-gop-08",
-          "numero": "08",
-          "titre": "Entretien de cadrage et structuration d'un projet par la WBS",
-          "file": "data/geop-gop/08-entretien-de-cadrage-et-structuration-par-wbs.json"
-        }
-      ]
-    },
-    {
+      "id": "dt-creativite-ia",
+      "nom": "Design Thinking, Créativité & IA",
       "slug": "dt-creativite-ia",
-      "nom": "Design Thinking & Créativité",
-      "description": "Idéation, études de marché, radar créatif, prototypage et outils d'IA.",
-      "supports": [],
       "modules": [
         {
-          "id": "dt-01",
-          "numero": "01",
-          "titre": "Créativité, Études de marché et Radar créatif des compétences",
-          "file": "data/dt-creativite-ia/01-creativite-etudes-marche.json"
+          "id": "dt-02",
+          "numero": "02",
+          "titre": "Étude de marché, divergence créative et radar créatif",
+          "file": "data/dt-creativite-ia/02-etude-de-marche-divergence-et-radar-creatif.json"
+        },
+        {
+          "id": "dt-03",
+          "numero": "03",
+          "titre": "Profils MBTI, complémentarité d'équipe et garde-fous de pilotage",
+          "file": "data/dt-creativite-ia/03-profils-mbti-et-garde-fous-de-pilotage.json"
+        },
+        {
+          "id": "dt-04",
+          "numero": "04",
+          "titre": "Creative Problem Solving (CPS) : rôles, étapes et implantation",
+          "file": "data/dt-creativite-ia/04-creative-problem-solving-etapes-roles-et-implantation.json"
+        },
+        {
+          "id": "dt-05",
+          "numero": "05",
+          "titre": "Design thinking et approche centrée sur l'utilisateur final",
+          "file": "data/dt-creativite-ia/05-design-thinking-et-approche-centree-utilisateur.json"
+        },
+        {
+          "id": "dt-06",
+          "numero": "06",
+          "titre": "Observation, insights et conduite du changement en design thinking",
+          "file": "data/dt-creativite-ia/06-observation-insights-et-conduite-du-changement.json"
+        },
+        {
+          "id": "dt-07",
+          "numero": "07",
+          "titre": "Étude de cas fil rouge et atelier Speedboat",
+          "file": "data/dt-creativite-ia/07-cas-fil-rouge-et-atelier-speedboat.json"
+        },
+        {
+          "id": "dt-08",
+          "numero": "08",
+          "titre": "Défi conceptuel et analyse des causes racines par les cinq pourquoi",
+          "file": "data/dt-creativite-ia/08-defi-conceptuel-et-cinq-pourquoi.json"
         }
       ]
-    },
-    {
-      "slug": "soft-skills-com",
-      "nom": "Soft Skills & Communication",
-      "description": "Posture de leader, assertivité, gestion des conflits et communication d'équipe.",
-      "supports": [],
-      "modules": []
-    },
-    {
-      "slug": "outils-financiers",
-      "nom": "Outils Financiers",
-      "description": "Budgétisation, coûts, rentabilité, indicateurs financiers et arbitrage.",
-      "supports": [],
-      "modules": []
-    },
-    {
-      "slug": "coaching-emploi",
-      "nom": "Coaching",
-      "description": "Positionnement professionnel, valorisation des compétences et entretiens.",
-      "supports": [],
-      "modules": []
     }
   ]
 }
