@@ -37,6 +37,48 @@
           "numero": "05",
           "titre": "L'Oignon Agile et les 5 couches de l'Agilité",
           "file": "data/agile/05-oignon-agile-et-cinq-couches.json"
+        },
+        {
+          "id": "agile-06",
+          "numero": "06",
+          "titre": "Mise en pratique de l'itération et fondements de Scrum",
+          "file": "data/agile/06-iteration-et-fondements-de-scrum.json"
+        },
+        {
+          "id": "agile-07",
+          "numero": "07",
+          "titre": "Événements Scrum, planification et culture d'équipe",
+          "file": "data/agile/07-evenements-scrum-et-culture-equipe.json"
+        },
+        {
+          "id": "agile-08",
+          "numero": "08",
+          "titre": "Événements, rôles et limites de Scrum",
+          "file": "data/agile/08-evenements-roles-et-limites-de-scrum.json"
+        },
+        {
+          "id": "agile-09",
+          "numero": "09",
+          "titre": "Cadre Scrum, Lego Serious Play et gestion de projet en contexte réel",
+          "file": "data/agile/09-scrum-lego-serious-play-et-contexte-reel.json"
+        },
+        {
+          "id": "agile-10",
+          "numero": "10",
+          "titre": "Sens du travail, structuration du backlog et estimation agile",
+          "file": "data/agile/10-sens-du-travail-backlog-et-estimation-agile.json"
+        },
+        {
+          "id": "agile-11",
+          "numero": "11",
+          "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
+          "file": "data/agile/11-estimation-agile-velocite-t-shirt-sizing-et-kanban.json"
+        },
+        {
+          "id": "agile-12",
+          "numero": "12",
+          "titre": "Planning Poker, suivi de Sprint, Story mapping et MVP",
+          "file": "data/agile/12-planning-poker-suivi-de-sprint-story-mapping-et-mvp.json"
         }
       ]
     },
