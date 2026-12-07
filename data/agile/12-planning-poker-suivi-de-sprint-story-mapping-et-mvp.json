@@ -1,0 +1,159 @@
+{
+  "id": "agile-12",
+  "numero": "12",
+  "titre": "Planning Poker, suivi de Sprint, Story mapping et MVP",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le [[Planning Poker]] repose sur un vote simultané et la discussion des valeurs extrêmes pour faire émerger les hypothèses implicites et converger vers une estimation partagée.",
+      "Le [[Burndown chart]] suit le reste à faire dans le [[Sprint]], tandis que le [[Burn-up chart]] compare l'avancement cumulé à l'évolution du périmètre ; la validation des éléments doit se faire au fil de l'eau.",
+      "Le [[Story mapping]] relie profils utilisateurs, parcours et stories sur une vue globale, et le [[MVP]] permet de valider rapidement une hypothèse par des incréments utilisables."
+    ],
+    "concepts": [
+      {
+        "terme": "Planning Poker",
+        "definition": "Atelier d'estimation collaborative avec vote simultané et échange sur les écarts extrêmes afin d'aligner la compréhension avant de converger."
+      },
+      {
+        "terme": "Burndown chart",
+        "definition": "Graphique suivant l'évolution du travail restant au cours d'un Sprint par rapport à une trajectoire de référence."
+      },
+      {
+        "terme": "Burn-up chart",
+        "definition": "Graphique comparant l'avancement cumulé réalisé au périmètre total (y compris lorsqu'il évolue) pour visualiser la progression globale."
+      },
+      {
+        "terme": "Story mapping",
+        "definition": "Cartographie visuelle organisant les profils d'utilisateurs, le parcours d'utilisation et les user stories pour offrir une vision d'ensemble."
+      },
+      {
+        "terme": "MVP",
+        "definition": "Minimum Viable Product (produit minimum viable) : version minimale conçue pour éprouver une hypothèse d'usage ou de valeur auprès des utilisateurs."
+      },
+      {
+        "terme": "Approche itérative et incrémentale",
+        "definition": "Démarche livrant tôt des versions utilisables et complètes à leur échelle, puis les enrichissant et les affinant par cycles successifs."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Animer le [[Planning Poker]] : comparer à une référence connue, poser des questions pour expliciter les hypothèses, voter simultanément, débattre des extrêmes puis revoter.",
+      "2. Lire les graphiques de suivi : utiliser le [[Burndown chart]] pour observer le rythme intra-[[Sprint]] et le [[Burn-up chart]] pour distinguer l'avancement réel d'une hausse de périmètre.",
+      "3. Faire valider au fil de l'eau : soumettre les éléments achevés dès qu'ils sont prêts plutôt que d'attendre la fin du [[Sprint]].",
+      "4. Cartographier et itérer avec un [[MVP]] : structurer le parcours via le [[Story mapping]] et livrer des incréments utilisables pour tester les hypothèses."
+    ],
+    "exemples_et_cas": [
+      "Scénarios de manutention : des écarts de votes (par exemple sur des blocs ou sacs à déplacer) révèlent souvent des hypothèses différentes sur le nombre de trajets, la distance ou la charge.",
+      "Validation en fin de [[Sprint]] : une chute soudaine du reste à faire en fin d'itération signale souvent que les éléments terminés n'ont pas été validés progressivement.",
+      "Métaphore du véhicule : livrer un moyen de déplacement simple et utilisable dès le début puis l'améliorer par étapes permet d'obtenir du retour utilisateur plus vite qu'en livrant des pièces isolées."
+    ],
+    "points_de_vigilance": [
+      "Ne pas laisser passer les suppositions implicites ni s'en remettre uniquement à une seule personne pour estimer.",
+      "Ne pas repousser la validation des éléments achevés à la toute fin du [[Sprint]].",
+      "Ne pas confondre [[MVP]] (test d'hypothèse et apprentissage rapide) et version 1 complète."
+    ],
+    "actions_pratiques": [
+      "Encourager les questions avant le vote et l'échange entre extrêmes lors du [[Planning Poker]].",
+      "Croiser [[Burndown chart]] et [[Burn-up chart]], valider au fil de l'eau et utiliser le [[Story mapping]] pour aligner vision et incréments [[MVP]]."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Pourquoi le vote est-il simultané lors d'un Planning Poker ?",
+      "reponse": "Pour éviter l'influence ou l'ancrage sur le chiffre annoncé en premier et faire émerger les vraies hypothèses de chacun."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Le ==burndown chart== suit l'évolution du travail restant au fil du Sprint, tandis que le ==burn-up chart== compare le cumul réalisé à l'évolution du périmètre."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle différence distingue un MVP d'une simple version 1 complète ?",
+      "reponse": "Le MVP est une version minimale destinée à tester rapidement une hypothèse d'usage ou de valeur auprès des utilisateurs et à apprendre, pas une version complète figée."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Le ==story mapping== organise les profils d'utilisateurs, le parcours d'utilisation et les user stories sur une vue globale."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quel signal d'alerte peut révéler un Burndown chart qui reste plat avant de chuter brutalement en fin de Sprint ?",
+      "reponse": "Que les éléments terminés n'ont pas été présentés et validés au fil de l'eau, créant un goulet de validation en fin d'itération."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle est l'étape clé après un vote dispersé au Planning Poker ?",
+      "options": [
+        "Faire expliquer les votes extrêmes pour clarifier les hypothèses puis revoter",
+        "Prendre systématiquement la carte la plus haute sans discussion",
+        "Annuler l'estimation de l'élément",
+        "Convertir les cartes en minutes de travail"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : écouter les arguments des extrêmes aligne la compréhension des contraintes et hypothèses avant un nouveau vote.",
+        "Imposer une valeur sans échange masque les divergences d'interprétation.",
+        "L'échange permet justement de réduire l'ambiguïté pour estimer ensemble.",
+        "Le Planning Poker porte sur l'effort relatif, pas sur un chronomètre."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel graphique permet de visualiser à la fois l'avancement cumulé et l'ajout de nouvelles demandes au périmètre ?",
+      "options": [
+        "Le Burn-up chart",
+        "Un tableau d'émargement",
+        "Un organigramme hiérarchique",
+        "Un calendrier de congés"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le Burn-up chart distingue la progression cumulée réalisée et l'évolution du périmètre total.",
+        "Ce n'est pas un outil de suivi d'avancement cumulé.",
+        "L'organigramme représente la structure des postes, pas l'avancement du périmètre.",
+        "Le calendrier de congés concerne les disponibilités."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelle logique illustre une approche itérative et incrémentale associée à un MVP ?",
+      "options": [
+        "Livrer tôt un produit minimal utilisable pour recueillir du feedback puis l'enrichir par étapes",
+        "Livrer des pièces détachées inutilisables séparément jusqu'à la fin du projet",
+        "Attendre plusieurs mois sans retour utilisateur avant de montrer quoi que ce soit",
+        "Figer définitivement le périmètre dès le premier jour"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : livrer un incrément utilisable tôt permet de valider les hypothèses et d'orienter les itérations suivantes.",
+        "Des morceaux isolés non fonctionnels n'apportent pas de valeur d'usage immédiate.",
+        "Tester tôt permet d'ajuster rapidement au contact réel des utilisateurs.",
+        "L'approche agile accueille l'apprentissage et l'adaptation continue."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Aligner estimations, validation continue et MVP sur un nouveau produit",
+    "contexte": "Lors de l'estimation d'un nouveau parcours produit, les écarts sont importants entre membres de l'équipe, la validation des stories s'accumule en fin de Sprint et les parties prenantes demandent une première version testable rapidement.",
+    "questions": [
+      "Comment structurer l'estimation collective et le suivi d'avancement au fil du Sprint ?",
+      "Comment organiser la vision produit et le premier incrément pour valider les hypothèses clés ?"
+    ],
+    "pistes_analyse": [
+      "Utiliser le Planning Poker avec discussion des extrêmes, suivre Burndown et Burn-up charts et faire valider les éléments dès qu'ils sont prêts.",
+      "Construire un Story mapping pour relier parcours utilisateur et stories, et cadrer un MVP ciblé pour éprouver l'hypothèse principale."
+    ]
+  }
+}

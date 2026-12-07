@@ -1,0 +1,197 @@
+{
+  "id": "agile-11",
+  "numero": "11",
+  "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "L'estimation relative en [[Story point|story points]] évalue l'effort collectif à partir de quatre facteurs ([[Complexité]], [[Risque]], [[Répétition]], [[Incertitude]]) sur une échelle non linéaire, sans dépendre d'un temps individuel.",
+      "La [[Vélocité]] moyenne (ajustée aux absences réelles) permet de calibrer un [[Sprint]] et de projeter le [[Product backlog]], tandis que le [[T-shirt sizing]] (`XXS` à `XXL`) estime macroscopiquement les [[Epic]] peu détaillées.",
+      "[[Scrum]] exige de la stabilité et d'éviter le [[Scrum But]], alors que [[Kanban]] s'appuie sur le flux tiré, la limitation du travail en cours (**[[WIP limit]]**) et les **[[Classe de service|classes de service]]**."
+    ],
+    "concepts": [
+      {
+        "terme": "Story point",
+        "definition": "Unité d'estimation relative et non linéaire de l'effort collectif requis pour réaliser un élément, combinant complexité, risque, répétition et incertitude."
+      },
+      {
+        "terme": "Vélocité",
+        "definition": "Moyenne des story points accomplis sur plusieurs Sprints passés, utilisée pour calibrer la capacité d'un Sprint et projeter l'avancement du backlog."
+      },
+      {
+        "terme": "T-shirt sizing",
+        "definition": "Technique d'estimation macroscopique par tailles (ex. XXS à XXL) appliquée aux Epics ou besoins amont peu détaillés, puis traduite en ordres de grandeur pour le dialogue métier."
+      },
+      {
+        "terme": "Epic",
+        "definition": "Ensemble large et encore peu détaillé de besoins à découper en user stories avant d'être planifié dans un Sprint."
+      },
+      {
+        "terme": "Product backlog",
+        "definition": "Liste ordonnée et évolutive des besoins du produit, dont le niveau de précision augmente à mesure qu'on approche de la réalisation."
+      },
+      {
+        "terme": "Sprint backlog",
+        "definition": "Sélection des éléments retenus pour le Sprint en cours et plan d'action pour atteindre l'Objectif de sprint."
+      },
+      {
+        "terme": "Objectif de sprint",
+        "definition": "But unique et cohérent du Sprint qui oriente les arbitrages quotidiens de l'équipe."
+      },
+      {
+        "terme": "Scrum",
+        "definition": "Cadre de travail léger fondé sur l'empirisme, structuré par des rôles distincts, des événements cadencés et des artefacts."
+      },
+      {
+        "terme": "Scrum But",
+        "definition": "Pratique consistant à revendiquer Scrum tout en omettant ou dénaturant des éléments essentiels de son fonctionnement."
+      },
+      {
+        "terme": "Kanban",
+        "definition": "Approche d'amélioration continue du flux de travail basée sur la visualisation, le système tiré, la limitation du WIP et les classes de service."
+      },
+      {
+        "terme": "WIP limit",
+        "definition": "Limite maximale d'éléments en cours simultanément à une étape du flux afin de prévenir l'encombrement et les goulots d'étranglement."
+      },
+      {
+        "terme": "Classe de service",
+        "definition": "Catégorisation des éléments selon leur nature ou criticité afin d'appliquer des règles de traitement ou des engagements de délai adaptés."
+      },
+      {
+        "terme": "Cône d'incertitude",
+        "definition": "Représentation de la réduction progressive de l'incertitude d'estimation au fur et à mesure que le produit se précise et avance."
+      },
+      {
+        "terme": "No estimate",
+        "definition": "Approche se passant d'estimations chiffrées préalables en points ou en temps au profit du comptage des éléments et de l'historique observé."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Estimer par comparaison via les 4 facteurs : évaluer [[Complexité]], [[Risque]], [[Répétition]] et [[Incertitude]] sur une échelle non linéaire inspirée de [[Fibonacci]] modifiée, sans ancrage préalable.",
+      "2. Utiliser la [[Vélocité]] et le [[T-shirt sizing]] selon la granularité : calibrer les [[Sprint|sprints]] en tenant compte des absences et de la [[Vélocité]] moyenne, et estimer les [[Epic]] amont en tailles de t-shirt avant découpage.",
+      "3. Préserver la cadence et la clarté des rôles [[Scrum]] : garder une durée de [[Sprint]] stable, traiter la qualité en continu plutôt que par des sprints de stabilisation, et éviter le [[Scrum But]].",
+      "4. Piloter un flux [[Kanban]] : appliquer un système tiré, respecter les **[[WIP limit]]** et définir des **[[Classe de service|classes de service]]** tout en conservant les rôles existants."
+    ],
+    "exemples_et_cas": [
+      "Atelier des blocs (duplos puis Lego) : l'estimation individuelle non partagée évite l'influence mutuelle, tandis qu'une contrainte en cours de route (comme travailler d'une seule main) illustre l'impact des imprévus sur la capacité.",
+      "Répétition, risque et incertitude : empiler un grand nombre d'assiettes ou réaliser un geste peu familier montre comment l'accumulation, le risque et l'inconnu font croître l'effort de façon non linéaire.",
+      "Absences et capacité : réduire la charge prévue lorsqu'une partie de l'équipe est absente évite la surchauffe du [[Sprint]].",
+      "Classes de service : distinguer différents types de demandes (par exemple selon l'urgence ou le profil client) permet d'adapter les priorités et délais de réponse."
+    ],
+    "points_de_vigilance": [
+      "Ne pas convertir des [[Story point|story points]] en heures ni comparer directement la [[Vélocité]] brute de deux équipes distinctes.",
+      "Tenir compte des absences et de la disponibilité réelle de l'équipe lors de la planification.",
+      "Éviter d'estimer finement des éléments encore trop flous ou de masquer un manque de qualité continue par des sprints de stabilisation."
+    ],
+    "actions_pratiques": [
+      "Comparer à une référence connue, faire discuter les écarts d'estimation et converger collectivement.",
+      "Ajuster la charge du [[Sprint]] à la [[Vélocité]] réelle et aux absences, et utiliser les **[[WIP limit]]** pour fluidifier le travail en cours."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quels sont les quatre facteurs d'effort mis en avant pour estimer en Story points ?",
+      "reponse": "La complexité, le risque, la répétition et l'incertitude."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La ==vélocité== correspond à la moyenne des story points accomplis sur plusieurs Sprints passés pour calibrer la suite."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "À quoi sert le T-shirt sizing et quand l'utilise-t-on ?",
+      "reponse": "Il sert à estimer macroscopiquement des Epics ou besoins peu détaillés en amont (par tailles comme XXS à XXL) avant de les découper en stories."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Dans Kanban, la ==wip limit== plafonne le nombre d'éléments en cours à une étape afin d'éviter l'engorgement et les goulots d'étranglement."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi ne faut-il pas comparer la vélocité brute de deux équipes différentes ?",
+      "reponse": "Parce que chaque équipe construit ses propres références d'estimation et sa propre échelle d'effort."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Les ==classes de service== permettent de distinguer des types de demandes ou niveaux d'urgence pour appliquer des règles de traitement ou de délai adaptées."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Qu'est-ce qu'un Story point mesure principalement dans l'estimation agile ?",
+      "options": [
+        "L'effort relatif collectif intégrant complexité, risque, répétition et incertitude",
+        "Un nombre d'heures garanti par développeur",
+        "Le chiffre d'affaires généré par une fonctionnalité",
+        "La vitesse de frappe au clavier"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le Story point exprime une estimation relative et non linéaire de l'effort global d'équipe.",
+        "Les Story points ne se convertissent pas mécaniquement en heures individuelles.",
+        "Ce n'est pas un indicateur financier de revenus.",
+        "Cela n'a aucun rapport avec la rapidité d'exécution individuelle."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Comment doit réagir une équipe si plusieurs membres sont absents pendant un Sprint ?",
+      "options": [
+        "Tenir compte de la baisse de capacité réelle en ajustant la charge prévue",
+        "Doubler la vélocité théorique pour compenser",
+        "Supprimer la Definition of done",
+        "Ignorer les absences lors de la sélection du Sprint backlog"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : planifier selon la capacité réelle de l'équipe protège l'atteinte d'un objectif réaliste.",
+        "Des absences réduisent la capacité disponible, elles ne l'augmentent pas.",
+        "La qualité et la Definition of done restent nécessaires pour livrer un incrément sain.",
+        "Ignorer les absences expose à un sur-engagement."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel est le rôle d'une WIP limit dans Kanban ?",
+      "options": [
+        "Limiter le travail en cours à une étape pour fluidifier le flux et révéler les blocages",
+        "Imposer un maximum d'heures supplémentaires par semaine",
+        "Remplacer le Product owner par un comité de direction",
+        "Fixer la durée d'un Sprint à 30 jours"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : limiter le Work In Progress évite l'accumulation d'éléments inachevés et facilite la fluidité.",
+        "Une WIP limit porte sur le nombre d'éléments actifs dans le flux, pas sur les heures travaillées.",
+        "Kanban conserve les rôles existants et gère l'amélioration du flux.",
+        "Kanban fonctionne en flux continu plutôt que par Sprints cadencés."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Planifier un lot d'Epics floues et fluidifier un flux de demandes",
+    "contexte": "Une équipe doit donner une visibilité macroscopique sur plusieurs Epics encore peu détaillées tout en gérant des demandes entrantes de criticités variées qui s'accumulent en cours de traitement.",
+    "questions": [
+      "Comment estimer les Epics en amont sans fausse précision et préparer leur passage en Sprint ?",
+      "Quels leviers Kanban activer pour éviter l'encombrement du travail en cours et prioriser les demandes ?"
+    ],
+    "pistes_analyse": [
+      "Utiliser le T-shirt sizing pour situer les grandeurs relatives, traduire en ordres de grandeur pour le métier puis découper en stories avant d'engager en Sprint.",
+      "Poser des WIP limits par étape, travailler en flux tiré et définir des classes de service selon l'urgence ou l'impact."
+    ]
+  }
+}

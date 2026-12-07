@@ -1,0 +1,174 @@
+{
+  "id": "agile-10",
+  "numero": "10",
+  "titre": "Sens du travail, structuration du backlog et estimation agile",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Partir du « pourquoi » (le sens et le besoin utilisateur) renforce l'adhésion et guide le [[Sprint planning]] comme la rédaction des [[User story|user stories]].",
+      "Structurer le [[Product backlog]] en niveaux progressifs (thème, initiative, [[Epic]], feature, [[User story]], sous-tâche) aide à découper le travail tout en distinguant pratique agile et cadre [[Scrum]].",
+      "Formuler des [[User story|stories]] avec des [[Critère d'acceptation|critères d'acceptation]] vérifiables et des repères [[INVEST]], et privilégier l'estimation collective par comparaison plutôt que la promesse individuelle en temps."
+    ],
+    "concepts": [
+      {
+        "terme": "Cercle d'or",
+        "definition": "Modèle invitant à commencer par le 'pourquoi' (la raison d'être et l'intention) avant le 'comment' et le 'quoi' pour mobiliser l'adhésion."
+      },
+      {
+        "terme": "Product backlog item",
+        "definition": "Élément inscrit dans le Product backlog (user story, epic, bug, analyse) représentant un besoin ou une opportunité à traiter."
+      },
+      {
+        "terme": "User story",
+        "definition": "Formulation courte d'un besoin du point de vue d'un utilisateur ou d'un persona, favorisant la conversation et la valeur métier."
+      },
+      {
+        "terme": "Epic",
+        "definition": "Besoin large et volumineux ne tenant pas dans un seul Sprint, destiné à être découpé en user stories plus petites."
+      },
+      {
+        "terme": "Critère d'acceptation",
+        "definition": "Condition précise permettant de vérifier qu'une user story répond à l'attente fonctionnelle ou métier définie."
+      },
+      {
+        "terme": "Gherkin",
+        "definition": "Syntaxe structurée (souvent 'Étant donné que / Lorsque / Alors') utilisée en BDD pour formaliser des comportements attendus."
+      },
+      {
+        "terme": "INVEST",
+        "definition": "Repère qualité pour une user story : Indépendante, Négociable, Valorisable, Estimable, Small (petite) et Testable."
+      },
+      {
+        "terme": "Estimation par comparaison relative",
+        "definition": "Méthode d'estimation consistant à comparer des éléments entre eux plutôt que de prédire une durée absolue en heures par personne."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Clarifier le « pourquoi » avant l'exécution : expliquer l'intention et la valeur utilisateur dès le [[Sprint planning]] et dans chaque [[User story]].",
+      "2. Décomposer le [[Product backlog]] de façon lisible : articuler thème, initiative, [[Epic]], feature, [[User story]] et sous-tâches selon le besoin du contexte.",
+      "3. Mener du [[Refinement]] régulier et co-construire les [[User story|stories]] : échanger pour lever les zones d'ombre, rédiger un titre concis, formuler les [[Critère d'acceptation|critères d'acceptation]] et vérifier [[INVEST]].",
+      "4. Estimer collectivement par comparaison : comparer l'effort entre éléments et évaluer la réussite au niveau de l'équipe plutôt qu'à travers des durées individuelles."
+    ],
+    "exemples_et_cas": [
+      "Commande de sandwichs et service traiteur : questionner le besoin révèle des cas distincts (commandes, données de contact, traiteur, moyens de paiement) qui guident le découpage et les [[Critère d'acceptation|critères d'acceptation]].",
+      "Le cavalier et sa selle : formuler l'intention ('afin de...') clarifie l'usage concret et la valeur attendue au-delà de la simple description de l'objet.",
+      "Persona utilisateur : représenter un utilisateur type concret aide à garder le focus sur l'usage réel plutôt que sur un rôle générique.",
+      "Contrôle d'âge : distinguer le [[Critère d'acceptation]] (condition métier attendue) des scénarios de tests et cas limites."
+    ],
+    "points_de_vigilance": [
+      "Éviter les fausses 'user stories techniques' : traiter les travaux techniques comme des sous-tâches ou des éléments d'implémentation plutôt que comme un besoin utilisateur artificiel.",
+      "Garder des titres courts et lisibles sur le [[Product backlog]] au lieu d'y placer toute la formule type.",
+      "Ne pas confondre [[Critère d'acceptation|critères d'acceptation]] et scénarios de test détaillés, ni imposer [[Gherkin]] sans utilité concrète.",
+      "Découper les [[User story|stories]] trop larges afin qu'elles puissent avancer et être terminées au sein d'un [[Sprint]]."
+    ],
+    "actions_pratiques": [
+      "Expliciter l'intention utilisateur ('pourquoi') avant de détailler les tâches.",
+      "Organiser des temps réguliers de [[Refinement]] et valider les [[User story|stories]] avec [[INVEST]] et des [[Critère d'acceptation|critères d'acceptation]] clairs."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Que signifie l'acronyme INVEST appliqué à une User story ?",
+      "reponse": "Indépendante, Négociable, Valorisable, Estimable, Small (petite) et Testable."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Une ==epic== est un besoin volumineux qui dépasse le cadre d'un seul Sprint et doit être découpé en plusieurs user stories plus petites."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi est-il important de commencer par le « pourquoi » dans la planification et la formulation des besoins ?",
+      "reponse": "Parce que le sens et la valeur utilisateur mobilisent l'adhésion et orientent les choix de conception vers le besoin réel."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Les ==critères d'acceptation== précisent les conditions à satisfaire pour valider qu'une user story répond bien à la demande."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle différence distingue un critère d'acceptation d'un scénario de test détaillé ?",
+      "reponse": "Le critère d'acceptation énonce la condition attendue pour accepter le besoin, tandis que les tests vérifient les différents cas d'usage et valeurs limites."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "La syntaxe ==gherkin== (souvent 'Étant donné que / Lorsque / Alors') sert à décrire des comportements attendus dans une approche BDD."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Qu'est-ce qu'une Epic par rapport à une User story ?",
+      "options": [
+        "Un ensemble large et volumineux de besoins à découper en user stories plus petites",
+        "Une règle obligatoire imposée par le cadre Scrum",
+        "Un simple bug mineur à corriger en fin de projet",
+        "Un compte-rendu de réunion quotidienne"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : l'Epic représente un besoin ample qui sera décomposé en stories réalisables dans des Sprints.",
+        "Les user stories et epics sont des pratiques courantes, non prescrites comme règles obligatoires de Scrum.",
+        "Un bug est un incident ou une anomalie, pas un grand bloc de besoin à découper en stories.",
+        "Cela ne correspond pas au rôle d'une Epic."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel piège faut-il éviter en rédigeant des User stories ?",
+      "options": [
+        "Déguiser une tâche purement technique en besoin utilisateur ou laisser des stories trop grosses",
+        "Clarifier l'intention et la valeur pour l'utilisateur",
+        "Faire relire et affiner les éléments lors du refinement",
+        "Associer des critères d'acceptation clairs"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : une user story exprime un besoin utilisateur découpé ; les détails techniques relèvent des sous-tâches ou de la réalisation.",
+        "Clarifier la valeur utilisateur est au contraire un atout majeur.",
+        "Le refinement régulier aide à préparer des éléments clairs et estimables.",
+        "Des critères d'acceptation précis facilitent la validation."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Que favorise l'estimation par comparaison relative plutôt qu'une estimation individuelle en heures ?",
+      "options": [
+        "Une évaluation collective de l'effort sans réduire le travail à un chronomètre individuel",
+        "La garantie absolue qu'aucun imprévu n'arrivera",
+        "La suppression de toute discussion entre les membres de l'équipe",
+        "L'évaluation de la performance individuelle de chaque personne"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la comparaison relative mesure l'effort collectif et évite les biais liés au temps individuel.",
+        "Aucun mode d'estimation ne supprime les aléas réels d'un projet.",
+        "La discussion d'équipe est au contraire essentielle pour lever les malentendus.",
+        "L'estimation sert à calibrer le travail d'équipe, pas à noter les personnes."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Clarifier un backlog flou avant la planification d'un Sprint",
+    "contexte": "Un Product owner arrive en planification avec des demandes larges et ambiguës, certaines formulées uniquement sous un angle technique et d'autres trop vastes pour tenir dans un Sprint, sans critères de validation partagés.",
+    "questions": [
+      "Comment structurer et affiner ce Product backlog avant l'engagement du Sprint ?",
+      "Comment formuler les éléments pour qu'ils soient clairs, testables et orientés valeur ?"
+    ],
+    "pistes_analyse": [
+      "Organiser les éléments en niveaux (épics, stories, sous-tâches), mener un refinement en amont et découper les éléments trop gros.",
+      "Expliciter le 'pourquoi' utilisateur, distinguer les critères d'acceptation des tests et vérifier les repères INVEST."
+    ]
+  }
+}

@@ -1,0 +1,194 @@
+{
+  "id": "agile-09",
+  "numero": "09",
+  "titre": "Cadre Scrum, Lego Serious Play et gestion de projet en contexte réel",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "[[Scrum]] est un cadre léger orienté produit par [[Sprint|sprints]] (30 jours maximum), articulé autour du [[Product backlog]], du [[Sprint backlog]], du [[Daily scrum]] (15 minutes maximum) et d'un [[Incrément]] conforme à la [[Definition of done]].",
+      "[[Lego serious play]] mobilise l'intelligence collective par la construction silencieuse de représentations concrètes puis le partage et l'écoute en groupe.",
+      "Dans la réalité projet, [[Scrum]] ne remplace pas toute la gouvernance : il exige la clarté des rôles, l'arbitrage continu avec le [[Product owner]] et la prise en compte des imprévus, absences et incidents."
+    ],
+    "concepts": [
+      {
+        "terme": "Scrum",
+        "definition": "Cadre de travail léger dédié au développement itératif et incrémental d'un produit, sans imposer une méthode complète de gestion de projet ni un formalisme documentaire rigide."
+      },
+      {
+        "terme": "Sprint",
+        "definition": "Itération à durée fixe (30 jours calendaires maximum) produisant un incrément utilisable et conforme à la Definition of done."
+      },
+      {
+        "terme": "Product backlog",
+        "definition": "Liste ordonnée et évolutive de ce dont le produit a besoin, gérée par le Product owner et affinée en continu."
+      },
+      {
+        "terme": "Sprint backlog",
+        "definition": "Sélection d'éléments du Product backlog retenus pour le sprint en cours, assortie du plan d'action des développeurs."
+      },
+      {
+        "terme": "Daily scrum",
+        "definition": "Réunion quotidienne de 15 minutes maximum, à heure et lieu fixes, permettant aux développeurs de synchroniser leur travail sur 24 heures."
+      },
+      {
+        "terme": "Incrément",
+        "definition": "Élément concret et utilisable ajouté au produit à l'issue d'un sprint, respectant la Definition of done."
+      },
+      {
+        "terme": "Definition of done",
+        "definition": "Ensemble partagé de critères de qualité et d'achèvement définissant quand un incrément est terminé et utilisable."
+      },
+      {
+        "terme": "Product owner",
+        "definition": "Responsable de la maximisation de la valeur du produit et de la priorisation du Product backlog, incluant les arbitrages de périmètre et d'anomalies."
+      },
+      {
+        "terme": "Scrum master",
+        "definition": "Garant du cadre Scrum et de sa bonne compréhension, veillant notamment au respect des règles et des timeboxes comme les 15 minutes du Daily scrum."
+      },
+      {
+        "terme": "Lego serious play",
+        "definition": "Démarche d'intelligence collective reposant sur la construction individuelle avec des briques pour extérioriser des représentations, suivie d'un échange collectif."
+      },
+      {
+        "terme": "PM2",
+        "definition": "Méthode de gestion de projet de l'Union européenne combinant approche prédictive et agilité, fournie avec des modèles structurés."
+      },
+      {
+        "terme": "AgileIPM",
+        "definition": "Cadre de gestion de projet intégrant des pratiques agiles et précisant l'articulation des rôles (chef de projet et Product owner)."
+      },
+      {
+        "terme": "ROTI",
+        "definition": "Indicateur de retour sur le temps investi (Return on Time Invested) recueillant rapidement l'utilité perçue d'une réunion ou d'un atelier."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Entretenir l'affinement continu (refinement) : analyser, découper, nettoyer et estimer les éléments du [[Product backlog]] en amont pendant que le [[Product owner]] les ordonne par valeur.",
+      "2. Cadencer le [[Sprint]] et le [[Daily scrum]] : sélectionner le [[Sprint backlog]] au [[Sprint planning]], synchroniser chaque jour en 15 minutes maximum et livrer un [[Incrément]] conforme à la [[Definition of done]].",
+      "3. Animer [[Lego serious play]] : proposer un temps de construction silencieux sans écriture ni parole, puis un tour de narration et d'écoute pour faire émerger les perceptions.",
+      "4. Articuler [[Scrum]] et gouvernance projet : s'appuyer sur des cadres structurés (comme [[PM2]] ou [[AgileIPM]]) pour les aspects contractuels, risques, communication et documentation globale."
+    ],
+    "exemples_et_cas": [
+      "Produit en fin de vie : lorsqu'un système doit être arrêté ou remplacé, son [[Product backlog]] a vocation à se réduire, sauf si des demandes majeures ou de façade rouvrent un flux de travail.",
+      "Ajustement du [[Sprint backlog]] en cours de route : face à une sous-estimation, une maladie ou une absence, renégocier le périmètre avec le [[Product owner]] permet de livrer un [[Incrément]] crédible.",
+      "Incident en production : traiter un blocage critique en production impose de revoir les priorités et d'arbitrer ce qui est retiré ou reporté dans le [[Sprint backlog]].",
+      "Capacité réelle vs charge théorique : ne pas planifier à 100 % des heures théoriques afin d'intégrer aléas, maintenance, formation ou recherche.",
+      "Dévoiements de l'agilité : expédier les rituels en bloc ou cumuler des intitulés ambigus sans culture d'équipe produit une agilité de façade peu efficace."
+    ],
+    "points_de_vigilance": [
+      "Ne pas assimiler [[Scrum]] à l'ensemble de la gestion de projet (contrats, risques, gouvernance, communication parties prenantes) et adapter son vocabulaire selon l'interlocuteur.",
+      "Ne pas absorber des urgences ou incidents sans renégocier le [[Sprint backlog]] avec le [[Product owner]].",
+      "Éviter le travail en silos sans intégration régulière ni objectif commun, ainsi que le dépassement de la taille maîtrisable de l'équipe."
+    ],
+    "actions_pratiques": [
+      "Utiliser le [[ROTI]] en fin d'atelier ou de réunion pour évaluer la valeur du temps investi.",
+      "Documenter clairement les décisions et l'organisation des travaux collectifs, et explorer [[PM2]] et [[AgileIPM]] pour les volets de gouvernance."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelle est la durée maximale d'un Sprint et celle d'un Daily Scrum dans Scrum ?",
+      "reponse": "Un Sprint dure au maximum 30 jours calendaires (souvent 2 semaines) et le Daily Scrum dure au maximum 15 minutes."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "L'atelier ==lego serious play== utilise des briques pour construire des représentations individuelles avant d'en partager le sens collectivement."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi Scrum ne suffit-il pas à couvrir toute la gestion de projet ?",
+      "reponse": "Parce qu'il se concentre sur le développement itératif d'un produit et ne prescrit pas la gestion des contrats, des risques, de la gouvernance globale ou de la documentation projet."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Le ==roti== (Return on Time Invested) mesure rapidement l'utilité perçue du temps consacré à une réunion, un atelier ou une rétrospective."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Que faire lorsque des absences ou un incident en production perturbent un Sprint en cours ?",
+      "reponse": "Échanger avec le Product owner pour ajuster ou retirer des éléments du Sprint backlog afin de préserver la capacité à livrer un incrément utilisable."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Les cadres comme ==pm2== ou ==agileipm== aident à articuler gouvernance, modèles et pratiques agiles dans un contexte projet plus large."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quel est le rôle principal du Product owner face à un imprévu ou un incident en cours de Sprint ?",
+      "options": [
+        "Arbitrer les priorités et ajuster le périmètre du Sprint backlog avec l'équipe",
+        "Allonger automatiquement la durée du Sprint à deux mois",
+        "Supprimer le Daily scrum et la Definition of done",
+        "Imposer des heures supplémentaires sans revoir les engagements"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le Product owner priorise et aide à arbitrer ce qui est maintenu, retiré ou reporté pour livrer un incrément cohérent.",
+        "La durée d'un Sprint est fixée à l'avance et plafonnée à 30 jours calendaires.",
+        "Les rituels et critères de qualité protègent la transparence et l'inspection.",
+        "Forcer un périmètre irréaliste sans arbitrage dégrade la qualité et la fiabilité."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle limite est souvent mise en avant pour maintenir la fluidité d'une équipe Scrum ?",
+      "options": [
+        "Un effectif maîtrisable d'environ 10 personnes maximum",
+        "Un minimum de 30 personnes par équipe",
+        "L'absence totale d'objectif commun",
+        "La séparation stricte entre développeurs et qualité"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : une équipe compacte (10 personnes maximum) facilite la communication et l'auto-organisation.",
+        "Un groupe trop large ralentit la coordination et les échanges.",
+        "Un objectif commun est essentiel pour orienter l'équipe.",
+        "L'intégration et la qualité collective évitent les effets de silo."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "À quoi sert l'indicateur ROTI ?",
+      "options": [
+        "À recueillir rapidement le ressenti des participants sur l'utilité du temps passé",
+        "À calculer la marge financière d'un contrat",
+        "À remplacer le Product backlog",
+        "À fixer la taille maximale d'un Sprint"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le ROTI (Return on Time Invested) évalue à chaud le retour sur le temps investi dans une session.",
+        "Ce n'est pas un indicateur comptable de marge financière.",
+        "Il ne remplace pas la liste ordonnée des besoins du produit.",
+        "La durée du Sprint relève de l'organisation des itérations."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Gérer un Sprint bousculé par des absences et un incident critique",
+    "contexte": "Au milieu d'un Sprint de deux semaines, un incident en production mobilise une partie de l'équipe et deux membres s'absentent. Le périmètre initialement prévu devient difficile à tenir dans son intégralité.",
+    "questions": [
+      "Quelles décisions prendre avec le Product owner pour sécuriser l'incrément de fin de Sprint ?",
+      "Comment éviter que l'équipe ne tombe dans une 'agilité de façade' face à ces aléas ?"
+    ],
+    "pistes_analyse": [
+      "Clarifier la priorité de l'incident, renégocier le Sprint backlog avec le Product owner pour retirer ou découper certains éléments et protéger la Definition of done.",
+      "Maintenir des échanges courts et transparents, préserver le sens des rituels et tenir compte de la capacité réelle de l'équipe."
+    ]
+  }
+}
