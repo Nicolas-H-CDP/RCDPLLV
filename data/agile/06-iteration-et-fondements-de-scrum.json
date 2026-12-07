@@ -1,0 +1,209 @@
+{
+  "id": "agile-06",
+  "numero": "06",
+  "titre": "Mise en pratique de l'itération et fondements de Scrum",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Expérimenter l'amélioration continue : l'atelier [[Ball Point Game]] illustre concrètement le cycle [[PDCA]] ([[Roue de Deming]]) en estimant, exécutant dans un temps limité, inspectant et ajustant l'organisation du flux pour réduire les [[Goulot d'étranglement|goulots d'étranglement]].",
+      "Ancrer l'[[Empirisme]] dans [[Scrum]] : ce cadre de travail léger se fonde sur la [[Transparence]], l'[[Inspection]] et l'[[Adaptation]] pour produire de la valeur au sein de cycles courts appelés [[Sprint]].",
+      "Cultiver la posture d'équipe avant l'outil : les cinq valeurs de [[Scrum]] (Focus, Ouverture, Respect, Courage et Engagement) donnent du sens aux rituels et soutiennent l'auto-organisation."
+    ],
+    "concepts": [
+      {
+        "terme": "Ball Point Game",
+        "definition": "Simulation pratique d'itération consistant à faire circuler un maximum de balles à travers l'équipe dans un temps imparti selon des règles précises, afin d'expérimenter l'estimation, le flux et l'amélioration continue."
+      },
+      {
+        "terme": "Goulot d'étranglement",
+        "definition": "Étape ou poste limitant qui ralentit l'ensemble d'un flux de travail et conditionne la cadence globale de l'équipe."
+      },
+      {
+        "terme": "Scrum",
+        "definition": "Cadre de travail itératif et incrémental fondé sur l'empirisme, structurant la réalisation d'un produit en sprints courts avec une équipe sans hiérarchie interne."
+      },
+      {
+        "terme": "Empirisme",
+        "definition": "Approche reposant sur l'observation des faits et l'expérience concrète, appuyée sur trois piliers : la transparence, l'inspection et l'adaptation."
+      },
+      {
+        "terme": "Transparence",
+        "definition": "Mise en visibilité claire et partagée du travail, de l'avancement et des informations clés afin que chacun dispose d'une lecture commune."
+      },
+      {
+        "terme": "Inspection",
+        "definition": "Observation régulière des artefacts, du travail en cours ou des pratiques afin de repérer les écarts ou axes d'amélioration."
+      },
+      {
+        "terme": "Adaptation",
+        "definition": "Ajustement rapide du plan, du processus ou du produit dès qu'une inspection révèle un écart ou un besoin d'évolution."
+      },
+      {
+        "terme": "Sprint",
+        "definition": "Itération à durée fixe (30 jours calendrier maximum) durant laquelle l'équipe produit un incrément utilisable."
+      },
+      {
+        "terme": "Daily Scrum",
+        "definition": "Synchronisation quotidienne courte (15 minutes maximum) permettant à l'équipe de vérifier l'avancement et d'ajuster son plan sur 24 heures."
+      },
+      {
+        "terme": "Rétrospective",
+        "definition": "Rituel d'amélioration continue permettant à l'équipe d'analyser son fonctionnement, ses interactions et ses pratiques pour progresser."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Vivre une boucle [[PDCA]] en itération : estimer la capacité avant de démarrer (Plan), exécuter dans un temps borné (Do), mesurer le résultat réel (Check), puis réorganiser le flux (Act).",
+      "2. Repérer et fluidifier les [[Goulot d'étranglement|goulots d'étranglement]] : analyser l'étape qui freine le débit global avant de chercher à optimiser isolément d'autres maillons.",
+      "3. Incarner les valeurs [[Scrum]] (Focus, Ouverture, Respect, Courage, Engagement) : concentrer l'effort sur le [[Sprint]] en cours, accueillir les retours, respecter les personnes et oser traiter les sujets difficiles.",
+      "4. Clarifier les responsabilités et le périmètre : distinguer la réalisation produit portée par [[Scrum]] des cadres plus larges de gouvernance ou de portefeuille."
+    ],
+    "exemples_et_cas": [
+      "Réorganisation du flux dans le [[Ball Point Game]] : passer d'un échange en cercle à une disposition en cascade limite certains mouvements inutiles et accélère le passage, tout en laissant apparaître la limite de la prise/dépose.",
+      "Adhésion des métiers au-delà du vocabulaire : parler d'objectifs, de visibilité et d'amélioration concrète plutôt que de jargon technique facilite l'adhésion de profils non techniques.",
+      "Régulation collective dans une équipe auto-organisée : lorsqu'un comportement (comme des retards répétés) gêne le collectif, l'équipe est invitée à en discuter et à s'autoréguler plutôt que d'attendre une sanction hiérarchique."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre estimation et promesse figée : une estimation reste une projection à affiner avec l'expérience.",
+      "Éviter de superposer un chef de projet hiérarchique directif qui court-circuite l'autonomie de l'équipe.",
+      "Veiller à ne pas laisser l'équipe ne choisir que les tâches faciles en délaissant les sujets complexes ou critiques.",
+      "Ne pas déléguer aveuglément la conception ou le code à l'IA sans compréhension ni maîtrise technique par l'équipe."
+    ],
+    "actions_pratiques": [
+      "Identifier le point limitant d'un processus avant d'y investir des efforts d'optimisation.",
+      "Favoriser l'interconnaissance et des règles claires dès le lancement d'une équipe tout en respectant les limites de chacun."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quels sont les trois piliers de l'empirisme dans Scrum ?",
+      "reponse": "La transparence, l'inspection et l'adaptation."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Dans un processus, le ==goulot d'étranglement== est l'étape limitante qui bride le débit global de l'équipe."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelles sont les cinq valeurs mises en avant dans Scrum ?",
+      "reponse": "Le focus (concentration), l'ouverture (openness), le respect, le courage et l'engagement (commitment)."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "L'atelier ==ball point game== permet d'expérimenter l'estimation, la cadence d'itération et l'amélioration continue inspirée du cycle PDCA."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi une estimation en début d'itération ne doit-elle pas être prise comme une certitude absolue ?",
+      "reponse": "Parce qu'une estimation repose sur des hypothèses et évolue avec l'expérience et la connaissance réelle du travail à accomplir."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "L'==empirisme== consiste à fonder les décisions sur l'expérience vécue et les faits observés."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Quel est le risque lorsque l'équipe s'auto-organise mais ne choisit que les tâches faciles ?",
+      "reponse": "Les tâches complexes ou ingrates risquent d'être repoussées, créant des blocages ou un déséquilibre de charge au sein du groupe."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "La ==rétrospective== permet à l'équipe d'inspecter ses façons de travailler et d'adapter ses pratiques pour le cycle suivant."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quels sont les trois piliers qui soutiennent l'empirisme dans Scrum ?",
+      "options": [
+        "Planification, budget et contrôle hiérarchique",
+        "Transparence, inspection et adaptation",
+        "Documentation, reporting et escalade",
+        "Spécialisation, cloisonnement et vitesse"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ces éléments ne définissent pas les trois piliers empiriques de Scrum.",
+        "Bonne réponse : Scrum s'appuie sur la transparence, l'inspection et l'adaptation.",
+        "L'empirisme privilégie l'observation réelle et l'ajustement plutôt que le reporting formel.",
+        "Scrum encourage au contraire la collaboration et l'adaptation collective."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Que révèle principalement un goulot d'étranglement dans un flux de travail ?",
+      "options": [
+        "L'étape qui limite la performance globale du système tant qu'elle n'est pas traitée",
+        "Une tâche inutile à supprimer d'office",
+        "Un manque de documentation contractuelle",
+        "L'absence de hiérarchie formelle"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : améliorer d'autres étapes sans traiter le goulot d'étranglement ne débloque pas le débit global.",
+        "L'étape peut être nécessaire mais constituer une contrainte de capacité ou d'organisation.",
+        "Le goulot d'étranglement concerne le débit et la capacité d'exécution.",
+        "Il s'agit d'une contrainte de flux, pas d'un simple sujet d'organigramme."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelle posture illustre la valeur de 'Courage' au sein d'une équipe agile ?",
+      "options": [
+        "Cacher les difficultés pour éviter de paraître en retard",
+        "Affronter les sujets complexes, dire les choses avec franchise et remettre en question ce qui ne fonctionne pas",
+        "Laisser les autres choisir systématiquement les tâches difficiles",
+        "Refuser tout retour sur ses pratiques"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Cacher les problèmes nuit à la transparence et retarde les adaptations nécessaires.",
+        "Bonne réponse : le courage en équipe suppose la transparence, l'ouverture et la prise en charge des sujets exigeants.",
+        "Fuir les tâches difficiles crée un déséquilibre au détriment du collectif.",
+        "Refuser le feedback empêche l'inspection et l'amélioration continue."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quel lien existe entre le jeu Ball Point Game et une itération agile ?",
+      "options": [
+        "Il montre l'intérêt d'estimer, d'exécuter dans un temps limité, d'observer les écarts et d'ajuster l'organisation",
+        "Il prouve qu'il faut éviter toute amélioration entre deux cycles",
+        "Il remplace la définition des besoins utilisateurs",
+        "Il impose de travailler sans aucune règle"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : l'exercice matérialise la boucle d'estimation, d'exécution bornée, d'inspection et d'ajustement.",
+        "Au contraire, l'ajustement entre deux tours est au cœur de l'apprentissage.",
+        "Un jeu d'itération illustre le flux et l'amélioration continue, pas l'analyse du besoin client.",
+        "Des règles claires encadrent justement l'exercice et permettent de mesurer l'effet des changements."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Fluidifier une équipe qui accumule les retards en fin de cycle",
+    "contexte": "Une équipe produit livre souvent dans la précipitation en fin de cycle. Les estimations initiales sont peu réalistes, une étape de validation finale s'engorge systématiquement et certains membres hésitent à signaler les difficultés rencontrées.",
+    "questions": [
+      "Comment appliquer la logique du cycle d'itération et du goulot d'étranglement pour améliorer le flux ?",
+      "Quelles valeurs clés faut-il renforcer pour encourager la transparence et l'entraide ?"
+    ],
+    "pistes_analyse": [
+      "Repérer où se crée l'engorgement, tester de petits ajustements d'organisation sur un cycle court et comparer les résultats observés.",
+      "Cultiver l'ouverture, le respect et le courage afin que les blocages soient partagés tôt et traités collectivement."
+    ]
+  }
+}

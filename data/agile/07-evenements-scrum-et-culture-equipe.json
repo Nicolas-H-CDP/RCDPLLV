@@ -1,0 +1,206 @@
+{
+  "id": "agile-07",
+  "numero": "07",
+  "titre": "Événements Scrum, planification et culture d'équipe",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le [[Sprint Planning]] structure le Pourquoi, le Quoi et le Comment d'un [[Sprint]] dans une [[Timebox]] bornée pour aboutir au [[Sprint Backlog]] et à un [[Sprint Goal]] clair.",
+      "Le [[Daily Scrum]] est un point court (15 minutes maximum) de synchronisation de l'équipe sur les prochaines 24 heures, et non un reporting hiérarchique.",
+      "Adopter [[Scrum]] suppose d'adapter l'organisation, la collaboration et les pratiques d'équipe plutôt que de plaquer des rituels sur un fonctionnement cloisonné."
+    ],
+    "concepts": [
+      {
+        "terme": "Timebox",
+        "definition": "Durée maximale stricte fixée pour un événement ou une activité afin de garder le rythme et d'éviter qu'elle ne s'étire."
+      },
+      {
+        "terme": "Sprint Planning",
+        "definition": "Événement de début de sprint réunissant l'équipe pour définir l'objectif du sprint, sélectionner les éléments à réaliser et planifier le travail."
+      },
+      {
+        "terme": "Sprint Backlog",
+        "definition": "Plan d'action de l'équipe pour le sprint, réunissant les éléments sélectionnés, l'objectif visé et les tâches opérationnelles pour y parvenir."
+      },
+      {
+        "terme": "Sprint Goal",
+        "definition": "Objectif unique et cohérent du sprint qui donne le cap à l'équipe tout au long de l'itération."
+      },
+      {
+        "terme": "Daily Scrum",
+        "definition": "Réunion quotidienne de 15 minutes maximum permettant aux personnes qui réalisent le travail de synchroniser leur plan sur 24 heures."
+      },
+      {
+        "terme": "Pair Programming",
+        "definition": "Pratique de travail collaboratif à deux sur un même sujet ou poste pour partager les savoirs, sécuriser la qualité et résoudre plus vite."
+      },
+      {
+        "terme": "Mob Programming",
+        "definition": "Pratique de travail collectif où toute l'équipe collabore simultanément sur un même sujet pour mutualiser les compétences."
+      },
+      {
+        "terme": "Règle des deux pieds",
+        "definition": "Principe selon lequel une personne qui n'apporte ni ne retire de valeur d'une réunion peut la quitter pour aller travailler utilement ailleurs."
+      },
+      {
+        "terme": "PM² Agile",
+        "definition": "Cadre de gestion de projet ouvert combinant gouvernance, modèles structurés et pratiques agiles."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Structurer le [[Sprint Planning]] en trois temps : clarifier le Pourquoi (valeur/objectif), choisir le Quoi selon la capacité réelle, puis détailler le Comment dans le [[Sprint Backlog]].",
+      "2. Maintenir le [[Daily Scrum]] court et orienté action : se synchroniser sur 24 heures en 15 minutes maximum sans transformer l'échange en compte-rendu hiérarchique.",
+      "3. Encourager la collaboration et la qualité : utiliser le [[Pair Programming]] ou le [[Mob Programming]] pour diffuser la connaissance et limiter les zones d'ombre.",
+      "4. Cadrer les échanges et la gouvernance : appliquer la [[Règle des deux pieds]] quand c'est pertinent, et exiger ordre du jour et compte-rendu pour les réunions formelles hors rituels courts."
+    ],
+    "exemples_et_cas": [
+      "Préserver le [[Sprint Goal]] face à un aléa externe : lorsqu'un élément secondaire (comme un visuel ou un logo) est retardé, l'équipe peut livrer la valeur principale plutôt que de bloquer tout l'objectif.",
+      "Découpage en tâches parallélisables : décomposer une action globale en tâches distinctes permet à plusieurs personnes d'avancer en parallèle et d'accélérer la réalisation.",
+      "Alerter tôt plutôt qu'au dernier moment : signaler dès qu'un blocage apparaît évite de découvrir un problème majeur juste avant la mise en service.",
+      "Réduire les consultations dispersées : regrouper les retours des parties prenantes à des moments dédiés évite de disperser l'équipe dans des échanges répétés."
+    ],
+    "points_de_vigilance": [
+      "Ne pas tordre le cadre pour préserver des titres ou des réflexes hiérarchiques qui freinent l'autonomie.",
+      "Comprendre que le terme de développeur en agilité recouvre l'ensemble des compétences contribuant au livrable, pas uniquement le codage.",
+      "Ne pas détourner le [[Daily Scrum]] en séance de contrôle ou d'interrogatoire individuel.",
+      "Exiger un ordre du jour et un compte-rendu pour les réunions classiques afin de garder une trace claire des décisions."
+    ],
+    "actions_pratiques": [
+      "Définir un [[Sprint Goal]] clair et réaliste au démarrage de chaque [[Sprint]] dans le respect de la [[Timebox]].",
+      "Utiliser les ressources ouvertes de [[PM² Agile]] et les référentiels officiels pour structurer ses pratiques et préparer les certifications."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les trois grandes questions traitées lors d'un Sprint Planning ?",
+      "reponse": "Le Pourquoi (l'objectif et la valeur visée), le Quoi (les éléments sélectionnés selon la capacité) et le Comment (le découpage en tâches et le plan d'action)."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Une ==timebox== fixe une durée maximale stricte à un événement afin de maintenir le rythme et d'éviter qu'il ne s'étire."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle est la durée maximale d'un Daily Scrum et à quoi sert-il ?",
+      "reponse": "Il dure au maximum 15 minutes par jour et permet à l'équipe de synchroniser son plan de travail sur les prochaines 24 heures."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "La ==règle des deux pieds== autorise un participant qui n'apporte ni ne retire d'utilité d'une réunion à la quitter pour travailler plus efficacement ailleurs."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle différence y a-t-il entre Pair Programming et Mob Programming ?",
+      "reponse": "Le Pair Programming réunit deux personnes sur un même sujet, tandis que le Mob Programming implique l'ensemble du groupe simultanément pour partager les compétences."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Le ==sprint goal== donne un objectif commun et cohérent à l'équipe pendant toute la durée du sprint."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Pourquoi faut-il éviter de transformer le Daily Scrum en séance de reporting hiérarchique ?",
+      "reponse": "Parce que le Daily Scrum est un outil de coordination et d'entraide entre ceux qui font le travail, pas un compte-rendu de contrôle devant un chef."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "Le cadre ==pm² agile== combine des repères de gouvernance et des modèles structurés avec une approche agile."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle est la durée maximale d'un Daily Scrum ?",
+      "options": [
+        "15 minutes",
+        "1 heure",
+        "3 heures",
+        "8 heures"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le Daily Scrum est borné à 15 minutes maximum pour rester dynamique et focalisé sur les 24 heures à venir.",
+        "Une heure serait beaucoup trop long pour un point quotidien de synchronisation.",
+        "Trois heures correspondent à d'autres rituels plus longs, pas au Daily Scrum.",
+        "Huit heures est la durée maximale de planification de sprint pour un sprint long de 30 jours."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel est l'intérêt principal du Sprint Goal pendant l'itération ?",
+      "options": [
+        "Donner un cap commun clair et aider l'équipe à arbitrer si un imprévu survient",
+        "Figer chaque tâche technique sans possibilité d'adaptation",
+        "Remplacer toute discussion quotidienne",
+        "Supprimer le besoin de planifier la capacité de l'équipe"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : l'objectif de sprint oriente les décisions quotidiennes et permet d'ajuster les moyens sans perdre la finalité.",
+        "Les tâches opérationnelles peuvent s'adapter en cours de sprint pour atteindre l'objectif.",
+        "Le Sprint Goal ne remplace pas la coordination quotidienne de l'équipe.",
+        "La capacité de l'équipe reste indispensable pour définir un engagement réaliste."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "À quoi correspond la 'règle des deux pieds' ?",
+      "options": [
+        "À l'obligation de rester debout pendant toute la durée d'un projet",
+        "Au fait de pouvoir quitter une réunion lorsqu'on n'y apporte ni n'en retire de valeur",
+        "Au découpage d'un sprint en deux demi-journées",
+        "À l'interdiction d'utiliser des outils numériques"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Il ne s'agit pas d'une règle de posture physique permanente.",
+        "Bonne réponse : cette règle évite les réunions chronophages et peu utiles pour certains participants.",
+        "Elle ne concerne pas le découpage calendaire du sprint.",
+        "Elle ne porte pas sur l'interdiction des outils numériques."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quelle pratique favorise le partage de compétences et réduit le risque qu'une seule personne détienne un savoir critique ?",
+      "options": [
+        "Le pair programming ou le mob programming",
+        "L'interdiction de poser des questions pendant le sprint",
+        "La dissimulation des blocages jusqu'à la fin du projet",
+        "Le maintien de silos stricts entre spécialités"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : travailler en binôme ou en groupe sur un sujet diffuse les connaissances et renforce la qualité collective.",
+        "Poser des questions et demander de l'aide favorisent au contraire la résolution rapide des problèmes.",
+        "Cacher un blocage expose à des retards importants.",
+        "Les silos freinent la polyvalence et la réactivité de l'équipe."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Réunions trop longues et blocages tardifs en cours de sprint",
+    "contexte": "Dans une équipe projet, les points quotidiens durent 40 minutes et ressemblent à un compte-rendu devant un responsable, les réunions annexes s'enchaînent sans ordre du jour, et un blocage technique n'est signalé que juste avant la date prévue.",
+    "questions": [
+      "Comment recadrer le Daily Scrum et les autres réunions pour retrouver de l'efficacité ?",
+      "Comment sécuriser l'atteinte de l'objectif du sprint lorsqu'un imprévu survient en route ?"
+    ],
+    "pistes_analyse": [
+      "Recentrer le Daily Scrum sur 15 minutes max entre personnes qui réalisent le travail, exiger ordre du jour et compte-rendu pour les réunions classiques et appliquer la règle des deux pieds.",
+      "Encourager la transparence immédiate sur les blocages, s'entraider et ajuster le plan opérationnel autour du Sprint Goal."
+    ]
+  }
+}

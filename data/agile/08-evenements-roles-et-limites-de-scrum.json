@@ -1,0 +1,246 @@
+{
+  "id": "agile-08",
+  "numero": "08",
+  "titre": "Événements, rôles et limites de Scrum",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Les événements [[Scrum]] (Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective) cadencent l'inspection du [[Produit]] et du fonctionnement de l'équipe dans des [[Timebox|timeboxes]] strictes.",
+      "L'[[Équipe Scrum]] (10 personnes maximum) réunit le [[Product Owner]], le [[Scrum Master]] et les [[Développeur|développeurs]] pluridisciplinaires sans hiérarchie interne.",
+      "Appliquer [[Scrum]] révèle vite les limites organisationnelles, les coûts réels d'un [[Sprint]] et les points où d'autres approches ([[Kanban]], [[Extreme Programming]], [[Sociocratie]]) complètent le cadre."
+    ],
+    "concepts": [
+      {
+        "terme": "Sprint",
+        "definition": "Itération à durée fixe (30 jours calendrier maximum) produisant un incrément conforme à la Definition of Done."
+      },
+      {
+        "terme": "Sprint Planning",
+        "definition": "Événement ouvrant le sprint (8 heures maximum pour un sprint de 30 jours) pour définir l'objectif du sprint et le travail sélectionné."
+      },
+      {
+        "terme": "Daily Scrum",
+        "definition": "Événement quotidien de 15 minutes maximum permettant aux développeurs d'inspecter la progression vers l'objectif et d'ajuster le plan sur 24 heures."
+      },
+      {
+        "terme": "Sprint Review",
+        "definition": "Événement d'inspection du produit (4 heures maximum pour un sprint de 30 jours) réunissant l'équipe Scrum et les parties prenantes pour ajuster la suite."
+      },
+      {
+        "terme": "Sprint Retrospective",
+        "definition": "Événement clôturant le sprint (3 heures maximum pour un sprint de 30 jours) où l'équipe Scrum seule améliore ses interactions, processus et outils."
+      },
+      {
+        "terme": "Product Backlog",
+        "definition": "Liste ordonnée et évolutive de ce qui est nécessaire pour améliorer le produit, sous la responsabilité du Product Owner."
+      },
+      {
+        "terme": "Product Backlog Item",
+        "definition": "Élément unitaire inscrit dans le Product Backlog (fonctionnalité, amélioration, demande ou tâche) destiné à être livré."
+      },
+      {
+        "terme": "Sprint Backlog",
+        "definition": "Sélection des éléments retenus pour le sprint, accompagnée de l'objectif de sprint et du plan d'action des développeurs."
+      },
+      {
+        "terme": "Objectif de sprint",
+        "definition": "Cible unique et cohérente du sprint qui guide l'équipe et sert de repère de réussite de l'itération."
+      },
+      {
+        "terme": "Incrément",
+        "definition": "Résultat concret et vérifiable ajouté à la fin d'un sprint, respectant la Definition of Done."
+      },
+      {
+        "terme": "Definition of Done",
+        "definition": "Ensemble partagé de critères de qualité et d'achèvement définissant formellement quand un élément est terminé."
+      },
+      {
+        "terme": "Product Owner",
+        "definition": "Responsable de la maximisation de la valeur du produit et de la clarté/priorisation du Product Backlog."
+      },
+      {
+        "terme": "Scrum Master",
+        "definition": "Facilitateur et coach garant de l'efficacité de l'équipe Scrum et du cadre Scrum, sans autorité hiérarchique."
+      },
+      {
+        "terme": "Développeur",
+        "definition": "Membre de l'équipe Scrum engagé dans la création d'un incrément utilisable à chaque sprint, toutes spécialités confondues."
+      },
+      {
+        "terme": "Accountability",
+        "definition": "Responsabilité ultime et redevabilité d'un domaine ou d'un résultat, distincte de la simple exécution d'une tâche."
+      },
+      {
+        "terme": "ROTI",
+        "definition": "Indicateur de retour sur le temps investi (souvent évalué de 0 à 5) mesurant l'utilité perçue d'une réunion par rapport au temps consacré."
+      },
+      {
+        "terme": "Kanban",
+        "definition": "Méthode de gestion et d'amélioration continue du flux de travail et de la livraison."
+      },
+      {
+        "terme": "Extreme Programming",
+        "definition": "Approche agile centrée sur les pratiques techniques d'ingénierie logicielle."
+      },
+      {
+        "terme": "Sociocratie",
+        "definition": "Mode de gouvernance collective organisé par cercles et décision par consentement."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Respecter les durées maximales des événements (sur la base d'un [[Sprint]] de 30 jours) : [[Sprint Planning]] max 8 h, [[Daily Scrum]] max 15 min, [[Sprint Review]] max 4 h, [[Sprint Retrospective]] max 3 h.",
+      "2. Mener une [[Sprint Retrospective]] en 5 étapes : ouverture/icebreaker, collecte des données, analyse des causes/sujets, définition d'actions [[SMART]], puis clôture avec mesure du [[ROTI]].",
+      "3. Clarifier les périmètres de chacun : le [[Product Owner]] priorise le [[Product Backlog]] et reste redevable de la valeur, les [[Développeur|développeurs]] estiment et réalisent l'[[Incrément]] selon la [[Definition of Done]], le [[Scrum Master]] facilite et protège le cadre.",
+      "4. Articuler [[Scrum]] avec d'autres cadres et anticiper les échéances : combiner avec [[Kanban]], [[Extreme Programming]] ou [[Sociocratie]] selon les besoins, et préparer l'évaluation intermédiaire, l'examen écrit et la défense de groupe du 9 février."
+    ],
+    "exemples_et_cas": [
+      "Découpage d'un besoin global : transformer une demande large (comme un site pour une sandwicheria) en [[Product Backlog Item|PBI]] distincts (commandes, paiement, stocks) affinés progressivement.",
+      "[[Sprint Review]] vivante et participative : faire présenter l'[[Incrément]] par les [[Développeur|développeurs]], proposer des tests concrets aux [[Partie prenante|parties prenantes]] et ajuster les priorités selon les retours.",
+      "Implication des [[Partie prenante|parties prenantes]] : réunir les personnes concernées en revue aligne les attentes et renforce la motivation, plutôt que de dépendre d'un seul interlocuteur bloqué sur l'ensemble du produit.",
+      "Coût d'un [[Sprint]] et maintenance : évaluer le coût réel d'un [[Sprint]] rappelle l'importance de livrer de la valeur utile et de gérer les aléas de production ou de conformité sans perturber le cap."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre [[Sprint Review]] (inspection du [[Produit]] avec les [[Partie prenante|parties prenantes]]) et [[Sprint Retrospective]] (amélioration du fonctionnement de l'[[Équipe Scrum]] seule).",
+      "Ne pas évaluer un [[Sprint]] uniquement sur les tâches non terminées si l'[[Objectif de sprint]] a été atteint ou si les priorités ont évolué.",
+      "Éviter le cumul de pouvoir hiérarchique et de rôle [[Scrum]], ainsi que la présence du management lors de la [[Sprint Retrospective]].",
+      "Tenir compte des contraintes physiques ou séquentielles incontournables lorsque [[Scrum]] est utilisé dans un contexte concret."
+    ],
+    "actions_pratiques": [
+      "Préparer un [[Product Backlog]] ordonné par valeur et une [[Definition of Done]] claire avant chaque [[Sprint]].",
+      "Planifier l'évaluation intermédiaire (début janvier), l'examen écrit et la préparation de la défense de groupe de 20 minutes du 9 février."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les durées maximales des quatre événements Scrum sur un Sprint de 30 jours ?",
+      "reponse": "Sprint Planning : 8 heures maximum ; Daily Scrum : 15 minutes maximum ; Sprint Review : 4 heures maximum ; Sprint Retrospective : 3 heures maximum."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La ==definition of done== regroupe les critères de qualité et d'achèvement partagés qui valident qu'un élément est réellement terminé."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle différence distingue la Sprint Review de la Sprint Retrospective ?",
+      "reponse": "La Sprint Review porte sur l'inspection du produit et des retours avec les parties prenantes, tandis que la Sprint Retrospective porte sur le fonctionnement interne de l'équipe Scrum."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "L'==accountability== correspond à la responsabilité ultime et à la redevabilité d'un domaine, même lorsque la rédaction ou l'exécution est déléguée."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quel est l'effectif maximal conseillé pour une équipe Scrum et quels sont ses trois rôles ?",
+      "reponse": "Jusqu'à 10 personnes maximum, réunissant le Product Owner, le Scrum Master et les développeurs sans hiérarchie interne."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "L'indicateur ==roti== (retour sur le temps investi, souvent de 0 à 5) mesure l'utilité perçue d'une réunion par rapport au temps passé."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Quelles sont les cinq grandes étapes d'une Sprint Retrospective ?",
+      "reponse": "1) Accueil / icebreaker, 2) collecte des données, 3) analyse / sélection des sujets, 4) définition d'actions (notamment SMART), 5) clôture et mesure du ROTI."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "La défense de groupe de fin de parcours est prévue le ==9 février== avec une présentation d'environ 20 minutes suivie d'échanges et d'un débriefing individuel."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Sur un Sprint de 30 jours, quelle est la durée maximale de la Sprint Review et de la Sprint Retrospective ?",
+      "options": [
+        "4 heures pour la Sprint Review et 3 heures pour la Sprint Retrospective",
+        "8 heures pour la Sprint Review et 4 heures pour la Sprint Retrospective",
+        "15 minutes pour la Sprint Review et 1 heure pour la Sprint Retrospective",
+        "2 heures pour la Sprint Review et 6 heures pour la Sprint Retrospective"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : pour un Sprint de 30 jours, la Sprint Review dure au maximum 4 heures et la Sprint Retrospective au maximum 3 heures.",
+        "Huit heures est la limite du Sprint Planning sur un Sprint de 30 jours.",
+        "Quinze minutes correspond au Daily Scrum.",
+        "Ces durées maximales ne correspondent pas au cadre Scrum."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Qui participe à la Sprint Retrospective dans Scrum ?",
+      "options": [
+        "Uniquement l'équipe Scrum (Product Owner, Scrum Master et développeurs)",
+        "L'équipe Scrum et la direction hiérarchique pour valider les évaluations individuelles",
+        "Uniquement les parties prenantes externes",
+        "Le chef de projet hiérarchique seul"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la rétrospective est un espace d'amélioration propre à l'équipe Scrum afin de favoriser la parole libre.",
+        "La présence du management peut brider la transparence et l'expression de l'équipe.",
+        "Les parties prenantes sont associées à l'inspection du produit lors de la Sprint Review, pas à la rétrospective interne.",
+        "Scrum remplace la gestion hiérarchique classique par l'équipe Scrum."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Que signifie le fait que le Product Owner reste 'accountable' du Product Backlog ?",
+      "options": [
+        "Qu'il doit rédiger seul chaque ligne du backlog sans jamais déléguer",
+        "Qu'il porte la responsabilité ultime de la clarté et de la priorisation par valeur du backlog, même s'il peut déléguer la rédaction",
+        "Qu'il décide à la place des développeurs du temps nécessaire pour réaliser une tâche",
+        "Qu'il a autorité hiérarchique pour sanctionner l'équipe"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Le Product Owner peut déléguer la préparation ou la rédaction d'éléments tout en restant redevable du résultat.",
+        "Bonne réponse : l'accountability désigne la redevabilité ultime sur le périmètre et la valeur du Product Backlog.",
+        "L'estimation de la réalisation relève des développeurs qui exécutent le travail.",
+        "Le rôle de Product Owner ne repose pas sur une autorité hiérarchique disciplinaire."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "À quoi sert l'indicateur ROTI en fin de rétrospective ?",
+      "options": [
+        "À évaluer l'utilité perçue de la réunion par rapport au temps investi",
+        "À calculer le chiffre d'affaires annuel du produit",
+        "À remplacer la Definition of Done",
+        "À fixer la durée maximale d'un Sprint"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le ROTI (Return on Time Invested) mesure le ressenti des participants sur la valeur apportée par le temps passé.",
+        "Ce n'est pas un indicateur financier de chiffre d'affaires.",
+        "La Definition of Done porte sur les critères d'achèvement des éléments produits.",
+        "La durée d'un Sprint est fixée au niveau de l'itération (30 jours maximum)."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Clarifier la revue produit, la rétrospective et les rôles sur un projet",
+    "contexte": "Une équipe produit rencontre des confusions entre démonstration du produit et amélioration des pratiques : les retours clients arrivent en désordre, la rétrospective est perçue comme peu utile et le rôle de chacun manque de clarté à l'approche des échéances de fin de parcours.",
+    "questions": [
+      "Comment distinguer et animer efficacement la Sprint Review et la Sprint Retrospective ?",
+      "Comment clarifier les responsabilités des rôles et préparer les échéances de fin de formation ?"
+    ],
+    "pistes_analyse": [
+      "Focaliser la revue sur l'incrément et les retours des parties prenantes, et structurer la rétrospective en 5 étapes avec des actions SMART et un ROTI.",
+      "Préciser le périmètre du Product Owner, des développeurs et du Scrum Master, puis anticiper l'évaluation intermédiaire, l'examen écrit et la défense de groupe du 9 février."
+    ]
+  }
+}
