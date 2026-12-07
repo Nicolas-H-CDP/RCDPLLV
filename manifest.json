@@ -1,6 +1,7 @@
 {
-  "titre": "Révisions — Chef de projet",
-  "sous_titre": "Préparation théorique préliminaire au jury",
+  "titre": "COMPAS CPD LLV",
+  "sous_titre": "Préparation théorique Chef de projet",
+  "description_accueil": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
   "categories": [
     {
       "slug": "agile",
@@ -84,7 +85,7 @@
     },
     {
       "slug": "geop-gop",
-      "nom": "Gestion de Projet (GEOP-GOP)",
+      "nom": "Gestion de Projet",
       "description": "Cadrage, WBS, planification, jalons, risques, RACI et pilotage opérationnel.",
       "supports": [],
       "modules": [
@@ -140,7 +141,7 @@
     },
     {
       "slug": "dt-creativite-ia",
-      "nom": "Design Thinking, Créativité & IA",
+      "nom": "Design Thinking & Créativité",
       "description": "Idéation, études de marché, radar créatif, prototypage et outils d'IA.",
       "supports": [],
       "modules": [
@@ -168,7 +169,7 @@
     },
     {
       "slug": "coaching-emploi",
-      "nom": "Coaching & Emploi",
+      "nom": "Coaching",
       "description": "Positionnement professionnel, valorisation des compétences et entretiens.",
       "supports": [],
       "modules": []
