@@ -3,8 +3,15 @@
     {
       "id": "dt-creativite-ia",
       "nom": "Design Thinking, Créativité & IA",
+      "description": "Idéation, résolution créative de problèmes, conception centrée utilisateur et usages de l'IA.",
       "slug": "dt-creativite-ia",
       "modules": [
+        {
+          "id": "dt-01",
+          "numero": "01",
+          "titre": "Créativité appliquée, cadrage initial et animation d'ateliers créatifs (CPS)",
+          "file": "data/dt-creativite-ia/01-creativite-appliquee-cadrage-et-animation-cps.json"
+        },
         {
           "id": "dt-02",
           "numero": "02",
@@ -48,6 +55,41 @@
           "file": "data/dt-creativite-ia/08-defi-conceptuel-et-cinq-pourquoi.json"
         }
       ]
+    },
+    {
+      "id": "agile",
+      "nom": "Méthodes Agiles & Scrum",
+      "description": "Manifeste Agile, rôles et rituels Scrum, backlog produit, user stories et pilotage empirique.",
+      "slug": "agile",
+      "modules": []
+    },
+    {
+      "id": "predictif-geop",
+      "nom": "Gestion de Projet Prédictive (GEOP / GOP)",
+      "description": "Cadrage, WBS, planification PERT/Gantt, gestion des risques, suivi budgétaire et clôture.",
+      "slug": "predictif-geop",
+      "modules": []
+    },
+    {
+      "id": "finance-gestion",
+      "nom": "Outils Financiers & Budgétaires",
+      "description": "Analyse de rentabilité, coûts, budgets prévisionnels, indicateurs financiers et suivi des écarts.",
+      "slug": "finance-gestion",
+      "modules": []
+    },
+    {
+      "id": "communication-leadership",
+      "nom": "Communication, Animation & Leadership",
+      "description": "Intelligence collective, facilitation, parties prenantes, conduite du changement et soutenance jury.",
+      "slug": "communication-leadership",
+      "modules": []
+    },
+    {
+      "id": "outils-numeriques",
+      "nom": "Outils Numériques & Productivité",
+      "description": "CRM, ERP modulaire (Odoo), gestion documentaire, veille et outillage collaboratif du chef de projet.",
+      "slug": "outils-numeriques",
+      "modules": []
     }
   ]
 }
