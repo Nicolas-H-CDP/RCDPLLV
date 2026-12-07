@@ -1,0 +1,222 @@
+{
+  "id": "dt-01",
+  "numero": "01",
+  "titre": "Créativité appliquée, cadrage initial et animation d'ateliers créatifs (CPS)",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le [[Creative Problem Solving]] (CPS) dépasse le simple [[Brainstorming]] en accompagnant l'[[Intelligence collective]] d'un groupe hétérogène (idéalement 10+ personnes) depuis la clarification du cadre jusqu'au plan d'action opérationnel, grâce à la confidentialité, au droit à l'essai-erreur et à la posture « Oui, et... ».",
+      "Avant de chercher des solutions, le groupe reformule la problématique initiale et explore toutes ses dimensions via le [[QQOQCCP]] en restant en [[Pensée divergente]], sans forcer un faux consensus.",
+      "La séparation stricte entre divergence et convergence s'appuie sur le [[World Café]] (rotation en 4 étapes autour d'un hôte gardien du sujet), les [[Six chapeaux de Bono]] ([[Pensée latérale]] et postures séquentielles) et le [[Vote 21]] (variante du [[Vote 35]] par comparaison de paires sur 3 tours de 7 points) en contenant la hiérarchie hors de la divergence."
+    ],
+    "concepts": [
+      {
+        "terme": "Creative Problem Solving",
+        "definition": "Méthodologie structurée de résolution créative de problèmes adaptée à la gestion de projet, allant de la clarification de la situation initiale jusqu'à l'élaboration d'un plan d'action opérationnel."
+      },
+      {
+        "terme": "Intelligence collective",
+        "definition": "Capacité d'un groupe diversifié (idéalement d'au moins 10 participants aux profils variés) à produire des solutions plus riches qu'un individu isolé en croisant expériences, compétences et savoir-faire."
+      },
+      {
+        "terme": "Brise-glace",
+        "definition": "Activité ludique d'ouverture favorisant la confiance, la dynamique relationnelle et la révélation de talents ou expériences insolites mobilisables dans le groupe."
+      },
+      {
+        "terme": "Pensée divergente",
+        "definition": "Mode d'exploration ouvrant le champ des hypothèses et des angles de lecture sans censure ni clôture prématurée sur une solution unique."
+      },
+      {
+        "terme": "QQOQCCP",
+        "definition": "Grille de questionnement systématique (Qui, Quoi, Où, Quand, Comment, Combien, Pourquoi) utilisée en amont pour baliser et reformuler une situation de départ."
+      },
+      {
+        "terme": "Brainstorming",
+        "definition": "Phase de génération rapide et abondante d'idées menée sans jugement ni critique immédiate afin d'élargir les pistes possibles."
+      },
+      {
+        "terme": "World Café",
+        "definition": "Format d'animation collaborative faisant circuler des sous-groupes entre tables thématiques ou scénarios animés chacun par un hôte fixe garant du cadre initial."
+      },
+      {
+        "terme": "Pensée latérale",
+        "definition": "Approche créative associant des angles décalés et des détours inhabituels plutôt qu'un raisonnement strictement linéaire."
+      },
+      {
+        "terme": "Six chapeaux de Bono",
+        "definition": "Dispositif dissociant les modes de réflexion en postures symboliques (bleu pour le pilotage, blanc pour les faits, vert et jaune pour la créativité et l'optimisme, rouge et noir pour l'émotion et l'esprit critique)."
+      },
+      {
+        "terme": "Vote 21",
+        "definition": "Méthode participative de priorisation par paires répartissant 7 points entre deux propositions sur 3 tours d'échanges aléatoires (score maximal de 21 points, ou 11 points sur 3 cartes dans un trio avec maximum 7 points par carte)."
+      },
+      {
+        "terme": "Vote 35",
+        "definition": "Variante élargie de priorisation par comparaison de paires sur 5 tours (score maximal de 35 points)."
+      },
+      {
+        "terme": "Résistance au changement",
+        "definition": "Réaction d'opposition, de frein ou d'inertie face à l'évolution, à prévenir notamment en associant les parties prenantes concernées et sceptiques dès la sélection."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Installer le cadre psychologique et physique : poser la confidentialité, le droit à l'essai-erreur et la règle « Oui, et... », lancer un [[Brise-glace]], brasser les sous-groupes et adapter l'espace (déplacements, travail debout, échanges face à face).",
+      "2. Cadrer la situation initiale avant l'idéation : interroger et reformuler l'énoncé de départ via le [[QQOQCCP]] en [[Pensée divergente]] plutôt que de se précipiter sur une solution.",
+      "3. Animer la collaboration et structurer les postures : utiliser le [[World Café]] (clarification, rotation autour d'un hôte fixe, tri par code couleur, restitution) et distribuer les [[Six chapeaux de Bono]] selon les phases de cadrage, divergence et convergence.",
+      "4. Prioriser collectivement et encadrer la gouvernance : appliquer le [[Vote 21]] (ou [[Vote 35]]) en explicitant l'échelle de notation, maintenir la hiérarchie en amont et à la sélection plutôt qu'en divergence, et transformer les choix retenus en plan d'action."
+    ],
+    "exemples_et_cas": [
+      "Question de départ et cadrage : l'énigme de l'écriture dans l'espace montre qu'une question focalisée sur un outil précis bride les pistes, tandis que l'exercice de l'hippopotame dans la baignoire invite à bâtir le contexte par [[QQOQCCP]] avant d'agir.",
+      "Incubation, environnement et gouvernance : séparer la clarification de l'idéation (et laisser mûrir) favorise les associations d'idées, tandis que tenir une pré-réunion libre évite la censure hiérarchique.",
+      "Référentiels et [[Résistance au changement]] : les écarts d'interprétation des notes selon les cultures (comme un score élevé vs un classement par rang) ou l'absence de standards communs rappellent l'importance de clarifier les règles et d'impliquer les sceptiques pour éviter le rejet « pas inventé ici »."
+    ],
+    "points_de_vigilance": [
+      "Ne pas passer directement aux solutions sans avoir reformulé et balisé la situation de départ.",
+      "Ne pas laisser la critique prématurée, la présence censoriale de la hiérarchie en divergence ou un faux consensus bloquer l'[[Intelligence collective]].",
+      "Ne pas produire des post-it trop vagues ou laisser des échelles de vote implicites créer des malentendus lors du tri ou du [[Vote 21]]."
+    ],
+    "actions_pratiques": [
+      "Ouvrir chaque atelier créatif par un [[Brise-glace]], les règles de bienveillance et de confidentialité, puis un cadrage [[QQOQCCP]] avant de lancer la génération d'idées.",
+      "Séparer clairement divergence et convergence, expliciter toute échelle de notation avant un vote et formaliser un plan d'action à partir des priorités retenues."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "En quoi le Creative Problem Solving (CPS) se distingue-t-il d'un simple brainstorming ?",
+      "reponse": "Le CPS couvre l'ensemble de la démarche depuis la clarification de la situation initiale jusqu'à l'élaboration d'un plan d'action opérationnel, alors que le brainstorming se concentre sur la production d'idées."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La règle inspirée de l'improvisation théâtrale « ==oui, et...== » encourage à accueillir la proposition d'un pair pour l'enrichir plutôt que de la bloquer par un refus immédiat."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quel est le rôle de l'outil QQOQCCP lors du cadrage initial d'un problème ?",
+      "reponse": "Il permet d'interroger systématiquement les dimensions de la situation de départ (Qui, Quoi, Où, Quand, Comment, Combien, Pourquoi) en pensée divergente avant de chercher des solutions."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Dans un ==world café==, l'hôte reste fixe à sa table pour préserver l'identité du sujet initial pendant que les sous-groupes tournent pour apporter de nouvelles idées."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelles sont les quatre étapes d'un atelier World Café ?",
+      "reponse": "La clarification du sujet, le brainstorming par rotation des participants, la sélection (tri, par exemple par code couleur) et la restitution dans le groupe d'origine."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Dans la méthode des six chapeaux de Bono, le chapeau ==bleu== pilote l'atelier et les phases, le blanc s'appuie sur les faits, le vert et le jaune favorisent la créativité et l'optimisme, et le rouge et le noir portent l'émotion et l'esprit critique."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Comment fonctionne la répartition des points dans le Vote 21 sur 3 tours ?",
+      "reponse": "À chaque tour, un binôme se répartit 7 points entre deux cartes-problèmes (score maximal de 21 points sur 3 tours) ; dans un trio, 11 points sont répartis sur 3 cartes avec un maximum de 7 points par carte."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "Associer les profils sceptiques dès la phase de sélection aide à réduire la ==résistance au changement== et le rejet d'idées non issues de son propre camp."
+    },
+    {
+      "id": "fc-09",
+      "type": "qa",
+      "question": "Pourquoi est-il recommandé de tenir la hiérarchie à distance de la phase de brainstorming pur ?",
+      "reponse": "Pour éviter l'autocensure ou le jugement prématuré des idées pendant la divergence, tout en impliquant les décideurs en amont sur le cadre et lors de la sélection."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle posture adopter si un sous-groupe partage deux interprétations différentes lors du cadrage initial d'une situation ?",
+      "options": [
+        "Maintenir une pensée divergente et garder plusieurs pistes ouvertes sans forcer un faux consensus",
+        "Imposer un vote à la majorité dès la première minute pour clore la discussion",
+        "Passer immédiatement à la rédaction du plan d'action final",
+        "Supprimer l'outil QQOQCCP au profit d'une décision unilatérale"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le cadrage initial gagne à explorer les angles de lecture en pensée divergente plutôt que de figer un consensus artificiel trop tôt.",
+        "Forcer un vote prématuré risque d'écarter des lectures utiles de la situation de départ.",
+        "Un plan d'action s'appuie sur un problème bien cadré et des pistes sélectionnées, pas sur une clôture hâtive.",
+        "Le QQOQCCP aide justement à baliser objectivement le contexte initial."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Lors d'un Vote 21, un trio se forme au cours d'un tour pour évaluer trois cartes-problèmes. Quelle répartition respecte la règle du cours ?",
+      "options": [
+        "6 points sur la carte A, 4 points sur la carte B et 1 point sur la carte C",
+        "8 points sur la carte A, 2 points sur la carte B et 1 point sur la carte C",
+        "5 points sur la carte A, 5 points sur la carte B et 2 points sur la carte C",
+        "4 points sur la carte A, 2 points sur la carte B et 1 point sur la carte C"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le trio répartit 11 points au total (6 + 4 + 1 = 11) et aucune carte ne dépasse le plafond de 7 points.",
+        "Dépasser 7 points sur une seule carte enfreint la limite maximale par carte.",
+        "La somme des points attribués par le trio est de 11 points et non 12.",
+        "La répartition d'un trio porte sur un total de 11 points et non 7."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel chapeau de Bono correspond au recueil des données objectives et des faits sans interprétation ?",
+      "options": [
+        "Le chapeau blanc",
+        "Le chapeau rouge",
+        "Le chapeau vert",
+        "Le chapeau noir"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le chapeau blanc est centré sur la neutralité, les faits vérifiables et les données disponibles.",
+        "Le chapeau rouge exprime les émotions, intuitions et ressentis à chaud.",
+        "Le chapeau vert est dédié à la créativité et à l'exploration de nouvelles idées.",
+        "Le chapeau noir porte la vigilance critique, les risques et les limites."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Pourquoi est-il important d'expliciter une échelle de notation avant un vote ou une évaluation collective ?",
+      "options": [
+        "Pour éviter les malentendus liés à des références culturelles ou habitudes d'interprétation différentes",
+        "Pour rendre les résultats impossibles à comparer entre participants",
+        "Pour remplacer toute discussion sur les critères de choix",
+        "Pour imposer un seul avis sans tenir compte des autres"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : clarifier le sens des notes évite qu'un même chiffre soit interprété de façon opposée selon les repères de chacun.",
+        "Au contraire, un référentiel partagé rend la lecture des scores fiable et cohérente.",
+        "Expliciter les règles complète l'échange collectif sans le supprimer.",
+        "Un vote structuré vise à faire émerger des priorités partagées, pas à étouffer les points de vue."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Relancer la créativité et l'adhésion sur un projet de réorganisation interne",
+    "contexte": "Dans une organisation d'une centaine de personnes, les échanges entre équipes de terrain et direction se tendent : les ateliers précédents ont été marqués par des critiques immédiates, une forte retenue face aux responsables et un rejet des idées venues d'ailleurs. Un atelier de 12 participants aux profils variés est organisé.",
+    "questions": [
+      "Comment structurer l'ouverture et le cadrage initial de l'atelier pour sécuriser la parole et éviter de partir sur de fausses pistes ?",
+      "Comment articuler l'animation (divergence, convergence, priorisation) et la place de la hiérarchie pour favoriser l'adhésion finale ?"
+    ],
+    "pistes_analyse": [
+      "Poser la confidentialité, la bienveillance (« Oui, et... ») et le droit à l'essai-erreur, lancer un brise-glace, soigner l'environnement et reformuler la situation via QQOQCCP en pensée divergente.",
+      "Séparer divergence et convergence (World Café, six chapeaux de Bono, Vote 21), tenir la hiérarchie hors de la phase de divergence tout en l'impliquant sur le cadre initial et la sélection avec les profils sceptiques pour réduire la résistance au changement."
+    ]
+  }
+}
