@@ -1,4 +1,6 @@
 {
+  "titre": "COMPAS CPD LLV",
+  "sousTitre": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
   "categories": [
     {
       "id": "dt-creativite-ia",

@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Compas CDP LLV — Révisions Chef de projet</title>
+  <title>COMPAS CPD LLV — Révisions Chef de projet</title>
   <style>
     :root {
       --bg: #0f1117;
@@ -540,7 +540,7 @@
           </svg>
         </div>
         <div>
-          <div class="brand-title">Cap Jury — Révisions</div>
+          <div class="brand-title" id="brand-title">COMPAS CPD LLV</div>
           <div class="brand-sub">Préparation théorique Chef de projet</div>
         </div>
       </div>
@@ -713,7 +713,6 @@
       document.getElementById("stats-bar").innerHTML = `
         <span class="pill rank">Posture : <strong>${rank}</strong></span>
         <span class="pill">Maîtrise : <strong>${totalPct}%</strong></span>
-        <span class="pill">Jours actifs : <strong>${days}</strong></span>
         ${unseenCount > 0 ? `<span class="pill new-badge">+${unseenCount} nouveau${unseenCount > 1 ? "x" : ""}</span>` : ""}
       `;
     }
@@ -847,10 +846,8 @@
       const cats = state.manifest.categories;
       const lastMod = prog.lastModule;
 
-      let resumeBtn = "";
-      if (lastMod) {
-        resumeBtn = `<button class="primary" id="resume-last-btn">Reprendre : ${lastMod.numero} — ${lastMod.titre}</button>`;
-      }
+      const targetResumeMeta = lastMod || { id: "agile-01", numero: "01", titre: "Introduction à l'Agilité", file: "data/agile/01-introduction-agilite.json" };
+      const resumeBtn = `<button class="primary" id="resume-last-btn">Reprendre révision</button>`;
 
       const matches = getSearchMatches(state.searchQuery);
       const searchHtml = state.searchQuery.trim()
@@ -885,7 +882,7 @@
               <div style="flex:1;">
                 <div style="display:flex;justify-content:space-between;align-items:flex-start;gap:0.4rem;">
                   <div class="pack-title">${cat.nom}</div>
-                  ${unseenInCat > 0 ? `<span class="mini-tag new">Nouveau</span>` : ""}
+                  ${unseenInCat > 0 ? `<span class="mini-tag new" style="display:inline-flex;align-items:center;gap:0.28rem;"><svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2"/></svg>Nouveau</span>` : ""}
                 </div>
                 <div class="pack-desc">${cat.description}</div>
               </div>
@@ -906,7 +903,7 @@
       document.getElementById("app").innerHTML = `
         <section class="hero">
           <h1>Que voulez-vous réviser aujourd'hui ?</h1>
-          <p>Choisissez l'une des 6 thématiques ou recherchez un concept clé pour réviser avant l'examen théorique.</p>
+          <p>${state.manifest?.sousTitre || "Choisissez l'une des 6 thématiques ou recherchez un concept clé."}</p>
           <div class="search-box">
             <input type="search" id="global-search" class="search-input" placeholder="Rechercher un cours ou un concept (ex. Radar créatif, Divergence...)" value="${state.searchQuery.replace(/"/g, "&quot;")}" />
           </div>
@@ -915,6 +912,7 @@
             ${resumeBtn}
             <button id="open-supports-btn">Supports PDF par thématique</button>
             <button id="open-challenge-btn">Défi Quiz transverse</button>
+            <button id="open-lexique-btn">Lexique complet</button>
           </div>
         </section>
         <section class="packs-grid">${cardsHtml}</section>
@@ -945,11 +943,15 @@
         });
       });
 
-      if (lastMod) {
-        document.getElementById("resume-last-btn").addEventListener("click", async () => {
+      document.getElementById("resume-last-btn").addEventListener("click", async () => {
+        if (lastMod) {
           await openModuleByMeta(lastMod);
-        });
-      }
+        } else {
+          const fallbackCat = cats.find(c => (c.modules || []).some(m => m.id === targetResumeMeta.id));
+          const fallbackMod = fallbackCat ? fallbackCat.modules.find(m => m.id === targetResumeMeta.id) : null;
+          await openModuleByMeta(fallbackMod || targetResumeMeta, fallbackCat ? fallbackCat.nom : "");
+        }
+      });
 
       document.getElementById("open-supports-btn").addEventListener("click", () => {
         state.view = "supports";
@@ -957,6 +959,8 @@
       });
 
       document.getElementById("open-challenge-btn").addEventListener("click", startChallenge);
+
+      document.getElementById("open-lexique-btn").addEventListener("click", openLexiqueModal);
     }
 
     async function openModuleByMeta(modMeta, catNom = "") {
@@ -1506,11 +1510,104 @@
       else if (state.view === "challenge") renderChallenge();
     }
 
+
+    function buildAggregatedLexique() {
+      const seen = new Map();
+      (state.manifest?.categories || []).forEach(cat => {
+        (cat.modules || []).forEach(mod => {
+          const cached = state.cache[mod.file];
+          const concepts = cached?.resume?.concepts || [];
+          const modTitle = cached?.titre || mod.titre;
+          concepts.forEach(c => {
+            if (!c || !c.terme) return;
+            const key = c.terme.trim().toLowerCase();
+            if (!seen.has(key)) {
+              seen.set(key, {
+                terme: c.terme.trim(),
+                definition: c.definition || "",
+                categorieId: cat.id,
+                categorieSlug: cat.slug,
+                categorieNom: cat.nom,
+                moduleSource: `${mod.numero} — ${modTitle}`
+              });
+            }
+          });
+        });
+      });
+      return Array.from(seen.values()).sort((a, b) => a.terme.localeCompare(b.terme, "fr", { sensitivity: "base" }));
+    }
+
+    async function openLexiqueModal() {
+      await preloadAllModules();
+      const entries = buildAggregatedLexique();
+      const cats = state.manifest?.categories || [];
+
+      const renderLexiqueList = (queryText, catFilter) => {
+        const q = (queryText || "").trim().toLowerCase();
+        const filtered = entries.filter(item => {
+          const matchesCat = !catFilter || catFilter === "all" || item.categorieSlug === catFilter;
+          const matchesQuery = !q ||
+            item.terme.toLowerCase().includes(q) ||
+            item.definition.toLowerCase().includes(q) ||
+            item.moduleSource.toLowerCase().includes(q);
+          return matchesCat && matchesQuery;
+        });
+
+        if (filtered.length === 0) {
+          return `<div class="empty-state" style="padding:1.2rem;">Aucun concept ne correspond à votre filtre.</div>`;
+        }
+
+        return filtered.map(item => `
+          <div class="section-card" style="margin-bottom:0.65rem;padding:0.9rem 1rem;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.4rem;margin-bottom:0.35rem;">
+              <strong style="color:#93b4ff;font-size:1rem;">${item.terme}</strong>
+              <span class="mini-tag">${item.categorieNom} • ${item.moduleSource}</span>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text);">${item.definition}</p>
+          </div>
+        `).join("");
+      };
+
+      openModal(`
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;margin-bottom:0.85rem;">
+          <div>
+            <h3>Lexique complet (${entries.length} concepts)</h3>
+            <p style="font-size:0.82rem;color:var(--text-muted);">Tri alphabétique dédoublonné sur l'ensemble des cours chargés.</p>
+          </div>
+          <button onclick="document.getElementById('modal').classList.remove('open')">Fermer</button>
+        </div>
+        <div style="display:flex;flex-wrap:wrap;gap:0.6rem;margin-bottom:0.9rem;">
+          <input type="search" id="lexique-search" class="search-input" style="flex:1 1 240px;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme ou une définition..." />
+          <select id="lexique-cat-filter" style="background:var(--bg-card);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;">
+            <option value="all">Toutes les thématiques</option>
+            ${cats.map(c => `<option value="${c.slug}">${c.nom}</option>`).join("")}
+          </select>
+        </div>
+        <div id="lexique-results">${renderLexiqueList("", "all")}</div>
+      `);
+
+      const searchEl = document.getElementById("lexique-search");
+      const filterEl = document.getElementById("lexique-cat-filter");
+      const resultsEl = document.getElementById("lexique-results");
+
+      const updateLexique = () => {
+        resultsEl.innerHTML = renderLexiqueList(searchEl.value, filterEl.value);
+      };
+
+      searchEl.addEventListener("input", updateLexique);
+      filterEl.addEventListener("change", updateLexique);
+    }
+
     async function init() {
       try {
         const res = await fetch("manifest.json");
         if (!res.ok) throw new Error("manifest.json introuvable");
         state.manifest = await res.json();
+        if (state.manifest && state.manifest.titre) {
+          document.title = `${state.manifest.titre} — Révisions Chef de projet`;
+          const brandTitleEl = document.getElementById("brand-title");
+          if (brandTitleEl) brandTitleEl.textContent = state.manifest.titre;
+        }
         await preloadAllModules();
         render();
       } catch (err) {
