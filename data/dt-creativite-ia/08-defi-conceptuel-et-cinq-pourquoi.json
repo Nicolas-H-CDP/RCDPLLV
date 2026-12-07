@@ -1,0 +1,150 @@
+{
+  "id": "dt-08",
+  "numero": "08",
+  "titre": "Défi conceptuel et analyse des causes racines par les cinq pourquoi",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "L'explication du problème à résoudre se structure en points numérotés commençant chacun par un verbe d'action afin de poser un [[Défi conceptuel]] clair et sans ambiguïté.",
+      "L'analyse progresse strictement case par case et étape par étape dans l'ordre prévu, en adoptant la posture de l'[[Équipe projet]] et sans reproduire la dispersion libre d'un _speedboat_ ni faire de collecte hors-cadre.",
+      "À partir de l'élément prioritaire retenu par vote dans chaque équipe, l'enchaînement des [[Cinq pourquoi]] remonte les causes jusqu'à faire émerger la [[Problématique]] identifiée."
+    ],
+    "concepts": [
+      {
+        "terme": "Défi conceptuel",
+        "definition": "Cadrage initial et actionnable d'un problème ou d'un besoin à résoudre, formulé avec précision avant de passer à la conception de solutions."
+      },
+      {
+        "terme": "Équipe projet",
+        "definition": "Collectif mobilisé pour structurer l'analyse, partager une lecture commune de la situation à traiter et faire avancer le projet."
+      },
+      {
+        "terme": "Cinq pourquoi",
+        "definition": "Méthode d'analyse des causes racines enchaînant cinq questions « Pourquoi ? » et réponses « Parce que… » pour remonter d'un symptôme ou d'un point retenu vers une cause plus profonde."
+      },
+      {
+        "terme": "Problématique",
+        "definition": "Formulation clarifiée du problème de fond à traiter, issue du vote d'équipe et du questionnement causal."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Expliciter le problème en points numérotés : se placer dans la posture de l'[[Équipe projet]], reprendre les feuilles de travail et lister les éléments du problème à résoudre en commençant chaque point par un verbe.",
+      "2. Respecter l'ordre séquentiel : avancer case par case et étape par étape (étape 1, puis étape 2 et suivantes) sans anticiper ni importer la souplesse de placement libre d'un _speedboat_.",
+      "3. Prioriser par le vote d'équipe : retenir l'élément arrivé en tête du vote interne au sein de chacune des deux équipes.",
+      "4. Creuser avec les [[Cinq pourquoi]] : dérouler cinq niveaux successifs de « Pourquoi ? » / « Parce que… » sur l'élément voté afin de dégager la [[Problématique]] identifiée."
+    ],
+    "exemples_et_cas": [
+      "Deux équipes sur l'élément voté : chaque équipe part du point arrivé en première position lors de son vote et enchaîne cinq « Pourquoi ? » jusqu'à formuler la [[Problématique]] identifiée.",
+      "Cadre séquentiel vs _speedboat_ : à la différence du placement libre dans différentes cases (comme le pouvoir ou les contraintes) lors d'un _speedboat_, l'exercice impose de suivre l'ordre exact des étapes et des cases."
+    ],
+    "points_de_vigilance": [
+      "Ne pas brûler les étapes ni dévier vers d'autres cases ou exercices précédents.",
+      "Ne pas importer la dispersion libre d'un _speedboat_ ni effectuer de collecte hors-cadre non demandée.",
+      "Maintenir la posture de membre de l'[[Équipe projet]] tout au long de l'analyse."
+    ],
+    "actions_pratiques": [
+      "Rédiger l'étape 1 en liste numérotée où chaque entrée débute par un verbe d'action.",
+      "Poursuivre étape par étape et dérouler les cinq « Pourquoi ? » sur l'élément voté en tête dans chaque équipe pour isoler la [[Problématique]] identifiée."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Comment doit débuter chaque point numéroté lors de l'explication du problème à résoudre ?",
+      "reponse": "Par un verbe d'action, afin de rendre l'explication claire, concrète et sans ambiguïté."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La méthode des ==cinq pourquoi== enchaîne cinq niveaux de questionnement « Pourquoi ? » et de réponse « Parce que… » pour faire émerger la ==problématique== identifiée."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle règle de progression faut-il respecter sur les feuilles de travail lors de cette analyse ?",
+      "reponse": "Avancer case par case et étape par étape dans l'ordre prévu, sans brûler d'étapes ni reproduire la dispersion libre d'un speedboat."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Chaque équipe sélectionne l'élément arrivé en tête lors de son ==vote== afin d'y appliquer l'analyse en cascade par les cinq pourquoi."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle posture faut-il adopter tout au long de l'analyse ?",
+      "reponse": "La posture de membre de l'équipe projet, en s'en tenant au cadre séquentiel demandé sans collecte hors-cadre."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quel est le rôle des cinq « Pourquoi ? » dans cette démarche d'analyse ?",
+      "options": [
+        "Creuser l'élément retenu par vote en cinq étapes (« Pourquoi ? » / « Parce que… ») pour faire émerger la problématique identifiée",
+        "Remplacer le vote d'équipe par un placement libre dans toutes les cases d'un speedboat",
+        "Réaliser une collecte hors-cadre sans suivre l'ordre des étapes",
+        "Clore l'analyse avant d'avoir explicité le problème"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : l'enchaînement des cinq « Pourquoi ? » permet d'approfondir l'élément prioritaire issu du vote jusqu'à dégager la problématique identifiée.",
+        "L'exercice impose au contraire un suivi séquentiel rigoureux sur l'élément voté en tête.",
+        "La collecte hors-cadre et la dispersion ne font pas partie du déroulé attendu.",
+        "L'explication structurée du problème précède la poursuite des étapes suivantes."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle différence distingue cette progression séquentielle de la souplesse d'un speedboat ?",
+      "options": [
+        "Elle impose d'avancer case par case et étape par étape dans l'ordre prévu plutôt que de placer librement des éléments dans diverses cases",
+        "Elle supprime la nécessité de travailler en équipe projet",
+        "Elle demande de sauter directement à la fin sans suivre les étapes",
+        "Elle consiste à ne pas numéroter les points de départ"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la démarche exige de respecter l'ordre exact des étapes et des cases sur les feuilles de travail.",
+        "La posture de membre de l'équipe projet reste centrale tout au long du travail.",
+        "L'analyse progresse de manière ordonnée de l'étape 1 vers les étapes suivantes.",
+        "Lister les points numérotés commençant par un verbe aide à clarifier l'explication du problème."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel piège faut-il éviter lors de l'analyse des causes et de la progression sur les supports ?",
+      "options": [
+        "Brûler les étapes, mélanger les cadres d'exercices ou s'écarter du déroulé prévu",
+        "Commencer chaque point numéroté par un verbe d'action",
+        "Partir de l'élément arrivé en tête du vote de l'équipe",
+        "Adopter la posture de l'équipe projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : respecter l'ordre des étapes et des cases évite la dispersion et garde l'analyse ciblée.",
+        "Débuter par un verbe rend l'énoncé des points plus clair et actionnable.",
+        "Le vote d'équipe permet de focaliser l'analyse sur l'élément prioritaire.",
+        "Se situer dans l'équipe projet ancre la réflexion collective."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cadrer un défi conceptuel et isoler une problématique par les cinq pourquoi",
+    "contexte": "Deux équipes projet reprennent leurs feuilles de travail après un premier repérage des enjeux et doivent formuler clairement le problème à résoudre, respecter l'ordre des étapes puis creuser l'élément prioritaire issu du vote interne.",
+    "questions": [
+      "Comment structurer l'explication du problème et la progression sur les supports ?",
+      "Comment passer du vote d'équipe à la formulation de la problématique identifiée ?"
+    ],
+    "pistes_analyse": [
+      "Lister les points numérotés commençant par un verbe et avancer case par case dans l'ordre des étapes sans dispersion type speedboat.",
+      "Sélectionner l'élément arrivé en tête du vote dans chaque équipe et dérouler les cinq « Pourquoi ? » / « Parce que… » jusqu'à faire émerger la problématique."
+    ]
+  }
+}

@@ -1,0 +1,165 @@
+{
+  "id": "dt-05",
+  "numero": "05",
+  "titre": "Design thinking et approche centrée sur l'utilisateur final",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le [[Design thinking]] recentre le projet sur l'utilisateur final par l'observation, l'immersion et l'échange plutôt que par les habitudes ou l'intuition isolée.",
+      "Clarifier la bonne problématique en amont (selon une logique en entonnoir) évite de foncer vers des outils ou solutions inadaptés.",
+      "Le processus en 5 étapes (empathie, analyse, idéation, [[Prototypage]] et test) est itératif, pluridisciplinaire et valide rapidement à petite échelle avant d'engager des moyens lourds."
+    ],
+    "concepts": [
+      {
+        "terme": "Design thinking",
+        "definition": "Démarche itérative centrée sur l'humain et le public cible, articulée autour de l'empathie, l'analyse, l'idéation, le prototypage et le test pour concevoir des réponses utiles et adaptées."
+      },
+      {
+        "terme": "Prototypage",
+        "definition": "Mise en forme rapide, simple et visible d'une idée ou d'une partie d'idée (croquis, maquette, storyboard, simulation ou format réduit) pour la confronter au réel avant d'investir massivement."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Observer et s'immerger (Empathie) : aller sur le terrain (y compris via l'observation discrète et neutre), analyser l'existant et interagir avec le public cible en dépassant ses propres biais.",
+      "2. Cadrer la vraie question (Analyse) : croiser les observations en entonnoir pour isoler les facteurs déclencheurs et formuler la problématique pertinente avant de chercher des solutions.",
+      "3. Explorer et matérialiser (Idéation & [[Prototypage]]) : générer un large volume d'idées en co-construction, puis concevoir des prototypes simples et rapides pour rendre la piste testable.",
+      "4. Confronter au réel (Test) : soumettre le prototype aux utilisateurs finaux et acteurs concernés (acheteurs, prescripteurs) et boucler de manière itérative selon les retours."
+    ],
+    "exemples_et_cas": [
+      "Observer les usages avant de communiquer ou créer : observer le parcours réel des clients dans un point de vente ou tester un format réduit avant de commander des contenants ou de développer un outil lourd permet de cibler le bon levier.",
+      "Distinguer utilisateur et acheteur : concevoir ou tester une offre en tenant compte à la fois de celui qui l'utilise au quotidien et de celui qui décide ou achète.",
+      "Croiser les regards et tester à petite échelle : associer des profils complémentaires et éprouver un prototype sur le terrain évite les investissements prématurés."
+    ],
+    "points_de_vigilance": [
+      "Ne pas foncer vers la solution (site, campagne, code, goodies) avant d'avoir clarifié le besoin réel et formulé la bonne question.",
+      "Ne pas s'enfermer dans son bureau, copier mécaniquement l'existant ni sur-dimensionner des outils ou questionnaires sans lien avec le terrain.",
+      "Ne pas lancer une démarche participative sans cadrage ni ouverture au changement de la direction, et veiller à l'écart entre utilisateur et acheteur."
+    ],
+    "actions_pratiques": [
+      "Observer, analyser et cadrer le problème avant de passer à l'idéation et au [[Prototypage]].",
+      "Valider les hypothèses par des prototypes simples et des tests concrets auprès du public cible avant d'engager des ressources importantes."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les cinq étapes du processus de Design thinking ?",
+      "reponse": "Empathie, analyse (cadrage de la problématique), idéation, prototypage et test, dans une démarche itérative et non linéaire."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Le ==prototypage== consiste à matérialiser rapidement une idée sous une forme simple et concrète afin de la tester avant d'engager des investissements lourds."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "En quoi consiste l'observation discrète sur le terrain (technique de la mouche sur le mur) ?",
+      "reponse": "À observer de façon neutre et discrète les comportements réels à différents moments sans intervenir ni influencer les personnes observées."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "En ==design thinking==, il est important de distinguer l'utilisateur final de l'acheteur ou du prescripteur lorsqu'ils ne sont pas la même personne."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi faut-il éviter de foncer directement vers la solution avant l'étape d'analyse ?",
+      "reponse": "Parce que sans observation ni cadrage rigoureux, on risque de répondre à une fausse problématique ou de déployer un outil inadapté."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Le processus de ==design thinking== est itératif : les retours du test peuvent amener à réinterroger le besoin ou à revenir à une étape précédente."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle est la caractéristique principale du processus en 5 étapes du Design thinking ?",
+      "options": [
+        "Il est itératif et non linéaire, permettant de revenir en arrière selon les apprentissages du terrain",
+        "Il impose de figer la solution définitive dès la première réunion sans test",
+        "Il interdit tout échange avec les utilisateurs finaux avant le lancement complet",
+        "Il consiste uniquement à rédiger un questionnaire fermé"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le Design thinking avance par itérations et retours d'expérience plutôt que par une ligne droite rigide.",
+        "Les tests et observations servent justement à ajuster et faire évoluer la proposition.",
+        "L'empathie et le test reposent au contraire sur l'observation et la confrontation au public cible.",
+        "La démarche associe observation, analyse, idéation, prototypage et test."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel risque existe lorsqu'on commande du matériel ou des packagings définitifs avant tout test ?",
+      "options": [
+        "Engager des coûts importants sur un format ou une hypothèse inadaptés aux usages réels",
+        "Réduire le besoin d'observer le terrain",
+        "Garantir automatiquement l'adhésion des acheteurs",
+        "Supprimer l'étape d'idéation"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : tester vite et petit évite de figer des dépenses lourdes sur une solution non validée.",
+        "L'observation du terrain reste nécessaire pour comprendre les comportements réels.",
+        "Seule la confrontation au réel permet de vérifier la pertinence auprès du public.",
+        "L'idéation et le prototypage précèdent le déploiement à grande échelle."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel piège guette une démarche participative menée dans une organisation où la direction refuse tout changement ?",
+      "options": [
+        "La démotivation ou l'épuisement des participants si les propositions ne peuvent pas aboutir",
+        "Une mise en œuvre immédiate sans aucun ajustement",
+        "L'absence totale de parties prenantes",
+        "La disparition de toute contrainte budgétaire"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : lancer une co-construction sans ouverture au changement génère frustration et perte d'élan.",
+        "L'ouverture organisationnelle est déterminante pour transformer les pistes en actions.",
+        "Un projet mobilise toujours des parties prenantes et des acteurs internes ou externes.",
+        "Les contraintes de ressources et de cadre demeurent présentes."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quel apport offre un groupe pluridisciplinaire de taille raisonnable lors d'un atelier ?",
+      "options": [
+        "Croiser des compétences et points de vue complémentaires tout en gardant des échanges fluides",
+        "Remplacer l'écoute du terrain par des hypothèses internes",
+        "Imposer un seul point de vue métier",
+        "Éviter toute structuration préalable"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la complémentarité des profils enrichit l'analyse et l'idéation dans un cadre lisible.",
+        "Les ateliers complètent l'observation et l'échange avec le public cible, sans les remplacer.",
+        "La pluridisciplinarité vise au contraire la diversité des éclairages.",
+        "Un cadrage léger et clair rend l'atelier plus efficace."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Revoir une approche commerciale et de communication à partir du terrain",
+    "contexte": "Un acteur souhaite relancer son activité en demandant d'emblée un outil ou une campagne visible, alors que les comportements réels des visiteurs, les freins d'usage et l'écart entre utilisateurs et acheteurs n'ont pas encore été observés sur le terrain.",
+    "questions": [
+      "Comment appliquer les premières étapes du Design thinking avant de choisir un outil ou une action ?",
+      "Comment organiser le prototypage et le test pour limiter les risques ?"
+    ],
+    "pistes_analyse": [
+      "Observer sur le terrain et échanger avec le public cible pour formuler la vraie problématique en entonnoir.",
+      "Concevoir un prototype simple et ciblé, le tester avec les utilisateurs et acheteurs concernés et itérer avant d'investir largement."
+    ]
+  }
+}

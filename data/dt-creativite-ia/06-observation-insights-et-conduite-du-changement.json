@@ -1,0 +1,165 @@
+{
+  "id": "dt-06",
+  "numero": "06",
+  "titre": "Observation, insights et conduite du changement en design thinking",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "L'empathie s'appuie sur l'observation physique et digitale, l'échange ouvert plutôt que le questionnaire fermé et la captation d'[[Insight]]s (besoins implicites, émotions et frictions).",
+      "Concentrer ses efforts sur la bonne cible, les bons canaux et des tests utiles évite la dispersion et le sur-développement prématuré.",
+      "La [[Conduite du changement]], la facilitation neutre et l'organisation en petits groupes pluridisciplinaires (environ 8 personnes) avec implication des décideurs au bon moment sécurisent l'adhésion."
+    ],
+    "concepts": [
+      {
+        "terme": "Insight",
+        "definition": "Enseignement clé, besoin implicite, émotion ou facteur déclencheur révélé par l'observation et l'échange au-delà des déclarations superficielles."
+      },
+      {
+        "terme": "Conduite du changement",
+        "definition": "Démarche d'accompagnement des personnes et des organisations pour favoriser l'appropriation de nouvelles pratiques, lever les freins et réduire les résistances."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Capturer des [[Insight]]s par l'observation et l'échange ouvert : observer les parcours physiques et numériques, privilégier la discussion ouverte et les mises en situation et repérer les émotions et frictions.",
+      "2. Cibler et prioriser l'utile : segmenter la cible, identifier les partenaires et prescripteurs pertinents et concentrer les ressources sur ce qui a de l'impact plutôt que d'être partout à moitié.",
+      "3. Tester et faire évoluer les supports : éprouver les idées simplement avant de développer lourdement, adapter les formats et veiller à la clarté et à la réputation en ligne.",
+      "4. Animer des petits groupes et piloter la [[Conduite du changement]] : travailler en petits groupes équilibrés (autour de 8 personnes) sur un pied d'égalité, faciliter sans imposer, faire intervenir les décideurs au bon moment et tenir compte de la culture."
+    ],
+    "exemples_et_cas": [
+      "Révéler des besoins implicites et prescripteurs : l'écoute des usages et des retours clients ou non-clients permet d'identifier des leviers d'usage, de réassurance ou de prescription dès la conception.",
+      "Éviter le sur-développement et la dispersion : valider l'utilité réelle avant de coder ou multiplier les canaux évite les investissements lourds prématurés.",
+      "Culture et [[Conduite du changement]] : lors d'évolutions d'organisation ou de rapprochements d'entreprises, l'immersion et l'écoute des équipes et des marchés aident à respecter les repères locaux et à accompagner la transition."
+    ],
+    "points_de_vigilance": [
+      "Ne pas rester enfermé dans une réflexion solitaire sans aller échanger sur le terrain.",
+      "Ne pas vouloir tout faire sur tous les canaux ni coder ou développer une plateforme lourde avant validation de l'usage.",
+      "Ne pas ignorer la culture organisationnelle, organiser de fausses réunions où la décision est déjà prise ou accepter des projets sans filtre au risque de s'épuiser."
+    ],
+    "actions_pratiques": [
+      "Prendre du recul face à l'urgence, analyser l'ensemble et cibler les actions les plus utiles avec des alternatives prêtes.",
+      "Soigner l'animation des petits groupes pluridisciplinaires et préparer l'accompagnement du changement auprès des parties prenantes."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Qu'est-ce qu'un insight en démarche centrée utilisateur ?",
+      "reponse": "Un besoin implicite, une émotion, une frustration ou un facteur déclencheur mis en lumière par l'observation et l'échange, souvent non formulé directement."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La ==conduite du changement== accompagne les équipes et les parties prenantes pour faciliter l'adoption de nouvelles pratiques et dépasser les freins."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi privilégier l'échange ouvert plutôt qu'un questionnaire fermé en phase d'exploration ?",
+      "reponse": "Parce que la discussion ouverte et l'observation en situation permettent de découvrir des attentes ou irritants inattendus sans enfermer les réponses dans des cases."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Plutôt que de développer une solution lourde d'emblée, il est préférable de valider l'usage réel par des tests simples et de cibler les canaux les plus ==utiles==."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quel rôle joue le facilitateur dans un atelier collectif ?",
+      "reponse": "Il encadre le déroulé, maintient le cap sur le sujet et aide le groupe à faire émerger ses idées sans imposer son propre avis."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Pour favoriser une réflexion fluide et équilibrée, il est conseillé de travailler en petits groupes pluridisciplinaires (autour de ==8 personnes==) et d'impliquer les décideurs au bon moment."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quel risque existe lorsqu'on développe une plateforme ou une application lourde avant d'avoir validé l'usage ?",
+      "options": [
+        "Investir beaucoup de temps et de ressources dans une solution peu utilisée ou inadaptée",
+        "Réduire la nécessité de cibler le public",
+        "Supprimer toute question d'organisation ou de culture",
+        "Garantir l'adoption spontanée par tous les utilisateurs"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : valider l'utilité et l'usage en amont évite de construire lourdement ce dont le public n'a pas besoin.",
+        "Cibler les bons segments et canaux reste indispensable à tout moment.",
+        "Les facteurs humains, culturels et organisationnels restent présents.",
+        "L'adoption se construit par l'adéquation aux besoins et l'accompagnement."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle pratique favorise la libération de la parole lors d'un atelier d'idéation ou d'analyse ?",
+      "options": [
+        "Placer les participants sur un pied d'égalité dans un petit groupe et solliciter les décideurs aux moments clés de décision",
+        "Imposer la décision finale dès le début de la discussion",
+        "Rassembler un très grand groupe sans structuration",
+        "Éviter toute écoute des ressentis et irritants"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un cadre équilibré en petit groupe et une intervention ciblée des décideurs favorisent l'expression libre et des décisions ancrées.",
+        "Une décision déjà arrêtée sans écoute bride l'expression et génère de la frustration.",
+        "Les grands groupes dispersent souvent la participation et la profondeur d'échange.",
+        "Repérer les émotions et irritants aide à comprendre les vrais besoins."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Pourquoi est-il important d'observer la culture et les habitudes lors d'une évolution organisationnelle ?",
+      "options": [
+        "Pour anticiper les attachements, les écarts de pratiques et les besoins d'accompagnement au changement",
+        "Pour imposer les mêmes réflexes sans tenir compte du contexte humain",
+        "Pour se passer de toute communication avec les équipes",
+        "Pour considérer que tous les marchés réagissent de la même façon"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : comprendre les repères culturels et les usages permet d'accompagner la transition avec justesse.",
+        "Ignorer les repères culturels crée des frictions et des incompréhensions.",
+        "L'échange et l'accompagnement sont essentiels lors d'une transformation.",
+        "Les comportements et attentes varient selon les contextes et les publics."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Que signifie « se concentrer sur l'utile » face à une multitude d'options ou de demandes ?",
+      "options": [
+        "Prioriser ce qui apporte une valeur réelle et maîtrisable plutôt que de s'éparpiller sur tous les fronts",
+        "Accepter toutes les demandes sans tri ni filtre",
+        "Travailler uniquement sur des détails accessoires",
+        "Renoncer à toute analyse de la situation globale"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : trier et se focaliser sur l'essentiel évite la dispersion et améliore l'efficacité.",
+        "Tout accepter sans filtre mène à la surcharge et à l'épuisement.",
+        "L'énergie doit être orientée vers les leviers réellement pertinents.",
+        "Une vue d'ensemble aide au contraire à choisir les bons axes."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Clarifier les besoins implicites et accompagner une transition d'organisation",
+    "contexte": "Un projet vise à moderniser des outils et des pratiques dans un contexte où les habitudes diffèrent selon les métiers ou entités, avec un risque de dispersion sur trop d'initiatives et de freins lors de la mise en œuvre.",
+    "questions": [
+      "Comment recueillir des insights fiables et éviter de se disperser ?",
+      "Comment organiser le travail d'équipe et la conduite du changement ?"
+    ],
+    "pistes_analyse": [
+      "Observer les usages réels, mener des échanges ouverts, cibler les segments et canaux utiles et tester simplement avant d'investir lourdement.",
+      "Structurer des petits groupes pluridisciplinaires, faciliter avec neutralité, impliquer les décideurs aux moments clés et accompagner les personnes dans la transition."
+    ]
+  }
+}

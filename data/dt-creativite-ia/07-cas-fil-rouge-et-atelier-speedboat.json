@@ -1,0 +1,168 @@
+{
+  "id": "dt-07",
+  "numero": "07",
+  "titre": "Étude de cas fil rouge et atelier Speedboat",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le cas fil rouge (servant de base à la présentation devant le jury) s'aborde d'abord par une lecture attentive, l'annotation des termes clés et une phase d'empathie pour aligner la compréhension avant de choisir les axes.",
+      "Au-delà des outils numériques (sites, [[CRM]], [[Odoo]]), les enjeux majeurs portent sur la cohérence inter-pays, la dépendance à un client majeur, l'image environnementale et la [[Résistance au changement]].",
+      "L'atelier [[Speedboat]] en deux équipes de six permet d'approfondir la compréhension du problème en une heure puis de mutualiser les constats."
+    ],
+    "concepts": [
+      {
+        "terme": "Speedboat",
+        "definition": "Atelier collaboratif mobilisé en phase de compréhension/empathie pour analyser une situation, clarifier les problématiques et structurer l'approche d'un cas."
+      },
+      {
+        "terme": "CRM",
+        "definition": "Outil ou base centralisée permettant de suivre les interactions et dossiers clients (échanges, appels, historique) selon les besoins de l'organisation."
+      },
+      {
+        "terme": "Odoo",
+        "definition": "Suite logicielle modulaire de gestion d'entreprise (couvrant par exemple la gestion de projet, la comptabilité ou le site web) activable selon les besoins."
+      },
+      {
+        "terme": "Résistance au changement",
+        "definition": "Frein, crainte ou opposition face à une évolution organisationnelle, technique ou de méthode, à traiter par l'écoute, l'accompagnement et la formation."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Lire, annoter et clarifier le cas : parcourir l'ensemble du cas fil rouge, repérer les termes techniques ou métiers à expliciter (hébergement, [[CRM]], [[Odoo]], CAO, simulation numérique) et noter ses constats.",
+      "2. Aligner la lecture collective : vérifier que l'équipe partage la même compréhension de la demande et sélectionner les axes d'amélioration les plus pertinents.",
+      "3. Mener l'atelier [[Speedboat]] en deux équipes : répartir les participants en deux groupes équitables de six avec des rôles clairs (prise de notes, synthèse, questionnement) sur un créneau d'une heure.",
+      "4. Mutualiser les apports : mettre en commun les analyses des deux équipes pour croiser les angles détectés et préparer la suite du cas fil rouge."
+    ],
+    "exemples_et_cas": [
+      "Distinguer outils et périmètres techniques : différencier l'hébergement, le suivi client ([[CRM]]) et la gestion modulaire ([[Odoo]]), ainsi que la conception assistée par ordinateur et la simulation numérique.",
+      "Enjeux stratégiques et humains du cas fil rouge : cohérence entre régions/pays, risque lié à un client très prépondérant, valorisation de la dimension environnementale et accompagnement du personnel face au changement.",
+      "Travail en sous-groupes puis mise en commun : structurer deux équipes de six avec des rôles complémentaires pour gagner en profondeur sans cloisonner le collectif."
+    ],
+    "points_de_vigilance": [
+      "Ne pas se noyer dans la densité du cas ni vouloir tout traiter superficiellement au lieu de cibler les enjeux clés.",
+      "Ne pas confondre des outils ou spécialités distincts lors du diagnostic.",
+      "Ne pas négliger la dépendance commerciale à un client majeur, la [[Résistance au changement]] du personnel ni cloisonner les équipes contre l'esprit collectif."
+    ],
+    "actions_pratiques": [
+      "Travailler en deux équipes de six avec des rôles répartis, mener le [[Speedboat]] en une heure et mettre les constats en commun.",
+      "Capitaliser sur ces analyses pour nourrir les étapes suivantes du cas fil rouge et la préparation du jury."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quel est le rôle de l'atelier Speedboat dans l'approche du cas fil rouge ?",
+      "reponse": "Approfondir la compréhension de la situation en phase d'empathie, clarifier les problématiques et aligner l'analyse avant de passer aux solutions."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Un ==crm== centralise le suivi des dossiers et échanges avec les clients, tandis qu'==odoo== propose une suite modulaire couvrant différents processus de gestion d'entreprise."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quels enjeux stratégiques et humains ressortent au-delà des seuls outils numériques dans le cas fil rouge ?",
+      "reponse": "La cohérence entre la Belgique et la France, la dépendance à un très gros client, l'image environnementale et l'accompagnement du personnel face à la résistance au changement."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Pour limiter la ==résistance au changement== lors d'une transition, il est essentiel d'associer l'écoute, l'accompagnement et la formation."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Comment s'organise l'atelier Speedboat sur le cas fil rouge ?",
+      "reponse": "En deux équipes équitables de six personnes avec des rôles répartis, sur un temps d'environ une heure, suivi d'une mise en commun des constats."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle est la première étape recommandée face à l'étude de cas fil rouge ?",
+      "options": [
+        "Lire attentivement, annoter les termes à clarifier et aligner la compréhension en phase d'empathie",
+        "Développer immédiatement une solution technique sans analyser le contexte",
+        "Ignorer les aspects humains et organisationnels au profit d'un seul outil",
+        "Diviser le groupe en camps opposés de façon permanente"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : comprendre le contexte, expliciter les termes et aligner la lecture précèdent le choix des axes d'action.",
+        "Il faut d'abord cerner les problématiques avant de concevoir des solutions.",
+        "Les dimensions organisationnelles, commerciales et humaines font partie des enjeux majeurs.",
+        "Les sous-groupes servent à approfondir puis à mutualiser, pas à cloisonner."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle distinction est utile lors du diagnostic du cas fil rouge ?",
+      "options": [
+        "Distinguer les périmètres d'outils et spécialités (hébergement, CRM, Odoo, CAO, simulation numérique)",
+        "Considérer que tous les termes techniques désignent exactement la même fonction",
+        "Écarter toute question de dépendance client",
+        "Traiter chaque détail mineur avec autant de poids que les enjeux structurants"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : clarifier le rôle de chaque outil ou spécialité permet d'analyser juste et de cibler les bons leviers.",
+        "Chaque outil ou spécialité a un périmètre propre.",
+        "La dépendance à un client majeur constitue un risque stratégique à analyser.",
+        "Il est préférable de sélectionner les axes les plus pertinents."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel intérêt présente la mise en commun après l'atelier Speedboat des deux équipes de six ?",
+      "options": [
+        "Croiser les angles repérés par chacun et enrichir la compréhension commune pour la suite du cas",
+        "Supprimer le travail réalisé par l'un des deux groupes",
+        "Clore définitivement le cas fil rouge dès la première heure",
+        "Éviter toute synthèse des constats"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : mutualiser les observations des deux équipes permet de consolider une lecture partagée et complète.",
+        "Les deux groupes apportent des regards complémentaires à valoriser.",
+        "L'atelier Speedboat est une étape d'analyse au service de la suite du travail sur le cas fil rouge.",
+        "Synthétiser les points clés aide à structurer la suite de la démarche."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Comment aborder la résistance au changement au sein des équipes lors d'une évolution ?",
+      "options": [
+        "Par l'écoute, l'explication, l'accompagnement et la formation",
+        "Par l'absence totale d'information jusqu'au jour du déploiement",
+        "En niant les craintes ou habitudes des collaborateurs",
+        "En imposant un changement sans cadre ni soutien"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : écouter, cadrer, accompagner et former aident à lever les peurs et à favoriser l'adhésion.",
+        "Le manque de visibilité nourrit souvent l'inquiétude et la résistance.",
+        "Reconnaître les freins permet de les traiter concrètement.",
+        "Un accompagnement structuré facilite l'appropriation des nouvelles pratiques."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Structurer l'analyse d'un cas d'entreprise complexe via le Speedboat",
+    "contexte": "Une équipe doit analyser un cas fil rouge mêlant enjeux numériques, cohérence multi-territoires, dépendance commerciale, image environnementale et évolution des pratiques du personnel en vue de la soutenance finale.",
+    "questions": [
+      "Comment organiser l'équipe et l'atelier Speedboat pour analyser efficacement le cas ?",
+      "Quels types d'enjeux faut-il croiser dans le diagnostic ?"
+    ],
+    "pistes_analyse": [
+      "Former deux groupes équitables de six avec des rôles répartis, mener le Speedboat en une heure puis mutualiser les constats.",
+      "Croiser les enjeux techniques/numériques, commerciaux (dépendance client, marchés), d'image et humains (résistance au changement)."
+    ]
+  }
+}
