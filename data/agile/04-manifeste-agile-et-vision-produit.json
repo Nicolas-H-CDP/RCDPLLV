@@ -1,0 +1,202 @@
+{
+  "id": "agile-04",
+  "numero": "04",
+  "titre": "Le Manifeste Agile et la Vision Produit",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le [[Manifeste Agile]] repose sur 4 valeurs et 12 principes plaçant les personnes, les solutions opérationnelles, la collaboration et l'adaptation au cœur du travail.",
+      "L'approche agile inverse la logique prédictive classique : le budget, l'échéance et la qualité restent stables tandis que le périmètre s'ajuste selon la [[Valeur ajoutée]].",
+      "Une [[Vision produit]] claire donne le cap à moyen/long terme et se décline en [[Mission]] concrète et mesurable pour guider les priorités au quotidien."
+    ],
+    "concepts": [
+      {
+        "terme": "Manifeste Agile",
+        "definition": "Texte fondateur de 2001 définissant 4 valeurs et 12 principes pour guider une approche de développement itérative, collaborative et orientée valeur."
+      },
+      {
+        "terme": "Valeur ajoutée",
+        "definition": "Utilité concrète et priorité réelle apportée aux utilisateurs et au métier à un instant donné, par opposition aux ajouts superflus."
+      },
+      {
+        "terme": "Itération",
+        "definition": "Cycle court et régulier de travail permettant de produire, vérifier et ajuster un incrément de solution."
+      },
+      {
+        "terme": "Sprint",
+        "definition": "Itération à durée fixe propre au cadre Scrum, aboutissant à un incrément potentiellement livrable."
+      },
+      {
+        "terme": "Motivation intrinsèque",
+        "definition": "Moteur d'engagement venant de l'intérieur de la personne (sens, autonomie, progression, utilité) plutôt que de contraintes ou récompenses externes."
+      },
+      {
+        "terme": "Rythme soutenable",
+        "definition": "Cadence de travail régulière et équilibrée que l'équipe peut tenir durablement sans épuisement ni heures supplémentaires chroniques."
+      },
+      {
+        "terme": "Vision produit",
+        "definition": "Cap inspirant et orienté futur décrivant la raison d'être du produit et l'impact recherché pour ses utilisateurs."
+      },
+      {
+        "terme": "Mission",
+        "definition": "Formulation concrète et mesurable de l'action quotidienne de l'équipe ou de l'organisation pour se rapprocher de sa vision."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Appliquer les 4 valeurs du [[Manifeste Agile]] : privilégier les individus et leurs interactions, des solutions opérationnelles, la collaboration client et l'adaptation au changement tout en reconnaissant la valeur des éléments de droite.",
+      "2. S'appuyer sur les 12 principes : livrer de la [[Valeur ajoutée]] fréquemment, accueillir le changement, favoriser le dialogue direct, viser la simplicité, respecter un [[Rythme soutenable]] et pratiquer la [[Rétrospective]].",
+      "3. Adapter le périmètre plutôt que de sacrifier la qualité ou d'épuiser l'équipe : maintenir le cap sur le budget, l'échéance et la qualité en priorisant ce qui compte le plus.",
+      "4. Formuler [[Vision produit]] et [[Mission]] : relier l'ambition globale à des objectifs suivis par des indicateurs concrets."
+    ],
+    "exemples_et_cas": [
+      "Priorisation par l'usage réel : un raccourci ou une fonction très utilisée au quotidien (comme le gras dans un traitement de texte ou la réduction du nombre de clics sur un poste de travail) apporte plus de valeur qu'un gadget rarement utilisé.",
+      "Risque du 'presque terminé' : annoncer qu'une migration est presque prête jusqu'à la dernière minute expose les utilisateurs à un blocage brutal faute de visibilité réelle.",
+      "Faux leviers de motivation et présentéisme : un équipement ludique soumis à des restrictions strictes ou de longues heures peu productives ne remplacent pas le sens, l'autonomie et un [[Rythme soutenable]].",
+      "Simplicité et adaptation technique : éviter de sur-développer des options inutiles et trouver une solution adaptée lorsqu'un outil existant bloque une opération."
+    ],
+    "points_de_vigilance": [
+      "Distinguer le commanditaire ou financeur de l'utilisateur final qui utilise réellement la solution au quotidien.",
+      "Éviter l'agilité de façade où l'on colle des étiquettes sans faire évoluer les pratiques ni la prise de décision.",
+      "Bannir le flou du 'presque fini' au profit d'un avancement factuel et vérifiable.",
+      "Ne pas confondre [[Vision produit]] (cap inspirant) et [[Mission]] (action concrète et mesurable)."
+    ],
+    "actions_pratiques": [
+      "Démarrer toute dynamique d'amélioration par la [[Rétrospective]] régulière pour ajuster les pratiques pas à pas.",
+      "Vérifier systématiquement la simplicité et la [[Valeur ajoutée]] avant d'ajouter une fonctionnalité ou un livrable."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les quatre valeurs du Manifeste Agile ?",
+      "reponse": "Les individus et leurs interactions plus que les processus et les outils ; des solutions opérationnelles plus qu'une documentation exhaustive ; la collaboration avec les clients plus que la négociation contractuelle ; l'adaptation au changement plus que le suivi d'un plan."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "En approche agile, le périmètre s'ajuste selon la ==valeur ajoutée== afin de préserver les délais, le budget et la qualité."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle différence existe-t-il entre une itération et un sprint ?",
+      "reponse": "L'itération est un cycle court générique d'amélioration et de livraison, tandis que le sprint est l'itération cadencée propre au cadre Scrum."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "La ==motivation intrinsèque== repose sur des facteurs internes comme le sens, l'autonomie et la progression."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi le statut 'presque terminé' est-il risqué en gestion de projet ?",
+      "reponse": "Parce qu'il masque l'avancement réel et peut provoquer une alerte tardive au moment de la mise en service ou de la livraison."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Le ==rythme soutenable== désigne une cadence de travail régulière que l'équipe peut maintenir dans la durée sans s'épuiser."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Comment distinguer vision produit et mission ?",
+      "reponse": "La vision produit exprime le cap inspirant à terme, tandis que la mission décrit de manière concrète et mesurable comment l'équipe agit pour y tendre."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "Le principe de simplicité encourage à minimiser le ==travail inutile== et à se concentrer sur ce qui apporte de la valeur."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle est l'une des quatre valeurs du Manifeste Agile ?",
+      "options": [
+        "Les processus et les outils plus que les individus et leurs interactions",
+        "Des solutions opérationnelles plus qu'une documentation exhaustive",
+        "Le suivi strict d'un plan initial plutôt que l'adaptation au changement",
+        "La négociation contractuelle rigide plutôt que la collaboration client"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "C'est l'inverse : les individus et leurs interactions priment sur les processus et les outils.",
+        "Bonne réponse : livrer des solutions qui fonctionnent est privilégié par rapport à une documentation lourde.",
+        "L'adaptation au changement prime sur le suivi aveugle d'un plan.",
+        "La collaboration avec les clients est mise en avant face à la seule négociation contractuelle."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "En approche agile, comment gère-t-on généralement le périmètre face à une contrainte de temps et de budget ?",
+      "options": [
+        "On sacrifie la qualité et on impose des heures supplémentaires en continu",
+        "On priorise et on ajuste le périmètre selon la valeur ajoutée",
+        "On interdit toute modification des priorités jusqu'à la fin du projet",
+        "On supprime toute démonstration ou vérification intermédiaire"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Dégrader la qualité ou épuiser l'équipe compromet la durabilité et la valeur du produit.",
+        "Bonne réponse : prioriser selon la valeur permet de livrer l'essentiel dans le cadre fixé.",
+        "L'accueil du changement et la réévaluation des priorités font partie de l'agilité.",
+        "Vérifier régulièrement ce qui fonctionne est au cœur des principes agiles."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "À quoi correspond la mission par rapport à la vision produit ?",
+      "options": [
+        "À un slogan vide de sens sans lien avec le terrain",
+        "À la traduction concrète et mesurable de l'action quotidienne pour tendre vers la vision",
+        "À un document qui remplace toutes les priorités de l'équipe",
+        "À une liste exhaustive de toutes les tâches techniques"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La mission doit au contraire orienter l'action de façon claire et mesurable.",
+        "Bonne réponse : la vision donne le cap inspirant, et la mission précise comment y contribuer concrètement.",
+        "La mission éclaire l'action mais ne remplace pas la priorisation continue des besoins.",
+        "Elle ne détaille pas chaque tâche technique isolée."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quel signal alerte souvent sur un manque de transparence ou une sous-estimation dans l'exécution ?",
+      "options": [
+        "Un suivi visuel clair et partagé des tâches en cours",
+        "Le recours répété au statut 'presque terminé' sans preuve d'avancement concret",
+        "L'organisation régulière de rétrospectives d'équipe",
+        "La priorisation des fonctionnalités les plus utiles aux utilisateurs"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un suivi visuel clair favorise justement la transparence.",
+        "Bonne réponse : le 'presque fini' peut masquer des retards réels jusqu'à l'échéance.",
+        "La rétrospective aide à détecter et corriger les dysfonctionnements.",
+        "Prioriser l'utile est une pratique saine."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Clarifier la valeur et le cap d'un outil métier",
+    "contexte": "Une équipe développe un outil de suivi interne. Plusieurs demandes accessoires s'ajoutent au fil des semaines, l'avancement est annoncé comme 'presque prêt' sans démonstration concrète, et la fatigue commence à se faire sentir à l'approche d'une échéance.",
+    "questions": [
+      "Comment repositionner l'équipe autour de la valeur ajoutée, de la transparence et d'un rythme soutenable ?",
+      "Comment formuler ensemble une vision produit claire et une mission mesurable ?"
+    ],
+    "pistes_analyse": [
+      "Remplacer les estimations floues par des preuves concrètes d'avancement, trier le périmètre selon l'utilité réelle pour les utilisateurs et éviter l'épuisement.",
+      "Définir l'ambition à terme du produit (vision) et les indicateurs concrets de progression (mission)."
+    ]
+  }
+}

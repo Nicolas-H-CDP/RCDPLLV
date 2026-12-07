@@ -1,0 +1,187 @@
+{
+  "id": "agile-05",
+  "numero": "05",
+  "titre": "L'Oignon Agile et les 5 couches de l'Agilité",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le modèle de l'Oignon Agile représente l'[[Agilité]] en couches concentriques allant des fondations profondes vers les éléments visibles au quotidien.",
+      "Les couches internes (état d'esprit, valeurs, principes) sont moins visibles mais plus structurantes que les couches externes (pratiques, outils et processus).",
+      "Adopter des outils ou des rituels sans faire évoluer l'état d'esprit et la culture produit des effets limités, voire superficiels."
+    ],
+    "concepts": [
+      {
+        "terme": "Agilité",
+        "definition": "État d'esprit et approche d'organisation reposant sur l'adaptation, la transparence et la collaboration."
+      },
+      {
+        "terme": "Manifeste Agile",
+        "definition": "Cadre de référence fondé sur 4 valeurs et 12 principes qui ancrent les couches profondes de l'approche agile."
+      },
+      {
+        "terme": "Rythme soutenable",
+        "definition": "Capacité à maintenir une cadence régulière et équilibrée dans la durée sans surchauffe chronique."
+      },
+      {
+        "terme": "Rétrospective",
+        "definition": "Temps d'échange régulier permettant à l'équipe d'inspecter son fonctionnement et d'ajuster ses pratiques."
+      },
+      {
+        "terme": "Motivation intrinsèque",
+        "definition": "Engagement nourri par le sens, l'autonomie et la progression plutôt que par des leviers uniquement externes."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Lire l'Oignon Agile de l'intérieur vers l'extérieur : partir de l'état d'esprit (confiance, ouverture, apprentissage), puis des valeurs et principes, avant d'activer les pratiques et outils.",
+      "2. Diagnostiquer avant d'outiller : observer le niveau de confiance, de transparence et d'autonomie avant d'introduire un nouvel outil ou rituel.",
+      "3. Relier chaque pratique à son intention : expliquer le 'pourquoi' d'un rituel ou d'un tableau plutôt que de l'appliquer mécaniquement.",
+      "4. Progresser par étapes : utiliser la [[Rétrospective]] pour faire évoluer ensemble la culture et les pratiques."
+    ],
+    "exemples_et_cas": [
+      "Outils sans culture agile : déployer un tableau ou des rituels dans un environnement rigide et peu transparent ne suffit pas à transformer la façon de travailler.",
+      "Décalage entre affichage et pratique : installer des équipements ou des signes externes d'ouverture sans changer les règles ou les postures crée une incohérence perceptible par l'équipe.",
+      "Démarrer par la [[Rétrospective]] : ancrer un rituel d'amélioration continue aide à faire émerger progressivement les couches plus profondes."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre 'faire semblant d'être agile' avec les outils et 'être agile' dans les comportements et décisions.",
+      "Ne pas traiter un outil ou un logiciel comme une solution miracle à un manque de confiance ou de clarté."
+    ],
+    "actions_pratiques": [
+      "Observer d'abord les dynamiques humaines et culturelles d'une équipe avant de proposer de nouveaux outils.",
+      "Vérifier que chaque rituel ou outil mis en place sert clairement la collaboration et la transparence."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Dans quel sens faut-il faire évoluer l'organisation selon le modèle de l'Oignon Agile ?",
+      "reponse": "De l'intérieur vers l'extérieur : de l'état d'esprit, des valeurs et des principes vers les pratiques, outils et processus."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Les couches externes de l'oignon agile (outils et rituels) sont très ==visibles==, mais restent limitées sans l'état d'esprit et les valeurs."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi l'ajout d'un nouvel outil ne suffit-il pas à rendre une équipe agile ?",
+      "reponse": "Parce qu'un outil n'est qu'un support : sans confiance, transparence et adaptation dans les pratiques, il ne change pas la dynamique de fond."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "La ==rétrospective== aide l'équipe à examiner régulièrement son fonctionnement et à ajuster ses façons de faire."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle différence y a-t-il entre imiter des rituels agiles et adopter l'état d'esprit agile ?",
+      "reponse": "Imiter des rituels reste superficiel si les décisions et la culture restent rigides, alors que l'état d'esprit agile guide durablement l'adaptation et la collaboration."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Un ==rythme soutenable== permet de tenir une cadence régulière sur la durée sans épuiser l'équipe."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Que doit faire un chef de projet ou accompagnateur avant d'introduire de nouveaux outils ?",
+      "reponse": "Observer le contexte, le niveau de confiance et les besoins réels de l'équipe afin que l'outil soit utile et bien compris."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "La ==motivation intrinsèque== s'appuie sur le sens, l'autonomie et l'apprentissage plutôt que sur de simples artifices."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Selon la logique de l'Oignon Agile, quelle est la limite d'une transformation centrée uniquement sur les outils ?",
+      "options": [
+        "Elle modifie immédiatement et durablement la culture de toute l'entreprise",
+        "Elle reste superficielle si l'état d'esprit, les valeurs et les principes ne sont pas partagés",
+        "Elle empêche d'utiliser des tableaux de suivi",
+        "Elle rend toute rétrospective inutile"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un outil seul ne transforme pas instantanément la culture ou les postures.",
+        "Bonne réponse : les couches internes portent l'impact profond ; sans elles, l'outil reste de surface.",
+        "Les outils de suivi peuvent être utiles lorsqu'ils servent la transparence.",
+        "La rétrospective reste au contraire un levier clé d'amélioration continue."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle couche se situe au cœur du modèle de l'Oignon Agile ?",
+      "options": [
+        "Les logiciels et outils de suivi",
+        "L'état d'esprit (mindset)",
+        "Les modèles de documents",
+        "Les tableaux de bord externes"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Les outils se situent dans les couches externes.",
+        "Bonne réponse : l'état d'esprit constitue le socle central autour duquel s'articulent valeurs, principes, pratiques et outils.",
+        "Les documents sont des supports périphériques.",
+        "Les tableaux de bord sont des moyens d'affichage, pas le cœur du modèle."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelle démarche est la plus pertinente lorsqu'on intègre une équipe aux pratiques agiles ?",
+      "options": [
+        "Imposer tous les rituels et outils en bloc dès le premier jour sans explication",
+        "Observer la dynamique existante, clarifier l'intention des pratiques et ajuster progressivement",
+        "Interdire tout retour d'expérience de l'équipe",
+        "Ignorer la charge de travail et le rythme de l'équipe"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Imposer tout sans contexte génère souvent de la confusion ou du rejet.",
+        "Bonne réponse : comprendre le terrain et donner du sens favorise une adoption durable.",
+        "Le retour d'expérience est indispensable pour progresser.",
+        "Le rythme de l'équipe est déterminant pour la durabilité."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quel est le rôle d'un rituel comme la rétrospective dans cette dynamique ?",
+      "options": [
+        "Sanctionner les erreurs individuelles",
+        "Aider l'équipe à faire le point et à ajuster ses pratiques de manière continue",
+        "Remplacer toute communication quotidienne",
+        "Figer les méthodes pour ne plus jamais les faire évoluer"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La rétrospective vise l'amélioration collective, pas la sanction.",
+        "Bonne réponse : elle permet d'inspecter et d'adapter régulièrement le fonctionnement de l'équipe.",
+        "Elle complète le travail quotidien sans s'y substituer.",
+        "Elle favorise l'évolution continue plutôt que le figement."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Dépasser l'effet vitrine d'une démarche agile",
+    "contexte": "Dans une équipe, de nouveaux rituels et outils de suivi ont été mis en place, mais les échanges restent formels, les blocages sont tus et chacun travaille en silo. Le responsable souhaite redonner du sens et de l'efficacité à la démarche.",
+    "questions": [
+      "En quoi l'Oignon Agile aide-t-il à comprendre ce décalage ?",
+      "Par quelles premières actions concrètes commencer pour renforcer les couches internes ?"
+    ],
+    "pistes_analyse": [
+      "Montrer que les pratiques et outils visibles ne suffisent pas si la confiance, la transparence et l'état d'esprit ne sont pas cultivés.",
+      "Instaurer des temps d'échange francs et sécurisés (comme la rétrospective) et relier chaque pratique à un besoin concret de l'équipe."
+    ]
+  }
+}

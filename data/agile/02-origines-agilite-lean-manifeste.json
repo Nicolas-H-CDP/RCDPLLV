@@ -1,0 +1,214 @@
+{
+  "id": "agile-02",
+  "numero": "02",
+  "titre": "Aux origines de l'Agilité : du Lean au Manifeste Agile",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "L'[[Agilité]] est un état d'esprit plutôt qu'une méthode figée : elle apporte les fondements et valeurs, là où un [[Framework]] comme [[Scrum]] donne une structure légère et une méthode comme [[Kanban]] cadre le flux de travail.",
+      "L'approche agile prolonge l'amélioration continue ([[Roue de Deming]] / [[PDCA]]) et le [[Lean Manufacturing]] en réponse aux limites d'un pilotage séquentiel rigide face à l'évolution des besoins.",
+      "Formalisé en 2001 par 17 praticiens, le [[Manifeste Agile]] ancre une culture de transparence, de collaboration et d'adaptation continue."
+    ],
+    "concepts": [
+      {
+        "terme": "Agilité",
+        "definition": "État d'esprit et démarche de travail fondés sur la transparence, l'adaptation continue et la collaboration, formalisés par le Manifeste Agile."
+      },
+      {
+        "terme": "Framework",
+        "definition": "Cadre de travail structurant (comme Scrum) qui pose des rôles, événements et règles minimales sans imposer la recette technique détaillée."
+      },
+      {
+        "terme": "Roue de Deming",
+        "definition": "Boucle d'amélioration continue en quatre temps (Plan, Do, Check/Study, Act) visant à tester, vérifier et pérenniser les progrès sans revenir en arrière."
+      },
+      {
+        "terme": "PDCA",
+        "definition": "Acronyme de Plan-Do-Check-Act désignant le cycle itératif d'amélioration continue popularisé par Deming."
+      },
+      {
+        "terme": "Lean Manufacturing",
+        "definition": "Approche industrielle inspirée du système de production Toyota visant à éliminer les gaspillages, limiter les stocks superflus et travailler en flux tiré."
+      },
+      {
+        "terme": "Toyotisme",
+        "definition": "Modèle d'organisation industrielle développé chez Toyota centré sur la réduction des gaspillages, la qualité à la source et l'adaptation à la demande."
+      },
+      {
+        "terme": "Waterfall",
+        "definition": "Modèle séquentiel et prédictif où les phases s'enchaînent de manière linéaire après un cadrage détaillé initial."
+      },
+      {
+        "terme": "Scrum",
+        "definition": "Cadre de travail itératif et incrémental structurant le travail d'une équipe autour de cycles courts et de rôles définis."
+      },
+      {
+        "terme": "Kanban",
+        "definition": "Méthode de gestion visuelle du flux de travail favorisant le flux tiré, la limitation de l'en-cours et l'amélioration continue."
+      },
+      {
+        "terme": "Management visuel",
+        "definition": "Mise à disposition d'informations claires et partagées (tableaux, cartes, indicateurs) pour rendre l'avancement visible à tous."
+      },
+      {
+        "terme": "Post-it",
+        "definition": "Support physique adhésif couramment utilisé sur un tableau visuel pour représenter et déplacer des éléments de travail."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. S'appuyer sur le cycle [[PDCA]] : planifier une action (Plan), l'expérimenter (Do), analyser les résultats (Check/Study), puis standardiser ou corriger (Act).",
+      "2. Chasser les gaspillages selon l'esprit [[Lean Manufacturing]] : observer le flux réel sur le terrain pour supprimer les étapes sans valeur ajoutée et les attentes inutiles.",
+      "3. Choisir le bon niveau de cadre : distinguer un [[Framework]] comme [[Scrum]] d'une méthode de flux comme [[Kanban]] selon le contexte de l'équipe.",
+      "4. Instaurer un [[Management visuel]] et des accords de fonctionnement : rendre l'avancement transparent et poser des règles d'échange respectueuses dès le démarrage."
+    ],
+    "exemples_et_cas": [
+      "Envie vs besoin réel (la voiture) : vouloir une voiture de sport deux places alors que l'on a trois enfants montre qu'il faut clarifier le besoin réel plutôt que de figer une demande initiale inadaptée.",
+      "Ouvrage lourd vs développement évolutif : un ouvrage de génie civil exige de lourdes études préalables irréversibles, tandis qu'un produit logiciel ou de service gagne à itérer et s'ajuster en cours de route.",
+      "Observation sur le terrain : observer directement le flux de travail réel permet de repérer les goulots d'étranglement et les gaspillages invisibles depuis un bureau.",
+      "Livraison à date fixe incomplète : livrer partiellement à une date imposée en renvoyant le reste vers une maintenance longue illustre les limites d'une planification rigide."
+    ],
+    "points_de_vigilance": [
+      "Éviter l'abus de langage en réduisant l'agilité à une simple recette ou à une liste de rituels.",
+      "Ne pas confondre l'outil visuel (tableau, [[Post-it]]) avec la culture de transparence et de collaboration.",
+      "Ne pas transformer les démarches qualité en lourdeur administrative déconnectée de l'amélioration réelle sur le terrain.",
+      "Relire l'apport de Winston Royce (1970) avec nuance : le modèle en cascade pur sans rétroaction y était déjà pointé comme risqué."
+    ],
+    "actions_pratiques": [
+      "Décoller un [[Post-it]] horizontalement le long de sa bande adhésive afin qu'il reste bien collé sur le tableau.",
+      "Formaliser un accord d'équipe (écoute active, parole en je, droit à l'erreur) et analyser ses propres retours d'expérience passés."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les quatre étapes du cycle PDCA (roue de Deming) ?",
+      "reponse": "Plan (planifier), Do (faire/tester), Check ou Study (vérifier/analyser) et Act (ajuster et standardiser)."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Le ==lean manufacturing==, inspiré notamment du toyotisme, vise à éliminer les gaspillages et à aligner la production sur le besoin réel."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi l'agilité est-elle décrite comme un état d'esprit plutôt que comme une simple méthode ?",
+      "reponse": "Parce qu'elle repose sur des valeurs et des principes guidant les décisions et l'adaptation, tandis que Scrum ou Kanban constituent des cadres ou méthodes d'organisation."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Contrairement au modèle ==waterfall== séquentiel, l'approche agile favorise l'adaptation progressive face à l'évolution des besoins."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quel est l'intérêt du management visuel sur un tableau de travail ?",
+      "reponse": "Il rend l'avancement visible et partagé par l'équipe, facilitant la coordination et l'identification rapide des blocages."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "La méthode ==kanban== s'appuie sur la visualisation du flux et le flux tiré pour fluidifier le travail en cours."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Quelle leçon tire-t-on de l'exemple de l'envie initiale face au besoin réel d'un utilisateur ?",
+      "reponse": "Qu'une demande exprimée au départ peut évoluer ou masquer un besoin concret différent, d'où l'intérêt de vérifier et d'ajuster en cours de projet."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "Pour éviter qu'un ==post-it== ne gondole et ne se décolle, il convient de le retirer latéralement le long de sa bande de colle."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle affirmation résume le mieux la relation entre l'agilité, scrum et kanban ?",
+      "options": [
+        "L'agilité est un logiciel spécifique vendu avec Scrum et Kanban",
+        "L'agilité est un état d'esprit, tandis que Scrum est un cadre de travail et Kanban une méthode de gestion de flux",
+        "Scrum et Kanban sont des modèles prédictifs identiques au waterfall",
+        "Kanban interdit toute forme de visualisation du travail"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'agilité n'est pas un produit logiciel.",
+        "Bonne réponse : l'agilité pose une philosophie et des principes, complétés par des cadres ou méthodes comme Scrum et Kanban.",
+        "Scrum et Kanban sont des approches agiles/lean, pas un cycle en cascade figé.",
+        "Kanban repose au contraire fortement sur le management visuel."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel principe fondamental hérite directement du lean manufacturing et du toyotisme ?",
+      "options": [
+        "Accumuler un maximum de stocks intermédiaires par précaution",
+        "Éliminer les gaspillages et produire au plus juste selon le besoin",
+        "Interdire toute observation du travail sur le terrain",
+        "Figer définitivement toutes les décisions avant la première étape"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'accumulation de stocks inutiles fait partie des gaspillages combattus par le Lean.",
+        "Bonne réponse : le Lean cherche à supprimer ce qui n'apporte pas de valeur et à fluidifier le flux.",
+        "L'observation terrain (gemba / terrain) est au contraire essentielle pour comprendre le flux réel.",
+        "L'adaptation continue s'oppose au figement rigide prématuré."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "À quoi sert principalement l'étape 'Act' de la roue de Deming (PDCA) ?",
+      "options": [
+        "À ignorer les écarts constatés lors de la vérification",
+        "À standardiser ce qui fonctionne ou corriger l'action avant de relancer le cycle",
+        "À clôturer définitivement toute amélioration future",
+        "À remplacer la planification par de l'improvisation permanente"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Ignorer les constats empêcherait l'apprentissage et la progression.",
+        "Bonne réponse : 'Act' permet d'ancrer les ajustements utiles et de poursuivre l'amélioration continue.",
+        "La boucle PDCA est par nature cyclique et continue.",
+        "L'amélioration continue s'appuie sur des cycles structurés d'apprentissage."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quel est le principal piège du management visuel lorsqu'il est mal compris ?",
+      "options": [
+        "Rendre l'avancement trop clair pour l'équipe",
+        "Croire que poser un tableau et des post-its suffit à créer une culture agile sans changer les pratiques et postures",
+        "Permettre de repérer tôt les goulots d'étranglement",
+        "Faciliter la synchronisation collective"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "La clarté partagée est un atout, pas un défaut.",
+        "Bonne réponse : l'outil visuel soutient la transparence mais ne remplace pas la collaboration et l'état d'esprit.",
+        "Repérer tôt les blocages est un avantage recherché.",
+        "La synchronisation est facilitée lorsque l'information est visible."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Passage d'un suivi opaque à un pilotage visuel évolutif",
+    "contexte": "Une équipe projet gère ses demandes par messages épars et fichiers dispersés. Les retards n'apparaissent qu'au dernier moment, et le périmètre initial a déjà évolué suite aux retours des utilisateurs. L'équipe souhaite adopter une démarche plus transparente et itérative inspirée de l'agilité et du Lean.",
+    "questions": [
+      "Comment structurer les premières améliorations en s'appuyant sur le cycle PDCA et le management visuel ?",
+      "Quels comportements d'équipe faut-il encourager pour éviter que le tableau ne devienne qu'un décor ?"
+    ],
+    "pistes_analyse": [
+      "Démarrer par un petit périmètre visible, observer le flux réel, tester un ajustement (Do), évaluer (Check) et ancrer les bonnes pratiques (Act).",
+      "Associer le tableau à des échanges réguliers, à l'écoute et à des règles de fonctionnement partagées."
+    ]
+  }
+}

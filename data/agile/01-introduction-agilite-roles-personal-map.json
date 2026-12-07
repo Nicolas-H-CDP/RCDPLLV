@@ -1,0 +1,196 @@
+{
+  "id": "agile-01",
+  "numero": "01",
+  "titre": "Introduction à l'Agilité, rôles clés et Personal Map",
+  "categorie": {
+    "nom": "Méthode Agile",
+    "slug": "agile"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Distinguer les postures agiles : le [[Coach agile]] intervient de façon transversale ou externe pour observer, former et accompagner la transformation culturelle, tandis que le [[Scrum Master]] agit au quotidien avec l'équipe pour faciliter la méthode et lever les obstacles.",
+      "Privilégier la pratique sur le papier : une certification (comme le [[PSM I]]) valide des bases théoriques, mais seule l'expérience concrète sur le terrain développe la maîtrise opérationnelle de l'[[Agilité]].",
+      "Utiliser la [[Personal Map]] : cet outil visuel de [[Mind Mapping]] centré sur l'humain facilite la connaissance mutuelle, brise la glace et renforce la cohésion dès le lancement d'une équipe."
+    ],
+    "concepts": [
+      {
+        "terme": "Coach agile",
+        "definition": "Accompagnateur qui observe le fonctionnement des équipes, établit un diagnostic, propose des axes d'amélioration, forme les collaborateurs et guide l'adoption des pratiques agiles dans l'organisation."
+      },
+      {
+        "terme": "Scrum Master",
+        "definition": "Rôle agile intégré au quotidien d'une équipe pour faciliter les rituels, suivre l'avancement et aider directement l'équipe à lever ses blocages opérationnels."
+      },
+      {
+        "terme": "Personal Map",
+        "definition": "Carte mentale centrée sur une personne (parcours, études, expériences, centres d'intérêt, repères personnels) permettant de créer du lien et de la cohésion au sein d'un groupe."
+      },
+      {
+        "terme": "Mind Mapping",
+        "definition": "Technique de représentation visuelle arborescente organisant les idées autour d'un sujet central pour faciliter la mémorisation, l'échange et la structuration."
+      },
+      {
+        "terme": "Constellation familiale",
+        "definition": "Approche systémique et de thérapie brève explorant la place d'une personne dans son système relationnel afin de dénouer des blocages."
+      },
+      {
+        "terme": "Psychogénéalogie",
+        "definition": "Démarche d'analyse des transmissions familiales et historiques cherchant à éclairer certains schémas ou blocages vécus au présent."
+      },
+      {
+        "terme": "Décodage biologique",
+        "definition": "Approche psycho-émotionnelle associant les manifestations physiques à des tensions ou émotions non exprimées, résumée par l'idée que ce qui ne s'exprime pas s'imprime."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Clarifier le périmètre d'intervention : réserver le [[Coach agile]] à l'accompagnement global, au diagnostic et à la formation transversale, et confier au [[Scrum Master]] l'animation et le soutien opérationnel d'une équipe.",
+      "2. Former des binômes : constituer des paires en privilégiant des personnes qui se connaissent peu afin d'élargir la cohésion du groupe.",
+      "3. Mener l'interview croisée : poser des questions ouvertes à son binôme sur son parcours, ses études, ses expériences et ses hobbies.",
+      "4. Cartographier en direct : dessiner la [[Personal Map]] de l'autre personne autour de son prénom au centre, avec des branches thématiques, puis restituer les découvertes."
+    ],
+    "exemples_et_cas": [
+      "Transition agile en entreprise (2010–2016) : adoption de l'agilité lors de la fusion de logiciels rachetés sous l'impulsion d'un évangéliste technique, puis confrontation aux freins hiérarchiques dans un autre service.",
+      "Syndrome d'inutilité apparente du coach agile : un développeur habitué à livrer du code peut avoir l'impression de ne rien produire lors de ses premières semaines d'observation, d'écoute et de conseil.",
+      "Personal Map en entretien : utilisation d'une carte visuelle informelle par un commercial pour cerner globalement le parcours et la personnalité d'un candidat.",
+      "Impact du mal-être professionnel : illustration d'une enseignante épuisée par un métier devenu insupportable, dont le corps a réagi brutalement par une paralysie temporaire à la sortie du train."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre certification théorique et compétence terrain : réussir un examen ou obtenir un label ne remplace pas l'expérience réelle d'accompagnement d'équipes.",
+      "Ne pas dessiner sa propre carte lors de l'exercice : en binôme, chacun réalise la [[Personal Map]] de l'autre grâce à l'écoute active."
+    ],
+    "actions_pratiques": [
+      "Réaliser l'interview croisée en binôme et structurer la [[Personal Map]] de son partenaire en branches claires.",
+      "Mobiliser la [[Personal Map]] comme outil d'accueil et d'interconnaissance au démarrage d'un nouveau projet."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelle est la principale différence de périmètre entre un coach agile et un Scrum Master ?",
+      "reponse": "Le coach agile agit de manière transversale ou organisationnelle (diagnostic, formation, transformation culturelle), tandis que le Scrum Master accompagne une équipe au quotidien pour faciliter la méthode et lever les blocages."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "L'outil ==Personal Map== s'appuie sur le mind mapping pour cartographier visuellement le parcours et les centres d'intérêt d'une personne afin de renforcer la cohésion d'équipe."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Lors d'un atelier Personal Map en binôme, quelle règle d'exécution faut-il respecter ?",
+      "reponse": "Chacun interroge son binôme et dessine la carte de l'autre personne à partir de son écoute, plutôt que de remplir sa propre fiche."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Obtenir une certification agile valide des bases théoriques, mais seule la ==pratique terrain== permet de développer une réelle maîtrise opérationnelle."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi un profil technique peut-il ressentir un sentiment d'inutilité au début d'un rôle de coach agile ?",
+      "reponse": "Parce qu'il passe d'une production tangible immédiate à une posture d'observation, d'écoute, de diagnostic et de facilitation dont les effets sont plus progressifs."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Le mind mapping organise les informations autour d'un ==sujet central== relié à des branches thématiques."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Quel type de questions favorise une bonne interview croisée lors d'une Personal Map ?",
+      "reponse": "Des questions ouvertes portant sur le parcours, l'expérience, les passions et la personnalité afin d'encourager l'échange et la découverte mutuelle."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "En début de projet, la personal map sert de levier d'==interconnaissance== pour installer plus rapidement le dialogue et la confiance."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle situation correspond le mieux au rôle d'un coach agile par rapport à un Scrum Master ?",
+      "options": [
+        "Animer uniquement le point quotidien d'une seule équipe de développement",
+        "Auditer l'organisation, former les équipes et accompagner la transformation culturelle à plus large échelle",
+        "Remplacer le chef de projet dans la validation des factures fournisseurs",
+        "Rédiger toutes les spécifications techniques à la place des développeurs"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'animation quotidienne d'une équipe spécifique relève avant tout de la facilitation d'équipe / Scrum Master.",
+        "Bonne réponse : le coach agile observe, forme et guide la transformation culturelle et organisationnelle de façon transversale.",
+        "La gestion financière ou contractuelle n'est pas le cœur de la posture de coaching agile.",
+        "Le coach agile n'exécute pas le travail technique à la place de l'équipe."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Pourquoi une certification théorique ne suffit-elle pas à faire d'un professionnel un expert agile ?",
+      "options": [
+        "Parce que les certifications sont interdites en gestion de projet",
+        "Parce que la maîtrise agile dépend fortement de l'adaptation au contexte réel, aux humains et aux blocages du terrain",
+        "Parce que la théorie agile n'a aucun lien avec les pratiques d'équipe",
+        "Parce qu'une certification annule l'intérêt de toute pratique en équipe"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Les certifications existent et valident des acquis théoriques, elles ne sont pas interdites.",
+        "Bonne réponse : la pratique sur le terrain confronte aux dynamiques humaines, aux résistances et aux réalités opérationnelles.",
+        "Les bases théoriques sont utiles, mais insuffisantes sans mise en situation concrète.",
+        "Une certification n'empêche pas la pratique, elle ne la remplace simplement pas."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Comment se déroule l'atelier Personal Map en binôme ?",
+      "options": [
+        "Chacun rédige un rapport écrit de dix pages sur son propre CV",
+        "Chaque personne interviewe l'autre et dessine sa carte mentale avant de restituer",
+        "Le formateur remplit seul la carte de tous les participants",
+        "L'exercice consiste uniquement à lister des outils logiciels"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "L'exercice repose sur une carte mentale visuelle et un échange croisé, pas sur un rapport écrit.",
+        "Bonne réponse : l'interview croisée suivie du dessin de la carte de l'autre favorise l'écoute et le lien.",
+        "La carte est construite à partir de l'échange entre pairs.",
+        "La Personal Map porte sur la personne, son parcours et ses centres d'intérêt, pas sur une liste d'outils."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Quel bénéfice principal apporte la Personal Map au démarrage d'un projet ?",
+      "options": [
+        "Elle supprime le besoin de définir des objectifs de projet",
+        "Elle aide les membres à mieux se connaître et à créer du lien rapidement",
+        "Elle remplace le suivi des tâches et des livrables",
+        "Elle impose une hiérarchie stricte entre les participants"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Connaître les personnes ne dispense pas de cadrer les objectifs du projet.",
+        "Bonne réponse : elle crée un premier lien humain et facilite la communication dès le lancement.",
+        "C'est un outil relationnel de démarrage, pas un outil de suivi des livrables.",
+        "L'objectif est la cohésion et l'interconnaissance, non la création d'une hiérarchie."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Lancement d'une nouvelle équipe projet transverse",
+    "contexte": "Tu rejoins une nouvelle équipe composée de profils venant de plusieurs services qui ne se connaissent pas encore. Certains ont suivi une formation théorique rapide sans expérience terrain, et l'un des membres habitué à un rôle très opérationnel s'interroge sur la place de l'accompagnement et de la facilitation dans le groupe.",
+    "questions": [
+      "Comment utiliser la Personal Map lors de la première session pour faciliter l'interconnaissance ?",
+      "Comment distinguer clairement les rôles d'accompagnement, de facilitation d'équipe et d'exécution terrain ?"
+    ],
+    "pistes_analyse": [
+      "Organiser des binômes entre personnes qui se connaissent peu, poser des questions ouvertes sur le parcours et les centres d'intérêt, puis restituer visuellement.",
+      "Clarifier les attentes et périmètres de chacun dès le départ tout en rappelant que la compétence agile se consolide par l'expérimentation collective."
+    ]
+  }
+}
