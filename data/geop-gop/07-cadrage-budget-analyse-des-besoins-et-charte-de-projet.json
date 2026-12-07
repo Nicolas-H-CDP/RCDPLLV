@@ -1,0 +1,167 @@
+{
+  "id": "geop-gop-07",
+  "numero": "07",
+  "titre": "Cadrage, budget, analyse des besoins et charte de projet",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le pilotage s'adapte au contexte : [[Approche prédictive|approche prédictive]] ([[Waterfall]], [[PMI]], [[PRINCE2]]) lorsque l'objectif, le coût et le délai sont cadrés, ou [[Approche itérative|approche itérative]] ([[Agile]]) lorsque la visibilité est faible avec flexibilité sur le temps ou le budget, en contrôlant par triangulation des dépenses et de l'avancement.",
+      "L'[[Analyse des besoins]] clarifie les critères de réussite ([[SMART]]), distingue besoin, contrainte, donnée, exigence, fonction et solution, priorise via [[MoSCoW]] et formalise le cadre dans une [[Charte de projet]].",
+      "La conduite d'entretien repose sur la préparation, l'[[Empathie]] avec distance rationnelle, l'écoute sans couper, la séparation des faits et interprétations, ainsi que la validation écrite."
+    ],
+    "concepts": [
+      {
+        "terme": "Approche prédictive",
+        "definition": "Démarche structurée par phases et plans lorsqu'un objectif précis doit être atteint dans un cadre connu de coût et de délai (ex. [[Waterfall]], [[PMI]], [[PRINCE2]])."
+      },
+      {
+        "terme": "Approche itérative",
+        "definition": "Approche adaptative avançant par étapes ou itérations lorsque la visibilité est faible, à condition de disposer d'une flexibilité sur les coûts ou les délais (ex. [[Agile]])."
+      },
+      {
+        "terme": "Budget",
+        "definition": "Traduction financière des priorités et choix du projet ; la budgétisation répartit les dépenses dans le temps pour établir une courbe de référence."
+      },
+      {
+        "terme": "Charte de projet",
+        "definition": "Document de cadrage réunissant le contexte, les objectifs, les besoins et fonctions, les contraintes et données, les exigences, les hypothèses, les rôles, la communication et le budget."
+      },
+      {
+        "terme": "MoSCoW",
+        "definition": "Méthode de priorisation classant les éléments en Must have (indispensables), Should have (importants), Could have (secondaires/bonus) et Won't have (exclus)."
+      },
+      {
+        "terme": "Empathie",
+        "definition": "Capacité à comprendre la situation et les besoins de l'autre tout en préservant son propre recul et son équilibre, sans se confondre avec sa détresse ni s'enfermer dans le problème."
+      },
+      {
+        "terme": "SLA",
+        "definition": "Engagement contractuel ou opérationnel sur un niveau de service (performance, disponibilité / [[Uptime]], délai, fiabilité) précisant la mesure et sa fréquence."
+      },
+      {
+        "terme": "Uptime",
+        "definition": "Taux de disponibilité effective d'un système ou service sur une période donnée, à interpréter au regard des impacts d'indisponibilité."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Initialiser et vérifier la pertinence : poser le point de départ, évaluer le réalisme et la rentabilité via le [[Business case]] et identifier tôt les [[Partie prenante|parties prenantes]].",
+      "2. Cadrer et piloter par triangulation : construire le [[WBS]], l'équipe, le planning, la gestion des risques, le changement et le [[Budget]], puis comparer périodiquement dépenses réelles, avancement et prévision.",
+      "3. Structurer et prioriser les besoins : distinguer besoin, contrainte, donnée, exigence mesurable, fonction et solution, classer selon [[MoSCoW]] et consigner le cadre dans la [[Charte de projet]].",
+      "4. Conduire l'entretien avec méthode : préparer les questions et le cadre, favoriser la confiance et l'[[Empathie]], écouter sans couper, séparer faits et interprétations et faire valider un compte rendu écrit."
+    ],
+    "exemples_et_cas": [
+      "Ancrage et suivi de trajectoire : partir sans point de repère clair ou sans suivi des dépenses et de l'avancement fait dévier du résultat attendu ; comparer la courbe budgétaire réelle à la prévision aide à décider d'ajuster, renégocier ou arrêter.",
+      "Fonction vs solution et exigence mesurable : distinguer la fonction (ce qu'il faut rendre) de la solution choisie, et remplacer une formulation vague par un critère chiffré ou un [[SLA]] vérifiable.",
+      "Priorisation sous tension : disposer d'une répartition [[MoSCoW]] en amont évite de sacrifier un élément vital en cas de contrainte budgétaire ou de délai."
+    ],
+    "points_de_vigilance": [
+      "Ne pas bâtir un plan rigide sur des besoins flous ni figer une solution avant d'avoir clarifié la fonction et les critères d'acceptation.",
+      "Ne pas confondre [[Empathie]] avec sympathie ou compassion passive, ni se comporter en propriétaire émotionnel plutôt qu'au service du projet.",
+      "Protéger la confidentialité et exclure les données personnelles lors de l'utilisation d'outils d'IA pour traiter des notes ou transcriptions."
+    ],
+    "actions_pratiques": [
+      "Clarifier dès le départ les critères concrets de réussite et les inscrire dans la [[Charte de projet]] avec une priorisation [[MoSCoW]].",
+      "Envoyer un compte rendu clair après chaque entretien avec un délai ou une démarche de validation écrite."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les quatre catégories de la priorisation MoSCoW ?",
+      "reponse": "Must have (indispensables), Should have (importants/souhaitables), Could have (secondaires/bonus) et Won't have (exclus ou non retenus)."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La ==charte de projet== formalise le cadrage d'un projet (contexte, objectifs, besoins, contraintes, exigences, rôles, communication et budget)."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle nuance distingue la fonction de la solution en analyse des besoins ?",
+      "reponse": "La fonction décrit le service à rendre ou ce qu'il faut accomplir, tandis que la solution est le moyen concret retenu pour remplir cette fonction."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Un ==sla== précise un engagement de niveau de service mesurable (délai, performance ou disponibilité / uptime) ainsi que ses modalités de suivi."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi est-il important d'envoyer un compte rendu écrit après un entretien de cadrage ?",
+      "reponse": "Pour poser une trace partagée, vérifier la compréhension mutuelle et faire émerger d'éventuels désaccords ou ambiguïtés avant de poursuivre."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Que permet la budgétisation en plus de l'estimation globale d'un budget ?",
+      "options": [
+        "Répartir les dépenses dans le temps pour établir une courbe de référence à comparer au réel",
+        "Supprimer la nécessité de suivre l'avancement des tâches",
+        "Transformer automatiquement toute hypothèse en certitude",
+        "Remplacer la définition des critères d'acceptation"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : temporaliser les dépenses permet de comparer l'évolution réelle des coûts au plan prévisionnel.",
+        "Le suivi de l'avancement des tâches reste indispensable pour piloter la trajectoire.",
+        "Les hypothèses doivent être vérifiées et suivies, pas tenues pour acquises.",
+        "Les critères d'acceptation restent nécessaires pour évaluer la conformité du livrable."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle posture est recommandée pendant un entretien d'analyse des besoins ?",
+      "options": [
+        "Écouter sans couper, respecter les silences, distinguer faits et interprétations et reformuler",
+        "Couper l'interlocuteur dès qu'une piste technique vient à l'esprit",
+        "Noter uniquement ses propres interprétations sans trace des faits",
+        "Imposer sa solution préférée dès les premières minutes"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : une écoute attentive et structurée favorise une compréhension fiable des besoins et attentes.",
+        "Interrompre trop vite ou imposer une solution risque de masquer le besoin réel.",
+        "Séparer les faits des interprétations aide à rester objectif et précis.",
+        "Clarifier le besoin et les critères précède le choix de la solution."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelle précaution s'applique lors de l'usage d'outils d'IA sur des notes ou transcriptions de réunion ?",
+      "options": [
+        "Respecter la confidentialité et ne pas y inclure de données personnelles",
+        "Y verser systématiquement toutes les données personnelles sans filtrage",
+        "Valider le résultat sans jamais vérifier la cohérence avec l'échange réel",
+        "Considérer que la confidentialité ne concerne que la fin du projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la protection des données personnelles et la confidentialité doivent être respectées.",
+        "Exposer des données personnelles pose des enjeux de confidentialité et de conformité.",
+        "Une relecture attentive reste nécessaire pour garantir l'exactitude.",
+        "Les règles de confidentialité s'appliquent dès le traitement des informations."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Clarifier un besoin flou et structurer la charte d'un projet",
+    "contexte": "Un commanditaire demande rapidement une solution précise avec un budget et une échéance encadrés, mais les critères de réussite sont vagues, les priorités ne sont pas hiérarchisées et l'équipe hésite sur l'approche.",
+    "questions": [
+      "Comment conduire l'analyse des besoins et la priorisation avant de bâtir le plan détaillé ?",
+      "Comment poser le cadre de pilotage et de validation écrite ?"
+    ],
+    "pistes_analyse": [
+      "Distinguer besoin, contrainte, donnée, exigence mesurable, fonction et solution, puis prioriser selon MoSCoW.",
+      "Formaliser la charte de projet, suivre les dépenses et l'avancement face au plan et faire valider les comptes rendus par écrit."
+    ]
+  }
+}

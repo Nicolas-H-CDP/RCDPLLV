@@ -1,0 +1,163 @@
+{
+  "id": "geop-gop-08",
+  "numero": "08",
+  "titre": "Entretien de cadrage et structuration d'un projet par la WBS",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Un [[Entretien de cadrage]] efficace s'appuie sur des rôles d'équipe clairs, un objectif d'information défini, des questions ordonnées et une [[Communication non verbale]] soignée, suivis d'un [[Débriefing]].",
+      "La [[WBS]] hiérarchise les travaux d'un projet en [[Livrable|livrables]] et lots chiffrables et pilotables, en appliquant la [[Règle des 100 %]] et en évitant tout double rattachement hiérarchique.",
+      "Identifier les compétences nécessaires avant d'affecter les personnes, structurer la [[WBS]] (par composant, par phase ou de façon combinée) et documenter les lots dans un [[Dictionnaire de la WBS]] sécurisent estimations et arbitrages."
+    ],
+    "concepts": [
+      {
+        "terme": "Entretien de cadrage",
+        "definition": "Échange structuré avec un commanditaire afin de recueillir les informations clés, préciser les attentes et poser le cadre d'un projet."
+      },
+      {
+        "terme": "Communication non verbale",
+        "definition": "Ensemble des signaux corporels, posturaux, visuels et vocaux exprimés durant un échange ou une simulation."
+      },
+      {
+        "terme": "Débriefing",
+        "definition": "Temps d'analyse collectif après une mise en situation pour observer la dynamique de groupe, les postures et l'application de la méthode."
+      },
+      {
+        "terme": "WBS",
+        "definition": "Work Breakdown Structure : décomposition hiérarchisée des travaux d'un projet en éléments identifiables, chiffrables et pilotables."
+      },
+      {
+        "terme": "Livrable",
+        "definition": "Lot de travail ou résultat identifiable, mesurable et chiffrable issu de la décomposition hiérarchique du projet."
+      },
+      {
+        "terme": "Dictionnaire de la WBS",
+        "definition": "Document décrivant pour chaque élément de la WBS son contenu, ses exclusions, son responsable, sa charge estimée et ses critères d'achèvement ou d'acceptation."
+      },
+      {
+        "terme": "Règle des 100 %",
+        "definition": "Principe selon lequel l'ensemble des éléments enfants d'un niveau couvre exactement 100 % du périmètre et du travail de l'élément parent, sans oubli ni ajout hors périmètre."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Préparer et conduire l'[[Entretien de cadrage]] : répartir les rôles d'équipe (animateur, distributeur de parole, timekeeper, scribe), définir les informations à obtenir, ordonner au moins 12 questions pertinentes et soigner la [[Communication non verbale]] avant le [[Débriefing]].",
+      "2. Décomposer le projet en [[WBS]] : structurer hiérarchiquement les travaux (souvent sur 3 à 6 niveaux) jusqu'à un niveau estimable et pilotable sans descendre dans le micro-détail inutile.",
+      "3. Respecter la [[Règle des 100 %]] et l'unicité hiérarchique : couvrir tout le travail du parent sans omission, donner un seul parent à chaque élément pour éviter les conflits d'autorité et articuler avec la logique [[RACI]].",
+      "4. Choisir la structure et documenter les lots : opter pour un découpage par composant, par phase ou combiné, faire évoluer la [[WBS]] de manière itérative et préciser le périmètre et les responsabilités dans un [[Dictionnaire de la WBS]]."
+    ],
+    "exemples_et_cas": [
+      "Simulation d'[[Entretien de cadrage]] : mener un échange avec un commanditaire autour d'un projet de conférence permet de tester l'enchaînement des questions, la répartition des rôles et l'observation de la dynamique collective.",
+      "Compétences avant affectation et délimitations : identifier d'abord les compétences requises pour chaque lot évite d'assigner une tâche à une personne non formée ou d'entretenir des zones grises de responsabilité entre lots voisins.",
+      "Arbitrages budgétaires et évolution de la [[WBS]] : consolider les coûts des lots vers le haut facilite des arbitrages ciblés plutôt que des coupes uniformes, et la structure de la [[WBS]] peut être ajustée si des thèmes transverses apparaissent."
+    ],
+    "points_de_vigilance": [
+      "Ne pas poser de questions en vrac sans ordre logique ni négliger la [[Communication non verbale]] et le cadre des informations attendues.",
+      "Ne pas attribuer deux parents à un même élément de [[WBS]] ni confondre [[WBS]] et planning séquencé détaillé.",
+      "Ne pas laisser la [[WBS]] figée si elle ne reflète plus bien le projet, ni descendre à un niveau de détail sans valeur de pilotage."
+    ],
+    "actions_pratiques": [
+      "Répartir les rôles, définir l'objectif d'information et ordonner les questions avant tout [[Entretien de cadrage]] ou atelier de groupe.",
+      "Vérifier la [[Règle des 100 %]], l'unicité du rattachement parent et le bon niveau de granularité lors de chaque construction ou mise à jour de [[WBS]]."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Qu'énonce la règle des 100 % dans la construction d'une WBS ?",
+      "reponse": "Les sous-éléments d'un niveau doivent représenter 100 % du travail de l'élément parent, sans omission et sans ajout hors périmètre."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Un élément enfant dans une ==wbs== ne doit avoir qu'un seul parent afin d'éviter les ambiguïtés d'arbitrage et les conflits de responsabilité."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quel rôle joue le dictionnaire de la WBS ?",
+      "reponse": "Il détaille pour chaque élément de la WBS son contenu, ses exclusions, son responsable, sa charge estimée et ses critères d'achèvement ou d'acceptation."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Une ==wbs== peut être structurée par composant, par phase ou selon une approche combinée, et s'ajuste de manière itérative."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi identifie-t-on les compétences nécessaires avant d'affecter des personnes aux lots de la WBS ?",
+      "reponse": "Pour vérifier si les compétences sont disponibles en interne ou s'il faut former, recruter ou arbitrer le périmètre avant le démarrage."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle erreur faut-il éviter en construisant une WBS ?",
+      "options": [
+        "Rattacher un même sous-élément à deux parents différents",
+        "Décomposer le projet jusqu'à des lots estimables et pilotables",
+        "Vérifier que les sous-éléments couvrent 100 % du parent",
+        "Préciser le contenu et les exclusions de chaque lot"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un double rattachement hiérarchique crée des zones de flou et des conflits d'arbitrage.",
+        "Atteindre un niveau estimable et pilotable est au contraire l'objectif de la décomposition.",
+        "La règle des 100 % garantit la complétude du périmètre sans débordement.",
+        "Clarifier contenu et exclusions aide à éviter les malentendus entre lots."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle limite peut apparaître lorsqu'on découpe une WBS uniquement par phase ?",
+      "options": [
+        "Certains thèmes transverses peuvent se retrouver dispersés sur plusieurs phases",
+        "Il devient impossible de définir des livrables",
+        "La règle des 100 % ne s'applique plus",
+        "Le projet n'a plus besoin de suivi"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un découpage séquentiel par phase peut éparpiller des sujets transverses au fil des étapes.",
+        "Chaque phase ou sous-ensemble peut comporter des livrables identifiables.",
+        "La règle des 100 % s'applique à toute WBS, quelle que soit sa structure.",
+        "Tout projet nécessite un suivi adapté à son contexte."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel est l'intérêt d'ordonner ses questions avant un entretien de cadrage ?",
+      "options": [
+        "Structurer la collecte d'informations de manière logique et fluide tout en restant attentif aux réponses et au non-verbal",
+        "Empêcher toute adaptation pendant l'échange",
+        "Remplacer l'écoute de l'interlocuteur par une lecture mécanique",
+        "Se dispenser de définir les informations à recueillir"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un ordre logique donne du fil conducteur tout en laissant place à l'écoute et à l'observation.",
+        "Un bon entretien reste attentif aux réponses et nuances apportées sur le moment.",
+        "L'entretien repose sur l'échange et l'écoute active, pas sur une récitation.",
+        "Clarifier les informations attendues en amont guide la préparation."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Préparer un entretien de cadrage et structurer la WBS d'un événement",
+    "contexte": "Une équipe doit mener un entretien de cadrage avec un commanditaire pour organiser un événement de deux jours, puis structurer l'ensemble du travail à réaliser de manière claire, complète et estimable.",
+    "questions": [
+      "Comment organiser le groupe et préparer l'entretien de cadrage ?",
+      "Comment structurer et sécuriser la WBS du projet ?"
+    ],
+    "pistes_analyse": [
+      "Répartir les rôles (animateur, distributeur de parole, timekeeper, scribe), lister les informations clés, ordonner des questions pertinentes, soigner le non-verbal et faire un débriefing.",
+      "Choisir une structure adaptée (composants, phases ou combinée), respecter la règle des 100 % et l'unicité du parent, identifier les compétences avant les personnes et documenter les lots."
+    ]
+  }
+}
