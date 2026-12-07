@@ -1,0 +1,172 @@
+{
+  "id": "geop-gop-02",
+  "numero": "02",
+  "titre": "Cadrage, causes d'échec et approches prédictif vs agile",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le [[Triangle d'or]] (objectif/périmètre, délai, coût) encadre un projet temporaire, et le chef de projet doit vérifier le réalisme dès le lancement pour éviter les projets [[FOUPOUDAV]] et les dérives de [[Scope creeping]] en posant des [[Objectif SMART|objectifs SMART]].",
+      "Choisir entre l'[[Approche prédictive]] (planification globale en amont sur besoin stable) et l'[[Approche adaptative]] (cycles courts en environnement [[VUCA]]) dépend du contexte et de la maturité culturelle de l'organisation.",
+      "Anticiper les risques humains, la résistance au changement et l'adéquation réelle au marché protège le projet dès ses premières étapes."
+    ],
+    "concepts": [
+      {
+        "terme": "Triangle d'or",
+        "definition": "Interdépendance des trois contraintes clés d'un projet : l'objectif (périmètre), le coût et le délai."
+      },
+      {
+        "terme": "Projet FOUPOUDAV",
+        "definition": "Projet lancé dès le départ avec des objectifs, délais ou budgets irréalistes faute d'analyse de faisabilité ou de cadrage rigoureux."
+      },
+      {
+        "terme": "Objectif SMART",
+        "definition": "Critère de formulation d'un objectif permettant une vérification factuelle : Spécifique, Mesurable, Atteignable, Réaliste (ou Réalisable) et Temporellement défini."
+      },
+      {
+        "terme": "Scope creeping",
+        "definition": "Glissement progressif et non maîtrisé du périmètre initial d'un projet en cours d'exécution, générateur de retards et de surcoûts."
+      },
+      {
+        "terme": "Environnement VUCA",
+        "definition": "Contexte marqué par la volatilité, l'incertitude, la complexité et l'ambiguïté."
+      },
+      {
+        "terme": "Approche prédictive",
+        "definition": "Approche séquentielle dans laquelle le périmètre, la planification et les coûts sont cadrés en amont avant la réalisation."
+      },
+      {
+        "terme": "Approche adaptative",
+        "definition": "Approche itérative et incrémentale progressant par cycles courts pour s'adapter aux retours et à l'évolution des besoins."
+      },
+      {
+        "terme": "Sprint backlog",
+        "definition": "Ensemble des éléments sélectionnés par l'équipe pour être réalisés durant une itération donnée."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Cadrer les phases d'un projet prédictif : vérifier la faisabilité initiale, concevoir le plan, réaliser et contrôler par [[Jalon|jalons]], tester, déployer puis clôturer.",
+      "2. Formuler des [[Objectif SMART|objectifs SMART]] et surveiller le [[Scope creeping]] : challenger les hypothèses de départ et encadrer les demandes d'évolution en cours de route.",
+      "3. Adapter l'approche au contexte (prédictif vs [[Approche adaptative]]) : évaluer la stabilité du besoin, le niveau d'incertitude ([[Environnement VUCA]]) et la capacité de l'organisation à fonctionner en mode agile.",
+      "4. Mobiliser les outils d'analyse et de priorisation : croiser diagnostic ([[SWOT]], [[Ishikawa]]), gouvernance ([[RACI]]) et priorisation ([[Kano]], [[RICE]]) selon le besoin du projet."
+    ],
+    "exemples_et_cas": [
+      "Contraintes et nature du projet : les projets très exploratoires ou à budget/délai ouverts ne se pilotent pas comme un projet prédictif à périmètre et échéance fixes.",
+      "Inertie face aux ruptures et marché réel : s'accrocher à un modèle dépassé ou valider une idée uniquement auprès de son entourage plutôt qu'auprès du marché expose à l'échec.",
+      "Résistance au changement et intégration d'outils : un changement mal accompagné (déménagement, réorganisation, multiplication d'outils dispersés) crée des frictions et des pertes d'efficacité."
+    ],
+    "points_de_vigilance": [
+      "Ne pas accepter des délais ou budgets intenables sans vérifier la faisabilité ni sécuriser les critères de réussite.",
+      "Ne pas sous-estimer les risques humains (absences, départs, disponibilité réelle) ni confondre un processus opérationnel récurrent avec un projet unique.",
+      "Éviter l'affichage agile de façade sans autonomie réelle ni respect de la stabilité de l'itération."
+    ],
+    "actions_pratiques": [
+      "Challenger le réalisme du périmètre, des délais et des ressources avant tout engagement ferme.",
+      "Sécuriser la disponibilité des compétences, documenter les décisions et encadrer les demandes de changement."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les trois contraintes qui composent le Triangle d'or d'un projet ?",
+      "reponse": "L'objectif (le périmètre), le coût et le délai."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Le ==scope creeping== correspond au glissement progressif et non contrôlé du périmètre initial d'un projet en cours d'exécution."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Que signifie l'acronyme SMART pour formuler un objectif de projet ?",
+      "reponse": "Spécifique, Mesurable, Atteignable, Réaliste (ou Réalisable) et Temporellement défini."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Un environnement ==vuca== se caractérise par la volatilité, l'incertitude, la complexité et l'ambiguïté."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle différence principale distingue l'approche prédictive de l'approche adaptative ?",
+      "reponse": "L'approche prédictive planifie globalement en amont sur un périmètre et un besoin stables, tandis que l'approche adaptative progresse par itérations courtes pour s'ajuster à l'incertitude et aux retours."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Un projet ==foupoudav== démarre avec des objectifs, délais ou budgets irréalistes faute d'analyse de faisabilité préalable."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quel risque apparaît lorsqu'on ajoute des demandes en cours de projet sans cadrage ni contrôle ?",
+      "options": [
+        "Le scope creeping (glissement de périmètre) entraînant retards et surcoûts",
+        "La suppression automatique des jalons de contrôle",
+        "La disparition des besoins des parties prenantes",
+        "La garantie de respecter le budget initial"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : l'accumulation de demandes non maîtrisées fait dériver le périmètre, les coûts et les délais.",
+        "Les jalons restent nécessaires pour suivre l'avancement par rapport au plan.",
+        "Les besoins des parties prenantes doivent au contraire être cadrés et arbitrés.",
+        "Un périmètre qui dérive sans contrôle menace directement l'équilibre coûts/délais."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel piège faut-il éviter lorsqu'on lance un nouveau projet ?",
+      "options": [
+        "Accepter des objectifs ou délais irréalistes sans vérifier la faisabilité ni la disponibilité humaine",
+        "Vérifier le réalisme des hypothèses et des ressources avant de s'engager",
+        "Formuler des objectifs mesurables et temporels",
+        "Confronter l'offre à la réalité du marché"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : démarrer sur des bases irréalistes ou ignorer les risques humains expose fortement à l'échec.",
+        "Vérifier la faisabilité en amont est au contraire une bonne pratique de cadrage.",
+        "Des objectifs clairs et vérifiables facilitent le pilotage.",
+        "Tester la réalité du marché évite de se fier uniquement à des suppositions."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Dans quel contexte une approche adaptative est-elle particulièrement pertinente ?",
+      "options": [
+        "Dans un environnement incertain et évolutif où les besoins s'affinent par retours successifs",
+        "Uniquement lorsque le budget est illimité et sans aucun objectif",
+        "Lorsque l'on refuse tout ajustement en fonction des retours terrain",
+        "Pour transformer un processus répétitif figé en projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : l'approche adaptative permet d'ajuster rapidement au fil d'itérations courtes face à l'incertitude.",
+        "Un cadre adaptatif vise la valeur et l'adaptation continue, pas l'absence d'objectifs.",
+        "Ignorer les retours terrain va à l'encontre de l'approche adaptative.",
+        "Un processus récurrent n'est pas en soi un projet."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cadrer un projet sous contrainte de délai et de périmètre évolutif",
+    "contexte": "Un projet est lancé avec une échéance serrée et des demandes d'ajout fréquentes en cours de route, tandis que la disponibilité d'une ressource clé reste incertaine.",
+    "questions": [
+      "Comment sécuriser le cadrage initial et limiter les dérives de périmètre en cours d'exécution ?",
+      "Comment tenir compte de l'incertitude et des facteurs humains dans le pilotage ?"
+    ],
+    "pistes_analyse": [
+      "Vérifier la faisabilité, poser des objectifs SMART, suivre par jalons et encadrer formellement les demandes de changement.",
+      "Anticiper les risques humains (disponibilité, relève) et choisir une approche de pilotage cohérente avec la stabilité ou l'incertitude du contexte."
+    ]
+  }
+}

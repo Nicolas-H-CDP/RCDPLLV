@@ -1,0 +1,172 @@
+{
+  "id": "geop-gop-03",
+  "numero": "03",
+  "titre": "Architecture du projet prédictif (WBS), gouvernance et dynamique d'équipe",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "En préparation de projet prédictif, la finalisation suit une chaîne logique (besoins, [[WBS]], équipe, planning, risques, gestion du changement, puis budget final) afin que chaque décision aval reflète les coûts et contraintes réels.",
+      "Distinguer le client, l'utilisateur final, le [[Sponsor]] et le [[Comité de pilotage]], et poser des [[KPI]] écrits dès le départ, protège le chef de projet des demandes arbitraires ou décalées.",
+      "La dynamique d'équipe exige un leadership structurant (tour de table, séparation des phases d'échange et d'exécution) et la vigilance face aux biais cognitifs ([[Biais de similitude]], [[Principe de Peter]], [[Syndrome de l'imposteur]])."
+    ],
+    "concepts": [
+      {
+        "terme": "WBS",
+        "definition": "Décomposition hiérarchique du projet en livrables et lots de travail structurés permettant de clarifier les besoins en compétences, le planning et les coûts."
+      },
+      {
+        "terme": "Sponsor",
+        "definition": "Commanditaire qui finance le projet, détient un rôle d'arbitrage décisionnel et soutient la légitimité du cadre projet."
+      },
+      {
+        "terme": "Comité de pilotage",
+        "definition": "Instance de gouvernance offrant un recul stratégique et décisionnel régulier sur l'avancement du projet."
+      },
+      {
+        "terme": "Gestion du changement",
+        "definition": "Ensemble des actions d'accompagnement, de communication et d'appropriation visant à faciliter l'adoption par les personnes impactées."
+      },
+      {
+        "terme": "KPI",
+        "definition": "Indicateur clé de performance mesurable et convenu par écrit pour évaluer objectivement l'atteinte des objectifs d'un projet."
+      },
+      {
+        "terme": "Biais de similitude",
+        "definition": "Tendance inconsciente à privilégier des personnes qui nous ressemblent (parcours, habitudes, profil), au détriment de la diversité et de la complémentarité."
+      },
+      {
+        "terme": "Principe de Peter",
+        "definition": "Phénomène selon lequel une personne compétente à son poste est promue vers un niveau où ses compétences ne sont plus adaptées sans accompagnement."
+      },
+      {
+        "terme": "Syndrome de l'imposteur",
+        "definition": "Tendance de personnes compétentes à douter de leur légitimité ou à sous-estimer leur apport réel au sein d'un collectif."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Finaliser la préparation prédictive dans l'ordre : analyser les besoins, structurer le [[WBS]], identifier l'équipe nécessaire, bâtir le planning, analyser les risques, planifier la [[Gestion du changement]] et clôturer le budget final.",
+      "2. Clarifier les rôles de gouvernance : distinguer le client, l'utilisateur final, le [[Sponsor]] et le [[Comité de pilotage]], et prioriser selon la valeur métier et la difficulté.",
+      "3. Poser un protocole minimal solide : formaliser les [[KPI]] par écrit avec le [[Sponsor]], mener une analyse des risques et cartographier les parties prenantes.",
+      "4. Animer la dynamique d'équipe avec méthode : instaurer un tour de table structuré, séparer réflexion/décision et exécution, et accompagner les prises de poste ou évolutions de rôle."
+    ],
+    "exemples_et_cas": [
+      "Distinguer client, utilisateur final et [[Sponsor]] : un demandeur peut exprimer un souhait très subjectif ou décalé par rapport à l'usage réel ou aux arbitrages financiers du [[Sponsor]].",
+      "Impact de l'environnement et de l'organisation : l'aménagement des espaces de travail, les règles implicites d'équipe ou la promotion d'un expert sans préparation managériale influencent directement l'efficacité collective.",
+      "Automatisme et changement : les habitudes mentales et réflexes face au stress (attaque, fuite, sidération) pèsent sur les décisions si l'équipe ne s'appuie pas sur des repères partagés."
+    ],
+    "points_de_vigilance": [
+      "Ne pas figer le budget final avant d'avoir intégré les coûts liés aux risques et à la [[Gestion du changement]].",
+      "Ne pas confondre celui qui commande ou finance avec l'utilisateur final qui utilisera la solution au quotidien.",
+      "Éviter que quelques voix monopolisent les décisions ou que les profils discrets mais expérimentés restent invisibles."
+    ],
+    "actions_pratiques": [
+      "Faire valider par écrit les [[KPI]] et critères de réussite avec le [[Sponsor]] dès le lancement.",
+      "Organiser les tours de parole en réunion et intégrer un point régulier sur le fonctionnement de l'équipe."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Dans quel ordre finalise-t-on les grandes étapes de préparation d'un projet prédictif ?",
+      "reponse": "Besoins, WBS, équipe, planning, analyse des risques, gestion du changement et enfin budget final."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Un ==kpi== est un indicateur mesurable défini et validé par écrit pour évaluer objectivement la réussite d'un projet."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi le budget final est-il clôturé après le WBS, l'équipe, le planning, les risques et la gestion du changement ?",
+      "reponse": "Parce que chacune de ces étapes fait apparaître des besoins, contraintes ou actions d'accompagnement qui modifient le coût global du projet."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Le ==biais de similitude== pousse à favoriser inconsciemment les personnes qui nous ressemblent, ce qui peut limiter la diversité d'une équipe."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quel est le rôle du Sponsor par rapport au client ou aux utilisateurs ?",
+      "reponse": "Le Sponsor finance le projet et assure un rôle d'arbitrage et de soutien décisionnel, distinct de l'expression du besoin client ou de l'usage quotidien par l'utilisateur final."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Le ==principe de peter== décrit le risque de promouvoir un collaborateur à un niveau où ses compétences actuelles ne suffisent plus sans accompagnement adapté."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Pourquoi est-il important de distinguer le Client, l'Utilisateur final et le Sponsor ?",
+      "options": [
+        "Pour clarifier qui exprime le besoin, qui utilise la solution et qui finance/arbitre le projet",
+        "Pour supprimer la nécessité de définir un budget",
+        "Pour éviter toute communication avec les parties prenantes",
+        "Pour confier toutes les décisions techniques au service comptable"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : clarifier ces rôles évite les confusions de priorités, d'usage et d'arbitrage financier.",
+        "Le budget reste indispensable pour cadrer et piloter le projet.",
+        "La concertation avec les parties prenantes est au contraire nécessaire.",
+        "Les décisions techniques et métiers doivent s'appuyer sur les compétences et rôles pertinents."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle pratique aide un chef de projet à éviter que seules les personnes les plus loquaces orientent les décisions en réunion ?",
+      "options": [
+        "Instaurer un tour de table structuré et séparer réflexion/décision de l'exécution",
+        "Laisser les débats se poursuivre pendant l'exécution des tâches",
+        "Ignorer les membres discrets qui n'interviennent pas spontanément",
+        "Valider les KPI uniquement à l'oral sans trace écrite"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : donner la parole à chacun et trancher avant l'exécution favorise l'intelligence collective et la sérénité.",
+        "Débattre en pleine exécution crée des tensions et ralentit l'avancement.",
+        "Les profils discrets détiennent souvent des informations clés.",
+        "Formaliser les KPI par écrit protège contre les ambiguïtés ultérieures."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel est l'intérêt de formaliser les KPI par écrit avec le Sponsor dès le début du projet ?",
+      "options": [
+        "Disposer de critères objectifs et partagés de réussite pour éviter les changements de règles tardifs",
+        "Remplacer l'analyse des risques et la gestion du changement",
+        "Interdire toute adaptation de l'équipe en cours de projet",
+        "Éviter d'avoir à structurer un WBS"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : des KPI écrits ancrent une référence commune d'évaluation partagée avec le Sponsor.",
+        "Les KPI ne remplacent ni l'analyse des risques ni l'accompagnement du changement.",
+        "La gestion de projet suppose de savoir s'adapter tout en gardant un cap clair.",
+        "Le WBS reste nécessaire pour structurer les livrables et les tâches."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Structurer la préparation d'un projet transverse et mobiliser l'équipe",
+    "contexte": "Un chef de projet démarre un projet transverse avec des demandes pressantes d'un responsable métier, un budget encore non consolidé et une équipe où certains membres parlent beaucoup tandis que d'autres restent en retrait.",
+    "questions": [
+      "Comment organiser la séquence de préparation et sécuriser la gouvernance avec le Sponsor ?",
+      "Comment animer l'équipe pour recueillir les contributions de chacun et limiter les biais ?"
+    ],
+    "pistes_analyse": [
+      "Clarifier les rôles (client, utilisateur final, Sponsor), formaliser les KPI par écrit et finaliser le budget après le WBS, l'équipe, le planning, les risques et la gestion du changement.",
+      "Organiser des tours de parole réguliers, distinguer temps d'échange/décision et temps d'exécution, et valoriser les apports des profils discrets."
+    ]
+  }
+}
