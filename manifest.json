@@ -7,7 +7,38 @@
       "nom": "Méthode Agile",
       "description": "Manifeste Agile, Scrum, rituels, rôles, priorisation et amélioration continue.",
       "supports": [],
-      "modules": []
+      "modules": [
+        {
+          "id": "agile-01",
+          "numero": "01",
+          "titre": "Introduction à l'Agilité, rôles clés et Personal Map",
+          "file": "data/agile/01-introduction-agilite-roles-personal-map.json"
+        },
+        {
+          "id": "agile-02",
+          "numero": "02",
+          "titre": "Aux origines de l'Agilité : du Lean au Manifeste Agile",
+          "file": "data/agile/02-origines-agilite-lean-manifeste.json"
+        },
+        {
+          "id": "agile-03",
+          "numero": "03",
+          "titre": "Facteurs de succès d'une équipe et modèle de Lencioni",
+          "file": "data/agile/03-facteurs-succes-equipe-lencioni.json"
+        },
+        {
+          "id": "agile-04",
+          "numero": "04",
+          "titre": "Le Manifeste Agile et la Vision Produit",
+          "file": "data/agile/04-manifeste-agile-et-vision-produit.json"
+        },
+        {
+          "id": "agile-05",
+          "numero": "05",
+          "titre": "L'Oignon Agile et les 5 couches de l'Agilité",
+          "file": "data/agile/05-oignon-agile-et-cinq-couches.json"
+        }
+      ]
     },
     {
       "slug": "geop-gop",
