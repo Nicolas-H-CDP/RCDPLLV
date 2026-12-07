@@ -1,128 +1,56 @@
 {
-  "titre": "COMPAS CPD LLV",
-  "sousTitre": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
+  "generated_at": "2026-12-08T00:05:00+01:00",
+  "repo": {
+    "owner": "nicolas-h-cdp",
+    "name": "RCDPLLV",
+    "branch": "main",
+    "base_url": "https://nicolas-h-cdp.github.io/RCDPLLV/"
+  },
   "categories": [
     {
-      "id": "cat-geop-gop",
       "slug": "geop-gop",
-      "nom": "Gestion de Projet (GEOP-GOP)",
-      "keywords": [
-        "Cadrage",
-        "Périmètre",
-        "WBS",
-        "Planning",
-        "Risques",
-        "Gouvernance"
-      ],
+      "label": "GEOP / GOP",
       "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/geop-gop",
       "supports": [
-        {
-          "id": "geop-j1",
-          "titre": "Gestion de projet-j1.pdf",
-          "fichier": "assets/supports/geop-gop/Gestion de projet-j1.pdf",
-          "type": "pdf"
-        }
-      ],
-      "modules": [
-        {
-          "id": "geop-01",
-          "numero": "01",
-          "titre": "Profils comportementaux, communication en projet et posture du chef de projet",
-          "file": "data/geop-gop/01-profils-comportementaux-communication-posture.json"
-        }
+        { "label": "Jour 1", "url": "assets/supports/geop-gop/jour-1.pdf" },
+        { "label": "Jour 2", "url": "assets/supports/geop-gop/jour-2.pdf" },
+        { "label": "Jour 3", "url": "assets/supports/geop-gop/jour-3.pdf" },
+        { "label": "Jour 4", "url": "assets/supports/geop-gop/jour-4.pdf" }
       ]
     },
     {
-      "id": "cat-agile",
       "slug": "agile",
-      "nom": "Méthode Agile",
-      "keywords": [
-        "Manifeste Agile",
-        "Scrum",
-        "Product Backlog",
-        "Sprint",
-        "Empirisme",
-        "Priorisation"
-      ],
+      "label": "Agilité",
       "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/agile",
       "supports": [
-        {
-          "id": "agile-j1",
-          "titre": "agile-j1.pdf",
-          "fichier": "assets/supports/agile/agile-j1.pdf",
-          "type": "pdf"
-        },
-        {
-          "id": "agile-j2",
-          "titre": "agile-j2.pdf",
-          "fichier": "assets/supports/agile/agile-j2.pdf",
-          "type": "pdf"
-        }
-      ],
-      "modules": []
+        { "label": "Jour 1", "url": "assets/supports/agile/jour-1.pdf" },
+        { "label": "Jour 2", "url": "assets/supports/agile/jour-2.pdf" }
+      ]
     },
     {
-      "id": "cat-dt-creativite-ia",
-      "slug": "dt-creativite-ia",
-      "nom": "Design Thinking, Créativité & IA",
-      "keywords": [
-        "Empathie",
-        "Divergence / Convergence",
-        "CPS",
-        "Prototypage",
-        "Idéation",
-        "IA générative"
-      ],
-      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/dt-creativite-ia",
-      "supports": [],
-      "modules": []
+      "slug": "design-thinking",
+      "label": "Design Thinking",
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/design-thinking",
+      "supports": []
     },
     {
-      "id": "cat-soft-skills-com",
-      "slug": "soft-skills-com",
-      "nom": "Soft Skills & Communication",
-      "keywords": [
-        "Écoute active",
-        "Facilitation",
-        "Parties prenantes",
-        "Gestion des conflits",
-        "Intelligence collective"
-      ],
-      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/soft-skills-com",
-      "supports": [],
-      "modules": []
+      "slug": "cps",
+      "label": "Creative Problem Solving",
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/cps",
+      "supports": []
     },
     {
-      "id": "cat-outils-financiers",
       "slug": "outils-financiers",
-      "nom": "Outils Financiers",
-      "keywords": [
-        "Budget",
-        "Coûts directs / indirects",
-        "Rentabilité",
-        "ROI",
-        "Suivi budgétaire",
-        "Trésorerie"
-      ],
+      "label": "Outils financiers",
       "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/outils-financiers",
-      "supports": [],
-      "modules": []
+      "supports": []
     },
     {
-      "id": "cat-coaching-emploi",
-      "slug": "coaching-emploi",
-      "nom": "Coaching & Emploi",
-      "keywords": [
-        "Projet professionnel",
-        "Positionnement",
-        "Pitch",
-        "Entretien",
-        "Réseau",
-        "Employabilité"
-      ],
-      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/coaching-emploi",
-      "supports": [],
-      "modules": []
+      "slug": "transversal",
+      "label": "Transversal",
+      "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/transversal",
+      "supports": []
     }
-  ]
+  ],
+  "notes": []
 }
