@@ -209,4 +209,1616 @@
       gap: 0.85rem;
     }
     .pack-icon {
-      width: 52px
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      color: var(--accent);
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .pack-icon-img {
+      width: 52px;
+      height: 52px;
+      border-radius: 12px;
+      object-fit: cover;
+      border: 1px solid var(--border);
+      flex-shrink: 0;
+      background: #12161F;
+    }
+    .pack-title-row {
+      display: flex;
+      justify-content: space-between;
+      align-items: flex-start;
+      gap: 0.5rem;
+    }
+    .pack-title {
+      font-weight: 700;
+      font-size: 1.05rem;
+      line-height: 1.3;
+    }
+    .new-icon-badge {
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--new-icon-soft);
+      border: 1px solid rgba(251, 113, 133, 0.45);
+      color: var(--new-icon);
+      display: inline-grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .pack-keywords {
+      font-size: 0.83rem;
+      color: var(--text-muted);
+      margin-top: 0.35rem;
+      line-height: 1.4;
+      display: -webkit-box;
+      -webkit-line-clamp: 2;
+      -webkit-box-orient: vertical;
+      overflow: hidden;
+    }
+    .pack-foot { margin-top: auto; display: flex; flex-direction: column; gap: 0.45rem; }
+    .progress-meta {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.8rem;
+      color: var(--text-muted);
+    }
+    .progress-track {
+      height: 7px;
+      background: var(--bg);
+      border-radius: 999px;
+      overflow: hidden;
+      border: 1px solid var(--border);
+    }
+    .progress-fill {
+      height: 100%;
+      background: linear-gradient(90deg, var(--accent), var(--ok));
+      border-radius: 999px;
+      transition: width 0.25s ease;
+    }
+
+    /* Breadcrumb / Back */
+    .nav-row {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      margin-bottom: 1.2rem;
+    }
+    .nav-actions {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.55rem;
+    }
+
+    /* Module list (01, 02, 03...) */
+    .modules-list {
+      display: flex;
+      flex-direction: column;
+      gap: 0.8rem;
+    }
+    .module-row {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.05rem 1.2rem;
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.9rem;
+      cursor: pointer;
+      transition: border-color 0.15s, background 0.15s;
+    }
+    .module-row:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent);
+    }
+    .module-left {
+      display: flex;
+      align-items: center;
+      gap: 0.95rem;
+      min-width: 240px;
+      flex: 1;
+    }
+    .num-badge {
+      width: 44px;
+      height: 44px;
+      border-radius: 12px;
+      background: var(--bg-elev);
+      border: 1.5px solid var(--accent);
+      color: var(--accent);
+      font-weight: 800;
+      font-size: 0.98rem;
+      letter-spacing: 0.04em;
+      display: grid;
+      place-items: center;
+      flex-shrink: 0;
+    }
+    .module-title { font-weight: 700; font-size: 1.01rem; }
+    .module-badges {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.4rem;
+      margin-top: 0.35rem;
+      font-size: 0.76rem;
+    }
+    .mini-tag {
+      padding: 0.14rem 0.55rem;
+      border-radius: 999px;
+      background: var(--bg);
+      border: 1px solid var(--border);
+      color: var(--text-muted);
+    }
+    .mini-tag.done { background: var(--ok-soft); border-color: rgba(52, 211, 153, 0.4); color: var(--ok); }
+    .mini-tag.new { background: var(--new-icon-soft); border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); font-weight: 600; }
+
+    /* Tabs inside module */
+    .tabs {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1.3rem;
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.8rem;
+    }
+    .tab-btn {
+      background: var(--bg-elev);
+      font-weight: 600;
+      font-size: 0.88rem;
+    }
+    .tab-btn.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: #09111a;
+    }
+
+    /* Course content + hover tooltip exclusively in course summaries */
+    .section-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      margin-bottom: 0.95rem;
+    }
+    .section-card h3 {
+      font-size: 1.04rem;
+      margin-bottom: 0.7rem;
+      color: #fff;
+    }
+    .section-card ul {
+      padding-left: 1.2rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.52rem;
+    }
+    .concept-hover {
+      position: relative;
+      display: inline;
+      background: var(--accent-soft);
+      color: #7dd3fc;
+      border-bottom: 1px dashed var(--accent);
+      padding: 0.04rem 0.35rem;
+      border-radius: 5px;
+      font-weight: 600;
+      cursor: help;
+    }
+    .concept-hover:hover {
+      background: rgba(56, 189, 248, 0.24);
+    }
+    .hover-popover {
+      position: fixed;
+      z-index: 150;
+      max-width: 340px;
+      background: var(--bg-elev);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius-sm);
+      padding: 0.75rem 0.9rem;
+      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
+      pointer-events: none;
+      display: none;
+    }
+    .hover-popover.visible {
+      display: block;
+    }
+    .hover-popover-title {
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--accent);
+      margin-bottom: 0.25rem;
+    }
+    .hover-popover-def {
+      font-size: 0.84rem;
+      color: var(--text);
+      line-height: 1.45;
+    }
+    .hover-popover-src {
+      margin-top: 0.45rem;
+      font-size: 0.74rem;
+      color: var(--text-muted);
+    }
+
+    .sketchnote-box {
+      margin-top: 1rem;
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius-sm);
+      padding: 0.9rem;
+    }
+    .sketchnote-box img {
+      max-width: 100%;
+      max-height: 360px;
+      object-fit: contain;
+      display: block;
+      margin: 0.5rem auto;
+      border-radius: 8px;
+      cursor: zoom-in;
+      background: #fff;
+    }
+    .sketchnote-caption {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 0.45rem;
+    }
+
+    /* Flashcards */
+    .fc-wrap {
+      max-width: 640px;
+      margin: 0 auto;
+      display: flex;
+      flex-direction: column;
+      gap: 1rem;
+    }
+    .fc-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 2rem 1.4rem;
+      min-height: 220px;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      cursor: pointer;
+      user-select: none;
+    }
+    .fc-type {
+      font-size: 0.75rem;
+      text-transform: uppercase;
+      letter-spacing: 0.06em;
+      color: var(--text-muted);
+      margin-bottom: 0.75rem;
+    }
+    .fc-text { font-size: 1.1rem; font-weight: 600; }
+    .fc-answer {
+      margin-top: 1.1rem;
+      padding-top: 1rem;
+      border-top: 1px solid var(--border);
+      color: var(--ok);
+      font-size: 0.98rem;
+    }
+    .cloze-blank {
+      background: var(--accent-soft);
+      border: 1px dashed var(--accent);
+      color: var(--accent);
+      padding: 0.1rem 0.55rem;
+      border-radius: 6px;
+    }
+    .cloze-revealed {
+      background: var(--ok-soft);
+      border: 1px solid var(--ok);
+      color: var(--ok);
+      padding: 0.1rem 0.55rem;
+      border-radius: 6px;
+      font-weight: 700;
+    }
+    .fc-controls {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 0.65rem;
+    }
+
+    /* Quiz */
+    .quiz-q {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 1.2rem;
+      margin-bottom: 0.95rem;
+    }
+    .quiz-options {
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      margin-top: 0.8rem;
+    }
+    .opt-btn {
+      text-align: left;
+      background: var(--bg-elev);
+      padding: 0.75rem 1rem;
+    }
+    .opt-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
+    .opt-btn.wrong { background: var(--err-soft); border-color: var(--err); color: var(--err); }
+    .opt-exp {
+      font-size: 0.84rem;
+      color: var(--text-muted);
+      margin-top: 0.3rem;
+      padding-left: 0.4rem;
+    }
+
+    /* Modal / Lightbox */
+    .modal-backdrop {
+      position: fixed;
+      inset: 0;
+      background: rgba(8, 10, 15, 0.84);
+      display: none;
+      place-items: center;
+      padding: 1rem;
+      z-index: 100;
+    }
+    .modal-backdrop.open { display: grid; }
+    .modal-box {
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      max-width: 780px;
+      width: 100%;
+      max-height: 90vh;
+      overflow-y: auto;
+      padding: 1.3rem;
+    }
+    .modal-box img {
+      max-width: 100%;
+      border-radius: 8px;
+      background: #fff;
+      display: block;
+      margin: 0.75rem auto;
+    }
+    .modal-actions {
+      display: flex;
+      justify-content: flex-end;
+      gap: 0.6rem;
+      margin-top: 1.1rem;
+    }
+    .empty-state {
+      text-align: center;
+      padding: 2rem 1rem;
+      color: var(--text-muted);
+      background: var(--bg-card);
+      border: 1px dashed var(--border);
+      border-radius: var(--radius);
+    }
+
+    @media (max-width: 600px) {
+      .container { padding: 0.85rem 0.85rem 3.5rem; }
+      header.topbar { padding: 0.75rem 0.9rem; }
+      .fc-controls button { flex: 1 1 44%; }
+      .tabs .tab-btn { flex: 1 1 auto; text-align: center; }
+    }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <header class="topbar">
+      <div class="brand" id="home-btn" title="Retour à l'accueil">
+        <div class="brand-logo" aria-hidden="true">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="12" cy="12" r="9" />
+            <polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5" />
+          </svg>
+        </div>
+        <div>
+          <div class="brand-title" id="brand-title">COMPAS CPD LLV</div>
+          <div class="brand-sub">Préparation théorique Chef de projet</div>
+        </div>
+      </div>
+      <div class="stats-bar" id="stats-bar"></div>
+    </header>
+
+    <main id="app"></main>
+  </div>
+
+  <div class="modal-backdrop" id="modal">
+    <div class="modal-box" id="modal-content"></div>
+  </div>
+
+  <div class="hover-popover" id="concept-popover" role="tooltip"></div>
+
+  <script>
+    const STORAGE_KEY = "cap_jury_progress_v1";
+
+    const NEW_BADGE_ICON = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>`;
+
+    const TILE_BASES = {
+      "geop-gop": "assets/tiles/gestion-projet",
+      "agile": "assets/tiles/methode-agile",
+      "dt-creativite-ia": "assets/tiles/design-thinking-cps",
+      "soft-skills-com": "assets/tiles/soft-skills-communication",
+      "outils-financiers": "assets/tiles/finance-budget",
+      "coaching-emploi": "assets/tiles/coaching"
+    };
+
+    const ICONS = {
+      "geop-gop": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="8" y1="9" x2="15" y2="9"/><line x1="10" y1="13" x2="18" y2="13"/><line x1="7" y1="17" x2="13" y2="17"/></svg>`,
+      "agile": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><polyline points="21 3 21 8 16 8"/></svg>`,
+      "dt-creativite-ia": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>`,
+      "soft-skills-com": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>`,
+      "outils-financiers": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>`,
+      "coaching-emploi": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`
+    };
+
+    function renderCategoryIcon(slug) {
+      const base = TILE_BASES[slug];
+      if (!base) return `<div class="pack-icon">${ICONS[slug] || ""}</div>`;
+      return `<img class="pack-icon-img js-tile-img" src="${base}.jpg" data-slug="${slug}" data-step="0" alt="" />`;
+    }
+
+    function bindTileImageFallbacks() {
+      const exts = [".jpg", ".jpeg", ".png"];
+      document.querySelectorAll(".js-tile-img").forEach(img => {
+        img.addEventListener("error", () => {
+          const slug = img.dataset.slug;
+          const base = TILE_BASES[slug];
+          const step = Number(img.dataset.step || "0");
+          if (base && step + 1 < exts.length) {
+            img.dataset.step = String(step + 1);
+            img.src = base + exts[step + 1];
+          } else {
+            const div = document.createElement("div");
+            div.className = "pack-icon";
+            div.innerHTML = ICONS[slug] || "";
+            img.replaceWith(div);
+          }
+        });
+      });
+    }
+
+    const state = {
+      manifest: null,
+      cache: {},
+      globalConcepts: {},
+      allLoaded: false,
+      view: "home",
+      categorySlug: null,
+      moduleMeta: null,
+      moduleData: null,
+      tab: "cours",
+      fcIndex: 0,
+      fcRevealed: false,
+      quizAnswers: {},
+      challengePool: [],
+      challengeAnswers: {},
+      searchQuery: "",
+      lexiqueQuery: "",
+      lexiqueCat: "all"
+    };
+
+    function hideHoverPopover() {
+      const pop = document.getElementById("concept-popover");
+      if (pop) pop.classList.remove("visible");
+    }
+
+    function positionHoverPopover(el) {
+      const pop = document.getElementById("concept-popover");
+      if (!pop || !el) return;
+      const rect = el.getBoundingClientRect();
+      const popWidth = Math.min(340, window.innerWidth - 24);
+      pop.style.maxWidth = `${popWidth}px`;
+      let left = rect.left + rect.width / 2 - popWidth / 2;
+      left = Math.max(12, Math.min(left, window.innerWidth - popWidth - 12));
+      let top = rect.bottom + 8;
+      if (top + 120 > window.innerHeight && rect.top > 130) {
+        top = rect.top - 110;
+      }
+      pop.style.left = `${left}px`;
+      pop.style.top = `${Math.max(12, top)}px`;
+    }
+
+    function loadProgress() {
+      try {
+        const raw = localStorage.getItem(STORAGE_KEY);
+        if (raw) {
+          const parsed = JSON.parse(raw);
+          return {
+            modules: parsed.modules || {},
+            activeDays: parsed.activeDays || [],
+            lastModule: parsed.lastModule || null,
+            seenModules: parsed.seenModules || []
+          };
+        }
+      } catch (e) {}
+      return { modules: {}, activeDays: [], lastModule: null, seenModules: [] };
+    }
+
+    function saveProgress(prog) {
+      const today = new Date().toISOString().slice(0, 10);
+      if (!prog.activeDays.includes(today)) prog.activeDays.push(today);
+      localStorage.setItem(STORAGE_KEY, JSON.stringify(prog));
+      renderTopStats();
+    }
+
+    function getModuleProgress(prog, modId) {
+      return prog.modules[modId] || { read: false, fcMastered: [], quizBest: null, quizTotal: 0 };
+    }
+
+    function resetModuleProgress(modId) {
+      const prog = loadProgress();
+      delete prog.modules[modId];
+      if (prog.lastModule && prog.lastModule.id === modId) {
+        prog.lastModule = null;
+      }
+      saveProgress(prog);
+      if (state.view === "module" && state.moduleMeta && state.moduleMeta.id === modId) {
+        state.fcIndex = 0;
+        state.fcRevealed = false;
+        state.quizAnswers = {};
+      }
+      render();
+    }
+
+    function resetCategoryProgress(cat) {
+      const prog = loadProgress();
+      const modIds = (cat.modules || []).map(m => m.id);
+      modIds.forEach(id => {
+        delete prog.modules[id];
+      });
+      if (prog.lastModule && modIds.includes(prog.lastModule.id)) {
+        prog.lastModule = null;
+      }
+      saveProgress(prog);
+      render();
+    }
+
+    function confirmResetModule(modMeta) {
+      openModal(`
+        <h3 style="margin-bottom:0.5rem;">Recommencer ce cours ?</h3>
+        <p style="color:var(--text-muted);font-size:0.92rem;">
+          La progression de <strong>${modMeta.numero} — ${modMeta.titre}</strong> (lecture, flashcards acquises et meilleur score au quiz) sera remise à zéro.
+        </p>
+        <div class="modal-actions">
+          <button id="cancel-reset">Annuler</button>
+          <button class="warn-btn" id="confirm-reset-mod">Réinitialiser ce cours</button>
+        </div>
+      `);
+      document.getElementById("cancel-reset").addEventListener("click", () => {
+        document.getElementById("modal").classList.remove("open");
+      });
+      document.getElementById("confirm-reset-mod").addEventListener("click", () => {
+        document.getElementById("modal").classList.remove("open");
+        resetModuleProgress(modMeta.id);
+      });
+    }
+
+    function confirmResetCategory(cat) {
+      openModal(`
+        <h3 style="margin-bottom:0.5rem;">Réinitialiser toute la thématique ?</h3>
+        <p style="color:var(--text-muted);font-size:0.92rem;">
+          Toute la progression des cours appartenant à <strong>${cat.nom}</strong> sera remise à zéro. Les autres thématiques ne seront pas touchées.
+        </p>
+        <div class="modal-actions">
+          <button id="cancel-reset-cat">Annuler</button>
+          <button class="warn-btn" id="confirm-reset-cat">Réinitialiser la thématique</button>
+        </div>
+      `);
+      document.getElementById("cancel-reset-cat").addEventListener("click", () => {
+        document.getElementById("modal").classList.remove("open");
+      });
+      document.getElementById("confirm-reset-cat").addEventListener("click", () => {
+        document.getElementById("modal").classList.remove("open");
+        resetCategoryProgress(cat);
+      });
+    }
+
+    function calcModulePercent(mp) {
+      let score = 0;
+      if (mp.read) score += 25;
+      if (mp.fcTotal && mp.fcTotal > 0) {
+        score += Math.round((mp.fcMastered.length / mp.fcTotal) * 35);
+      }
+      if (mp.quizBest !== null && mp.quizTotal > 0) {
+        score += Math.round((mp.quizBest / mp.quizTotal) * 40);
+      }
+      return Math.min(100, score);
+    }
+
+    function getRank(globalPct) {
+      if (globalPct >= 85) return "Prêt pour l'examen";
+      if (globalPct >= 55) return "Pilote de projet";
+      if (globalPct >= 25) return "Facilitateur";
+      return "Explorateur";
+    }
+
+    function renderTopStats() {
+      const prog = loadProgress();
+      const allMods = state.manifest ? state.manifest.categories.flatMap(c => c.modules || []) : [];
+      let totalPct = 0;
+      if (allMods.length > 0) {
+        totalPct = Math.round(
+          allMods.reduce((acc, m) => acc + calcModulePercent(getModuleProgress(prog, m.id)), 0) / allMods.length
+        );
+      }
+      const unseenCount = allMods.filter(m => !prog.seenModules.includes(m.id)).length;
+      const rank = getRank(totalPct);
+      document.getElementById("stats-bar").innerHTML = `
+        <span class="pill rank">Posture : <strong>${rank}</strong></span>
+        <span class="pill">Maîtrise : <strong>${totalPct}%</strong></span>
+        ${unseenCount > 0 ? `<span class="pill new-badge">${NEW_BADGE_ICON}<strong>+${unseenCount}</strong></span>` : ""}
+      `;
+    }
+
+    function openModal(html) {
+      hideHoverPopover();
+      const modal = document.getElementById("modal");
+      document.getElementById("modal-content").innerHTML = html;
+      modal.classList.add("open");
+    }
+
+    document.getElementById("modal").addEventListener("click", (e) => {
+      if (e.target.id === "modal") e.target.classList.remove("open");
+    });
+
+    document.getElementById("home-btn").addEventListener("click", () => {
+      hideHoverPopover();
+      state.view = "home";
+      render();
+    });
+
+    function indexModuleConcepts(data, modMeta, catNom) {
+      const concepts = data.resume?.concepts || [];
+      const sourceLabel = `${catNom} • ${modMeta.numero} — ${data.titre || modMeta.titre}`;
+      concepts.forEach(c => {
+        if (!c || !c.terme) return;
+        const key = c.terme.trim().toLowerCase();
+        if (!state.globalConcepts[key]) {
+          state.globalConcepts[key] = {
+            terme: c.terme.trim(),
+            definition: c.definition || "",
+            sourceLabel
+          };
+        }
+      });
+    }
+
+    async function fetchModule(modMeta, catNom = "") {
+      if (state.cache[modMeta.file]) {
+        const d = state.cache[modMeta.file];
+        indexModuleConcepts(d, modMeta, catNom || d.categorie?.nom || "");
+        return d;
+      }
+      const res = await fetch(modMeta.file);
+      if (!res.ok) throw new Error(`Impossible de charger ${modMeta.file} (${res.status})`);
+      const data = await res.json();
+      state.cache[modMeta.file] = data;
+      indexModuleConcepts(data, modMeta, catNom || data.categorie?.nom || "");
+      return data;
+    }
+
+    async function preloadAllModules() {
+      if (!state.manifest || state.allLoaded) return;
+      const tasks = [];
+      state.manifest.categories.forEach(cat => {
+        (cat.modules || []).forEach(m => {
+          tasks.push(fetchModule(m, cat.nom).catch(() => {}));
+        });
+      });
+      await Promise.all(tasks);
+      state.allLoaded = true;
+    }
+
+    function resolveConcept(rawTerm, localConceptsList) {
+      const cleaned = rawTerm.trim().toLowerCase();
+      const localMatch = (localConceptsList || []).find(c => c.terme && c.terme.trim().toLowerCase() === cleaned);
+      if (localMatch) {
+        return {
+          terme: localMatch.terme.trim(),
+          definition: localMatch.definition || "",
+          sourceLabel: state.moduleData ? `${state.moduleData.categorie.nom} • ${state.moduleMeta.numero} — ${state.moduleData.titre}` : ""
+        };
+      }
+      if (state.globalConcepts[cleaned]) {
+        return state.globalConcepts[cleaned];
+      }
+      return null;
+    }
+
+    function formatConcepts(text, conceptsList) {
+      if (!text) return "";
+      return text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
+        const [target, alias] = raw.split("|");
+        const label = alias || target;
+        const found = resolveConcept(target, conceptsList);
+        if (!found) return `<strong>${label}</strong>`;
+        const safeTerm = encodeURIComponent(found.terme);
+        const safeDef = encodeURIComponent(found.definition);
+        const safeSrc = encodeURIComponent(found.sourceLabel || "");
+        return `<span class="concept-hover" tabindex="0" data-term="${safeTerm}" data-def="${safeDef}" data-src="${safeSrc}">${label}</span>`;
+      });
+    }
+
+    function attachCourseHoverHandlers() {
+      const pop = document.getElementById("concept-popover");
+      document.querySelectorAll(".concept-hover").forEach(el => {
+        const show = () => {
+          const term = decodeURIComponent(el.dataset.term || "");
+          const def = decodeURIComponent(el.dataset.def || "");
+          const src = decodeURIComponent(el.dataset.src || "");
+          pop.innerHTML = `
+            <div class="hover-popover-title">${term}</div>
+            <div class="hover-popover-def">${def}</div>
+            ${src ? `<div class="hover-popover-src">${src}</div>` : ""}
+          `;
+          pop.classList.add("visible");
+          positionHoverPopover(el);
+        };
+        el.addEventListener("mouseenter", show);
+        el.addEventListener("focus", show);
+        el.addEventListener("mouseleave", hideHoverPopover);
+        el.addEventListener("blur", hideHoverPopover);
+      });
+    }
+
+    function getSearchMatches(query) {
+      const q = query.trim().toLowerCase();
+      if (!q) return [];
+      const results = [];
+      state.manifest.categories.forEach(cat => {
+        (cat.modules || []).forEach(m => {
+          const cached = state.cache[m.file];
+          const inTitle = `${m.numero} ${m.titre} ${cat.nom}`.toLowerCase().includes(q);
+          const inConcepts = cached && (cached.resume?.concepts || []).some(c =>
+            (c.terme || "").toLowerCase().includes(q) || (c.definition || "").toLowerCase().includes(q)
+          );
+          if (inTitle || inConcepts) {
+            results.push({ cat, mod: m, matchType: inTitle ? "Cours" : "Concept" });
+          }
+        });
+      });
+      return results;
+    }
+
+    async function renderHome() {
+      hideHoverPopover();
+      await preloadAllModules();
+      const prog = loadProgress();
+      const cats = state.manifest.categories;
+      const lastMod = prog.lastModule;
+
+      const firstAvailable = cats.flatMap(c => (c.modules || []).map(m => ({ m, catNom: c.nom })))[0];
+      const targetResumeMeta = lastMod || (firstAvailable ? firstAvailable.m : null);
+      const resumeBtn = targetResumeMeta
+        ? `<button class="primary action-btn" id="resume-last-btn">
+             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
+             <span>Reprendre revision</span>
+           </button>`
+        : "";
+
+      const matches = getSearchMatches(state.searchQuery);
+      const searchHtml = state.searchQuery.trim()
+        ? `<div class="search-results">
+            ${matches.length === 0
+              ? `<div class="empty-state" style="padding:1rem;">Aucun cours ou concept trouvé pour « ${state.searchQuery} ».</div>`
+              : matches.map(item => `
+                <div class="module-row search-hit" data-cat="${item.cat.slug}" data-id="${item.mod.id}" style="padding:0.8rem 1rem;">
+                  <div class="module-left">
+                    <div class="num-badge" style="width:38px;height:38px;font-size:0.88rem;">${item.mod.numero}</div>
+                    <div>
+                      <div class="module-title" style="font-size:0.95rem;">${item.mod.titre}</div>
+                      <div style="font-size:0.78rem;color:var(--text-muted);">${item.cat.nom} • Correspondance : ${item.matchType}</div>
+                    </div>
+                  </div>
+                </div>
+              `).join("")
+            }
+          </div>`
+        : "";
+
+      const cardsHtml = cats.map(cat => {
+        const mods = cat.modules || [];
+        const count = mods.length;
+        const pct = count === 0 ? 0 : Math.round(
+          mods.reduce((acc, m) => acc + calcModulePercent(getModuleProgress(prog, m.id)), 0) / count
+        );
+        const unseenInCat = mods.filter(m => !prog.seenModules.includes(m.id)).length;
+        const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0
+          ? cat.keywords.join(" · ")
+          : (cat.description || "").replace(/\n+/g, " · ");
+
+        return `
+          <div class="pack-card" data-cat="${cat.slug}">
+            <div class="pack-head">
+              ${renderCategoryIcon(cat.slug)}
+              <div style="flex:1;min-width:0;">
+                <div class="pack-title-row">
+                  <span class="pack-title">${cat.nom}</span>
+                  ${unseenInCat > 0 ? `<span class="new-icon-badge" aria-label="Nouveau">${NEW_BADGE_ICON}</span>` : ""}
+                </div>
+                <p class="pack-keywords"> ${kwText}</p>
+              </div>
+            </div>
+            <div class="pack-foot">
+              <div class="progress-meta">
+                <span>${count} ${count > 1 ? "cours disponibles" : "cours disponible"}</span>
+                <span>${pct}%</span>
+              </div>
+              <div class="progress-track">
+                <div class="progress-fill" style="width:${pct}%"></div>
+              </div>
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      document.getElementById("app").innerHTML = `
+        <section class="hero">
+          <h1>Que voulez-vous réviser aujourd'hui ?</h1>
+          <p>${state.manifest?.sousTitre || "Choisissez l'une des 6 thématiques ou recherchez un concept clé."}</p>
+          <div class="search-box">
+            <input type="search" id="global-search" class="search-input" placeholder="Rechercher un cours ou un concept (ex. WBS, Scrum, Divergence...)" value="${state.searchQuery.replace(/"/g, "&quot;")}" />
+          </div>
+          ${searchHtml}
+          <div class="hero-actions">
+            ${resumeBtn}
+            <button class="action-btn" id="open-challenge-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+              <span>Defi Quiz</span>
+            </button>
+            <button class="action-btn" id="open-lexique-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+              <span>Lexique</span>
+            </button>
+            <button class="action-btn" id="open-supports-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
+              <span>Support PDF</span>
+            </button>
+          </div>
+        </section>
+        <section class="packs-grid">${cardsHtml}</section>
+      `;
+
+      bindTileImageFallbacks();
+
+      const searchInput = document.getElementById("global-search");
+      searchInput.addEventListener("input", (e) => {
+        state.searchQuery = e.target.value;
+        renderHome();
+        const el = document.getElementById("global-search");
+        el.focus();
+        el.setSelectionRange(el.value.length, el.value.length);
+      });
+
+      document.querySelectorAll(".search-hit").forEach(hit => {
+        hit.addEventListener("click", () => {
+          const cat = cats.find(c => c.slug === hit.dataset.cat);
+          const meta = cat && (cat.modules || []).find(m => m.id === hit.dataset.id);
+          if (meta) openModuleByMeta(meta, cat.nom);
+        });
+      });
+
+      document.querySelectorAll(".pack-card").forEach(card => {
+        card.addEventListener("click", () => {
+          state.categorySlug = card.dataset.cat;
+          state.view = "category";
+          render();
+        });
+      });
+
+      const resumeBtnEl = document.getElementById("resume-last-btn");
+      if (resumeBtnEl && targetResumeMeta) {
+        resumeBtnEl.addEventListener("click", async () => {
+          if (lastMod) {
+            await openModuleByMeta(lastMod);
+          } else {
+            const fallbackCat = cats.find(c => (c.modules || []).some(m => m.id === targetResumeMeta.id));
+            const fallbackMod = fallbackCat ? fallbackCat.modules.find(m => m.id === targetResumeMeta.id) : null;
+            await openModuleByMeta(fallbackMod || targetResumeMeta, fallbackCat ? fallbackCat.nom : "");
+          }
+        });
+      }
+
+      document.getElementById("open-challenge-btn").addEventListener("click", startChallenge);
+
+      document.getElementById("open-lexique-btn").addEventListener("click", () => {
+        state.view = "lexique";
+        render();
+      });
+
+      document.getElementById("open-supports-btn").addEventListener("click", () => {
+        state.view = "supports";
+        render();
+      });
+    }
+
+    async function openModuleByMeta(modMeta, catNom = "") {
+      hideHoverPopover();
+      try {
+        await preloadAllModules();
+        const data = await fetchModule(modMeta, catNom);
+        state.moduleMeta = modMeta;
+        state.moduleData = data;
+        state.view = "module";
+        state.tab = "cours";
+        state.fcIndex = 0;
+        state.fcRevealed = false;
+        state.quizAnswers = {};
+
+        const prog = loadProgress();
+        const mp = getModuleProgress(prog, modMeta.id);
+        mp.fcTotal = (data.flashcards || []).length;
+        mp.quizTotal = (data.quiz || []).length;
+        prog.modules[modMeta.id] = mp;
+        prog.lastModule = modMeta;
+        if (!prog.seenModules.includes(modMeta.id)) prog.seenModules.push(modMeta.id);
+        saveProgress(prog);
+
+        render();
+      } catch (err) {
+        openModal(`<h3>Erreur de chargement</h3><p style="margin-top:0.5rem;">${err.message}</p>`);
+      }
+    }
+
+    function renderCategory() {
+      hideHoverPopover();
+      const cat = state.manifest.categories.find(c => c.slug === state.categorySlug);
+      const mods = cat.modules || [];
+      const prog = loadProgress();
+      const hasCatProgress = mods.some(m => {
+        const mp = getModuleProgress(prog, m.id);
+        return mp.read || mp.fcMastered.length > 0 || mp.quizBest !== null;
+      });
+
+      const listHtml = mods.length === 0
+        ? `<div class="empty-state">Aucun cours publié dans cette thématique pour le moment.</div>`
+        : mods.map(m => {
+            const mp = getModuleProgress(prog, m.id);
+            const pct = calcModulePercent(mp);
+            const isNew = !prog.seenModules.includes(m.id);
+            return `
+              <div class="module-row" data-id="${m.id}">
+                <div class="module-left">
+                  <div class="num-badge">${m.numero}</div>
+                  <div>
+                    <div class="module-title">${m.titre}</div>
+                    <div class="module-badges">
+                      ${isNew ? `<span class="mini-tag new" style="display:inline-flex;align-items:center;">${NEW_BADGE_ICON}</span>` : ""}
+                      <span class="mini-tag ${mp.read ? "done" : ""}">${mp.read ? "Cours lu" : "À lire"}</span>
+                      <span class="mini-tag">${mp.fcMastered.length}/${mp.fcTotal || "?"} flashcards</span>
+                      <span class="mini-tag">${mp.quizBest !== null ? `Quiz : ${mp.quizBest}/${mp.quizTotal}` : "Quiz non fait"}</span>
+                    </div>
+                  </div>
+                </div>
+                <div style="min-width:130px;text-align:right;">
+                  <div style="font-size:0.85rem;font-weight:700;margin-bottom:0.3rem;">${pct}%</div>
+                  <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+                </div>
+              </div>
+            `;
+          }).join("");
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row">
+          <button id="back-home">← Retour aux 6 thématiques</button>
+          <div class="nav-actions">
+            ${hasCatProgress ? `<button class="ghost-warn" id="reset-cat-btn">Réinitialiser la thématique</button>` : ""}
+            <span class="pill">${mods.length} cours</span>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">
+          ${renderCategoryIcon(cat.slug)}
+          <div>
+            <h2 style="font-size:1.35rem;">${cat.nom}</h2>
+            <p style="color:var(--text-muted);font-size:0.9rem;">${(cat.keywords || []).join(" · ")}</p>
+          </div>
+        </div>
+        <div class="modules-list">${listHtml}</div>
+      `;
+
+      bindTileImageFallbacks();
+
+      document.getElementById("back-home").addEventListener("click", () => {
+        state.view = "home";
+        render();
+      });
+
+      const resetCatBtn = document.getElementById("reset-cat-btn");
+      if (resetCatBtn) {
+        resetCatBtn.addEventListener("click", () => confirmResetCategory(cat));
+      }
+
+      document.querySelectorAll(".module-row").forEach(row => {
+        row.addEventListener("click", () => {
+          const meta = mods.find(m => m.id === row.dataset.id);
+          if (meta) openModuleByMeta(meta, cat.nom);
+        });
+      });
+    }
+
+    function renderSketchnotesForSection(sectionName) {
+      const list = (state.moduleData.sketchnotes || []).filter(s => s.section === sectionName);
+      if (list.length === 0) return "";
+      return list.map(s => `
+        <div class="sketchnote-box">
+          <div style="font-weight:600;font-size:0.9rem;">Sketchnote — ${s.titre}</div>
+          <img class="js-lightbox-img" src="${s.image}" alt="${s.titre}" data-title="${s.titre.replace(/"/g, "&quot;")}" />
+          <div class="sketchnote-caption">${s.legende}</div>
+        </div>
+      `).join("");
+    }
+
+    function openLightbox(src, title) {
+      openModal(`
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;">
+          <strong>${title}</strong>
+          <button id="close-lightbox-btn">Fermer</button>
+        </div>
+        <img src="${src}" alt="${title}" />
+      `);
+      document.getElementById("close-lightbox-btn").addEventListener("click", () => {
+        document.getElementById("modal").classList.remove("open");
+      });
+    }
+
+    function renderCoursTab() {
+      const d = state.moduleData;
+      const r = d.resume || {};
+      const concepts = r.concepts || [];
+      const prog = loadProgress();
+      const mp = getModuleProgress(prog, state.moduleMeta.id);
+
+      const renderList = (items) => `<ul>${(items || []).map(i => `<li>${formatConcepts(i, concepts)}</li>`).join("")}</ul>`;
+
+      return `
+        <div class="section-card">
+          <h3>L'essentiel en 3 points</h3>
+          ${renderList(r.tldr)}
+          ${renderSketchnotesForSection("tldr")}
+        </div>
+
+        <div class="section-card">
+          <h3>Concepts clés & Définitions</h3>
+          <ul>
+            ${concepts.map(c => `<li><strong>${c.terme}</strong> : ${formatConcepts(c.definition, concepts)}</li>`).join("")}
+          </ul>
+          ${renderSketchnotesForSection("concepts")}
+        </div>
+
+        <div class="section-card">
+          <h3>Méthodologie, Outils & Processus</h3>
+          ${renderList(r.methodologie_et_outils)}
+          ${renderSketchnotesForSection("methodologie_et_outils")}
+        </div>
+
+        <div class="section-card">
+          <h3>Exemples concrets & Cas évoqués</h3>
+          ${renderList(r.exemples_et_cas)}
+          ${renderSketchnotesForSection("exemples_et_cas")}
+        </div>
+
+        <div class="section-card">
+          <h3>Points de vigilance / Pièges à éviter</h3>
+          ${renderList(r.points_de_vigilance)}
+          ${renderSketchnotesForSection("points_de_vigilance")}
+        </div>
+
+        <div class="section-card">
+          <h3>Actions & À retenir pour la pratique</h3>
+          ${renderList(r.actions_pratiques)}
+          ${renderSketchnotesForSection("actions_pratiques")}
+        </div>
+
+        <div style="display:flex;justify-content:flex-end;margin-top:1rem;">
+          <button class="${mp.read ? "ok-btn" : "primary"}" id="mark-read-btn">
+            ${mp.read ? "✓ Synthèse marquée comme lue" : "Marquer ce cours comme lu"}
+          </button>
+        </div>
+      `;
+    }
+
+    function renderFlashcardsTab() {
+      const cards = state.moduleData.flashcards || [];
+      if (cards.length === 0) return `<div class="empty-state">Aucune flashcard disponible pour ce cours.</div>`;
+
+      const prog = loadProgress();
+      const mp = getModuleProgress(prog, state.moduleMeta.id);
+
+      const ordered = [
+        ...cards.filter(c => !mp.fcMastered.includes(c.id)),
+        ...cards.filter(c => mp.fcMastered.includes(c.id))
+      ];
+      if (state.fcIndex >= ordered.length) state.fcIndex = 0;
+      const card = ordered[state.fcIndex];
+      const isMastered = mp.fcMastered.includes(card.id);
+
+      let bodyHtml = "";
+      if (card.type === "cloze") {
+        const formatted = card.texte.replace(/==([^=]+)==/g, (_, ans) =>
+          state.fcRevealed
+            ? `<span class="cloze-revealed">${ans}</span>`
+            : `<span class="cloze-blank">[ ... ]</span>`
+        );
+        bodyHtml = `
+          <div class="fc-type">Texte à trous • Carte ${state.fcIndex + 1}/${ordered.length} ${isMastered ? "• Acquis" : "• À revoir"}</div>
+          <div class="fc-text">${formatted}</div>
+        `;
+      } else {
+        bodyHtml = `
+          <div class="fc-type">Question / Réponse • Carte ${state.fcIndex + 1}/${ordered.length} ${isMastered ? "• Acquis" : "• À revoir"}</div>
+          <div class="fc-text">${card.question}</div>
+          ${state.fcRevealed ? `<div class="fc-answer">${card.reponse}</div>` : ""}
+        `;
+      }
+
+      return `
+        <div class="fc-wrap">
+          <div style="display:flex;justify-content:space-between;font-size:0.85rem;color:var(--text-muted);">
+            <span>Acquises : <strong>${mp.fcMastered.length}/${cards.length}</strong></span>
+            <span>Touchez la carte pour retourner</span>
+          </div>
+          <div class="fc-card" id="fc-card-box">${bodyHtml}</div>
+          <div class="fc-controls">
+            <button id="fc-prev">← Précédente</button>
+            <button id="fc-toggle">${state.fcRevealed ? "Masquer" : "Réponse"}</button>
+            <button class="warn-btn" id="fc-review">À revoir</button>
+            <button class="ok-btn" id="fc-master">Acquis ✓</button>
+          </div>
+        </div>
+      `;
+    }
+
+    function renderQuizTab() {
+      const questions = state.moduleData.quiz || [];
+      if (questions.length === 0) return `<div class="empty-state">Aucun quiz disponible pour ce cours.</div>`;
+
+      const prog = loadProgress();
+      const mp = getModuleProgress(prog, state.moduleMeta.id);
+
+      const qHtml = questions.map((q, qi) => {
+        const chosen = state.quizAnswers[qi];
+        const answered = chosen !== undefined;
+        return `
+          <div class="quiz-q">
+            <div style="font-weight:700;">${qi + 1}. ${q.question}</div>
+            <div class="quiz-options">
+              ${q.options.map((opt, oi) => {
+                let cls = "opt-btn";
+                if (answered) {
+                  if (oi === q.bonne_reponse) cls += " correct";
+                  else if (oi === chosen) cls += " wrong";
+                }
+                return `
+                  <button class="${cls}" data-qi="${qi}" data-oi="${oi}" ${answered ? "disabled" : ""}>
+                    ${opt}
+                  </button>
+                  ${answered && (oi === q.bonne_reponse || oi === chosen) ? `<div class="opt-exp">${q.explications[oi]}</div>` : ""}
+                `;
+              }).join("")}
+            </div>
+          </div>
+        `;
+      }).join("");
+
+      const allAnswered = Object.keys(state.quizAnswers).length === questions.length;
+      const score = questions.reduce((acc, q, qi) => acc + (state.quizAnswers[qi] === q.bonne_reponse ? 1 : 0), 0);
+
+      return `
+        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+          <span class="pill">Meilleur score : <strong>${mp.quizBest !== null ? `${mp.quizBest}/${questions.length}` : "—"}</strong></span>
+          <button id="quiz-reset">Recommencer</button>
+        </div>
+        ${qHtml}
+        ${allAnswered ? `
+          <div class="section-card" style="text-align:center;border-color:var(--accent);">
+            <h3>Résultat : ${score} / ${questions.length}</h3>
+            <p style="color:var(--text-muted);margin-top:0.35rem;">Votre meilleur score est enregistré localement.</p>
+          </div>
+        ` : ""}
+      `;
+    }
+
+    function renderCasTab() {
+      const d = state.moduleData;
+      const cas = d.etude_de_cas;
+      const supports = d.supports || [];
+
+      return `
+        ${cas ? `
+          <div class="section-card">
+            <h3>Étude de cas : ${cas.titre}</h3>
+            <p style="margin-bottom:0.9rem;">${cas.contexte}</p>
+            <strong style="display:block;margin-bottom:0.4rem;">Questions de réflexion :</strong>
+            <ul style="margin-bottom:1rem;">
+              ${(cas.questions || []).map(q => `<li>${q}</li>`).join("")}
+            </ul>
+            <details>
+              <summary style="cursor:pointer;color:var(--accent);font-weight:600;">Afficher les pistes d'analyse</summary>
+              <ul style="margin-top:0.65rem;">
+                ${(cas.pistes_analyse || []).map(p => `<li>${p}</li>`).join("")}
+              </ul>
+            </details>
+          </div>
+        ` : ""}
+
+        <div class="section-card">
+          <h3>Supports PDF liés à ce cours</h3>
+          ${supports.length === 0
+            ? `<p style="color:var(--text-muted);font-size:0.9rem;">Aucun support PDF rattaché pour le moment.</p>`
+            : `<ul>${supports.map(s => `<li><a href="${s.fichier}" target="_blank" rel="noopener">${s.titre}</a></li>`).join("")}</ul>`
+          }
+        </div>
+      `;
+    }
+
+    function renderModule() {
+      hideHoverPopover();
+      const m = state.moduleMeta;
+      const d = state.moduleData;
+      const prog = loadProgress();
+      const mp = getModuleProgress(prog, m.id);
+      const hasModProgress = mp.read || mp.fcMastered.length > 0 || mp.quizBest !== null;
+
+      let tabContent = "";
+      if (state.tab === "cours") tabContent = renderCoursTab();
+      else if (state.tab === "flashcards") tabContent = renderFlashcardsTab();
+      else if (state.tab === "quiz") tabContent = renderQuizTab();
+      else if (state.tab === "cas") tabContent = renderCasTab();
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row">
+          <button id="back-cat">← Retour à ${d.categorie.nom}</button>
+          <div class="nav-actions">
+            ${hasModProgress ? `<button class="ghost-warn" id="reset-mod-btn">Recommencer ce cours</button>` : ""}
+            <span class="pill">Thématique : <strong>${d.categorie.nom}</strong></span>
+          </div>
+        </div>
+
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;">
+          <div class="num-badge">${m.numero}</div>
+          <h2 style="font-size:1.3rem;line-height:1.3;">${d.titre}</h2>
+        </div>
+
+        <div class="tabs">
+          <button class="tab-btn ${state.tab === "cours" ? "active" : ""}" data-tab="cours">Cours</button>
+          <button class="tab-btn ${state.tab === "flashcards" ? "active" : ""}" data-tab="flashcards">Flashcards (${(d.flashcards || []).length})</button>
+          <button class="tab-btn ${state.tab === "quiz" ? "active" : ""}" data-tab="quiz">Quiz (${(d.quiz || []).length})</button>
+          <button class="tab-btn ${state.tab === "cas" ? "active" : ""}" data-tab="cas">Étude de cas & Supports</button>
+        </div>
+
+        <div>${tabContent}</div>
+      `;
+
+      document.getElementById("back-cat").addEventListener("click", () => {
+        state.categorySlug = state.categorySlug || d.categorie.slug;
+        state.view = "category";
+        render();
+      });
+
+      const resetModBtn = document.getElementById("reset-mod-btn");
+      if (resetModBtn) {
+        resetModBtn.addEventListener("click", () => confirmResetModule(m));
+      }
+
+      document.querySelectorAll(".tab-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.tab = btn.dataset.tab;
+          render();
+        });
+      });
+
+      if (state.tab === "cours") {
+        attachCourseHoverHandlers();
+        document.querySelectorAll(".js-lightbox-img").forEach(img => {
+          img.addEventListener("click", () => openLightbox(img.src, img.dataset.title || ""));
+        });
+        const readBtn = document.getElementById("mark-read-btn");
+        if (readBtn) {
+          readBtn.addEventListener("click", () => {
+            const p = loadProgress();
+            const mprog = getModuleProgress(p, m.id);
+            mprog.read = !mprog.read;
+            p.modules[m.id] = mprog;
+            saveProgress(p);
+            render();
+          });
+        }
+      }
+
+      if (state.tab === "flashcards") {
+        const cards = d.flashcards || [];
+        if (cards.length > 0) {
+          const p = loadProgress();
+          const mprog = getModuleProgress(p, m.id);
+          const ordered = [
+            ...cards.filter(c => !mprog.fcMastered.includes(c.id)),
+            ...cards.filter(c => mprog.fcMastered.includes(c.id))
+          ];
+          const current = ordered[state.fcIndex % ordered.length];
+
+          const flip = () => { state.fcRevealed = !state.fcRevealed; render(); };
+          document.getElementById("fc-card-box").addEventListener("click", flip);
+          document.getElementById("fc-toggle").addEventListener("click", flip);
+          document.getElementById("fc-prev").addEventListener("click", () => {
+            state.fcIndex = (state.fcIndex - 1 + ordered.length) % ordered.length;
+            state.fcRevealed = false;
+            render();
+          });
+          document.getElementById("fc-review").addEventListener("click", () => {
+            mprog.fcMastered = mprog.fcMastered.filter(id => id !== current.id);
+            p.modules[m.id] = mprog;
+            saveProgress(p);
+            state.fcIndex = (state.fcIndex + 1) % ordered.length;
+            state.fcRevealed = false;
+            render();
+          });
+          document.getElementById("fc-master").addEventListener("click", () => {
+            if (!mprog.fcMastered.includes(current.id)) mprog.fcMastered.push(current.id);
+            p.modules[m.id] = mprog;
+            saveProgress(p);
+            state.fcRevealed = false;
+            render();
+          });
+        }
+      }
+
+      if (state.tab === "quiz") {
+        const questions = d.quiz || [];
+        document.querySelectorAll(".opt-btn").forEach(btn => {
+          btn.addEventListener("click", () => {
+            const qi = Number(btn.dataset.qi);
+            const oi = Number(btn.dataset.oi);
+            state.quizAnswers[qi] = oi;
+            if (Object.keys(state.quizAnswers).length === questions.length) {
+              const score = questions.reduce((acc, q, idx) => acc + (state.quizAnswers[idx] === q.bonne_reponse ? 1 : 0), 0);
+              const p = loadProgress();
+              const mprog = getModuleProgress(p, m.id);
+              mprog.quizTotal = questions.length;
+              if (mprog.quizBest === null || score > mprog.quizBest) mprog.quizBest = score;
+              p.modules[m.id] = mprog;
+              saveProgress(p);
+            }
+            render();
+          });
+        });
+        const resetBtn = document.getElementById("quiz-reset");
+        if (resetBtn) {
+          resetBtn.addEventListener("click", () => {
+            state.quizAnswers = {};
+            render();
+          });
+        }
+      }
+    }
+
+    function renderSupports() {
+      hideHoverPopover();
+      const cats = state.manifest.categories;
+      const html = cats.map(cat => `
+        <div class="section-card">
+          <div style="display:flex;align-items:center;gap:0.7rem;margin-bottom:0.65rem;">
+            ${renderCategoryIcon(cat.slug)}
+            <h3>${cat.nom}</h3>
+          </div>
+          ${(cat.supports || []).length === 0
+            ? `<p style="color:var(--text-muted);font-size:0.88rem;">Aucun support PDF enregistré pour cette thématique pour le moment.</p>`
+            : `<ul>${cat.supports.map(s => `<li><a href="${s.fichier}" target="_blank" rel="noopener">${s.titre}</a></li>`).join("")}</ul>`
+          }
+        </div>
+      `).join("");
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row">
+          <button id="back-home">← Retour à l'accueil</button>
+          <span class="pill">Support PDF par thématique</span>
+        </div>
+        ${html}
+      `;
+      bindTileImageFallbacks();
+      document.getElementById("back-home").addEventListener("click", () => {
+        state.view = "home";
+        render();
+      });
+    }
+
+    async function startChallenge() {
+      hideHoverPopover();
+      await preloadAllModules();
+      const allMods = state.manifest.categories.flatMap(c => c.modules || []);
+      const pool = [];
+      for (const m of allMods) {
+        const data = state.cache[m.file];
+        if (data) {
+          (data.quiz || []).forEach(q => pool.push({ ...q, moduleTitre: `${m.numero} — ${m.titre}` }));
+        }
+      }
+      state.challengePool = pool.sort(() => Math.random() - 0.5).slice(0, 10);
+      state.challengeAnswers = {};
+      state.view = "challenge";
+      render();
+    }
+
+    function renderChallenge() {
+      hideHoverPopover();
+      const pool = state.challengePool;
+      const qHtml = pool.length === 0
+        ? `<div class="empty-state">Aucune question disponible pour le défi transverse.</div>`
+        : pool.map((q, qi) => {
+            const chosen = state.challengeAnswers[qi];
+            const answered = chosen !== undefined;
+            return `
+              <div class="quiz-q">
+                <div style="font-size:0.78rem;color:var(--accent);margin-bottom:0.3rem;">${q.moduleTitre}</div>
+                <div style="font-weight:700;">${qi + 1}. ${q.question}</div>
+                <div class="quiz-options">
+                  ${q.options.map((opt, oi) => {
+                    let cls = "opt-btn";
+                    if (answered) {
+                      if (oi === q.bonne_reponse) cls += " correct";
+                      else if (oi === chosen) cls += " wrong";
+                    }
+                    return `
+                      <button class="${cls}" data-qi="${qi}" data-oi="${oi}" ${answered ? "disabled" : ""}>${opt}</button>
+                      ${answered && (oi === q.bonne_reponse || oi === chosen) ? `<div class="opt-exp">${q.explications[oi]}</div>` : ""}
+                    `;
+                  }).join("")}
+                </div>
+              </div>
+            `;
+          }).join("");
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row">
+          <button id="back-home">← Retour à l'accueil</button>
+          <button id="reroll-challenge">Nouveau tirage</button>
+        </div>
+        <h2 style="margin-bottom:1rem;">Defi Quiz transverse</h2>
+        ${qHtml}
+      `;
+
+      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
+      document.getElementById("reroll-challenge").addEventListener("click", startChallenge);
+      document.querySelectorAll(".opt-btn").forEach(btn => {
+        btn.addEventListener("click", () => {
+          state.challengeAnswers[Number(btn.dataset.qi)] = Number(btn.dataset.oi);
+          render();
+        });
+      });
+    }
+
+    function buildAggregatedLexique() {
+      const seen = new Map();
+      (state.manifest?.categories || []).forEach(cat => {
+        (cat.modules || []).forEach(mod => {
+          const cached = state.cache[mod.file];
+          const concepts = cached?.resume?.concepts || [];
+          const modTitle = cached?.titre || mod.titre;
+          concepts.forEach(c => {
+            if (!c || !c.terme) return;
+            const key = c.terme.trim().toLowerCase();
+            if (!seen.has(key)) {
+              seen.set(key, {
+                terme: c.terme.trim(),
+                definition: c.definition || "",
+                categorieId: cat.id,
+                categorieSlug: cat.slug,
+                categorieNom: cat.nom,
+                moduleSource: `${mod.numero} — ${modTitle}`
+              });
+            }
+          });
+        });
+      });
+      return Array.from(seen.values()).sort((a, b) => a.terme.localeCompare(b.terme, "fr", { sensitivity: "base" }));
+    }
+
+    async function renderLexiquePage() {
+      hideHoverPopover();
+      await preloadAllModules();
+      const entries = buildAggregatedLexique();
+      const cats = state.manifest?.categories || [];
+
+      const renderLexiqueList = (queryText, catFilter) => {
+        const q = (queryText || "").trim().toLowerCase();
+        const filtered = entries.filter(item => {
+          const matchesCat = !catFilter || catFilter === "all" || item.categorieSlug === catFilter;
+          const matchesQuery = !q ||
+            item.terme.toLowerCase().includes(q) ||
+            item.definition.toLowerCase().includes(q) ||
+            item.moduleSource.toLowerCase().includes(q);
+          return matchesCat && matchesQuery;
+        });
+
+        if (filtered.length === 0) {
+          return `<div class="empty-state" style="padding:1.2rem;">Aucun concept ne correspond à votre filtre.</div>`;
+        }
+
+        return filtered.map(item => `
+          <div class="section-card" style="margin-bottom:0.65rem;padding:0.9rem 1rem;">
+            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.4rem;margin-bottom:0.35rem;">
+              <strong style="color:var(--accent);font-size:1rem;">${item.terme}</strong>
+              <span class="mini-tag">${item.categorieNom} • ${item.moduleSource}</span>
+            </div>
+            <p style="font-size:0.9rem;color:var(--text);">${item.definition}</p>
+          </div>
+        `).join("");
+      };
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row">
+          <button id="back-home">← Retour à l'accueil</button>
+          <span class="pill">Lexique • <strong>${entries.length}</strong> concepts</span>
+        </div>
+        <div class="section-card" style="margin-bottom:1rem;">
+          <h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Lexique complet</h2>
+          <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.9rem;">Répertoire alphabétique dédoublonné des concepts issus des cours chargés.</p>
+          <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+            <input type="search" id="lexique-search" class="search-input" style="flex:1 1 240px;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme ou une définition..." value="${state.lexiqueQuery.replace(/"/g, "&quot;")}" />
+            <select id="lexique-cat-filter" style="background:var(--bg-elev);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;">
+              <option value="all" ${state.lexiqueCat === "all" ? "selected" : ""}>Toutes les thématiques</option>
+              ${cats.map(c => `<option value="${c.slug}" ${state.lexiqueCat === c.slug ? "selected" : ""}>${c.nom}</option>`).join("")}
+            </select>
+          </div>
+        </div>
+        <div id="lexique-results">${renderLexiqueList(state.lexiqueQuery, state.lexiqueCat)}</div>
+      `;
+
+      document.getElementById("back-home").addEventListener("click", () => {
+        state.view = "home";
+        render();
+      });
+
+      const searchEl = document.getElementById("lexique-search");
+      const filterEl = document.getElementById("lexique-cat-filter");
+      const resultsEl = document.getElementById("lexique-results");
+
+      const updateLexique = () => {
+        state.lexiqueQuery = searchEl.value;
+        state.lexiqueCat = filterEl.value;
+        resultsEl.innerHTML = renderLexiqueList(state.lexiqueQuery, state.lexiqueCat);
+      };
+
+      searchEl.addEventListener("input", updateLexique);
+      filterEl.addEventListener("change", updateLexique);
+    }
+
+    function render() {
+      renderTopStats();
+      if (state.view === "home") renderHome();
+      else if (state.view === "category") renderCategory();
+      else if (state.view === "module") renderModule();
+      else if (state.view === "supports") renderSupports();
+      else if (state.view === "challenge") renderChallenge();
+      else if (state.view === "lexique") renderLexiquePage();
+    }
+
+    async function init() {
+      try {
+        const res = await fetch("manifest.json");
+        if (!res.ok) throw new Error("manifest.json introuvable");
+        state.manifest = await res.json();
+        if (state.manifest && state.manifest.titre) {
+          document.title = `${state.manifest.titre} — Révisions Chef de projet`;
+          const brandTitleEl = document.getElementById("brand-title");
+          if (brandTitleEl) brandTitleEl.textContent = state.manifest.titre;
+        }
+        await preloadAllModules();
+        render();
+      } catch (err) {
+        document.getElementById("app").innerHTML = `
+          <div class="empty-state">
+            <h3>Erreur d'initialisation</h3>
+            <p style="margin-top:0.5rem;">${err.message}</p>
+          </div>
+        `;
+      }
+    }
+
+    init();
+  </script>
+</body>
+</html>
