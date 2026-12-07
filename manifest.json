@@ -1,0 +1,55 @@
+{
+  "titre": "Révisions — Chef de projet",
+  "sous_titre": "Préparation théorique préliminaire au jury",
+  "categories": [
+    {
+      "slug": "agile",
+      "nom": "Méthode Agile",
+      "description": "Manifeste Agile, Scrum, rituels, rôles, priorisation et amélioration continue.",
+      "supports": [],
+      "modules": []
+    },
+    {
+      "slug": "geop-gop",
+      "nom": "Gestion de Projet (GEOP-GOP)",
+      "description": "Cadrage, WBS, planification, jalons, risques, RACI et pilotage opérationnel.",
+      "supports": [],
+      "modules": []
+    },
+    {
+      "slug": "dt-creativite-ia",
+      "nom": "Design Thinking, Créativité & IA",
+      "description": "Idéation, études de marché, radar créatif, prototypage et outils d'IA.",
+      "supports": [],
+      "modules": [
+        {
+          "id": "dt-01",
+          "numero": "01",
+          "titre": "Créativité, Études de marché et Radar créatif des compétences",
+          "file": "data/dt-creativite-ia/01-creativite-etudes-marche.json"
+        }
+      ]
+    },
+    {
+      "slug": "soft-skills-com",
+      "nom": "Soft Skills & Communication",
+      "description": "Posture de leader, assertivité, gestion des conflits et communication d'équipe.",
+      "supports": [],
+      "modules": []
+    },
+    {
+      "slug": "outils-financiers",
+      "nom": "Outils Financiers",
+      "description": "Budgétisation, coûts, rentabilité, indicateurs financiers et arbitrage.",
+      "supports": [],
+      "modules": []
+    },
+    {
+      "slug": "coaching-emploi",
+      "nom": "Coaching & Emploi",
+      "description": "Positionnement professionnel, valorisation des compétences et entretiens.",
+      "supports": [],
+      "modules": []
+    }
+  ]
+}
