@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-08T00:05:00+01:00",
+  "generated_at": "2026-12-08T00:12:00+01:00",
   "repo": {
     "owner": "nicolas-h-cdp",
     "name": "RCDPLLV",
@@ -12,10 +12,22 @@
       "label": "GEOP / GOP",
       "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/geop-gop",
       "supports": [
-        { "label": "Jour 1", "url": "assets/supports/geop-gop/jour-1.pdf" },
-        { "label": "Jour 2", "url": "assets/supports/geop-gop/jour-2.pdf" },
-        { "label": "Jour 3", "url": "assets/supports/geop-gop/jour-3.pdf" },
-        { "label": "Jour 4", "url": "assets/supports/geop-gop/jour-4.pdf" }
+        {
+          "label": "Jour 1",
+          "url": "assets/supports/geop-gop/jour-1.pdf"
+        },
+        {
+          "label": "Jour 2",
+          "url": "assets/supports/geop-gop/jour-2.pdf"
+        },
+        {
+          "label": "Jour 3",
+          "url": "assets/supports/geop-gop/jour-3.pdf"
+        },
+        {
+          "label": "Jour 4",
+          "url": "assets/supports/geop-gop/jour-4.pdf"
+        }
       ]
     },
     {
@@ -23,8 +35,14 @@
       "label": "Agilité",
       "repo_slides": "https://github.com/nicolas-h-cdp/RCDPLLV/tree/main/assets/supports/agile",
       "supports": [
-        { "label": "Jour 1", "url": "assets/supports/agile/jour-1.pdf" },
-        { "label": "Jour 2", "url": "assets/supports/agile/jour-2.pdf" }
+        {
+          "label": "Jour 1",
+          "url": "assets/supports/agile/jour-1.pdf"
+        },
+        {
+          "label": "Jour 2",
+          "url": "assets/supports/agile/jour-2.pdf"
+        }
       ]
     },
     {
