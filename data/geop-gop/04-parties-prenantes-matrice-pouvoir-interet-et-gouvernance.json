@@ -1,0 +1,176 @@
+{
+  "id": "geop-gop-04",
+  "numero": "04",
+  "titre": "Parties prenantes, matrice pouvoir / intérêt et gouvernance de projet",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "La [[Gestion de projet prédictive]] encadre les projets à périmètre, coût et délai définis selon le [[Triangle d'or]], tandis que l'[[Agile]] convient aux contextes [[VUCA]] ou évolutifs ; un [[Business case]] et un [[Benchmarking]] permettent de vérifier la pertinence dès le départ.",
+      "Tout projet mobilise des [[Partie prenante|parties prenantes]] internes et externes (décideurs, équipe, utilisateurs, [[Prescripteur|prescripteurs]], autorités, riverains) à recenser dans un [[Registre des parties prenantes]] vivant et à réévaluer à chaque [[Jalon]].",
+      "La [[Matrice Pouvoir / Intérêt]] oriente l'engagement selon quatre groupes (acteurs clés, maintien de la satisfaction, information ciblée ou effort minimal), en portant une attention particulière aux acteurs influents peu impliqués susceptibles de basculer."
+    ],
+    "concepts": [
+      {
+        "terme": "Gestion de projet prédictive",
+        "definition": "Approche structurée adaptée lorsqu'un résultat précis est attendu dans un délai et un budget cadrés, permettant de suivre l'avancement en comparant réalisé, dépenses et plan initial."
+      },
+      {
+        "terme": "Business case",
+        "definition": "Analyse préalable évaluant l'opportunité, la faisabilité, les ressources et la viabilité d'un projet avant tout engagement."
+      },
+      {
+        "terme": "Benchmarking",
+        "definition": "Démarche de comparaison avec des pratiques ou solutions existantes afin de situer le projet et éclairer les choix."
+      },
+      {
+        "terme": "Partie prenante",
+        "definition": "Personne, groupe ou organisation (interne ou externe) qui influence le projet, subit ses effets ou est concerné par son issue."
+      },
+      {
+        "terme": "Sponsor",
+        "definition": "Décideur qui finance le projet, porte sa justification économique et facilite les arbitrages clés avec davantage de recul opérationnel."
+      },
+      {
+        "terme": "Comité de pilotage",
+        "definition": "Instance de gouvernance réunissant des décideurs pour évaluer régulièrement l'avancement et valider les orientations majeures du projet."
+      },
+      {
+        "terme": "Prescripteur",
+        "definition": "Acteur qui ne paie pas nécessairement le produit ou service mais recommande ou impose le choix auprès de l'acheteur ou de l'utilisateur."
+      },
+      {
+        "terme": "Matrice Pouvoir / Intérêt",
+        "definition": "Outil de cartographie croisant le pouvoir d'influence d'une partie prenante et l'intérêt que représente le projet pour elle afin d'adapter la relation et la communication."
+      },
+      {
+        "terme": "Registre des parties prenantes",
+        "definition": "Document de suivi évolutif recensant les parties prenantes, leur rôle, leur positionnement, leurs attentes et les actions prévues dans le [[Plan de communication]]."
+      },
+      {
+        "terme": "Plan de communication",
+        "definition": "Dispositif organisant les messages, fréquences, canaux et modalités d'échange adaptés à chaque catégorie de parties prenantes."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Cadrer l'approche et la justification : vérifier si le contexte relève de la [[Gestion de projet prédictive]] ou de l'[[Agile]] face au [[Triangle d'or]] et au [[Environnement VUCA|VUCA]], et appuyer le lancement sur un [[Business case]] proportionné et un [[Benchmarking]].",
+      "2. Cartographier les parties prenantes en 4 étapes : identifier exhaustivement les acteurs internes et externes, analyser leur pouvoir et leur intérêt, planifier l'engagement dans le [[Plan de communication]], puis réviser le [[Registre des parties prenantes]] à chaque [[Jalon]].",
+      "3. Adapter la stratégie à la [[Matrice Pouvoir / Intérêt]] : engager étroitement les acteurs à fort pouvoir et fort intérêt, maintenir satisfaits ceux à fort pouvoir mais faible intérêt actuel, informer les acteurs concernés à pouvoir moindre et limiter l'effort sur les acteurs peu impactés/peu influents.",
+      "4. Préparer les instances de gouvernance : cadrer le rôle du [[Sponsor]] et du [[Comité de pilotage]] sur les décisions et l'avancement plutôt que sur la micro-gestion quotidienne."
+    ],
+    "exemples_et_cas": [
+      "Pilotage de trajectoire : comme on repère l'avancement d'un trajet en observant des repères, un projet se pilote en suivant les livrables accomplis et les dépenses engagées face au plan.",
+      "Déconnexion métier / technique : couper le dialogue avec les utilisateurs ou réduire les échanges à du jargon technique sans explorer les usages réels fragilise l'adoption et la qualité de la solution.",
+      "Acteurs réglementaires, sécurité et voisinage : ignorer des contraintes légales, techniques, sanitaires ou de proximité peut bloquer l'exploitation d'un projet pourtant achevé techniquement.",
+      "Préparation des instances : aligner en amont les points clés et adapter le format de présentation facilite des décisions claires en [[Comité de pilotage]]."
+    ],
+    "points_de_vigilance": [
+      "Ne pas invoquer un prétendu manque de clarté du client pour négliger l'exploration des usages réels ou parler un jargon incompréhensible.",
+      "Surveiller les acteurs à fort pouvoir mais faible intérêt actuel, car un changement de contexte ou une surprise peut les faire passer en opposants actifs.",
+      "Ne pas confondre le rôle d'arbitrage et de gouvernance du [[Comité de pilotage]] avec le pilotage opérationnel quotidien du chef de projet."
+    ],
+    "actions_pratiques": [
+      "Construire et tenir à jour un [[Registre des parties prenantes]] relié au [[Plan de communication]] et le réévaluer à chaque [[Jalon]].",
+      "Traduire les besoins en situations concrètes d'usage et vérifier systématiquement les exigences réglementaires et de sécurité en amont."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quels sont les quatre quadrants de la Matrice Pouvoir / Intérêt et la logique d'action associée ?",
+      "reponse": "Fort pouvoir / fort intérêt : engager étroitement ; fort pouvoir / faible intérêt : maintenir satisfait ; faible pouvoir / fort intérêt : tenir informé ; faible pouvoir / faible intérêt : effort minimal."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Un ==prescripteur== est un acteur qui influence, recommande ou impose le choix d'une solution sans nécessairement la payer ni l'utiliser directement."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi le registre des parties prenantes doit-il être réévalué à chaque jalon du projet ?",
+      "reponse": "Parce que l'intérêt, l'influence ou l'attitude des acteurs évoluent au fil du projet, notamment lorsqu'un acteur jusque-là peu concerné est touché par une décision."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Le ==business case== permet d'évaluer la pertinence, la faisabilité et les conditions de réussite d'un projet avant de s'engager pleinement."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle différence distingue le Sponsor du Comité de pilotage ?",
+      "reponse": "Le Sponsor porte le financement, la justification économique et l'arbitrage individuel fort, tandis que le Comité de pilotage réunit des décideurs pour suivre l'avancement global et valider les grandes orientations."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle attitude adopter face à un acteur à fort pouvoir mais faible intérêt actuel pour le projet ?",
+      "options": [
+        "Le maintenir satisfait par une communication adaptée et surveiller tout changement susceptible d'accroître son intérêt",
+        "L'ignorer complètement jusqu'à la clôture du projet",
+        "Lui imposer des comptes rendus techniques quotidiens détaillés",
+        "Le considérer comme définitivement neutre sans réévaluation"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : préserver sa satisfaction et surveiller d'éventuelles évolutions limite le risque de bascule défavorable.",
+        "Ignorer un acteur puissant expose à un blocage tardif s'il devient concerné.",
+        "Un suivi excessif et technique inadapté risque de lasser sans apporter de valeur.",
+        "Le positionnement des parties prenantes doit être réévalué à chaque jalon."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Que permet principalement un Business case avant le lancement d'un projet ?",
+      "options": [
+        "Vérifier l'opportunité, la faisabilité et les ressources nécessaires avant de s'engager",
+        "Remplacer le suivi des coûts et des livrables en cours d'exécution",
+        "Supprimer l'identification des parties prenantes externes",
+        "Garantir l'absence de tout risque réglementaire"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le business case éclaire la décision d'engager ou non le projet sur des bases réalistes.",
+        "Le pilotage en cours de route nécessite un suivi continu des livrables, délais et budgets.",
+        "Les parties prenantes externes doivent au contraire être identifiées dès l'amont.",
+        "Les risques réglementaires doivent être identifiés et traités spécifiquement."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel piège fréquent guette l'échange entre équipes techniques et métiers lors du cadrage ?",
+      "options": [
+        "Employer un jargon technique sans explorer les usages concrets ni vérifier la compréhension mutuelle",
+        "Poser des questions centrées sur les situations d'usage et les attentes réelles",
+        "Mettre à jour le registre des parties prenantes aux jalons clés",
+        "Distinguer les rôles de gouvernance et d'exécution"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le jargon technique creuse l'écart de compréhension et conduit souvent à des reprises.",
+        "Explorer les usages concrets aide au contraire à cerner les besoins opérationnels.",
+        "La révision aux jalons permet de garder le registre pertinent.",
+        "Clarifier les rôles facilite la fluidité des décisions."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cartographier l'écosystème d'un projet à forts impacts internes et externes",
+    "contexte": "Un projet d'aménagement et d'évolution organisationnelle implique la direction, des équipes opérationnelles, des services supports (sécurité, environnement, logistique), des prestataires ainsi que des acteurs externes ou réglementaires.",
+    "questions": [
+      "Comment structurer le registre des parties prenantes et positionner les acteurs dans la matrice Pouvoir / Intérêt ?",
+      "Comment adapter la gouvernance et la communication au fil des jalons ?"
+    ],
+    "pistes_analyse": [
+      "Lister les acteurs internes et externes sans les confondre, évaluer leur pouvoir et leur intérêt actuels et associer une stratégie de communication à chaque groupe.",
+      "Articuler le rôle du Sponsor et du Comité de pilotage, anticiper les impacts réglementaires et réévaluer le registre à chaque jalon."
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "id": "geop-gop-05",
+  "numero": "05",
+  "titre": "Analyse SWOT, matrice RASCI et valeur du projet",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "La [[Matrice SWOT]] croise les facteurs internes (forces et faiblesses) et externes (opportunités et menaces), y compris la concurrence élargie, pour orienter la stratégie (exploiter, corriger, se protéger ou renoncer).",
+      "La [[Matrice RASCI]] clarifie qui réalise (R), approuve (A), soutient (S), est consulté (C) ou informé (I) sur chaque activité, avec deux règles clés : un seul approbateur A et au moins un réalisateur R par ligne.",
+      "La [[Valeur]] du projet guide la cohérence des choix du chef de projet, tandis que l'usage d'outils d'IA exige une réflexion préalable et un esprit critique pour éviter les biais."
+    ],
+    "concepts": [
+      {
+        "terme": "Matrice SWOT",
+        "definition": "Outil d'analyse croisant les facteurs internes (forces, faiblesses) et externes (opportunités, menaces) d'un projet ou d'une situation pour définir une posture d'action."
+      },
+      {
+        "terme": "Matrice RASCI",
+        "definition": "Tableau de répartition des responsabilités par activité distinguant Responsible (réalise), Accountable (autorité approbatrice), Support (soutien), Consulted (consulté) et Informed (informé)."
+      },
+      {
+        "terme": "Matrice RACI",
+        "definition": "Variante de répartition des responsabilités centrée sur Responsible, Accountable, Consulted et Informed."
+      },
+      {
+        "terme": "Valeur",
+        "definition": "Utilité fondamentale et sens apporté par le projet à l'organisation et aux parties prenantes, servant de repère cohérent pour les décisions."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Appliquer les règles de la [[Matrice Pouvoir / Intérêt]] : ne pas fusionner des groupes aux intérêts distincts, évaluer le pouvoir et l'intérêt 'ici et maintenant' selon l'impact du projet sur l'acteur, et surveiller les évolutions aux jalons.",
+      "2. Exploiter la [[Matrice SWOT]] : croiser forces/faiblesses internes et opportunités/menaces externes (en élargissant le regard au-delà des concurrents directs) pour exploiter, corriger, se protéger ou renoncer.",
+      "3. Construire et valider la [[Matrice RASCI]] : définir un seul 'A' et au moins un 'R' par activité, limiter les 'C' et 'I' à l'utile et faire valider la grille par les acteurs concernés.",
+      "4. Garder la [[Valeur]] comme repère et encadrer l'IA : aligner les décisions sur la valeur du projet et formuler sa propre analyse avant d'utiliser une IA afin de limiter les biais de confirmation ou d'automatisme."
+    ],
+    "exemples_et_cas": [
+      "Impacts opérationnels transverses : l'introduction d'un nouveau matériel ou procédé touche aussi la logistique, la sécurité, l'environnement ou les usages réels des clients finaux.",
+      "Concurrence élargie : sur un marché de services ou de bien-être, d'autres offres alternatives répondant au même besoin élargissent le périmètre des menaces et opportunités.",
+      "Double autorité et gouvernance multi-acteurs : multiplier les décideurs sans règle claire crée des tensions ou des blocages, d'où l'intérêt d'une [[Matrice RASCI]] explicite dès l'amont.",
+      "Esprit critique face à l'IA : s'appuyer directement sur la proposition d'un outil sans analyse préalable peut renforcer des biais ou masquer des cas particuliers."
+    ],
+    "points_de_vigilance": [
+      "Ne pas traiter la [[Matrice Pouvoir / Intérêt]] comme une mesure figée ou objective à 100 % : elle sert d'abord à aligner l'équipe et à détecter les angles morts.",
+      "Ne pas attribuer plusieurs 'A' sur une même ligne ni laisser une activité sans 'R' ou sans 'A'.",
+      "Veiller à la cohérence entre la [[Valeur]] affichée du projet et la manière dont l'équipe et les parties prenantes sont traitées."
+    ],
+    "actions_pratiques": [
+      "Formaliser une [[Matrice SWOT]] et une [[Matrice RASCI]] validée sur les lots clés avant le démarrage opérationnel.",
+      "Confronter systématiquement les sorties d'un outil d'IA à sa propre analyse et à des faits vérifiés."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les deux règles d'or de validation d'une ligne dans une matrice RASCI ?",
+      "reponse": "Un seul A (autorité approbatrice) et au moins un R (réalisateur) par activité."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Dans une ==matrice swot==, les forces et faiblesses relèvent de l'analyse interne, tandis que les opportunités et menaces relèvent de l'environnement externe."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Que signifie l'acronyme RASCI dans une matrice de responsabilités ?",
+      "reponse": "Responsible (réalise), Accountable (autorité approbatrice), Support (soutien), Consulted (consulté) et Informed (informé)."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Pour évaluer la ==matrice pouvoir / intérêt==, l'intérêt correspond à l'impact ou l'enjeu que représente le projet pour l'acteur, évalué ici et maintenant."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi faut-il formuler sa propre analyse avant de solliciter une IA en gestion de projet ?",
+      "reponse": "Pour garder son esprit critique, éviter de se laisser influencer par le biais de confirmation et repérer les nuances ou cas particuliers du contexte."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle configuration est correcte sur une ligne d'une matrice RASCI ?",
+      "options": [
+        "Un seul A et au moins un R, avec des S, C et I limités aux besoins réels de l'activité",
+        "Deux A sur la même ligne pour partager l'approbation finale",
+        "Aucun R dès lors qu'il existe un I",
+        "Des C systématiques sur toutes les parties prenantes du projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un unique A clarifie l'autorité de validation et au moins un R garantit l'exécution.",
+        "Plusieurs A sur une même ligne créent de l'ambiguïté décisionnelle.",
+        "Sans R, la réalisation effective de l'activité n'est pas portée.",
+        "Consulter tout le monde sans discernement ralentit le projet et dilue les avis utiles."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle posture stratégique correspond au croisement 'Faiblesses + Opportunités' dans une matrice SWOT ?",
+      "options": [
+        "Corriger les faiblesses internes afin de pouvoir saisir l'opportunité externe",
+        "Ignorer les faiblesses et renoncer d'office au projet",
+        "Considérer qu'il n'y a aucun facteur interne à prendre en compte",
+        "Remplacer l'analyse des menaces par un simple sondage"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : lever un point faible interne permet de tirer parti d'une opportunité présente dans l'environnement.",
+        "Une opportunité mérite d'être évaluée et préparée plutôt que rejetée sans analyse.",
+        "Les forces et faiblesses internes sont au cœur du diagnostic SWOT.",
+        "L'analyse des menaces reste nécessaire pour sécuriser la démarche."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelle précaution est recommandée lors de l'évaluation d'un groupe dans la matrice Pouvoir / Intérêt ?",
+      "options": [
+        "Ne pas regrouper des acteurs aux intérêts différents et évaluer la situation actuelle",
+        "Fusionner direction, opérationnels et usagers dans une seule ligne",
+        "Se projeter uniquement sur un scénario hypothétique lointain sans tenir compte du présent",
+        "Ne plus modifier le positionnement après le lancement"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : séparer les profils distincts et évaluer la situation actuelle rend la stratégie d'engagement plus juste.",
+        "Des acteurs aux rôles et enjeux différents appellent des actions distinctes.",
+        "L'évaluation part d'abord de la situation présente puis s'ajuste aux jalons.",
+        "Le positionnement des acteurs évolue et doit être revu aux jalons."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Clarifier les responsabilités et le positionnement d'un projet transverse",
+    "contexte": "Un projet impliquant plusieurs services et prestataires souffre d'ambiguïtés sur qui valide les livrables, d'une concurrence élargie mal cernée et d'une forte tentation de s'en remettre directement à des réponses générées par IA.",
+    "questions": [
+      "Comment structurer la matrice RASCI et l'analyse SWOT pour remettre de la clarté ?",
+      "Comment garder la valeur du projet et l'esprit critique au cœur du pilotage ?"
+    ],
+    "pistes_analyse": [
+      "Définir un seul A et au moins un R par lot dans la RASCI, et croiser forces, faiblesses, opportunités et menaces (y compris concurrentielles) dans la SWOT.",
+      "Vérifier l'alignement des arbitrages sur la valeur du projet et analyser le problème par soi-même avant d'utiliser l'IA."
+    ]
+  }
+}

@@ -1,0 +1,159 @@
+{
+  "id": "geop-gop-06",
+  "numero": "06",
+  "titre": "Bénéfices, gouvernance multi-projets et analyse des besoins",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Un [[Bénéfice]] est un gain mesurable suivi via un [[KPI]], une valeur de référence, une cible, une échéance et un responsable, tandis que les projets s'articulent au sein d'un [[Programme]] et d'un [[Portefeuille de projets]].",
+      "L'[[Analyse des besoins]] consiste à remonter de la demande (souvent formulée comme une solution ou un outil) au besoin réel, en distinguant les faits observés, les attentes souhaitées et les hypothèses.",
+      "Combiner des méthodes de recueil adaptées (entretiens, ateliers, questionnaires, [[Benchmarking]], [[Brainstorming]]) et l'[[Écoute active]] limite les malentendus en amont, là où les ajustements coûtent le moins cher."
+    ],
+    "concepts": [
+      {
+        "terme": "Bénéfice",
+        "definition": "Résultat positif concret et mesurable apporté par le projet, suivi par un indicateur, une valeur initiale, une cible, une échéance et un responsable désigné."
+      },
+      {
+        "terme": "Programme",
+        "definition": "Ensemble coordonné de projets liés autour d'une thématique ou d'un objectif commun afin de créer des synergies et un cadre partagé."
+      },
+      {
+        "terme": "Portefeuille de projets",
+        "definition": "Ensemble des projets et programmes d'une organisation pilotés globalement pour aligner les investissements sur la stratégie."
+      },
+      {
+        "terme": "Analyse des besoins",
+        "definition": "Démarche d'exploration et de clarification visant à identifier le besoin réel sous-jacent à une demande pour définir un périmètre et des critères d'acceptation clairs."
+      },
+      {
+        "terme": "Écoute active",
+        "definition": "Pratique d'écoute attentive et structurée favorisant la compréhension du besoin de l'interlocuteur, fondée sur la reformulation, le questionnement ouvert, la gestion des silences et la distinction entre faits et interprétations."
+      },
+      {
+        "terme": "Brainstorming",
+        "definition": "Technique d'idéation collective visant à produire un large éventail de pistes avant de les évaluer, en évitant la critique prématurée pendant la phase de recherche d'idées."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Formaliser les [[Bénéfice|bénéfices]] et situer le niveau de gouvernance : associer à chaque bénéfice un [[KPI]], une valeur de départ, une cible, une échéance et un responsable, et articuler le projet avec le [[Programme]] et le [[Portefeuille de projets]].",
+      "2. Remonter de la demande au besoin réel : distinguer l'observé, le souhaité et la solution imaginée, et vérifier ce qu'il faut conserver ou faire évoluer.",
+      "3. Choisir la méthode de recueil selon l'objectif : utiliser entretiens individuels, ateliers/focus groups, questionnaires, [[Benchmarking]] ou [[Brainstorming]] en tenant compte de leurs forces et limites.",
+      "4. Conduire l'entretien en [[Écoute active]] : structurer les échanges autour des attentes, de l'axe temporel (passé, présent, futur) et des critères/échelles d'appréciation, en séparant faits et interprétations."
+    ],
+    "exemples_et_cas": [
+      "Demande vs besoin source : demander un équipement ou une fonctionnalité précise traduit souvent une solution envisagée plutôt que le problème de fond à résoudre.",
+      "Arbitrage entre périmètre, coût et délai : lorsqu'une contrainte ou une consommation de ressources s'écarte de la prévision en cours de route, le pilotage exige des choix explicites sur le périmètre, le temps ou les moyens.",
+      "Sélection du terrain pilote et adéquation de la valeur : le contexte d'adoption des utilisateurs et la juste adéquation entre valeur perçue, qualité et coût conditionnent l'acceptation d'une solution."
+    ],
+    "points_de_vigilance": [
+      "Ne pas définir d'indicateur ou de cible sans désigner explicitement une personne responsable du suivi.",
+      "Ne pas confondre les faits observés lors d'un échange avec l'interprétation personnelle que l'on en fait.",
+      "Agir tôt dans le cycle du projet : plus on avance tardivement, plus les corrections pèsent sur le budget et la marge de manœuvre."
+    ],
+    "actions_pratiques": [
+      "Définir pour chaque bénéfice attendu l'indicateur, la valeur de départ, la cible, l'échéance et le responsable de suivi.",
+      "Préparer des entretiens d'[[Écoute active]] centrés sur les attentes, les critères d'acceptation et l'évolution dans le temps en laissant place au silence et à la reformulation."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quels sont les cinq éléments à préciser pour suivre concrètement un bénéfice de projet ?",
+      "reponse": "L'indicateur (KPI), la valeur de référence initiale, la valeur cible, l'échéance et le responsable du suivi."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Un ==programme== regroupe plusieurs projets liés autour d'un cadre ou d'une thématique commune, tandis qu'un ==portefeuille de projets== aligne l'ensemble des projets et programmes sur la stratégie globale."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi faut-il distinguer la demande formulée du besoin réel lors de l'analyse des besoins ?",
+      "reponse": "Parce que le demandeur exprime souvent une solution ou un outil déjà imaginé plutôt que le problème source ou l'objectif réel à atteindre."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "En ==écoute active==, il est essentiel de séparer les faits observés des interprétations et d'utiliser la reformulation ou le silence pour approfondir le besoin."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle règle protège la phase de brainstorming lors de la recherche d'idées ?",
+      "reponse": "Éviter de critiquer ou juger les idées pendant la phase d'idéation afin de favoriser l'exploration ouverte avant de trier et prioriser."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Qu'est-ce qui rend le suivi d'un bénéfice réellement opérationnel en gestion de projet ?",
+      "options": [
+        "L'associer à un indicateur, une valeur de départ, une cible, une échéance et un responsable désigné",
+        "Formuler uniquement un souhait général sans mesure ni responsable",
+        "Attendre la fin complète du projet pour identifier tout indicateur",
+        "Confier le suivi à personne tant que le planning est respecté"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : ces repères permettent de mesurer objectivement l'effet obtenu et de savoir qui assure le suivi.",
+        "Un souhait sans mesure ni responsable reste difficile à piloter et à vérifier.",
+        "Définir les repères en amont permet de suivre la progression réelle.",
+        "Un suivi sans responsable clair risque d'être négligé."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle distinction aide à éviter les malentendus lors d'un entretien d'analyse des besoins ?",
+      "options": [
+        "Distinguer les faits observés, les attentes souhaitées et les solutions imaginées, et séparer faits et interprétations",
+        "Accepter immédiatement la première solution technique proposée sans explorer le besoin",
+        "Interpréter directement les silences comme un accord ferme",
+        "Éviter toute reformulation pour gagner du temps"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : clarifier ces distinctions évite de confondre hypothèses, solutions et besoins réels.",
+        "Valider une solution trop tôt peut répondre à un faux problème ou créer des reprises coûteuses.",
+        "Un silence peut traduire une réflexion, un doute ou un besoin de précision, pas forcément un accord.",
+        "La reformulation permet de vérifier que les deux parties partagent le même sens."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelle est la principale limite d'un questionnaire dans le recueil des besoins ?",
+      "options": [
+        "Il recueille surtout des réponses sur les points déjà prévus et exige un échantillon pertinent",
+        "Il est impossible à structurer ou à analyser",
+        "Il remplace systématiquement tout échange avec les utilisateurs finaux",
+        "Il garantit à lui seul de découvrir tous les besoins implicites"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un questionnaire reste cadré par les questions posées et dépend de la qualité de l'échantillon.",
+        "Un questionnaire bien conçu peut être structuré et exploité quantitativement.",
+        "Les échanges qualitatifs restent précieux pour explorer les usages et nuances.",
+        "Les besoins implicites ou de terrain demandent souvent des entretiens ou observations complémentaires."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Clarifier un besoin flou et suivre les bénéfices attendus",
+    "contexte": "Un commanditaire demande un nouvel outil pour 'améliorer l'efficacité' d'un service en proposant déjà une solution précise, sans indicateur de départ ni critère d'acceptation clair, tandis que l'équipe redoute des difficultés d'adoption.",
+    "questions": [
+      "Comment conduire l'analyse des besoins pour faire émerger le besoin réel et les critères d'acceptation ?",
+      "Comment structurer le suivi des bénéfices et l'articulation avec la gouvernance ?"
+    ],
+    "pistes_analyse": [
+      "Pratiquer l'écoute active (questionnement ouvert, reformulation, silences), distinguer faits, attentes et solutions, et explorer les axes d'attentes, de temps et d'appréciation.",
+      "Définir un KPI, une valeur de référence, une cible, une échéance et un responsable par bénéfice, et aligner le projet sur le programme et le portefeuille."
+    ]
+  }
+}
