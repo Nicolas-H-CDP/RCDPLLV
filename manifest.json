@@ -87,7 +87,56 @@
       "nom": "Gestion de Projet (GEOP-GOP)",
       "description": "Cadrage, WBS, planification, jalons, risques, RACI et pilotage opérationnel.",
       "supports": [],
-      "modules": []
+      "modules": [
+        {
+          "id": "geop-gop-01",
+          "numero": "01",
+          "titre": "Profils comportementaux, communication en projet et posture du chef de projet",
+          "file": "data/geop-gop/01-profils-comportementaux-communication-et-posture-chef-de-projet.json"
+        },
+        {
+          "id": "geop-gop-02",
+          "numero": "02",
+          "titre": "Cadrage, causes d'échec et approches prédictif vs agile",
+          "file": "data/geop-gop/02-cadrage-causes-echec-et-approches-predictif-vs-agile.json"
+        },
+        {
+          "id": "geop-gop-03",
+          "numero": "03",
+          "titre": "Architecture du projet prédictif (WBS), gouvernance et dynamique d'équipe",
+          "file": "data/geop-gop/03-architecture-du-projet-predictif-wbs-et-gouvernance.json"
+        },
+        {
+          "id": "geop-gop-04",
+          "numero": "04",
+          "titre": "Parties prenantes, matrice pouvoir / intérêt et gouvernance de projet",
+          "file": "data/geop-gop/04-parties-prenantes-matrice-pouvoir-interet-et-gouvernance.json"
+        },
+        {
+          "id": "geop-gop-05",
+          "numero": "05",
+          "titre": "Analyse SWOT, matrice RASCI et valeur du projet",
+          "file": "data/geop-gop/05-analyse-swot-matrice-rasci-et-valeur-du-projet.json"
+        },
+        {
+          "id": "geop-gop-06",
+          "numero": "06",
+          "titre": "Bénéfices, gouvernance multi-projets et analyse des besoins",
+          "file": "data/geop-gop/06-benefices-gouvernance-multi-projets-et-analyse-des-besoins.json"
+        },
+        {
+          "id": "geop-gop-07",
+          "numero": "07",
+          "titre": "Cadrage, budget, analyse des besoins et charte de projet",
+          "file": "data/geop-gop/07-cadrage-budget-analyse-des-besoins-et-charte-de-projet.json"
+        },
+        {
+          "id": "geop-gop-08",
+          "numero": "08",
+          "titre": "Entretien de cadrage et structuration d'un projet par la WBS",
+          "file": "data/geop-gop/08-entretien-de-cadrage-et-structuration-par-wbs.json"
+        }
+      ]
     },
     {
       "slug": "dt-creativite-ia",
