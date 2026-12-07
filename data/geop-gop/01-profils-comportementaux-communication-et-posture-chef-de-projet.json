@@ -1,0 +1,177 @@
+{
+  "id": "geop-gop-01",
+  "numero": "01",
+  "titre": "Profils comportementaux, communication en projet et posture du chef de projet",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "sketchnotes": [],
+  "resume": {
+    "tldr": [
+      "Le modèle [[DISC]] et l'inventaire [[Belbin]] aident à comprendre les préférences comportementales et la complémentarité des rôles en équipe pour adapter la communication et éviter les angles morts liés au [[Biais du marteau]].",
+      "Adapter son style de communication à l'interlocuteur (concision factuelle, lien relationnel, cadre rassurant ou données structurées) et poser des règles explicites en cas d'équipe déséquilibrée ([[Conditions dégradées acceptées]]) sécurisent la dynamique projet.",
+      "La posture du chef de projet s'appuie sur l'[[Écoute active]] pour cerner le vrai besoin, un cap professionnel évolutif et une vigilance face à la pression cachée ([[Syndrome du canard]]) et aux biais d'évaluation ([[Distribution forcée]])."
+    ],
+    "concepts": [
+      {
+        "terme": "DISC",
+        "definition": "Outil d'analyse comportementale structuré autour de quatre tendances (Dominant, Influent, Stable, Consciencieux) selon deux axes (Extraversion/Introversion et Tâches/Relations) pour ajuster la communication."
+      },
+      {
+        "terme": "Belbin",
+        "definition": "Inventaire centré sur les rôles complémentaires au sein d'une équipe (action, réflexion, relation) afin d'équilibrer les collectifs de travail."
+      },
+      {
+        "terme": "Biais du marteau",
+        "definition": "Tendance à analyser ou traiter tous les problèmes avec le même outil, réflexe ou prisme métier habituel."
+      },
+      {
+        "terme": "Conditions dégradées acceptées",
+        "definition": "Approche consistant à compenser une équipe imposée ou déséquilibrée par des règles explicites et partagées (décisions, votes, jalons) plutôt que de subir les biais."
+      },
+      {
+        "terme": "Arbre des talents",
+        "definition": "Démarche d'introspection articulée en trois niveaux (racines, tronc, branches) pour relier parcours, forces et valeurs actuelles, et perspectives d'évolution."
+      },
+      {
+        "terme": "Écoute active",
+        "definition": "Posture d'écoute attentive et non intrusive visant à comprendre le besoin réel de l'interlocuteur sans imposer ses propres hypothèses."
+      },
+      {
+        "terme": "Syndrome du canard",
+        "definition": "Décalage entre une apparence calme en surface et un effort ou une tension soutenue en profondeur pouvant mener à l'épuisement ou à une réaction brusque."
+      },
+      {
+        "terme": "Distribution forcée",
+        "definition": "Mode d'évaluation répartissant les personnes selon des quotas prédéfinis plutôt que selon la réalité opérationnelle et collective du travail."
+      },
+      {
+        "terme": "Positionnement de niche",
+        "definition": "Choix de cibler des contextes ou organisations spécifiques valorisant particulièrement une expertise ou un parcours singulier."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Ajuster sa communication selon les profils [[DISC]] : aller droit aux faits et options pour un profil Dominant, soigner le lien et le contexte pour un Influent, sécuriser et expliquer le sens pour un Stable, et apporter preuves et structure pour un Consciencieux.",
+      "2. Équilibrer l'équipe et poser des règles : croiser les rôles via [[Belbin]] lorsque possible et instaurer des règles claires en [[Conditions dégradées acceptées]] pour limiter le [[Biais du marteau]].",
+      "3. Structurer l'introspection avec l'[[Arbre des talents]] : relier racines (passé et fondations), tronc (forces et valeurs) et branches (aspirations évolutives) en visant un [[Positionnement de niche]] pertinent.",
+      "4. Pratiquer l'[[Écoute active]] et prévenir l'usure : recueillir le besoin réel avant de proposer des solutions et repérer les signaux de surcharge ([[Syndrome du canard]]) ou les effets contre-productifs d'une [[Distribution forcée]]."
+    ],
+    "exemples_et_cas": [
+      "Multiplicité des angles d'analyse : face à un incident, différents métiers ou profils perçoivent des causes distinctes (formation, signalétique, organisation, relations), montrant l'intérêt de croiser les regards.",
+      "Présentation adaptée à l'auditoire : noyer des interlocuteurs pressés ou orientés décision sous un tableau exhaustif fait perdre l'essentiel du message.",
+      "Posture de leadership et contexte : l'efficacité d'un style de pilotage dépend du contexte et de l'équipe (cadre industriel, équipe plus autonome ou en projet), sans modèle unique figé.",
+      "Nuance entre soi et l'autre : ce qui aide une personne à gérer une épreuve ne convient pas nécessairement à un autre membre de l'équipe."
+    ],
+    "points_de_vigilance": [
+      "Ne pas figer les personnes dans des étiquettes comportementales définitives ni confondre profil comportemental et diagnostic clinique.",
+      "Éviter les équipes trop homogènes qui manquent de complémentarité ou bloquent sur l'analyse et les désaccords.",
+      "Ne pas traiter le stress ou le mal-être uniquement par des mesures individuelles si le cadre de travail ou la charge est en cause."
+    ],
+    "actions_pratiques": [
+      "Adapter le format et le niveau de détail de ses échanges (réunions, mails, présentations) au profil et aux attentes de l'interlocuteur.",
+      "Utiliser l'[[Écoute active]] en cadrage de projet pour faire émerger les besoins réels et poser des règles explicites de fonctionnement en équipe."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les quatre tendances du modèle DISC et les deux axes qui les organisent ?",
+      "reponse": "Dominant, Influent, Stable et Consciencieux, répartis selon les axes Extraversion/Introversion et Tâches/Relations."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Le ==biais du marteau== désigne la tendance à aborder tous les problèmes avec le même outil ou prisme métier."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Que signifie l'approche des 'conditions dégradées acceptées' en gestion de projet ?",
+      "reponse": "Compensers une équipe déséquilibrée ou imposée par des règles explicites et partagées (décisions, votes, jalons) en tenant compte des biais présents."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "L'==arbre des talents== structure la réflexion sur soi en trois parties : les racines (passé/fondations), le tronc (forces/valeurs) et les branches (aspirations/avenir)."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quel risque décrit le 'syndrome du canard' dans une équipe ou un projet ?",
+      "reponse": "Le fait de paraître calme en surface tout en accumulant une charge ou une tension importante en profondeur, avec un risque d'épuisement ou de rupture."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "L'==écoute active== consiste à écouter attentivement pour cerner le besoin réel de l'interlocuteur sans imposer ses propres hypothèses."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Comment adapter au mieux sa communication face à un interlocuteur au profil Dominant ?",
+      "options": [
+        "Aller droit au but, rester concis et présenter des faits ainsi que des options de décision",
+        "Commencer par un long historique détaillé avant d'aborder l'enjeu",
+        "Éviter toute prise de décision et multiplier les digressions",
+        "Ne fournir aucune donnée chiffrée quel que soit le contexte"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un profil orienté action et décision apprécie la clarté, la concision et des choix structurés.",
+        "Un long préambule sans enjeu clair risque de faire décrocher un interlocuteur pressé.",
+        "La gestion de projet exige au contraire des décisions claires et assumées.",
+        "Les faits et indicateurs restent utiles lorsqu'ils éclairent la décision."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel est l'intérêt principal de l'inventaire Belbin par rapport à une lecture uniquement comportementale ?",
+      "options": [
+        "Analyser la complémentarité des rôles au sein d'une équipe (action, réflexion, relation)",
+        "Imposer un quota fixe de personnes à écarter chaque année",
+        "Remplacer la définition des objectifs du projet",
+        "Prédire avec certitude la durée exacte de chaque tâche"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : Belbin aide à composer et comprendre les équilibres de rôles dans un collectif.",
+        "Cela correspond à une logique de distribution forcée, pas à Belbin.",
+        "Les rôles d'équipe ne remplacent pas le cadrage des objectifs du projet.",
+        "L'estimation du travail relève d'autres méthodes et de l'expérience de l'équipe."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Que faut-il éviter lorsqu'on pratique l'écoute active en cadrage de projet ?",
+      "options": [
+        "Projeter ses propres certitudes ou solutions avant d'avoir compris le besoin réel",
+        "Reformuler et vérifier ce que l'interlocuteur souhaite accomplir",
+        "Laisser l'autre exprimer ses contraintes et priorités",
+        "Poser des questions ouvertes pour clarifier le contexte"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : imposer trop vite son propre angle fait passer à côté du besoin réel de l'interlocuteur.",
+        "La reformulation et la vérification aident à aligner la compréhension.",
+        "Recueillir les contraintes et priorités est essentiel dès le cadrage.",
+        "Les questions ouvertes facilitent l'exploration du besoin."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cadrer un projet avec des profils et priorités divergents",
+    "contexte": "Lors du lancement d'un projet transverse, un sponsor très directif exige une décision rapide, un membre très analytique réclame une documentation exhaustive avant tout échange et un collaborateur discret semble accumuler une forte pression face à l'évolution des méthodes.",
+    "questions": [
+      "Comment adapter ta communication à chacun de ces profils dès les premiers échanges ?",
+      "Quelles règles et pratiques mettre en place pour sécuriser le besoin réel et prévenir l'épuisement de l'équipe ?"
+    ],
+    "pistes_analyse": [
+      "Synthétiser les options et enjeux pour le profil directif, fournir des éléments structurés et factuels au profil analytique, et rassurer / clarifier le cadre pour le profil plus discret.",
+      "Pratiquer l'écoute active pour cerner les vrais besoins, poser des règles de décision claires en conditions dégradées et surveiller les signaux de surcharge."
+    ]
+  }
+}
