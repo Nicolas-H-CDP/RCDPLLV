@@ -7,7 +7,28 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-08-1",
+      "titre": "Événements, rôles et limites de Scrum",
+      "image": "assets/images/agile/08-sketchnote-1.png",
+      "legende": "Synthèse visuelle : timeboxes des événements Scrum sur 30 jours, rétrospective en 5 étapes et ROTI, rôles de l'Équipe Scrum, accountability, Definition of Done, limites et approches complémentaires.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Sprint",
+        "Sprint Planning",
+        "Daily Scrum",
+        "Sprint Review",
+        "Sprint Retrospective",
+        "Product Owner",
+        "Scrum Master",
+        "Développeur",
+        "Accountability",
+        "Definition of Done",
+        "ROTI"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "Les événements [[Scrum]] (Sprint Planning, Daily Scrum, Sprint Review, Sprint Retrospective) cadencent l'inspection du [[Produit]] et du fonctionnement de l'équipe dans des [[Timebox|timeboxes]] strictes.",

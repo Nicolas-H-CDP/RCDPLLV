@@ -7,7 +7,26 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-07-1",
+      "titre": "Événements Scrum, planification et culture d'équipe",
+      "image": "assets/images/agile/07-sketchnote-1.png",
+      "legende": "Synthèse visuelle : Sprint Planning (Pourquoi, Quoi, Comment), Sprint Goal, Sprint Backlog, Timebox, Daily Scrum (15 min max), Pair/Mob Programming, Règle des deux pieds et PM² Agile.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Timebox",
+        "Sprint Planning",
+        "Sprint Backlog",
+        "Sprint Goal",
+        "Daily Scrum",
+        "Pair Programming",
+        "Mob Programming",
+        "Règle des deux pieds",
+        "PM² Agile"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "Le [[Sprint Planning]] structure le Pourquoi, le Quoi et le Comment d'un [[Sprint]] dans une [[Timebox]] bornée pour aboutir au [[Sprint Backlog]] et à un [[Sprint Goal]] clair.",

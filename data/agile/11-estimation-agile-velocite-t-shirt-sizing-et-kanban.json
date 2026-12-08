@@ -7,7 +7,27 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-11-1",
+      "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
+      "image": "assets/images/agile/11-sketchnote-1.png",
+      "legende": "Synthèse visuelle : Story points et 4 facteurs d'effort, Fibonacci, T-shirt sizing, vélocité, stabilité Scrum vs Scrum But, cône d'incertitude, flux tiré Kanban, WIP limits et classes de service.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Story point",
+        "Vélocité",
+        "T-shirt sizing",
+        "Epic",
+        "Scrum",
+        "Scrum But",
+        "Kanban",
+        "WIP limit",
+        "Classe de service",
+        "Cône d'incertitude"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "L'estimation relative en [[Story point|story points]] évalue l'effort collectif à partir de quatre facteurs ([[Complexité]], [[Risque]], [[Répétition]], [[Incertitude]]) sur une échelle non linéaire, sans dépendre d'un temps individuel.",

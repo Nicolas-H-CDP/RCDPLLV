@@ -7,7 +7,24 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-10-1",
+      "titre": "Sens du travail, structuration du backlog et estimation agile",
+      "image": "assets/images/agile/10-sketchnote-1.png",
+      "legende": "Synthèse visuelle : Cercle d'or (Pourquoi), hiérarchie du backlog, format de User story, critères d'acceptation, Gherkin, repères INVEST, estimation par comparaison relative et Refinement.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Cercle d'or",
+        "User story",
+        "Epic",
+        "Critère d'acceptation",
+        "Gherkin",
+        "INVEST",
+        "Estimation par comparaison relative"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "Partir du « pourquoi » (le sens et le besoin utilisateur) renforce l'adhésion et guide le [[Sprint planning]] comme la rédaction des [[User story|user stories]].",

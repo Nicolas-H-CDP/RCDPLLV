@@ -7,7 +7,25 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-06-1",
+      "titre": "Mise en pratique de l'itération et fondements de Scrum",
+      "image": "assets/images/agile/06-sketchnote-1.png",
+      "legende": "Synthèse visuelle : atelier Ball Point Game, boucle PDCA, goulot d'étranglement, piliers de l'empirisme Scrum (Transparence, Inspection, Adaptation), Sprint, 5 valeurs et auto-organisation.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Ball Point Game",
+        "Goulot d'étranglement",
+        "Scrum",
+        "Empirisme",
+        "Transparence",
+        "Inspection",
+        "Adaptation",
+        "Sprint"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "Expérimenter l'amélioration continue : l'atelier [[Ball Point Game]] illustre concrètement le cycle [[PDCA]] ([[Roue de Deming]]) en estimant, exécutant dans un temps limité, inspectant et ajustant l'organisation du flux pour réduire les [[Goulot d'étranglement|goulots d'étranglement]].",

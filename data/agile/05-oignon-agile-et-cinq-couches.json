@@ -7,7 +7,22 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-05-1",
+      "titre": "L'Oignon Agile et les 5 couches de l'Agilité",
+      "image": "assets/images/agile/05-sketchnote-1.png",
+      "legende": "Synthèse visuelle : couches de l'Oignon Agile (état d'esprit, valeurs, principes, pratiques, outils), agilité de façade vs incarnée, motivation intrinsèque, rythme soutenable et rétrospective.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Agilité",
+        "Manifeste Agile",
+        "Rythme soutenable",
+        "Rétrospective",
+        "Motivation intrinsèque"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "Le modèle de l'Oignon Agile représente l'[[Agilité]] en couches concentriques allant des fondations profondes vers les éléments visibles au quotidien.",

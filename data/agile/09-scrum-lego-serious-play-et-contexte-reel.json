@@ -7,7 +7,28 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-09-1",
+      "titre": "Cadre Scrum, Lego Serious Play et gestion de projet en contexte réel",
+      "image": "assets/images/agile/09-sketchnote-1.png",
+      "legende": "Synthèse visuelle : rituels et flux Scrum, atelier Lego Serious Play, indicateur ROTI, gouvernance hybride (PM2, AgileIPM) et gestion des absences ou incidents en production.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Scrum",
+        "Sprint",
+        "Product backlog",
+        "Sprint backlog",
+        "Daily scrum",
+        "Incrément",
+        "Definition of done",
+        "Lego serious play",
+        "PM2",
+        "AgileIPM",
+        "ROTI"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "[[Scrum]] est un cadre léger orienté produit par [[Sprint|sprints]] (30 jours maximum), articulé autour du [[Product backlog]], du [[Sprint backlog]], du [[Daily scrum]] (15 minutes maximum) et d'un [[Incrément]] conforme à la [[Definition of done]].",

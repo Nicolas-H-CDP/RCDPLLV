@@ -7,7 +7,23 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "sketchnotes": [
+    {
+      "id": "sk-agile-12-1",
+      "titre": "Planning Poker, suivi de Sprint, Story mapping et MVP",
+      "image": "assets/images/agile/12-sketchnote-1.png",
+      "legende": "Synthèse visuelle : déroulement du Planning Poker, Burndown chart vs Burn-up chart, validation continue, Story mapping, MVP et approche itérative et incrémentale.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Planning Poker",
+        "Burndown chart",
+        "Burn-up chart",
+        "Story mapping",
+        "MVP",
+        "Approche itérative et incrémentale"
+      ]
+    }
+  ],
   "resume": {
     "tldr": [
       "Le [[Planning Poker]] repose sur un vote simultané et la discussion des valeurs extrêmes pour faire émerger les hypothèses implicites et converger vers une estimation partagée.",
