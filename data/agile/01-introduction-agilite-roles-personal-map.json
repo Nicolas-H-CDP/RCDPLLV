@@ -7,7 +7,19 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/agile/01-global.jpg",
+    "titre": "01. Introduction à l'Agilité, rôles clés & Personal Map",
+    "legende": "Vue d'ensemble : Coach agile vs Scrum Master, ancrage pratique au-delà de la théorie et cartographie Personal Map."
+  },
+  "sketchnotes": [
+    {
+      "section": "tldr",
+      "image": "assets/visuels/agile/01-global.jpg",
+      "titre": "Synthèse visuelle du module 01",
+      "legende": "Repères essentiels sur les rôles agiles, l'apprentissage terrain et la Personal Map."
+    }
+  ],
   "resume": {
     "tldr": [
       "Distinguer les postures agiles : le [[Coach agile]] intervient de façon transversale ou externe pour observer, former et accompagner la transformation culturelle, tandis que le [[Scrum Master]] agit au quotidien avec l'équipe pour faciliter la méthode et lever les obstacles.",
