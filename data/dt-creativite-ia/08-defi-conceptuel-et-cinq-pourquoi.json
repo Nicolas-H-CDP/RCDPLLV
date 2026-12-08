@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/08-global.jpg",
+    "titre": "08. Défi conceptuel et analyse des causes racines par les cinq pourquoi",
+    "legende": "Repères essentiels : formulation du défi conceptuel par verbes d'action, progression séquentielle et analyse des causes racines par les 5 Pourquoi."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-08-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/08-global.jpg",
+      "titre": "Synthèse visuelle du module 08",
+      "legende": "Repères essentiels : formulation du défi conceptuel par verbes d'action, progression séquentielle et analyse des causes racines par les 5 Pourquoi."
+    }
+  ],
   "resume": {
     "tldr": [
       "L'explication du problème à résoudre se structure en points numérotés commençant chacun par un verbe d'action afin de poser un [[Défi conceptuel]] clair et sans ambiguïté.",

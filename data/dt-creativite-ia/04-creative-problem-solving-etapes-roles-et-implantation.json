@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/04-global.jpg",
+    "titre": "04. Creative Problem Solving (CPS) : rôles, étapes et implantation",
+    "legende": "Repères essentiels : rôles client/facilitateur/groupe ressource, clarification/transformation/implantation CPS, PPCo et plan d'action coopératif."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-04-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/04-global.jpg",
+      "titre": "Synthèse visuelle du module 04",
+      "legende": "Repères essentiels : rôles client/facilitateur/groupe ressource, clarification/transformation/implantation CPS, PPCo et plan d'action coopératif."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le [[Creative Problem Solving]] ([[CPS]]) structure la résolution de problèmes complexes et évolutifs jusqu'à l'action concrète, en s'appuyant sur trois rôles : **client**, **facilitateur** et **groupe ressource**.",

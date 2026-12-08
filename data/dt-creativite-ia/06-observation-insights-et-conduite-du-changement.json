@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/06-global.jpg",
+    "titre": "06. Observation, insights et conduite du changement en design thinking",
+    "legende": "Repères essentiels : captation d'insights, ciblage des actions utiles, petits groupes pluridisciplinaires et conduite du changement."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-06-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/06-global.jpg",
+      "titre": "Synthèse visuelle du module 06",
+      "legende": "Repères essentiels : captation d'insights, ciblage des actions utiles, petits groupes pluridisciplinaires et conduite du changement."
+    }
+  ],
   "resume": {
     "tldr": [
       "L'empathie s'appuie sur l'observation physique et digitale, l'échange ouvert plutôt que le questionnaire fermé et la captation d'[[Insight]]s (besoins implicites, émotions et frictions).",

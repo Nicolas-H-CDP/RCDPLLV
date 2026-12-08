@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/03-global.jpg",
+    "titre": "03. Profils MBTI, complémentarité d'équipe et garde-fous de pilotage",
+    "legende": "Repères essentiels : axes MBTI / 16Personalities, complémentarité d'équipe, timeboxing, priorisation MoSCoW et prévention du scope creep."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-03-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/03-global.jpg",
+      "titre": "Synthèse visuelle du module 03",
+      "legende": "Repères essentiels : axes MBTI / 16Personalities, complémentarité d'équipe, timeboxing, priorisation MoSCoW et prévention du scope creep."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le fonctionnement à l'urgence peut mobiliser une forte énergie ponctuelle mais expose à la fatigue en collectif ; structurer en amont (découpage point par point, [[Timeboxing]], [[MoSCoW]], [[Prompt|prompts]]) et limiter le [[Scope creep]] sécurise la livraison.",

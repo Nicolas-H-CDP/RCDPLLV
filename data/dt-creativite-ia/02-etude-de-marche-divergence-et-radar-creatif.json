@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/02-global.jpg",
+    "titre": "02. Étude de marché, divergence créative et radar créatif",
+    "legende": "Repères essentiels : divergence sans censure, étude de marché qualitative/quantitative, prix psychologique, radar créatif et posture Servant Leader."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-02-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/02-global.jpg",
+      "titre": "Synthèse visuelle du module 02",
+      "legende": "Repères essentiels : divergence sans censure, étude de marché qualitative/quantitative, prix psychologique, radar créatif et posture Servant Leader."
+    }
+  ],
   "resume": {
     "tldr": [
       "La recherche d'idées dissocie cadrage, [[Divergence]] ([[Brainstorming]] sans critique ni censure, en dépassant les premières idées banales et en favorisant la sérendipité) et sélection, en écartant la posture critique des [[Six chapeaux de Bono]] pendant l'idéation.",

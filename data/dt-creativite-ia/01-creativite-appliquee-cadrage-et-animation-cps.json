@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/01-global.jpg",
+    "titre": "01. Créativité appliquée, cadrage initial et animation d'ateliers créatifs (CPS)",
+    "legende": "Repères essentiels : cadrage CPS, règle « Oui, et... », QQOQCCP, séparation divergence/convergence, World Café, Six chapeaux de Bono et Vote 21."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-01-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/01-global.jpg",
+      "titre": "Synthèse visuelle du module 01",
+      "legende": "Repères essentiels : cadrage CPS, règle « Oui, et... », QQOQCCP, séparation divergence/convergence, World Café, Six chapeaux de Bono et Vote 21."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le [[Creative Problem Solving]] (CPS) dépasse le simple [[Brainstorming]] en accompagnant l'[[Intelligence collective]] d'un groupe hétérogène (idéalement 10+ personnes) depuis la clarification du cadre jusqu'au plan d'action opérationnel, grâce à la confidentialité, au droit à l'essai-erreur et à la posture « Oui, et... ».",

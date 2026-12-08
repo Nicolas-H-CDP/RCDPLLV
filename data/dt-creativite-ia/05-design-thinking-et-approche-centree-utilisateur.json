@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/05-global.jpg",
+    "titre": "05. Design thinking et approche centrée sur l'utilisateur final",
+    "legende": "Repères essentiels : processus itératif en 5 étapes, observation terrain, distinction utilisateur/acheteur et prototypage rapide."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-05-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/05-global.jpg",
+      "titre": "Synthèse visuelle du module 05",
+      "legende": "Repères essentiels : processus itératif en 5 étapes, observation terrain, distinction utilisateur/acheteur et prototypage rapide."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le [[Design thinking]] recentre le projet sur l'utilisateur final par l'observation, l'immersion et l'échange plutôt que par les habitudes ou l'intuition isolée.",

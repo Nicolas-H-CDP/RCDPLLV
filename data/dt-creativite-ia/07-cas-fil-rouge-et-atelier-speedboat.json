@@ -7,7 +7,20 @@
     "slug": "dt-creativite-ia"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/dt-creativite-ia/07-global.jpg",
+    "titre": "07. Étude de cas fil rouge et atelier Speedboat",
+    "legende": "Repères essentiels : lecture/annotation du cas fil rouge, atelier Speedboat en deux équipes de six et enjeux stratégiques/humains."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-07-1",
+      "section": "tldr",
+      "image": "assets/visuels/dt-creativite-ia/07-global.jpg",
+      "titre": "Synthèse visuelle du module 07",
+      "legende": "Repères essentiels : lecture/annotation du cas fil rouge, atelier Speedboat en deux équipes de six et enjeux stratégiques/humains."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le cas fil rouge (servant de base à la présentation devant le jury) s'aborde d'abord par une lecture attentive, l'annotation des termes clés et une phase d'empathie pour aligner la compréhension avant de choisir les axes.",
