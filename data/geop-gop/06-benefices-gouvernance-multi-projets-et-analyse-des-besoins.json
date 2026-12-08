@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/06-global.jpg",
+    "titre": "06. Bénéfices, gouvernance multi-projets et analyse des besoins",
+    "legende": "Repères essentiels : suivi d'un bénéfice, niveaux projet/programme/portefeuille, remontée de la demande au besoin réel et écoute active."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-06-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/06-global.jpg",
+      "titre": "Synthèse visuelle du module 06",
+      "legende": "Repères essentiels : suivi d'un bénéfice, niveaux projet/programme/portefeuille, remontée de la demande au besoin réel et écoute active."
+    }
+  ],
   "resume": {
     "tldr": [
       "Un [[Bénéfice]] est un gain mesurable suivi via un [[KPI]], une valeur de référence, une cible, une échéance et un responsable, tandis que les projets s'articulent au sein d'un [[Programme]] et d'un [[Portefeuille de projets]].",

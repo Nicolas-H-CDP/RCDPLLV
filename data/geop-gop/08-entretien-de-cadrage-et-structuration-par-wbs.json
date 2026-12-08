@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/08-global.jpg",
+    "titre": "08. Entretien de cadrage et structuration d'un projet par la WBS",
+    "legende": "Repères essentiels : animation de l'entretien de cadrage, règles de la WBS (100 %, 1 parent), types de découpage et dictionnaire WBS."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-08-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/08-global.jpg",
+      "titre": "Synthèse visuelle du module 08",
+      "legende": "Repères essentiels : animation de l'entretien de cadrage, règles de la WBS (100 %, 1 parent), types de découpage et dictionnaire WBS."
+    }
+  ],
   "resume": {
     "tldr": [
       "Un [[Entretien de cadrage]] efficace s'appuie sur des rôles d'équipe clairs, un objectif d'information défini, des questions ordonnées et une [[Communication non verbale]] soignée, suivis d'un [[Débriefing]].",

@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/01-global.jpg",
+    "titre": "01. Profils comportementaux, communication en projet et posture du chef de projet",
+    "legende": "Repères essentiels : profils DISC, rôles Belbin, écoute active, arbre des talents et vigilance face au biais du marteau."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-01-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/01-global.jpg",
+      "titre": "Synthèse visuelle du module 01",
+      "legende": "Repères essentiels : profils DISC, rôles Belbin, écoute active, arbre des talents et vigilance face au biais du marteau."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le modèle [[DISC]] et l'inventaire [[Belbin]] aident à comprendre les préférences comportementales et la complémentarité des rôles en équipe pour adapter la communication et éviter les angles morts liés au [[Biais du marteau]].",

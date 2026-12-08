@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/04-global.jpg",
+    "titre": "04. Parties prenantes, matrice pouvoir / intérêt et gouvernance de projet",
+    "legende": "Repères essentiels : business case, cartographie des parties prenantes, matrice Pouvoir/Intérêt et révision aux jalons."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-04-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/04-global.jpg",
+      "titre": "Synthèse visuelle du module 04",
+      "legende": "Repères essentiels : business case, cartographie des parties prenantes, matrice Pouvoir/Intérêt et révision aux jalons."
+    }
+  ],
   "resume": {
     "tldr": [
       "La [[Gestion de projet prédictive]] encadre les projets à périmètre, coût et délai définis selon le [[Triangle d'or]], tandis que l'[[Agile]] convient aux contextes [[VUCA]] ou évolutifs ; un [[Business case]] et un [[Benchmarking]] permettent de vérifier la pertinence dès le départ.",

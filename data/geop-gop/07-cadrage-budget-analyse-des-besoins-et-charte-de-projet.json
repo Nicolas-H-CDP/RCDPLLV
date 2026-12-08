@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/07-global.jpg",
+    "titre": "07. Cadrage, budget, analyse des besoins et charte de projet",
+    "legende": "Repères essentiels : suivi budgétaire, distinction besoin/contrainte/donnée/exigence/solution, priorisation MoSCoW et charte de projet."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-07-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/07-global.jpg",
+      "titre": "Synthèse visuelle du module 07",
+      "legende": "Repères essentiels : suivi budgétaire, distinction besoin/contrainte/donnée/exigence/solution, priorisation MoSCoW et charte de projet."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le pilotage s'adapte au contexte : [[Approche prédictive|approche prédictive]] ([[Waterfall]], [[PMI]], [[PRINCE2]]) lorsque l'objectif, le coût et le délai sont cadrés, ou [[Approche itérative|approche itérative]] ([[Agile]]) lorsque la visibilité est faible avec flexibilité sur le temps ou le budget, en contrôlant par triangulation des dépenses et de l'avancement.",

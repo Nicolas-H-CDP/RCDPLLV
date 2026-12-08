@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/03-global.jpg",
+    "titre": "03. Architecture du projet prédictif (WBS), gouvernance et dynamique d'équipe",
+    "legende": "Repères essentiels : séquence de préparation WBS, rôles de gouvernance (sponsor, COPIL, client) et biais d'équipe."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-03-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/03-global.jpg",
+      "titre": "Synthèse visuelle du module 03",
+      "legende": "Repères essentiels : séquence de préparation WBS, rôles de gouvernance (sponsor, COPIL, client) et biais d'équipe."
+    }
+  ],
   "resume": {
     "tldr": [
       "En préparation de projet prédictif, la finalisation suit une chaîne logique (besoins, [[WBS]], équipe, planning, risques, gestion du changement, puis budget final) afin que chaque décision aval reflète les coûts et contraintes réels.",

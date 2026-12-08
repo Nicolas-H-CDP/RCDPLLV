@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/02-global.jpg",
+    "titre": "02. Cadrage, causes d'échec et approches prédictif vs agile",
+    "legende": "Repères essentiels : triangle d'or, objectifs SMART, pièges FOUPOUDAV et scope creeping, et comparaison prédictif vs agile."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-02-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/02-global.jpg",
+      "titre": "Synthèse visuelle du module 02",
+      "legende": "Repères essentiels : triangle d'or, objectifs SMART, pièges FOUPOUDAV et scope creeping, et comparaison prédictif vs agile."
+    }
+  ],
   "resume": {
     "tldr": [
       "Le [[Triangle d'or]] (objectif/périmètre, délai, coût) encadre un projet temporaire, et le chef de projet doit vérifier le réalisme dès le lancement pour éviter les projets [[FOUPOUDAV]] et les dérives de [[Scope creeping]] en posant des [[Objectif SMART|objectifs SMART]].",

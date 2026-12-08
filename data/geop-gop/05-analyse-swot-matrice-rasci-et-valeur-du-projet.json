@@ -7,7 +7,20 @@
     "slug": "geop-gop"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/geop-gop/05-global.jpg",
+    "titre": "05. Analyse SWOT, matrice RASCI et valeur du projet",
+    "legende": "Repères essentiels : matrice SWOT, grille RASCI (1 seul A et au moins 1 R), pilotage par la valeur et esprit critique."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-05-1",
+      "section": "tldr",
+      "image": "assets/visuels/geop-gop/05-global.jpg",
+      "titre": "Synthèse visuelle du module 05",
+      "legende": "Repères essentiels : matrice SWOT, grille RASCI (1 seul A et au moins 1 R), pilotage par la valeur et esprit critique."
+    }
+  ],
   "resume": {
     "tldr": [
       "La [[Matrice SWOT]] croise les facteurs internes (forces et faiblesses) et externes (opportunités et menaces), y compris la concurrence élargie, pour orienter la stratégie (exploiter, corriger, se protéger ou renoncer).",
