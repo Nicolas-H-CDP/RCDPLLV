@@ -452,27 +452,113 @@
       color: var(--text-muted);
     }
 
+    /* Vignette intégrée dans le résumé */
     .sketchnote-box {
       margin-top: 1rem;
       background: var(--bg-elev);
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
-      padding: 0.9rem;
+      padding: 0.85rem;
+    }
+    .sketchnote-head {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 0.5rem;
+      margin-bottom: 0.35rem;
+    }
+    .zoom-hint {
+      font-size: 0.74rem;
+      color: var(--accent);
+      background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3);
+      padding: 0.14rem 0.5rem;
+      border-radius: 999px;
+      white-space: nowrap;
     }
     .sketchnote-box img {
       max-width: 100%;
-      max-height: 360px;
+      max-height: 220px;
+      width: 100%;
       object-fit: contain;
       display: block;
-      margin: 0.5rem auto;
+      margin: 0.45rem auto 0;
       border-radius: 8px;
       cursor: zoom-in;
       background: #fff;
+      padding: 0.35rem;
     }
     .sketchnote-caption {
       font-size: 0.84rem;
       color: var(--text-muted);
-      margin-top: 0.45rem;
+      margin-top: 0.55rem;
+    }
+
+    /* Vue "Le cours en image" (Global + Grille de mini-vignettes) */
+    .visual-hero-card {
+      background: var(--bg-card);
+      border: 1px solid var(--accent);
+      border-radius: var(--radius);
+      padding: 1.15rem;
+      margin-bottom: 1.15rem;
+    }
+    .visual-hero-card img {
+      width: 100%;
+      max-height: 420px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 10px;
+      padding: 0.45rem;
+      margin: 0.65rem 0;
+      cursor: zoom-in;
+      display: block;
+    }
+    .visual-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      gap: 0.9rem;
+    }
+    .visual-thumb-card {
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      border-radius: var(--radius);
+      padding: 0.85rem;
+      display: flex;
+      flex-direction: column;
+      gap: 0.55rem;
+      cursor: pointer;
+      transition: border-color 0.15s, transform 0.12s, background 0.15s;
+    }
+    .visual-thumb-card:hover {
+      background: var(--bg-card-hover);
+      border-color: var(--accent);
+      transform: translateY(-2px);
+    }
+    .visual-thumb-card img {
+      width: 100%;
+      height: 155px;
+      object-fit: contain;
+      background: #fff;
+      border-radius: 8px;
+      padding: 0.3rem;
+      display: block;
+    }
+    .visual-thumb-sec {
+      font-size: 0.72rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--accent);
+      font-weight: 700;
+    }
+    .visual-thumb-title {
+      font-size: 0.94rem;
+      font-weight: 700;
+      line-height: 1.3;
+    }
+    .visual-thumb-leg {
+      font-size: 0.8rem;
+      color: var(--text-muted);
+      line-height: 1.4;
     }
 
     .repo-link-btn {
@@ -594,16 +680,19 @@
       background: var(--bg-elev);
       border: 1px solid var(--border);
       border-radius: var(--radius);
-      max-width: 780px;
+      max-width: 880px;
       width: 100%;
-      max-height: 90vh;
+      max-height: 92vh;
       overflow-y: auto;
       padding: 1.3rem;
     }
     .modal-box img {
       max-width: 100%;
+      max-height: 75vh;
+      object-fit: contain;
       border-radius: 8px;
       background: #fff;
+      padding: 0.4rem;
       display: block;
       margin: 0.75rem auto;
     }
@@ -627,6 +716,7 @@
       header.topbar { padding: 0.75rem 0.9rem; }
       .fc-controls button { flex: 1 1 44%; }
       .tabs .action-btn { flex: 1 1 auto; justify-content: center; }
+      .visual-grid { grid-template-columns: 1fr; }
     }
   </style>
 </head>
@@ -669,6 +759,15 @@
       "soft-skills-com": "assets/tiles/soft-skills-communication",
       "outils-financiers": "assets/tiles/finance-budget",
       "coaching-emploi": "assets/tiles/coaching"
+    };
+
+    const SECTION_LABELS = {
+      tldr: "L'essentiel",
+      concepts: "Concepts clés",
+      methodologie_et_outils: "Méthodologie & Outils",
+      exemples_et_cas: "Exemples & Cas",
+      points_de_vigilance: "Points de vigilance",
+      actions_pratiques: "Actions pratiques"
     };
 
     const ICONS = {
@@ -1317,16 +1416,82 @@
       });
     }
 
-    function renderSketchnotesForSection(sectionName) {
-      const list = (state.moduleData.sketchnotes || []).filter(s => s.section === sectionName);
-      if (list.length === 0) return "";
-      return list.map(s => `
+    function normalizeVisualItem(item, fallbackSection = "") {
+      if (!item) return null;
+      const src = item.image || item.src || item.url || "";
+      if (!src) return null;
+      return {
+        image: src,
+        titre: item.titre || item.title || "Support visuel",
+        legende: item.legende || item.description || item.alt || "",
+        section: item.section || fallbackSection
+      };
+    }
+
+    function getModuleVisuals(data) {
+      const d = data || {};
+      const globalRaw = d.visuel_global || d.visual_global || null;
+      const globalVisual = normalizeVisualItem(globalRaw, "global");
+
+      const sectionItems = [];
+      const pushIfValid = (v, secKey) => {
+        const norm = normalizeVisualItem(v, secKey);
+        if (norm) sectionItems.push(norm);
+      };
+
+      // Compatibilité avec le tableau legacy sketchnotes
+      (d.sketchnotes || []).forEach(s => pushIfValid(s, s.section || ""));
+
+      // Nouveau format par section dans d.resume (visuel ou visuels)
+      const secKeys = [
+        "tldr",
+        "concepts",
+        "methodologie_et_outils",
+        "exemples_et_cas",
+        "points_de_vigilance",
+        "actions_pratiques"
+      ];
+      secKeys.forEach(key => {
+        const secVisuel = d[`visuel_${key}`] || d.resume?.[`visuel_${key}`];
+        if (secVisuel) pushIfValid(secVisuel, key);
+        const secVisuels = d[`visuels_${key}`] || d.resume?.[`visuels_${key}`];
+        if (Array.isArray(secVisuels)) secVisuels.forEach(v => pushIfValid(v, key));
+      });
+
+      // Tableau générique d.visuels si utilisé
+      (d.visuels || []).forEach(v => pushIfValid(v, v.section || ""));
+
+      // Déduplication par chemin d'image
+      const seen = new Set();
+      const dedupedSections = sectionItems.filter(item => {
+        if (seen.has(item.image)) return false;
+        seen.add(item.image);
+        return true;
+      });
+
+      const totalCount = (globalVisual ? 1 : 0) + dedupedSections.length;
+      return { globalVisual, sectionVisuals: dedupedSections, totalCount };
+    }
+
+    function renderVisualBoxHtml(vis) {
+      const safeTitle = (vis.titre || "Support visuel").replace(/"/g, "&quot;");
+      return `
         <div class="sketchnote-box">
-          <div style="font-weight:600;font-size:0.9rem;">Sketchnote — ${s.titre}</div>
-          <img class="js-lightbox-img" src="${s.image}" alt="${s.titre}" data-title="${s.titre.replace(/"/g, "&quot;")}" />
-          <div class="sketchnote-caption">${s.legende}</div>
+          <div class="sketchnote-head">
+            <div style="font-weight:600;font-size:0.9rem;">${vis.titre}</div>
+            <span class="zoom-hint">🔍 Cliquer pour agrandir</span>
+          </div>
+          <img class="js-lightbox-img" src="${vis.image}" alt="${safeTitle}" data-title="${safeTitle}" loading="lazy" />
+          ${vis.legende ? `<div class="sketchnote-caption">${vis.legende}</div>` : ""}
         </div>
-      `).join("");
+      `;
+    }
+
+    function renderVisualsForSection(sectionName) {
+      const { sectionVisuals } = getModuleVisuals(state.moduleData);
+      const matches = sectionVisuals.filter(s => s.section === sectionName);
+      if (matches.length === 0) return "";
+      return matches.map(renderVisualBoxHtml).join("");
     }
 
     function openLightbox(src, title) {
@@ -1355,7 +1520,7 @@
         <div class="section-card">
           <h3>L'essentiel en 3 points</h3>
           ${renderList(r.tldr)}
-          ${renderSketchnotesForSection("tldr")}
+          ${renderVisualsForSection("tldr")}
         </div>
 
         <div class="section-card">
@@ -1363,31 +1528,31 @@
           <ul>
             ${concepts.map(c => `<li><strong>${c.terme}</strong> : ${formatConcepts(c.definition, concepts)}</li>`).join("")}
           </ul>
-          ${renderSketchnotesForSection("concepts")}
+          ${renderVisualsForSection("concepts")}
         </div>
 
         <div class="section-card">
           <h3>Méthodologie, Outils & Processus</h3>
           ${renderList(r.methodologie_et_outils)}
-          ${renderSketchnotesForSection("methodologie_et_outils")}
+          ${renderVisualsForSection("methodologie_et_outils")}
         </div>
 
         <div class="section-card">
           <h3>Exemples concrets & Cas évoqués</h3>
           ${renderList(r.exemples_et_cas)}
-          ${renderSketchnotesForSection("exemples_et_cas")}
+          ${renderVisualsForSection("exemples_et_cas")}
         </div>
 
         <div class="section-card">
           <h3>Points de vigilance / Pièges à éviter</h3>
           ${renderList(r.points_de_vigilance)}
-          ${renderSketchnotesForSection("points_de_vigilance")}
+          ${renderVisualsForSection("points_de_vigilance")}
         </div>
 
         <div class="section-card">
           <h3>Actions & À retenir pour la pratique</h3>
           ${renderList(r.actions_pratiques)}
-          ${renderSketchnotesForSection("actions_pratiques")}
+          ${renderVisualsForSection("actions_pratiques")}
         </div>
 
         <div style="display:flex;justify-content:flex-end;margin-top:1rem;">
@@ -1396,6 +1561,47 @@
           </button>
         </div>
       `;
+    }
+
+    function renderVisuelsTab() {
+      const { globalVisual, sectionVisuals } = getModuleVisuals(state.moduleData);
+      if (!globalVisual && sectionVisuals.length === 0) {
+        return `<div class="empty-state">Aucun support visuel ajouté pour ce chapitre pour le moment.</div>`;
+      }
+
+      const globalHtml = globalVisual ? `
+        <div class="visual-hero-card">
+          <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
+            <span class="visual-thumb-sec">Vue globale du chapitre</span>
+            <span class="zoom-hint">🔍 Cliquer pour agrandir</span>
+          </div>
+          <h3 style="font-size:1.12rem;margin-top:0.25rem;">${globalVisual.titre}</h3>
+          <img class="js-lightbox-img" src="${globalVisual.image}" alt="${globalVisual.titre.replace(/"/g, "&quot;")}" data-title="${globalVisual.titre.replace(/"/g, "&quot;")}" loading="lazy" />
+          ${globalVisual.legende ? `<p style="font-size:0.88rem;color:var(--text-muted);">${globalVisual.legende}</p>` : ""}
+        </div>
+      ` : "";
+
+      const gridHtml = sectionVisuals.length > 0 ? `
+        <div style="margin-bottom:0.65rem;font-size:0.88rem;color:var(--text-muted);">
+          Vignettes par notion clé (${sectionVisuals.length}) — cliquez sur une carte pour l'agrandir :
+        </div>
+        <div class="visual-grid">
+          ${sectionVisuals.map(v => {
+            const secLabel = SECTION_LABELS[v.section] || v.section || "Notion clé";
+            const safeTitle = (v.titre || "Support visuel").replace(/"/g, "&quot;");
+            return `
+              <div class="visual-thumb-card js-lightbox-img" data-src="${v.image}" data-title="${safeTitle}">
+                <span class="visual-thumb-sec">${secLabel}</span>
+                <img src="${v.image}" alt="${safeTitle}" loading="lazy" />
+                <div class="visual-thumb-title">${v.titre}</div>
+                ${v.legende ? `<div class="visual-thumb-leg">${v.legende}</div>` : ""}
+              </div>
+            `;
+          }).join("")}
+        </div>
+      ` : "";
+
+      return `${globalHtml}${gridHtml}`;
     }
 
     function renderFlashcardsTab() {
@@ -1553,9 +1759,11 @@
       const prog = loadProgress();
       const mp = getModuleProgress(prog, m.id);
       const hasModProgress = mp.read || mp.fcMastered.length > 0 || mp.quizBest !== null;
+      const visualsInfo = getModuleVisuals(d);
 
       let tabContent = "";
       if (state.tab === "cours") tabContent = renderCoursTab();
+      else if (state.tab === "visuels") tabContent = renderVisuelsTab();
       else if (state.tab === "flashcards") tabContent = renderFlashcardsTab();
       else if (state.tab === "quiz") tabContent = renderQuizTab();
       else if (state.tab === "cas") tabContent = renderCasTab();
@@ -1579,6 +1787,12 @@
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
             <span>Résumé</span>
           </button>
+          ${visualsInfo.totalCount > 0 ? `
+            <button class="action-btn ${state.tab === "visuels" ? "active" : ""}" data-tab="visuels">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
+              <span>Le cours en image (${visualsInfo.totalCount})</span>
+            </button>
+          ` : ""}
           <button class="action-btn ${state.tab === "flashcards" ? "active" : ""}" data-tab="flashcards">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>
             <span>Flashcards (${(d.flashcards || []).length})</span>
@@ -1614,10 +1828,16 @@
         });
       });
 
-      if (state.tab === "cours") {
-        attachCourseHoverHandlers();
-        document.querySelectorAll(".js-lightbox-img").forEach(img => {
-          img.addEventListener("click", () => openLightbox(img.src, img.dataset.title || ""));
+      if (state.tab === "cours" || state.tab === "visuels") {
+        if (state.tab === "cours") attachCourseHoverHandlers();
+        document.querySelectorAll(".js-lightbox-img").forEach(el => {
+          el.addEventListener("click", (e) => {
+            e.stopPropagation();
+            const imgEl = el.tagName === "IMG" ? el : el.querySelector("img");
+            const src = el.dataset.src || (imgEl ? imgEl.src : "");
+            const title = el.dataset.title || (imgEl ? imgEl.alt : "");
+            if (src) openLightbox(src, title);
+          });
         });
         const readBtn = document.getElementById("mark-read-btn");
         if (readBtn) {

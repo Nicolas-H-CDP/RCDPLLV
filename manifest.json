@@ -1,6 +1,7 @@
 {
   "titre": "COMPAS CPD LLV",
   "sousTitre": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
+  "visuelsBasePath": "assets/visuels",
   "categories": [
     {
       "id": "gestion-projet",
@@ -11,6 +12,7 @@
       ],
       "description": "Cadrage, périmètre, planning & jalons\nRisques, coûts, gouvernance & livrables",
       "slug": "geop-gop",
+      "visuelsDir": "assets/visuels/geop-gop",
       "modules": [
         {
           "id": "geop-01",
@@ -71,6 +73,7 @@
       ],
       "description": "Itérations, sprints, backlog & incréments\nRôles, rituels, flux Kanban & valeur",
       "slug": "agile",
+      "visuelsDir": "assets/visuels/agile",
       "modules": [
         {
           "id": "agile-01",
@@ -155,6 +158,7 @@
       ],
       "description": "Empathie, cadrage, divergence & idéation\nPrototypage, tests utilisateurs & créativité",
       "slug": "dt-creativite-ia",
+      "visuelsDir": "assets/visuels/dt-creativite-ia",
       "modules": [
         {
           "id": "dt-01",
@@ -215,6 +219,7 @@
       ],
       "description": "Posture, écoute active, facilitation & feedbacks\nParties prenantes, conflit & leadership",
       "slug": "soft-skills-com",
+      "visuelsDir": "assets/visuels/soft-skills-com",
       "modules": []
     },
     {
@@ -226,6 +231,7 @@
       ],
       "description": "Budget prévisionnel, coûts, marges & trésorerie\nSuivi des écarts, rentabilité & arbitrages",
       "slug": "outils-financiers",
+      "visuelsDir": "assets/visuels/outils-financiers",
       "modules": []
     },
     {
@@ -237,6 +243,7 @@
       ],
       "description": "Objectifs, questionnement, autonomie & cap\nLeviers d'action, posture & progression",
       "slug": "coaching-emploi",
+      "visuelsDir": "assets/visuels/coaching-emploi",
       "modules": []
     }
   ]
