@@ -7,7 +7,19 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/agile/02-global.jpg",
+    "titre": "02. Aux origines de l'Agilité : du Lean au Manifeste Agile",
+    "legende": "Vue d'ensemble : état d'esprit agile, cycle PDCA / roue de Deming, Lean Manufacturing et management visuel."
+  },
+  "sketchnotes": [
+    {
+      "section": "tldr",
+      "image": "assets/visuels/agile/02-global.jpg",
+      "titre": "Synthèse visuelle du module 02",
+      "legende": "Repères essentiels reliant l'état d'esprit agile, PDCA, le Lean et le management visuel."
+    }
+  ],
   "resume": {
     "tldr": [
       "L'[[Agilité]] est un état d'esprit plutôt qu'une méthode figée : elle apporte les fondements et valeurs, là où un [[Framework]] comme [[Scrum]] donne une structure légère et une méthode comme [[Kanban]] cadre le flux de travail.",
@@ -212,3 +224,6 @@
     ]
   }
 }
+```[cite: 7]
+
+On continue avec le chapitre suivant (Agile 03 ou un autre `.md` / `.json`) ?

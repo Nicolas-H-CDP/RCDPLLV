@@ -7,190 +7,204 @@
     "slug": "agile"
   },
   "supports": [],
-  "sketchnotes": [],
+  "visuel_global": {
+    "image": "assets/visuels/agile/03-global.jpg",
+    "titre": "03. Facteurs de succès d'une équipe & Modèle de Lencioni",
+    "legende": "Vue d'ensemble : pyramide des 5 dysfonctionnements de Lencioni, conflits d'idées, modes de décision et dynamique d'équipe."
+  },
+  "sketchnotes": [
+    {
+      "section": "tldr",
+      "image": "assets/visuels/agile/03-global.jpg",
+      "titre": "Synthèse visuelle du module 03",
+      "legende": "Repères essentiels sur la cohésion d'équipe, les décisions collectives et la gestion des changements."
+    }
+  ],
   "resume": {
     "tldr": [
-      "La confiance constitue la base d'une équipe performante : sans elle, les membres évitent les débats francs, s'engagent mollement et perdent de vue les résultats collectifs.",
-      "Le [[Conflit sain]] porte sur les idées et les choix techniques, jamais sur les personnes ; il permet de trancher plus lucidement et d'éviter le faux consensus.",
-      "La [[Résistance au changement]] est une réaction humaine normale face à l'incertitude : il faut sécuriser le cadre et la transparence pour préserver l'engagement et la continuité."
+      "La performance durable d'une équipe repose d'abord sur la [[Confiance]] et la sécurité psychologique : sans confiance à la base, la peur du conflit et le manque d'engagement bloquent la responsabilisation collective.",
+      "Débattre franchement sur les idées ([[Conflit sain]]) est indispensable pour prendre des décisions solides, en distinguant [[Consensus]], [[Compromis]] et [[Consentement]].",
+      "Anticiper la [[Résistance au changement]] et l'impact du [[Turnover]] permet de préserver la dynamique et l'alignement de l'équipe dans la durée."
     ],
     "concepts": [
       {
-        "terme": "Cinq dysfonctions d'une équipe",
-        "definition": "Modèle hiérarchique de Patrick Lencioni décrivant cinq obstacles en cascade : absence de confiance, peur du conflit, manque d'engagement, évitement de la responsabilité et inattention aux résultats."
+        "terme": "Modèle de Lencioni",
+        "definition": "Modèle hiérarchique en cinq niveaux décrivant les dysfonctionnements d'une équipe (absence de confiance, peur du conflit, manque d'engagement, évitement de la responsabilité, inattention aux résultats)."
+      },
+      {
+        "terme": "Confiance",
+        "definition": "Capacité des membres d'une équipe à se montrer vulnérables, à reconnaître leurs limites et à compter les uns sur les autres sans crainte de jugement ou d'attaque."
       },
       {
         "terme": "Conflit sain",
-        "definition": "Confrontation directe, franche et constructive autour des idées, options ou hypothèses, sans attaque personnelle, afin d'aboutir à de meilleures décisions."
-      },
-      {
-        "terme": "Résistance au changement",
-        "definition": "Réaction naturelle de protection face à la nouveauté, à la perte de repères ou à l'instabilité, qui demande de l'écoute et un cadre rassurant."
-      },
-      {
-        "terme": "Intégration continue",
-        "definition": "Pratique régulière d'assemblage et de vérification des travaux de chacun dans un ensemble commun afin de détecter rapidement les écarts et problèmes."
+        "definition": "Confrontation constructive et ouverte d'idées, d'hypothèses et de points de vue visant la meilleure solution pour le collectif, distincte des conflits de personnes."
       },
       {
         "terme": "Consensus",
-        "definition": "Mode de décision collectif recherchant l'adhésion pleine et partagée de tous les membres du groupe."
+        "definition": "Mode de décision où chaque membre adhère pleinement et activement à la décision prise, souvent long à obtenir sur des sujets complexes."
       },
       {
         "terme": "Compromis",
-        "definition": "Mode de décision où chaque partie accepte de céder sur certains points pour parvenir à une solution acceptable mutuellement."
+        "definition": "Mode de décision où chacun cède une partie de sa position pour trouver un terrain d'entente acceptable, parfois au détriment de l'ambition initiale."
       },
       {
         "terme": "Consentement",
-        "definition": "Mode de décision où les membres acceptent une option tant qu'ils n'ont pas d'objection majeure ou bloquante pour l'avancée du groupe."
+        "definition": "Mode de décision issu de la gouvernance partagée où une option est validée tant qu'aucun membre n'émet d'objection raisonnable et argumentée."
+      },
+      {
+        "terme": "Résistance au changement",
+        "definition": "Réaction humaine naturelle face à l'incertitude, à la perte de repères ou à l'évolution des habitudes et des rôles."
+      },
+      {
+        "terme": "Turnover",
+        "definition": "Rotation des membres d'une équipe ou d'une organisation, susceptible d'affecter la mémoire collective, la cohésion et le rythme de livraison."
       }
     ],
     "methodologie_et_outils": [
-      "1. Diagnostiquer la dynamique d'équipe avec les [[Cinq dysfonctions d'une équipe]] : repérer si un blocage d'engagement ou de responsabilité vient en réalité d'un manque de confiance ou d'une peur du conflit.",
-      "2. Favoriser le [[Conflit sain]] : encourager l'expression des désaccords sur les faits et les options de travail tout en maintenant le respect mutuel.",
-      "3. Choisir le bon mécanisme de décision collective : distinguer [[Consensus]], [[Compromis]] et [[Consentement]] lorsque les estimations ou avis divergent.",
-      "4. Sécuriser le cadrage et la transmission des savoirs : documenter les repères essentiels et limiter les ruptures brutales d'équipe."
+      "1. Diagnostiquer la base avant le sommet : repérer quel niveau du [[Modèle de Lencioni]] freine l'équipe avant d'imposer de nouveaux outils ou rituels.",
+      "2. Favoriser le [[Conflit sain]] : poser un cadre bienveillant où l'on challenge les idées et les faits plutôt que les personnes.",
+      "3. Choisir consciemment le mode de décision : recourir au [[Consentement]] pour avancer vite tout en sécurisant les risques, plutôt que de bloquer sur un [[Consensus]] parfait ou un [[Compromis]] tiède.",
+      "4. Accompagner l'intégration et les transitions : soigner l'accueil des nouveaux arrivants et traiter la [[Résistance au changement]] par l'écoute et la clarté du sens."
     ],
     "exemples_et_cas": [
-      "Projet collectif sans cadre stabilisé : l'arrivée tardive de nouveaux membres dans un groupe horizontal sans règles claires a alimenté des remises en cause permanentes et ralenti l'avancée.",
-      "Turnover brutal en cours de projet : le départ soudain d'une équipe complète remplacée par des personnes peu familières du contexte a provoqué une perte de repères et un fort besoin de réexplication.",
-      "Désaccord franc mais sain : exprimer clairement un désaccord technique en toute transparence tout en gardant une relation saine et respectueuse permet d'avancer sans rancœur."
+      "Équipe polie mais silencieuse : des membres qui évitent tout désaccord en réunion pour maintenir une fausse harmonie finissent par valider des décisions floues qu'ils ne soutiennent pas vraiment.",
+      "Décision bloquée vs décision fluide : chercher l'unanimité absolue ([[Consensus]]) ralentit fortement le groupe, alors que valider par [[Consentement]] permet d'expérimenter plus vite."
     ],
     "points_de_vigilance": [
-      "Ne pas confondre [[Résistance au changement]] naturelle et opposition systématique malveillante.",
-      "Expliciter les acronymes dès qu'ils apparaissent pour éviter les malentendus au sein de l'équipe.",
-      "Ne pas imposer un chiffre ou une estimation à la va-vite sans traiter les divergences de fond, sous peine de créer un engagement de façade."
+      "Confondre absence de conflit apparent avec bonne entente : le silence cache souvent de la peur du conflit ou un désaccord non exprimé.",
+      "Réduire la responsabilisation à du flicage individuel : dans une équipe agile, la responsabilité est partagée et orientée vers l'entraide et les résultats collectifs."
     ],
     "actions_pratiques": [
-      "Maintenir la transparence même lorsque l'unanimité n'est pas atteinte, et planifier des temps réguliers de remise à plat.",
-      "Classer les retours d'expérience (succès et difficultés) par grandes familles (humain, cadrage, organisation, dynamique) pour agir de façon ciblée."
+      "Expliciter la règle du jeu de décision ([[Consentement]], [[Compromis]] ou [[Consensus]]) au début d'un atelier ou d'une réunion clé.",
+      "Observer les signaux de [[Turnover]] ou de [[Résistance au changement]] pour adapter l'accompagnement de l'équipe."
     ]
   },
   "flashcards": [
     {
       "id": "fc-01",
       "type": "qa",
-      "question": "Quel est le premier niveau (la base) des cinq dysfonctions d'une équipe selon Lencioni ?",
-      "reponse": "L'absence de confiance, qui empêche les membres de se montrer vulnérables, d'admettre leurs limites ou leurs erreurs et d'échanger franchement."
+      "question": "Quel est le socle fondamental de la pyramide des cinq dysfonctionnements d'une équipe selon Lencioni ?",
+      "reponse": "La confiance : sans confiance mutuelle et sécurité psychologique, les membres n'osent pas exposer leurs doutes ou leurs erreurs, ce qui fragilise tout le reste de la dynamique."
     },
     {
       "id": "fc-02",
       "type": "cloze",
-      "texte": "Un ==conflit sain== consiste à débattre ouvertement des idées et des choix de travail sans attaquer les personnes."
+      "texte": "Un ==conflit sain== porte sur la confrontation constructive des idées et des solutions, sans attaquer les personnes."
     },
     {
       "id": "fc-03",
       "type": "qa",
-      "question": "Quelle nuance distingue le compromis du consentement dans une décision collective ?",
-      "reponse": "Dans le compromis, chacun cède sur une partie de ses souhaits pour se rejoindre ; dans le consentement, on valide une option dès lors qu'il n'y a pas d'objection bloquante."
+      "question": "Quelle différence essentielle distingue le consensus du consentement ?",
+      "reponse": "Le consensus recherche l'adhésion pleine et partagée de tous, tandis que le consentement valide une décision tant qu'aucun membre n'a d'objection raisonnable contre elle."
     },
     {
       "id": "fc-04",
       "type": "cloze",
-      "texte": "La ==résistance au changement== est une réaction naturelle face à l'incertitude ou à la perte de repères."
+      "texte": "Le ==compromis== consiste à faire des concessions mutuelles pour trouver un terrain d'entente, parfois au prix d'une solution moins tranchée."
     },
     {
       "id": "fc-05",
       "type": "qa",
-      "question": "Quel impact a un fort turnover en cours de projet sur la dynamique d'équipe ?",
-      "reponse": "Il entraîne souvent une perte de connaissance du contexte, un ralentissement le temps de réexpliquer et une fragilisation des repères collectifs."
+      "question": "Pourquoi la peur du conflit nuit-elle à l'engagement de l'équipe ?",
+      "reponse": "Parce que si les désaccords ne sont pas débattus ouvertement, chacun garde ses réserves pour soi et n'adhère pas sincèrement aux décisions prises."
     },
     {
       "id": "fc-06",
       "type": "cloze",
-      "texte": "L'==intégration continue== consiste à regrouper et tester régulièrement les contributions afin de détecter tôt les écarts."
+      "texte": "Un ==turnover== élevé fragilise la cohésion, la mémoire partagée et la continuité du rythme de travail de l'équipe."
     },
     {
       "id": "fc-07",
       "type": "qa",
-      "question": "Pourquoi faut-il éviter de plaquer une estimation imposée sans écouter les réserves de l'équipe ?",
-      "reponse": "Parce qu'une décision subie sans adhésion réelle réduit l'engagement et fragilise la fiabilité de l'estimation."
+      "question": "Quel est le sommet de la pyramide de Lencioni et que signifie-t-il ?",
+      "reponse": "L'inattention aux résultats : l'équipe perd de vue l'objectif collectif et les résultats attendus au profit d'intérêts individuels, du statut ou du confort."
     },
     {
       "id": "fc-08",
       "type": "cloze",
-      "texte": "Au sommet des cinq dysfonctions d'une équipe, l'==inattention aux résultats== apparaît lorsque les intérêts individuels passent avant l'objectif commun."
+      "texte": "La ==résistance au changement== est une réaction humaine fréquente lorsque les repères, les habitudes ou les façons de collaborer évoluent."
     }
   ],
   "quiz": [
     {
       "id": "q-01",
-      "question": "Selon le modèle de Lencioni, pourquoi une équipe qui évite tout désaccord a-t-elle du mal à s'engager pleinement ?",
+      "question": "Dans le modèle de Lencioni, quel dysfonctionnement se situe tout en bas (à la base) de la pyramide ?",
       "options": [
-        "Parce que l'absence de débat franc cache souvent un manque de confiance et produit une fausse harmonie",
-        "Parce que les désaccords sont toujours interdits dans une équipe efficace",
-        "Parce que l'engagement ne dépend jamais de la participation aux décisions",
-        "Parce que la confiance n'a aucun lien avec le débat d'idées"
+        "L'inattention aux résultats",
+        "L'évitement de la responsabilité",
+        "L'absence de confiance",
+        "Le manque d'engagement"
       ],
-      "bonne_reponse": 0,
+      "bonne_reponse": 2,
       "explications": [
-        "Bonne réponse : sans confiance ni confrontation constructive des idées, les décisions manquent d'adhésion profonde.",
-        "Le conflit sain sur les idées est au contraire bénéfique lorsqu'il est respectueux.",
-        "Participer et pouvoir s'exprimer renforcent l'engagement sur les décisions prises.",
-        "La confiance est justement le socle qui permet d'exprimer ses doutes et désaccords sans crainte."
+        "L'inattention aux résultats est au sommet de la pyramide.",
+        "L'évitement de la responsabilité se situe juste sous le sommet.",
+        "Bonne réponse : l'absence de confiance est le dysfonctionnement de base qui conditionne tous les autres niveaux.",
+        "Le manque d'engagement arrive après l'absence de confiance et la peur du conflit."
       ]
     },
     {
       "id": "q-02",
-      "question": "Lorsqu'un groupe valide une proposition parce qu'aucun membre n'y oppose d'objection majeure, de quel mode de décision s'agit-il ?",
+      "question": "Quelle situation illustre le mieux un conflit sain ?",
       "options": [
-        "Du consentement",
-        "D'une imposition hiérarchique",
-        "D'un tirage au sort",
-        "D'une absence de décision"
+        "Deux membres critiquent leurs personnalités respectives devant l'équipe",
+        "L'équipe compare objectivement deux options techniques en argumentant leurs avantages et risques",
+        "Personne n'exprime son désaccord pour éviter toute tension visible",
+        "La décision est imposée sans discussion malgré des alertes concrètes"
       ],
-      "bonne_reponse": 0,
+      "bonne_reponse": 1,
       "explications": [
-        "Bonne réponse : le consentement permet d'avancer dès qu'il n'y a pas d'opposition bloquante.",
-        "La décision est prise collectivement selon une règle d'acceptation, pas imposée d'en haut.",
-        "Aucun tirage au sort n'est évoqué ici.",
-        "Une décision est bien actée pour permettre au groupe de progresser."
+        "Les attaques personnelles relèvent du conflit destructeur, pas d'un conflit sain.",
+        "Bonne réponse : un conflit sain confronte les idées et les faits pour faire émerger la meilleure décision.",
+        "Éviter tout désaccord correspond à la peur du conflit et à une harmonie artificielle.",
+        "Ignorer les alertes et imposer sans échange nuit à l'engagement collectif."
       ]
     },
     {
       "id": "q-03",
-      "question": "Quelle pratique aide à limiter l'impact d'un changement d'équipe ou d'un manque de cadrage en cours de route ?",
+      "question": "Quelle caractérisation correspond le mieux à la décision par consentement ?",
       "options": [
-        "Garder toutes les informations dans la tête d'une seule personne",
-        "Clarifier le cadre, partager les repères clés et maintenir une communication transparente",
-        "Ignorer les signaux de fatigue ou d'incompréhension",
-        "Changer les règles du jeu chaque jour sans prévenir"
+        "Une décision prise uniquement par le manager sans consulter l'équipe",
+        "Une décision validée parce qu'aucun membre n'oppose d'objection raisonnable",
+        "Une décision qui exige que chacun soit enthousiaste à 100 % sur tous les détails",
+        "Un tirage au sort pour départager deux propositions"
       ],
       "bonne_reponse": 1,
       "explications": [
-        "Centraliser l'information chez une seule personne augmente le risque de blocage en cas d'absence ou de départ.",
-        "Bonne réponse : un cadre clair et une transparence régulière sécurisent l'équipe et facilitent l'intégration.",
-        "Ignorer les signaux d'alerte aggrave les tensions et les retards.",
-        "Des changements permanents sans repères entretiennent l'instabilité."
+        "Une décision unilatérale n'est pas un consentement collectif.",
+        "Bonne réponse : le consentement repose sur l'absence d'objection raisonnable, ce qui permet d'avancer efficacement.",
+        "Cela décrit plutôt l'exigence d'un consensus complet.",
+        "Le tirage au sort ne repose pas sur l'évaluation collective des objections."
       ]
     },
     {
       "id": "q-04",
-      "question": "Qu'est-ce qui caractérise un conflit sain au sein d'une équipe projet ?",
+      "question": "Quel effet un fort turnover peut-il avoir sur une équipe projet ?",
       "options": [
-        "Des attaques personnelles pour avoir le dernier mot",
-        "Un échange direct et respectueux centré sur les idées, les faits et les options",
-        "Le silence total malgré des désaccords profonds",
-        "Le refus systématique d'écouter le point de vue des autres"
+        "Il supprime automatiquement tout besoin de documentation ou d'intégration",
+        "Il peut ralentir la dynamique collective et faire perdre des repères partagés",
+        "Il garantit une augmentation immédiate de la confiance mutuelle",
+        "Il rend inutile la clarification des rôles"
       ],
       "bonne_reponse": 1,
       "explications": [
-        "Les attaques personnelles détruisent la confiance et n'ont rien de sain.",
-        "Bonne réponse : le conflit sain confronte les arguments et options de manière constructive.",
-        "Le silence traduit plutôt la peur du conflit ou le manque de confiance.",
-        "L'écoute et la transparence sont indispensables pour que le débat soit fécond."
+        "Au contraire, l'arrivée et le départ de membres exigent un accueil et un partage de contexte soignés.",
+        "Bonne réponse : le turnover peut perturber la cohésion, la continuité et les acquis collectifs.",
+        "La confiance se construit dans la durée et peut être fragilisée par la rotation des membres.",
+        "La clarté des rôles est d'autant plus importante lorsque l'équipe évolue."
       ]
     }
   ],
   "etude_de_cas": {
-    "titre": "Recomposer la cohésion après une réorganisation d'équipe",
-    "contexte": "Deux nouveaux membres rejoignent une équipe projet en cours de route tandis qu'un membre clé quitte le projet. Les discussions deviennent prudentes, certains n'osent plus exprimer leurs doutes sur le planning et les décisions semblent prises à moitié.",
+    "titre": "Réunions sans décisions et tensions latentes dans une équipe agile",
+    "contexte": "Une équipe projet réunie depuis deux mois se montre très courtoise lors des points d'avancement, mais les décisions traînent, certains engagements ne sont pas tenus sans que personne n'en parle ouvertement, et deux départs récents ont laissé l'équipe un peu désorientée.",
     "questions": [
-      "Quelles dysfonctions du modèle de Lencioni risquent de s'installer dans cette situation ?",
-      "Comment relancer la confiance, le débat d'idées constructif et la clarté des engagements ?"
+      "Quels niveaux du modèle de Lencioni semblent touchés dans cette situation ?",
+      "Quelles actions concrètes mettre en place pour relancer la confiance, les débats d'idées et la prise de décision ?"
     ],
     "pistes_analyse": [
-      "Observer la base (confiance et sécurité psychologique) et la peur du conflit avant de travailler l'engagement et la responsabilité mutuelle.",
-      "Reclarifier les repères du projet, favoriser l'expression ouverte des risques et convenir d'une règle de décision transparente."
+      "Identifier la peur du conflit, le manque d'engagement et l'évitement de la responsabilité, liés à une confiance encore fragile et à l'impact du turnover.",
+      "Instaurer un espace d'échange sécurisé, clarifier les engagements et adopter des modalités de décision explicites (comme le consentement) et un onboarding structuré."
     ]
   }
 }
