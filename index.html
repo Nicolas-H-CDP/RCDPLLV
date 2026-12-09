@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>COMPAS CPD LLV — Révisions Chef de projet</title>
+  <title>COMPAS CDP — La boussole du Chef de Projet</title>
   <style>
     :root {
       --bg: #0f1117;
@@ -27,13 +27,30 @@
       --radius-sm: 9px;
     }
 
-    * { box-sizing: border-box; margin: 0; padding: 0; }
+    *, *::before, *::after {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html, body {
+      width: 100%;
+      max-width: 100%;
+      overflow-x: clip;
+    }
+
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background: var(--bg);
       color: var(--text);
       line-height: 1.6;
       min-height: 100vh;
+      overflow-wrap: break-word;
+      word-wrap: break-word;
+    }
+
+    img, svg {
+      max-width: 100%;
     }
 
     a { color: var(--accent); text-decoration: none; }
@@ -46,6 +63,7 @@
       border-radius: var(--radius-sm);
       padding: 0.55rem 0.95rem;
       cursor: pointer;
+      max-width: 100%;
       transition: background 0.15s, border-color 0.15s, transform 0.1s;
     }
     button:hover { background: var(--bg-card-hover); border-color: #3f4760; }
@@ -66,6 +84,7 @@
       display: inline-flex;
       align-items: center;
       gap: 0.42rem;
+      min-width: 0;
     }
     .action-btn svg {
       flex-shrink: 0;
@@ -79,6 +98,7 @@
     }
 
     .container {
+      width: 100%;
       max-width: 1060px;
       margin: 0 auto;
       padding: 1.1rem 1.1rem 4rem;
@@ -96,12 +116,14 @@
       border: 1px solid var(--border);
       border-radius: var(--radius);
       margin-bottom: 1.5rem;
+      width: 100%;
     }
     .brand {
       display: flex;
       align-items: center;
       gap: 0.75rem;
       cursor: pointer;
+      min-width: 0;
     }
     .brand-logo {
       width: 38px;
@@ -123,6 +145,7 @@
       align-items: center;
       gap: 0.55rem;
       font-size: 0.8rem;
+      min-width: 0;
     }
     .pill {
       background: var(--bg-card);
@@ -133,6 +156,7 @@
       align-items: center;
       gap: 0.38rem;
       color: var(--text-muted);
+      max-width: 100%;
     }
     .pill strong { color: var(--text); font-weight: 600; }
     .pill.rank { border-color: rgba(56, 189, 248, 0.4); color: var(--accent); background: var(--accent-soft); }
@@ -141,10 +165,10 @@
     /* Hero & Search */
     .hero {
       text-align: center;
-      padding: 1rem 0.5rem 1.6rem;
+      padding: 1rem 0.25rem 1.6rem;
     }
     .hero h1 {
-      font-size: clamp(1.5rem, 3vw, 2.1rem);
+      font-size: clamp(1.45rem, 3vw, 2.1rem);
       font-weight: 750;
       letter-spacing: -0.02em;
       margin-bottom: 0.45rem;
@@ -156,6 +180,7 @@
       font-size: 0.94rem;
     }
     .search-box {
+      width: 100%;
       max-width: 540px;
       margin: 0 auto 1.1rem;
       position: relative;
@@ -174,12 +199,16 @@
     }
     .search-input:focus { border-color: var(--accent); }
     .search-results {
+      width: 100%;
       max-width: 680px;
       margin: 0 auto 1.4rem;
       text-align: left;
       display: flex;
       flex-direction: column;
       gap: 0.5rem;
+    }
+    .search-results:empty {
+      display: none;
     }
     .hero-actions {
       display: flex;
@@ -191,8 +220,9 @@
     /* Grid 6 packs */
     .packs-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(295px, 1fr));
+      grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr));
       gap: 0.95rem;
+      width: 100%;
     }
     .pack-card {
       background: var(--bg-card);
@@ -203,6 +233,7 @@
       flex-direction: column;
       gap: 0.85rem;
       cursor: pointer;
+      min-width: 0;
       transition: border-color 0.15s, background 0.15s, transform 0.12s;
     }
     .pack-card:hover {
@@ -214,6 +245,7 @@
       display: flex;
       align-items: flex-start;
       gap: 0.85rem;
+      min-width: 0;
     }
     .pack-icon {
       width: 52px;
@@ -240,11 +272,13 @@
       justify-content: space-between;
       align-items: flex-start;
       gap: 0.5rem;
+      min-width: 0;
     }
     .pack-title {
       font-weight: 700;
       font-size: 1.05rem;
       line-height: 1.3;
+      min-width: 0;
     }
     .new-icon-badge {
       width: 24px;
@@ -296,12 +330,14 @@
       justify-content: space-between;
       gap: 0.75rem;
       margin-bottom: 1.2rem;
+      width: 100%;
     }
     .nav-actions {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
       gap: 0.55rem;
+      min-width: 0;
     }
 
     /* Module list (01, 02, 03...) */
@@ -309,6 +345,7 @@
       display: flex;
       flex-direction: column;
       gap: 0.8rem;
+      width: 100%;
     }
     .module-row {
       background: var(--bg-card);
@@ -321,6 +358,8 @@
       justify-content: space-between;
       gap: 0.9rem;
       cursor: pointer;
+      width: 100%;
+      min-width: 0;
       transition: border-color 0.15s, background 0.15s;
     }
     .module-row:hover {
@@ -331,8 +370,16 @@
       display: flex;
       align-items: center;
       gap: 0.95rem;
-      min-width: 240px;
+      min-width: 0;
+      flex: 1 1 220px;
+    }
+    .module-left > div:last-child {
+      min-width: 0;
       flex: 1;
+    }
+    .module-progress-col {
+      min-width: 110px;
+      text-align: right;
     }
     .num-badge {
       width: 44px;
@@ -348,7 +395,11 @@
       place-items: center;
       flex-shrink: 0;
     }
-    .module-title { font-weight: 700; font-size: 1.01rem; }
+    .module-title {
+      font-weight: 700;
+      font-size: 1.01rem;
+      overflow-wrap: anywhere;
+    }
     .module-badges {
       display: flex;
       flex-wrap: wrap;
@@ -362,19 +413,33 @@
       background: var(--bg);
       border: 1px solid var(--border);
       color: var(--text-muted);
+      max-width: 100%;
     }
     .mini-tag.done { background: var(--ok-soft); border-color: rgba(52, 211, 153, 0.4); color: var(--ok); }
     .mini-tag.new { background: var(--new-icon-soft); border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); font-weight: 600; }
 
+    .lex-card-head {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: space-between;
+      align-items: baseline;
+      gap: 0.4rem;
+      margin-bottom: 0.35rem;
+      min-width: 0;
+    }
+    .lex-card-term {
+      color: var(--accent);
+      font-size: 1rem;
+      min-width: 0;
+      overflow-wrap: anywhere;
+    }
     .lex-loc-badge {
       border-radius: 6px;
       padding: 0.16rem 0.52rem;
       font-size: 0.74rem;
       display: inline-block;
       max-width: 100%;
-      white-space: nowrap;
-      overflow: hidden;
-      text-overflow: ellipsis;
+      overflow-wrap: anywhere;
     }
 
     /* Tabs inside module */
@@ -385,6 +450,7 @@
       margin-bottom: 1.3rem;
       border-bottom: 1px solid var(--border);
       padding-bottom: 0.85rem;
+      width: 100%;
     }
 
     /* Course content + hover tooltip exclusively in course summaries */
@@ -394,6 +460,8 @@
       border-radius: var(--radius);
       padding: 1.2rem;
       margin-bottom: 0.95rem;
+      width: 100%;
+      min-width: 0;
     }
     .section-card h3 {
       font-size: 1.04rem;
@@ -405,6 +473,10 @@
       display: flex;
       flex-direction: column;
       gap: 0.52rem;
+    }
+    .section-card li,
+    .section-card p {
+      overflow-wrap: anywhere;
     }
     .concept-hover {
       position: relative;
@@ -423,7 +495,7 @@
     .hover-popover {
       position: fixed;
       z-index: 150;
-      max-width: 340px;
+      max-width: min(340px, calc(100vw - 24px));
       background: var(--bg-elev);
       border: 1px solid var(--accent);
       border-radius: var(--radius-sm);
@@ -459,9 +531,12 @@
       border: 1px solid var(--border);
       border-radius: var(--radius-sm);
       padding: 0.85rem;
+      width: 100%;
+      min-width: 0;
     }
     .sketchnote-head {
       display: flex;
+      flex-wrap: wrap;
       justify-content: space-between;
       align-items: center;
       gap: 0.5rem;
@@ -501,6 +576,8 @@
       border-radius: var(--radius);
       padding: 1.15rem;
       margin-bottom: 1.15rem;
+      width: 100%;
+      min-width: 0;
     }
     .visual-hero-card img {
       width: 100%;
@@ -515,8 +592,9 @@
     }
     .visual-grid {
       display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(270px, 1fr));
+      grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
       gap: 0.9rem;
+      width: 100%;
     }
     .visual-thumb-card {
       background: var(--bg-card);
@@ -527,6 +605,7 @@
       flex-direction: column;
       gap: 0.55rem;
       cursor: pointer;
+      min-width: 0;
       transition: border-color 0.15s, transform 0.12s, background 0.15s;
     }
     .visual-thumb-card:hover {
@@ -561,25 +640,9 @@
       line-height: 1.4;
     }
 
-    .repo-link-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.45rem;
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.45);
-      color: var(--accent);
-      border-radius: var(--radius-sm);
-      padding: 0.55rem 0.9rem;
-      font-weight: 600;
-      font-size: 0.9rem;
-    }
-    .repo-link-btn:hover {
-      background: rgba(56, 189, 248, 0.22);
-      text-decoration: none;
-    }
-
     /* Flashcards */
     .fc-wrap {
+      width: 100%;
       max-width: 640px;
       margin: 0 auto;
       display: flex;
@@ -599,6 +662,7 @@
       text-align: center;
       cursor: pointer;
       user-select: none;
+      width: 100%;
     }
     .fc-type {
       font-size: 0.75rem;
@@ -607,13 +671,14 @@
       color: var(--text-muted);
       margin-bottom: 0.75rem;
     }
-    .fc-text { font-size: 1.1rem; font-weight: 600; }
+    .fc-text { font-size: 1.1rem; font-weight: 600; overflow-wrap: anywhere; }
     .fc-answer {
       margin-top: 1.1rem;
       padding-top: 1rem;
       border-top: 1px solid var(--border);
       color: var(--ok);
       font-size: 0.98rem;
+      overflow-wrap: anywhere;
     }
     .cloze-blank {
       background: var(--accent-soft);
@@ -644,6 +709,8 @@
       border-radius: var(--radius);
       padding: 1.2rem;
       margin-bottom: 0.95rem;
+      width: 100%;
+      min-width: 0;
     }
     .quiz-options {
       display: flex;
@@ -655,6 +722,9 @@
       text-align: left;
       background: var(--bg-elev);
       padding: 0.75rem 1rem;
+      width: 100%;
+      white-space: normal;
+      overflow-wrap: anywhere;
     }
     .opt-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
     .opt-btn.wrong { background: var(--err-soft); border-color: var(--err); color: var(--err); }
@@ -663,6 +733,7 @@
       color: var(--text-muted);
       margin-top: 0.3rem;
       padding-left: 0.4rem;
+      overflow-wrap: anywhere;
     }
 
     /* Modal / Lightbox */
@@ -672,7 +743,7 @@
       background: rgba(8, 10, 15, 0.84);
       display: none;
       place-items: center;
-      padding: 1rem;
+      padding: 0.85rem;
       z-index: 100;
     }
     .modal-backdrop.open { display: grid; }
@@ -684,7 +755,7 @@
       width: 100%;
       max-height: 92vh;
       overflow-y: auto;
-      padding: 1.3rem;
+      padding: 1.2rem;
     }
     .modal-box img {
       max-width: 100%;
@@ -698,6 +769,7 @@
     }
     .modal-actions {
       display: flex;
+      flex-wrap: wrap;
       justify-content: flex-end;
       gap: 0.6rem;
       margin-top: 1.1rem;
@@ -712,11 +784,14 @@
     }
 
     @media (max-width: 600px) {
-      .container { padding: 0.85rem 0.85rem 3.5rem; }
-      header.topbar { padding: 0.75rem 0.9rem; }
+      .container { padding: 0.75rem 0.75rem 3.5rem; }
+      header.topbar { padding: 0.75rem 0.85rem; }
+      .section-card, .quiz-q, .pack-card, .module-row { padding: 1rem; }
+      .fc-card { padding: 1.5rem 1rem; }
       .fc-controls button { flex: 1 1 44%; }
       .tabs .action-btn { flex: 1 1 auto; justify-content: center; }
       .visual-grid { grid-template-columns: 1fr; }
+      .module-progress-col { width: 100%; text-align: left; }
     }
   </style>
 </head>
@@ -731,8 +806,8 @@
           </svg>
         </div>
         <div>
-          <div class="brand-title" id="brand-title">COMPAS CPD LLV</div>
-          <div class="brand-sub">Préparation théorique Chef de projet</div>
+          <div class="brand-title" id="brand-title">COMPAS CDP</div>
+          <div class="brand-sub" id="brand-sub">La boussole du Chef de Projet</div>
         </div>
       </div>
       <div class="stats-bar" id="stats-bar"></div>
@@ -778,12 +853,6 @@
       "outils-financiers": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>`,
       "coaching-emploi": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`
     };
-
-    function getSlidesRepoUrl(catSlug) {
-      const cat = (state.manifest?.categories || []).find(c => c.slug === catSlug);
-      if (cat && cat.repo_slides) return cat.repo_slides;
-      return `assets/supports/${catSlug}/`;
-    }
 
     function renderCategoryIcon(slug) {
       const base = TILE_BASES[slug];
@@ -895,6 +964,13 @@
       pop.style.left = `${left}px`;
       pop.style.top = `${Math.max(12, top)}px`;
     }
+
+    window.addEventListener("scroll", hideHoverPopover, { passive: true });
+    document.addEventListener("touchstart", (e) => {
+      if (!e.target.closest(".concept-hover")) {
+        hideHoverPopover();
+      }
+    }, { passive: true });
 
     function loadProgress() {
       try {
@@ -1118,6 +1194,14 @@
       });
     }
 
+    function formatPlainConceptBrackets(text) {
+      if (!text) return "";
+      return text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
+        const [target, alias] = raw.split("|");
+        return `<strong>${alias || target}</strong>`;
+      });
+    }
+
     function attachCourseHoverHandlers() {
       const pop = document.getElementById("concept-popover");
       document.querySelectorAll(".concept-hover").forEach(el => {
@@ -1159,6 +1243,36 @@
       return results;
     }
 
+    function buildSearchResultsHtml(query) {
+      if (!query.trim()) return "";
+      const matches = getSearchMatches(query);
+      if (matches.length === 0) {
+        return `<div class="empty-state" style="padding:1rem;">Aucun cours ou concept trouvé pour « ${query} ».</div>`;
+      }
+      return matches.map(item => `
+        <div class="module-row search-hit" data-cat="${item.cat.slug}" data-id="${item.mod.id}" style="padding:0.8rem 1rem;">
+          <div class="module-left">
+            <div class="num-badge" style="width:38px;height:38px;font-size:0.88rem;">${item.mod.numero}</div>
+            <div>
+              <div class="module-title" style="font-size:0.95rem;">${item.mod.titre}</div>
+              <div style="font-size:0.78rem;color:var(--text-muted);">${item.cat.nom} • Correspondance : ${item.matchType}</div>
+            </div>
+          </div>
+        </div>
+      `).join("");
+    }
+
+    function bindSearchHitListeners() {
+      const cats = state.manifest.categories;
+      document.querySelectorAll(".search-hit").forEach(hit => {
+        hit.addEventListener("click", () => {
+          const cat = cats.find(c => c.slug === hit.dataset.cat);
+          const meta = cat && (cat.modules || []).find(m => m.id === hit.dataset.id);
+          if (meta) openModuleByMeta(meta, cat.nom);
+        });
+      });
+    }
+
     async function renderHome() {
       hideHoverPopover();
       await preloadAllModules();
@@ -1171,28 +1285,8 @@
       const resumeBtn = targetResumeMeta
         ? `<button class="primary action-btn" id="resume-last-btn">
              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="6 4 20 12 6 20 6 4"/></svg>
-             <span>Reprendre revision</span>
+             <span>Reprendre révision</span>
            </button>`
-        : "";
-
-      const matches = getSearchMatches(state.searchQuery);
-      const searchHtml = state.searchQuery.trim()
-        ? `<div class="search-results">
-            ${matches.length === 0
-              ? `<div class="empty-state" style="padding:1rem;">Aucun cours ou concept trouvé pour « ${state.searchQuery} ».</div>`
-              : matches.map(item => `
-                <div class="module-row search-hit" data-cat="${item.cat.slug}" data-id="${item.mod.id}" style="padding:0.8rem 1rem;">
-                  <div class="module-left">
-                    <div class="num-badge" style="width:38px;height:38px;font-size:0.88rem;">${item.mod.numero}</div>
-                    <div>
-                      <div class="module-title" style="font-size:0.95rem;">${item.mod.titre}</div>
-                      <div style="font-size:0.78rem;color:var(--text-muted);">${item.cat.nom} • Correspondance : ${item.matchType}</div>
-                    </div>
-                  </div>
-                </div>
-              `).join("")
-            }
-          </div>`
         : "";
 
       const cardsHtml = cats.map(cat => {
@@ -1215,7 +1309,7 @@
                   <span class="pack-title">${cat.nom}</span>
                   ${unseenInCat > 0 ? `<span class="new-icon-badge" aria-label="Nouveau">${NEW_BADGE_ICON}</span>` : ""}
                 </div>
-                <p class="pack-keywords"> ${kwText}</p>
+                <p class="pack-keywords">${kwText}</p>
               </div>
             </div>
             <div class="pack-foot">
@@ -1234,24 +1328,20 @@
       document.getElementById("app").innerHTML = `
         <section class="hero">
           <h1>Que voulez-vous réviser aujourd'hui ?</h1>
-          <p>${state.manifest?.sousTitre || "Choisissez l'une des 6 thématiques ou recherchez un concept clé."}</p>
+          <p>${state.manifest?.descriptionAccueil || "Choisissez l'une des 6 thématiques ou recherchez un concept clé."}</p>
           <div class="search-box">
             <input type="search" id="global-search" class="search-input" placeholder="Rechercher un cours ou un concept (ex. WBS, Scrum, Divergence...)" value="${state.searchQuery.replace(/"/g, "&quot;")}" />
           </div>
-          ${searchHtml}
+          <div class="search-results" id="search-results">${buildSearchResultsHtml(state.searchQuery)}</div>
           <div class="hero-actions">
             ${resumeBtn}
             <button class="action-btn" id="open-challenge-btn">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-              <span>Defi Quiz</span>
+              <span>Défi Quiz</span>
             </button>
             <button class="action-btn" id="open-lexique-btn">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
               <span>Lexique</span>
-            </button>
-            <button class="action-btn" id="open-supports-btn">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/></svg>
-              <span>Support PDF</span>
             </button>
           </div>
         </section>
@@ -1259,22 +1349,14 @@
       `;
 
       bindTileImageFallbacks();
+      bindSearchHitListeners();
 
       const searchInput = document.getElementById("global-search");
+      const resultsBox = document.getElementById("search-results");
       searchInput.addEventListener("input", (e) => {
         state.searchQuery = e.target.value;
-        renderHome();
-        const el = document.getElementById("global-search");
-        el.focus();
-        el.setSelectionRange(el.value.length, el.value.length);
-      });
-
-      document.querySelectorAll(".search-hit").forEach(hit => {
-        hit.addEventListener("click", () => {
-          const cat = cats.find(c => c.slug === hit.dataset.cat);
-          const meta = cat && (cat.modules || []).find(m => m.id === hit.dataset.id);
-          if (meta) openModuleByMeta(meta, cat.nom);
-        });
+        resultsBox.innerHTML = buildSearchResultsHtml(state.searchQuery);
+        bindSearchHitListeners();
       });
 
       document.querySelectorAll(".pack-card").forEach(card => {
@@ -1302,11 +1384,6 @@
 
       document.getElementById("open-lexique-btn").addEventListener("click", () => {
         state.view = "lexique";
-        render();
-      });
-
-      document.getElementById("open-supports-btn").addEventListener("click", () => {
-        state.view = "supports";
         render();
       });
     }
@@ -1370,7 +1447,7 @@
                     </div>
                   </div>
                 </div>
-                <div style="min-width:130px;text-align:right;">
+                <div class="module-progress-col">
                   <div style="font-size:0.85rem;font-weight:700;margin-bottom:0.3rem;">${pct}%</div>
                   <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
                 </div>
@@ -1388,7 +1465,7 @@
         </div>
         <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">
           ${renderCategoryIcon(cat.slug)}
-          <div>
+          <div style="min-width:0;">
             <h2 style="font-size:1.35rem;">${cat.nom}</h2>
             <p style="color:var(--text-muted);font-size:0.9rem;">${(cat.keywords || []).join(" · ")}</p>
           </div>
@@ -1439,10 +1516,8 @@
         if (norm) sectionItems.push(norm);
       };
 
-      // Compatibilité avec le tableau legacy sketchnotes
       (d.sketchnotes || []).forEach(s => pushIfValid(s, s.section || ""));
 
-      // Nouveau format par section dans d.resume (visuel ou visuels)
       const secKeys = [
         "tldr",
         "concepts",
@@ -1458,10 +1533,8 @@
         if (Array.isArray(secVisuels)) secVisuels.forEach(v => pushIfValid(v, key));
       });
 
-      // Tableau générique d.visuels si utilisé
       (d.visuels || []).forEach(v => pushIfValid(v, v.section || ""));
 
-      // Déduplication par chemin d'image
       const seen = new Set();
       const dedupedSections = sectionItems.filter(item => {
         if (seen.has(item.image)) return false;
@@ -1497,8 +1570,8 @@
     function openLightbox(src, title) {
       openModal(`
         <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;">
-          <strong>${title}</strong>
-          <button id="close-lightbox-btn">Fermer</button>
+          <strong style="min-width:0;overflow-wrap:anywhere;">${title}</strong>
+          <button id="close-lightbox-btn" style="flex-shrink:0;">Fermer</button>
         </div>
         <img src="${src}" alt="${title}" />
       `);
@@ -1699,7 +1772,7 @@
       const score = questions.reduce((acc, q, qi) => acc + (state.quizAnswers[qi] === q.bonne_reponse ? 1 : 0), 0);
 
       return `
-        <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:1rem;">
+        <div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;margin-bottom:1rem;">
           <span class="pill">Meilleur score : <strong>${mp.quizBest !== null ? `${mp.quizBest}/${questions.length}` : "—"}</strong></span>
           <button id="quiz-reset">Recommencer</button>
         </div>
@@ -1714,40 +1787,25 @@
     }
 
     function renderCasTab() {
-      const d = state.moduleData;
-      const cas = d.etude_de_cas;
-      const catSlug = d.categorie?.slug || state.categorySlug;
-      const cat = (state.manifest?.categories || []).find(c => c.slug === catSlug);
-      const repoUrl = getSlidesRepoUrl(catSlug);
-      const isExternal = /^https?:\/\//i.test(repoUrl);
+      const cas = state.moduleData.etude_de_cas;
+      if (!cas) {
+        return `<div class="empty-state">Aucune étude de cas disponible pour ce cours.</div>`;
+      }
 
       return `
-        ${cas ? `
-          <div class="section-card">
-            <h3>Étude de cas : ${cas.titre}</h3>
-            <p style="margin-bottom:0.9rem;">${cas.contexte}</p>
-            <strong style="display:block;margin-bottom:0.4rem;">Questions de réflexion :</strong>
-            <ul style="margin-bottom:1rem;">
-              ${(cas.questions || []).map(q => `<li>${q}</li>`).join("")}
-            </ul>
-            <details>
-              <summary style="cursor:pointer;color:var(--accent);font-weight:600;">Afficher les pistes d'analyse</summary>
-              <ul style="margin-top:0.65rem;">
-                ${(cas.pistes_analyse || []).map(p => `<li>${p}</li>`).join("")}
-              </ul>
-            </details>
-          </div>
-        ` : ""}
-
         <div class="section-card">
-          <h3>Slides PDF de la thématique</h3>
-          <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:0.85rem;">
-            Les supports PDF étant organisés par journée, retrouvez l'ensemble des fichiers de <strong>${cat?.nom || catSlug}</strong> directement sur le dépôt.
-          </p>
-          <a class="repo-link-btn" href="${repoUrl}" ${isExternal ? `target="_blank" rel="noopener"` : ""}>
-            <span>Accéder au dossier des slides PDF (${cat?.nom || catSlug})</span>
-            <span aria-hidden="true">→</span>
-          </a>
+          <h3>Étude de cas : ${cas.titre}</h3>
+          <p style="margin-bottom:0.9rem;">${cas.contexte}</p>
+          <strong style="display:block;margin-bottom:0.4rem;">Questions de réflexion :</strong>
+          <ul style="margin-bottom:1rem;">
+            ${(cas.questions || []).map(q => `<li>${q}</li>`).join("")}
+          </ul>
+          <details>
+            <summary style="cursor:pointer;color:var(--accent);font-weight:600;">Afficher les pistes d'analyse</summary>
+            <ul style="margin-top:0.65rem;">
+              ${(cas.pistes_analyse || []).map(p => `<li>${p}</li>`).join("")}
+            </ul>
+          </details>
         </div>
       `;
     }
@@ -1777,9 +1835,9 @@
           </div>
         </div>
 
-        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;">
+        <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;min-width:0;">
           <div class="num-badge">${m.numero}</div>
-          <h2 style="font-size:1.3rem;line-height:1.3;">${d.titre}</h2>
+          <h2 style="font-size:1.3rem;line-height:1.3;min-width:0;overflow-wrap:anywhere;">${d.titre}</h2>
         </div>
 
         <div class="tabs">
@@ -1803,7 +1861,7 @@
           </button>
           <button class="action-btn ${state.tab === "cas" ? "active" : ""}" data-tab="cas">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>
-            <span>Etude de cas</span>
+            <span>Étude de cas</span>
           </button>
         </div>
 
@@ -1919,46 +1977,6 @@
       }
     }
 
-    function renderSupports() {
-      hideHoverPopover();
-      const cats = state.manifest.categories;
-      const html = cats.map(cat => {
-        const repoUrl = getSlidesRepoUrl(cat.slug);
-        const isExternal = /^https?:\/\//i.test(repoUrl);
-        return `
-          <div class="section-card">
-            <div style="display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:0.7rem;margin-bottom:0.65rem;">
-              <div style="display:flex;align-items:center;gap:0.7rem;">
-                ${renderCategoryIcon(cat.slug)}
-                <h3>${cat.nom}</h3>
-              </div>
-              <a class="repo-link-btn" href="${repoUrl}" ${isExternal ? `target="_blank" rel="noopener"` : ""}>
-                <span>Dossier slides</span>
-                <span aria-hidden="true">→</span>
-              </a>
-            </div>
-            ${(cat.supports || []).length === 0
-              ? `<p style="color:var(--text-muted);font-size:0.88rem;">Aucun PDF listé dans le manifeste pour le moment — utilisez le lien du dossier ci-dessus.</p>`
-              : `<ul>${cat.supports.map(s => `<li><a href="${s.fichier}" target="_blank" rel="noopener">${s.titre}</a></li>`).join("")}</ul>`
-            }
-          </div>
-        `;
-      }).join("");
-
-      document.getElementById("app").innerHTML = `
-        <div class="nav-row">
-          <button id="back-home">← Retour à l'accueil</button>
-          <span class="pill">Support PDF par thématique</span>
-        </div>
-        ${html}
-      `;
-      bindTileImageFallbacks();
-      document.getElementById("back-home").addEventListener("click", () => {
-        state.view = "home";
-        render();
-      });
-    }
-
     async function startChallenge() {
       hideHoverPopover();
       await preloadAllModules();
@@ -1983,6 +2001,9 @@
     function renderChallenge() {
       hideHoverPopover();
       const pool = state.challengePool;
+      const allAnswered = pool.length > 0 && Object.keys(state.challengeAnswers).length === pool.length;
+      const score = pool.reduce((acc, q, qi) => acc + (state.challengeAnswers[qi] === q.bonne_reponse ? 1 : 0), 0);
+
       const qHtml = pool.length === 0
         ? `<div class="empty-state">Aucune question disponible pour le défi transverse.</div>`
         : pool.map((q, qi) => {
@@ -2014,8 +2035,14 @@
           <button id="back-home">← Retour à l'accueil</button>
           <button id="reroll-challenge">Nouveau tirage</button>
         </div>
-        <h2 style="margin-bottom:1rem;">Defi Quiz transverse</h2>
+        <h2 style="margin-bottom:1rem;">Défi Quiz transverse</h2>
         ${qHtml}
+        ${allAnswered ? `
+          <div class="section-card" style="text-align:center;border-color:var(--accent);">
+            <h3>Résultat du défi : ${score} / ${pool.length}</h3>
+            <p style="color:var(--text-muted);margin-top:0.35rem;">Relancez un nouveau tirage pour tester d'autres notions.</p>
+          </div>
+        ` : ""}
       `;
 
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
@@ -2076,11 +2103,11 @@
 
         return filtered.map(item => `
           <div class="section-card" style="margin-bottom:0.65rem;padding:0.9rem 1rem;">
-            <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:baseline;gap:0.4rem;margin-bottom:0.35rem;">
-              <strong style="color:var(--accent);font-size:1rem;">${item.terme}</strong>
+            <div class="lex-card-head">
+              <strong class="lex-card-term">${item.terme}</strong>
               <span class="mini-tag lex-loc-badge">${item.categorieNom} • ${item.moduleSource}</span>
             </div>
-            <p style="font-size:0.9rem;color:var(--text);">${item.definition}</p>
+            <p style="font-size:0.9rem;color:var(--text);">${formatPlainConceptBrackets(item.definition)}</p>
           </div>
         `).join("");
       };
@@ -2094,8 +2121,8 @@
           <h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Lexique complet</h2>
           <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.9rem;">Répertoire alphabétique dédoublonné des concepts issus des cours chargés.</p>
           <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
-            <input type="search" id="lexique-search" class="search-input" style="flex:1 1 240px;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme ou une définition..." value="${state.lexiqueQuery.replace(/"/g, "&quot;")}" />
-            <select id="lexique-cat-filter" style="background:var(--bg-elev);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;">
+            <input type="search" id="lexique-search" class="search-input" style="flex:1 1 220px;min-width:0;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme ou une définition..." value="${state.lexiqueQuery.replace(/"/g, "&quot;")}" />
+            <select id="lexique-cat-filter" style="flex:1 1 180px;min-width:0;max-width:100%;background:var(--bg-elev);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;">
               <option value="all" ${state.lexiqueCat === "all" ? "selected" : ""}>Toutes les thématiques</option>
               ${cats.map(c => `<option value="${c.slug}" ${state.lexiqueCat === c.slug ? "selected" : ""}>${c.nom}</option>`).join("")}
             </select>
@@ -2128,7 +2155,6 @@
       if (state.view === "home") renderHome();
       else if (state.view === "category") renderCategory();
       else if (state.view === "module") renderModule();
-      else if (state.view === "supports") renderSupports();
       else if (state.view === "challenge") renderChallenge();
       else if (state.view === "lexique") renderLexiquePage();
     }
@@ -2138,11 +2164,13 @@
         const res = await fetch("manifest.json");
         if (!res.ok) throw new Error("manifest.json introuvable");
         state.manifest = await res.json();
-        if (state.manifest && state.manifest.titre) {
-          document.title = `${state.manifest.titre} — Révisions Chef de projet`;
-          const brandTitleEl = document.getElementById("brand-title");
-          if (brandTitleEl) brandTitleEl.textContent = state.manifest.titre;
-        }
+        const appTitle = state.manifest?.titre || "COMPAS CDP";
+        const appSubTitle = state.manifest?.sousTitre || "La boussole du Chef de Projet";
+        document.title = `${appTitle} — ${appSubTitle}`;
+        const brandTitleEl = document.getElementById("brand-title");
+        if (brandTitleEl) brandTitleEl.textContent = appTitle;
+        const brandSubEl = document.getElementById("brand-sub");
+        if (brandSubEl) brandSubEl.textContent = appSubTitle;
         await preloadAllModules();
         render();
       } catch (err) {

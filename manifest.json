@@ -1,6 +1,7 @@
 {
-  "titre": "COMPAS CPD LLV",
-  "sousTitre": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
+  "titre": "COMPAS CDP",
+  "sousTitre": "La boussole du Chef de Projet",
+  "descriptionAccueil": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
   "categories": [
     {
       "id": "gestion-projet",
@@ -64,7 +65,7 @@
     },
     {
       "id": "methode-agile",
-      "nom": "Methode Agile",
+      "nom": "Méthode Agile",
       "keywords": [
         "Itérations, sprints, backlog & incréments",
         "Rôles, rituels, flux Kanban & valeur"
