@@ -53,6 +53,14 @@
       --milestone-bg: rgba(250, 204, 21, 0.11);
       --milestone-border: rgba(250, 204, 21, 0.58);
       --milestone-text: #fde047;
+      --conge-bg: rgba(244, 114, 182, 0.11);
+      --conge-border: rgba(244, 114, 182, 0.52);
+      --conge-accent: #f472b6;
+      --conge-text: #f9a8d4;
+      --autonomie-bg: rgba(45, 212, 191, 0.11);
+      --autonomie-border: rgba(45, 212, 191, 0.50);
+      --autonomie-accent: #2dd4bf;
+      --autonomie-text: #5eead4;
       --radius: 14px;
       --radius-sm: 9px;
     }
@@ -505,6 +513,26 @@
       background: var(--milestone-bg);
       border-color: var(--milestone-border);
       border-left-color: #facc15;
+    }
+    .agenda-item.kind-autonomie {
+      background: var(--autonomie-bg);
+      border-color: var(--autonomie-border);
+      border-left-color: var(--autonomie-accent);
+    }
+    .agenda-item.kind-conge {
+      background: var(--conge-bg);
+      border-color: var(--conge-border);
+      border-left-color: var(--conge-accent);
+    }
+    .agenda-badge.kind-tag-autonomie {
+      border-color: rgba(45, 212, 191, 0.55);
+      color: var(--autonomie-text);
+      background: rgba(45, 212, 191, 0.14);
+    }
+    .agenda-badge.kind-tag-conge {
+      border-color: rgba(244, 114, 182, 0.55);
+      color: var(--conge-text);
+      background: rgba(244, 114, 182, 0.15);
     }
     .agenda-main {
       display: flex;
@@ -1631,18 +1659,28 @@
     }
 
     function renderAgendaItemHtml(item) {
+      const typeNorm = (item.type || "").trim().toLowerCase();
+      const modNorm = (item.modalite || "").trim().toLowerCase();
+      const isConge = modNorm === "conge" || typeNorm.includes("cong");
+      const isAutonomie = typeNorm.includes("autonomie");
       const hasMilestone = Boolean(item.milestone);
       const isNext = Boolean(item.isNextOrCurrent);
       const isPast = item._timeStatus === "past";
 
       let rowClass = "agenda-item";
-      if (isNext) rowClass += " is-next";
+      if (isConge) rowClass += " kind-conge";
+      else if (isAutonomie) rowClass += " kind-autonomie";
+      else if (isNext) rowClass += " is-next";
       else if (hasMilestone) rowClass += " is-milestone";
       else if (isPast) rowClass += " is-past";
 
       const modKey = (item.modalite || "").toLowerCase();
       const modIcon = MODALITE_ICONS[modKey] || "";
       const modLabel = MODALITE_LABELS[modKey] || item.modalite || "";
+
+      const kindPermanentBadge = isConge
+        ? `<span class="agenda-badge kind-tag-conge">Congé</span>`
+        : (isAutonomie ? `<span class="agenda-badge kind-tag-autonomie">Autonomie</span>` : "");
 
       const statusBadge = isNext
         ? `<span class="agenda-badge status-next">${item._timeStatus === "today" ? "En cours" : "Next one"}</span>`
@@ -1666,6 +1704,7 @@
             </div>
           </div>
           <div class="agenda-meta">
+            ${kindPermanentBadge}
             ${statusBadge}
             ${milestoneBadge}
             ${modBadge}
@@ -1736,7 +1775,7 @@
         <div class="section-card" style="margin-bottom:1rem;">
           <h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Agenda de formation</h2>
           <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.85rem;">
-            Code couleur : <span style="color:#9ab0cf;">bleuté grisé</span> = passé · <span style="color:var(--ok);">vert</span> = en cours / next one · <span style="color:var(--milestone-text);">jaune</span> = milestone.
+            Repères permanents : <span style="color:var(--conge-text);">rose</span> = congé · <span style="color:var(--autonomie-text);">turquoise</span> = autonomie · <span style="color:var(--milestone-text);">jaune</span> = milestone · <span style="color:var(--ok);">vert</span> = en cours / next one · <span style="color:#9ab0cf;">bleuté grisé</span> = passé.
           </p>
           <div class="agenda-filters">
             <button class="action-btn ${filter === "all" ? "active" : ""}" data-agf="all">Tout (${allItems.length})</button>
@@ -2536,7 +2575,7 @@
 
     async function init() {
       try {
-        const res = await fetch("manifest.json");
+        const res = await fetch("manifest.json?v=" + Date.now(), { cache: "no-store" });
         if (!res.ok) throw new Error("manifest.json introuvable");
         state.manifest = await res.json();
         const appTitle = state.manifest?.titre || "COMPAS CDP";
