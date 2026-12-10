@@ -1,0 +1,245 @@
+{
+  "id": "geop-09",
+  "numero": "09",
+  "titre": "Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
+  "categorie": {
+    "nom": "Gestion de Projet (GEOP-GOP)",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "visuel_global": {
+    "image": "assets/images/geop-gop/09-sketchnote-1.webp",
+    "titre": "09. Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
+    "legende": "Repères essentiels : séquence préparatoire jusqu'au budget, WBS et écarts de compétences, Analyse de risque, Leadership situationnel, négociation à valeur ajoutée et communication ciblée."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-geop-09-1",
+      "titre": "Cadrage, WBS & Budget Projet",
+      "image": "assets/images/geop-gop/09-sketchnote-1.webp",
+      "legende": "Schéma séquentiel de préparation (besoins, WBS, équipe et disponibilité, planning, Analyse de risque, budget), courbe de marge de manœuvre et arbitrage valeur/coût.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Triangle des contraintes",
+        "Analyse coût-bénéfice",
+        "Change management",
+        "WBS",
+        "Analyse de risque",
+        "Leadership situationnel",
+        "Négociation à valeur ajoutée"
+      ]
+    },
+    {
+      "id": "sk-geop-09-2",
+      "titre": "Leadership Situationnel, Rôles & Négociation",
+      "image": "assets/images/geop-gop/09-sketchnote-2.webp",
+      "legende": "Niveaux de Leadership situationnel, comparaison négociation gagnant-gagnant vs marchandage et communication structurée vs e-mail long.",
+      "section": "exemples_et_cas",
+      "concepts_lies": [
+        "Triangle des contraintes",
+        "Analyse coût-bénéfice",
+        "Change management",
+        "WBS",
+        "Analyse de risque",
+        "Leadership situationnel",
+        "Négociation à valeur ajoutée"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "Piloter tôt et dans l'ordre : plus un projet avance, plus la marge de manœuvre diminue ; il faut clarifier la trajectoire dès le départ et finaliser les étapes préparatoires dans un ordre logique jusqu'au budget.",
+      "Aligner [[WBS]], compétences et [[Analyse de risque]] : un planning réaliste et une [[Analyse de risque]] fiable dépendent d'un [[WBS]] complet, de l'évaluation des disponibilités et des écarts de compétences de l'équipe.",
+      "Allier [[Leadership situationnel]], [[Négociation à valeur ajoutée]] et communication ciblée : le chef de projet donne du sens, adapte son cadrage au niveau et à l'implication de chacun, négocie du gagnant-gagnant et diffuse la bonne information à la bonne personne au bon moment."
+    ],
+    "concepts": [
+      {
+        "terme": "Triangle des contraintes",
+        "definition": "Cadre d'action précisant si l'on attend du chef de projet un résultat précis, dans une enveloppe budgétaire donnée et/ou dans un délai imparti. Plus il y a de contraintes, plus il faut maîtriser de paramètres et suivre l'écart entre prévisions et réalité."
+      },
+      {
+        "terme": "Analyse coût-bénéfice",
+        "definition": "Évaluation dès l'amont de la pertinence d'engager des moyens (par exemple 300 000 €) au regard de la valeur attendue et des objectifs visés, afin de s'engager en connaissance de cause."
+      },
+      {
+        "terme": "Change management",
+        "definition": "Ensemble des actions et dépenses liées à l'accompagnement du changement et à l'appropriation par les utilisateurs ou parties prenantes, à intégrer dans la construction du budget."
+      },
+      {
+        "terme": "WBS",
+        "definition": "Découpage hiérarchique du travail et des livrables du projet (Work Breakdown Structure), préalable indispensable pour identifier les compétences requises, constituer l'équipe et bâtir le planning."
+      },
+      {
+        "terme": "Analyse de risque",
+        "definition": "Identification et évaluation des aléas pouvant affecter le projet ; elle ne peut être finalisée qu'une fois le planning détaillé établi (qui fait quoi, quand et avec quelle charge)."
+      },
+      {
+        "terme": "Leadership situationnel",
+        "definition": "Capacité à adapter son niveau d'accompagnement et de contrôle au profil de la personne (novice, autonome mais à cadrer, ou expert) ainsi qu'à la situation, plutôt que d'appliquer un style unique (autocrate, laisser-faire, charismatique, démocrate)."
+      },
+      {
+        "terme": "Négociation à valeur ajoutée",
+        "definition": "Approche gagnant-gagnant qui cherche à faire percevoir à l'autre partie un intérêt durable ou une valeur complémentaire (ex. accès à de futurs développements, relation de confiance), plutôt que de se limiter à un simple marchandage de prix ou à un compromis perdant-perdant."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Finaliser la préparation dans l'ordre logique : (1) [[Analyse coût-bénéfice|Analyse des besoins]] avec le sponsor/client, (2) [[WBS]], (3) constitution de l'équipe et adéquation des compétences (quotité réelle et écarts), (4) planning détaillé (temps partiels et effets en chaîne), (5) [[Analyse de risque]] liée aux tâches, personnes et délais, puis (6) budget final intégrant coûts directs, [[Change management]], formations, prestataires et philosophie budgétaire.",
+      "2. Constituer l'équipe et traiter les écarts de compétences : partir du [[WBS]] pour lister hard skills et soft skills, vérifier la disponibilité réelle (présence et quotité de charge, ex. 60 % vs 20 %), puis activer formation en amont, renfort externe (intérimaires, consultants, prestataires, recrutement) ou recadrage / renoncement si une compétence critique manque.",
+      "3. Exercer le rôle et le [[Leadership situationnel]] : relier les actions au sens du projet, rester sur le terrain, couvrir toutes les compétences nécessaires, pratiquer un suivi rapproché en début de parcours, ajuster l'appui selon l'autonomie et l'implication sans oublier la reconnaissance régulière, négocier en [[Négociation à valeur ajoutée|valeur ajoutée]] et cibler chaque communication."
+    ],
+    "exemples_et_cas": [
+      "Suivi budgétaire précoce et projets publics : repérer très tôt un écart (ex. 1 000 € engagés dès le début sur 10 000 €) permet d'alerter ou d'arrêter à temps ; à l'inverse, des dérives massives (ex. 149 M€ glissant vers 200 M€ ou la paie de la police) montrent le risque d'un manque de maîtrise et de responsabilités contractuelles, qu'une PME ne pourrait absorber.",
+      "Étude de marché et IA : l'IA ne remplace pas une enquête terrain « ici et maintenant » (et peut produire des inexactitudes), mais accélère la conception du questionnaire et le classement des réponses ouvertes.",
+      "Ressources multi-projets, jeux d'acteurs et négociation : maintenir un tableau de suivi transparent pour les ressources partagées, poser des rôles clairs face aux jeux d'acteurs ou règlements freinants, et négocier un devis web international de 300 000 € vers 270 000 € grâce à la perspective d'opportunités futures.",
+      "Communication ciblée : remplacer un e-mail du vendredi de trois pages non structuré et envoyé à tous par un message clair précisant pour chaque destinataire quoi savoir/faire et pour quand."
+    ],
+    "points_de_vigilance": [
+      "Ne pas figer le budget ou l'[[Analyse de risque]] avant que le [[WBS]], les compétences et le planning détaillé ne soient stabilisés.",
+      "Ne pas négliger l'effet boule de neige d'un retard ou d'un temps partiel ni oublier la reconnaissance régulière des profils autonomes et fiables.",
+      "Ne pas confondre critique constructive et agression personnelle, ignorer les comportements nuisibles récurrents ou envoyer un message long et non ciblé en pensant que la bonne intention suffit."
+    ],
+    "actions_pratiques": [
+      "Vérifier l'enchaînement des livrables préparatoires ([[WBS]] -> équipe/disponibilités -> planning -> [[Analyse de risque]] -> budget) et cartographier systématiquement les écarts de compétences dès le démarrage.",
+      "Calibrer son [[Leadership situationnel]], pratiquer la [[Négociation à valeur ajoutée]] et structurer chaque communication par destinataire et échéance."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Pourquoi faut-il suivre un ordre strict pour finaliser la phase de préparation jusqu'au budget ?",
+      "reponse": "Parce que le budget final doit refléter le périmètre (WBS), la disponibilité réelle et les compétences de l'équipe, le planning détaillé et l'Analyse de risque, y compris le Change management."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Plus un projet avance, plus la ==marge de manœuvre== diminue : il est donc essentiel de cadrer tôt et d'alerter dès les premiers écarts."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelles sont les trois composantes du triangle des contraintes en gestion de projet ?",
+      "reponse": "Le résultat attendu, le budget alloué et le délai imparti."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "L'==analyse de risque== ne peut être finalisée qu'une fois le ==planning détaillé== établi, car il faut savoir qui fait quoi, quand et avec quelle charge."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi vérifier uniquement si un membre de l'équipe est « libre » ne suffit-il pas ?",
+      "reponse": "Parce qu'il faut aussi vérifier sa quotité de disponibilité réelle (par exemple 60 % plutôt que 20 %) et les sollicitations multi-projets pour éviter l'effet boule de neige."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Face à un manque de compétence critique sans solution viable, le chef de projet peut envisager le recadrage ou le ==renoncement== avant d'engager des sommes lourdes."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "En quoi consiste le leadership situationnel ?",
+      "reponse": "À adapter le niveau d'encadrement et de soutien au niveau d'autonomie, d'expérience et d'implication de chaque personne ainsi qu'à la situation."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "La ==négociation à valeur ajoutée== recherche un bénéfice mutuel durable (comme des projets futurs ou un partenariat) plutôt qu'un simple marchandage sur le prix."
+    },
+    {
+      "id": "fc-09",
+      "type": "qa",
+      "question": "Pourquoi faut-il aussi maintenir des retours réguliers auprès des collaborateurs autonomes et performants ?",
+      "reponse": "Pour entretenir leur engagement et leur reconnaissance, sans les laisser sans repères sous prétexte qu'ils sont autonomes."
+    },
+    {
+      "id": "fc-10",
+      "type": "cloze",
+      "texte": "Une communication ==ciblée== et structurée précise pour chaque destinataire ce qu'il doit savoir ou faire et à quelle échéance, évitant les messages longs et indifférenciés."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Dans quel ordre logique les étapes préparatoires doivent-elles être finalisées avant de clôturer le budget ?",
+      "options": [
+        "Analyse des besoins -> WBS -> Équipe et compétences -> Planning détaillé -> Analyse de risque -> Budget final",
+        "Budget final -> Analyse de risque -> Planning détaillé -> WBS -> Analyse des besoins",
+        "Planning détaillé -> Budget final -> WBS -> Équipe -> Analyse de risque",
+        "Analyse de risque -> WBS -> Budget final -> Planning détaillé -> Équipe"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le WBS découle des besoins, l'équipe et le planning s'appuient sur le WBS, l'Analyse de risque s'affine avec le planning et le budget consolide l'ensemble.",
+        "Fixer le budget avant le WBS, les compétences et le planning expose à une sous-estimation ou à des oublis.",
+        "Le planning nécessite d'abord le découpage des tâches (WBS) et la disponibilité des ressources.",
+        "L'Analyse de risque ne peut être finalisée qu'une fois le planning détaillé posé."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quelle posture correspond au leadership situationnel ?",
+      "options": [
+        "Ajuster le niveau d'accompagnement et de contrôle selon l'autonomie, l'implication et la situation de la personne",
+        "Appliquer exactement le même style de management à tous les membres de l'équipe en toutes circonstances",
+        "Laisser systématiquement chacun sans cadre ni suivi quel que soit son niveau d'expérience",
+        "Imposer un contrôle strict permanent même aux profils pleinement autonomes et fiables"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : le leadership situationnel adapte le cadrage au profil (novice, à cadrer, autonome) et au contexte.",
+        "Un style figé risque soit d'étouffer les profils autonomes, soit de laisser dériver les profils nécessitant un cadre.",
+        "L'absence de cadre peut exposer les profils moins expérimentés ou peu impliqués à des dérives.",
+        "Le micro-management inutile auprès de profils autonomes nuit à la dynamique et à la confiance."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel est l'atout principal d'une négociation à valeur ajoutée face à un prestataire ?",
+      "options": [
+        "Construire un accord gagnant-gagnant en valorisant des bénéfices durables (ex. futurs projets, relation de confiance)",
+        "Imposer un compromis perdant-perdant où chacun cède à contrecœur",
+        "Se focaliser uniquement sur la baisse du tarif sans regarder la valeur ou la relation",
+        "Ignorer les contraintes budgétaires et les objectifs du projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : faire percevoir une valeur complémentaire durable favorise un accord équilibré et constructif.",
+        "Un compromis perdant-perdant dégrade la relation et la qualité de l'engagement.",
+        "La négociation à valeur ajoutée dépasse le simple marchandage de prix.",
+        "L'accord reste aligné sur les objectifs et le cadre budgétaire du projet."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Pourquoi un long e-mail hebdomadaire non structuré et envoyé à tous pose-t-il problème dans un projet ?",
+      "options": [
+        "Les destinataires ne repèrent pas facilement ce qu'ils doivent faire ni l'échéance, ce qui ralentit l'action",
+        "Il permet d'éviter toute réunion de coordination",
+        "Il garantit que chaque personne lit tous les détails techniques",
+        "Il supprime le besoin de hiérarchiser les informations"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : sans structure ni ciblage clair, les actions attendues passent inaperçues et reportent les décisions.",
+        "Une communication peu actionnable repousse au contraire les arbitrages à la réunion suivante.",
+        "Un bloc dense et indifférencié dilue l'attention des destinataires.",
+        "Hiérarchiser et cibler l'information est indispensable pour qu'elle soit lue et traitée à temps."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cadrer un projet sous contraintes et structurer l'équipe et la communication",
+    "contexte": "Un chef de projet reçoit une demande combinant un délai serré, une enveloppe budgétaire encadrée et des besoins d'accompagnement du changement (Change management). L'équipe pressentie comprend des profils à temps partiel sollicités sur d'autres projets, un membre très compétent mais peu structuré à l'écrit, et des parties prenantes aux intérêts variés.",
+    "questions": [
+      "Comment organiser la séquence préparatoire et vérifier l'adéquation des compétences et disponibilités ?",
+      "Comment combiner leadership situationnel, négociation et communication ciblée pour sécuriser l'exécution ?"
+    ],
+    "pistes_analyse": [
+      "Valider les besoins et la logique coût-bénéfice, bâtir le WBS, vérifier la quotité réelle et les compétences (formation, renfort ou recadrage), établir le planning puis finaliser l'Analyse de risque et le budget (incluant le Change management).",
+      "Adapter l'encadrement selon l'autonomie et l'implication (tout en maintenant la reconnaissance), négocier en valeur ajoutée (gagnant-gagnant) et remplacer les messages longs indifférenciés par une communication structurée et ciblée."
+    ]
+  }
+}

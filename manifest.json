@@ -1,6 +1,6 @@
 {
-  "titre": "COMPAS CPD LLV",
-  "sousTitre": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
+  "titre": "COMPAS CDP",
+  "sousTitre": "La boussole du Chef de Projet",
   "categories": [
     {
       "id": "gestion-projet",
@@ -59,6 +59,12 @@
           "numero": "08",
           "titre": "Entretien de cadrage et structuration par WBS",
           "file": "data/geop-gop/08-entretien-de-cadrage-et-structuration-par-wbs.json"
+        },
+        {
+          "id": "geop-09",
+          "numero": "09",
+          "titre": "Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
+          "file": "data/geop-gop/09-cadrage-sequence-de-preparation-et-leadership-chef-de-projet.json"
         }
       ]
     },
@@ -161,12 +167,6 @@
           "numero": "01",
           "titre": "Créativité appliquée, cadrage initial et animation d'ateliers créatifs (CPS)",
           "file": "data/dt-creativite-ia/01-creativite-appliquee-cadrage-et-animation-cps.json"
-        },
-        {
-          "id": "dt-01A",
-          "numero": "01A",
-          "titre": "Étude de cas intégrée : conception et pilotage du site de révision",
-          "file": "data/dt-creativite-ia/01A-etude-de-cas-site-de-revision.json"
         },
         {
           "id": "dt-02",
