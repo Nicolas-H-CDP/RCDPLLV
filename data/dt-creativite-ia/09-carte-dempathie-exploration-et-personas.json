@@ -1,0 +1,306 @@
+{
+  "id": "dt-09",
+  "numero": "09",
+  "titre": "Carte d'empathie, exploration utilisateur et création de personas",
+  "categorie": {
+    "nom": "Design Thinking, Créativité & IA",
+    "slug": "dt-creativite-ia"
+  },
+  "supports": [],
+  "visuel_global": {
+    "image": "assets/images/dt-creativite-ia/09-sketchnote-1.webp",
+    "titre": "09. Carte d'empathie, exploration utilisateur et création de personas",
+    "legende": "Repères essentiels : icebreaker, carte d'empathie (Pense/Ressent, Entend, Voit, Dit/Fait, Besoins, Souffrances), personas et cas DG-Technology."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-dt-09-1",
+      "titre": "Visuel d'atelier #1 (Pasted image 20261209171335.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-1.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171335.png.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    },
+    {
+      "id": "sk-dt-09-2",
+      "titre": "Visuel d'atelier #2 (Pasted image 20261209171348.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-2.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171348.png.",
+      "section": "concepts",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    },
+    {
+      "id": "sk-dt-09-3",
+      "titre": "Visuel d'atelier #3 (Pasted image 20261209171403.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-3.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171403.png.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    },
+    {
+      "id": "sk-dt-09-4",
+      "titre": "Visuel d'atelier #4 (Pasted image 20261209171419.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-4.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171419.png.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    },
+    {
+      "id": "sk-dt-09-5",
+      "titre": "Visuel d'atelier #5 (Pasted image 20261209171436.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-5.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171436.png.",
+      "section": "exemples_et_cas",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    },
+    {
+      "id": "sk-dt-09-6",
+      "titre": "Visuel d'atelier #6 (Pasted image 20261209171459.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-6.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171459.png.",
+      "section": "exemples_et_cas",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    },
+    {
+      "id": "sk-dt-09-7",
+      "titre": "Visuel d'atelier #7 (Pasted image 20261209171512.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-7.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171512.png.",
+      "section": "points_de_vigilance",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    },
+    {
+      "id": "sk-dt-09-8",
+      "titre": "Visuel d'atelier #8 (Pasted image 20261209171524.png)",
+      "image": "assets/images/dt-creativite-ia/09-sketchnote-8.webp",
+      "legende": "Résultat d'exercice / atelier sur la carte d'empathie, l'exploration utilisateur et les personas — Pasted image 20261209171524.png.",
+      "section": "actions_pratiques",
+      "concepts_lies": [
+        "Carte d'empathie",
+        "Persona",
+        "Partie prenante",
+        "Exploration utilisateur",
+        "Odoo"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "Un icebreaker (« deux vérités, un mensonge » sur [[Post-it]]) détend le groupe, favorise l'interconnaissance et installe une dynamique collaborative efficace.",
+      "La [[Carte d'empathie]] structure l'analyse des [[Partie prenante|parties prenantes]] autour de quatre quadrants (Pense et ressent, Entend, Voit, Dit et fait), complétés par les Besoins et Souffrances, en amont de la formalisation d'un [[Persona]].",
+      "L'[[Exploration utilisateur]] et l'analyse des points de friction (« ce qu'on ne fait pas » ou « ce qui bloque ») évitent de sur-concevoir ou de reconstruire à tort des outils déjà existants comme [[Odoo]]."
+    ],
+    "concepts": [
+      {
+        "terme": "Carte d'empathie",
+        "definition": "Outil de cartographie synthétique permettant d'analyser le contexte, les perceptions, les comportements, les besoins et les irritants d'une partie prenante ou d'un profil cible avant de définir des solutions ou des Persona."
+      },
+      {
+        "terme": "Persona",
+        "definition": "Représentation incarnée et cohérente d'un profil type (rôle, contexte, motivations, contraintes, freins), construite après une phase d'exploration et de structuration pour aligner l'équipe projet."
+      },
+      {
+        "terme": "Partie prenante",
+        "definition": "Tout acteur interne ou externe impacté par le projet ou influençant son déroulement (direction générale, filiales, équipes commerciales, marketing, IT, intégrateur Odoo, clients actuels, prospects, utilisateurs finaux ou non-utilisateurs)."
+      },
+      {
+        "terme": "Exploration utilisateur",
+        "definition": "Démarche d'enquête et d'observation visant à comprendre la réalité quotidienne, les usages, les frictions et les besoins latents plutôt que de se limiter au discours produit ou à la prospection commerciale."
+      },
+      {
+        "terme": "Odoo",
+        "definition": "Solution logicielle (ERP / gestion intégrée) retenue dans le cas étudié pour structurer les processus, standardiser les opérations et améliorer la collaboration inter-filiales."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Cartographier les [[Partie prenante|parties prenantes]] et cadrer le contexte : lister l'écosystème interne et externe (direction, métiers, fonctions support, intégrateur [[Odoo]], clients, prospects), équilibrer les sous-groupes d'atelier et aligner la compréhension du profil via une mind map avant d'écrire.",
+      "2. Remplir les 4 quadrants de la [[Carte d'empathie]] : explorer ce que la personne Pense et ressent (émotions, peurs, convictions), Entend (retours clients, discours filiales/direction), Voit (faits observables, déséquilibres, surcharge) et Dit et fait (posture, décisions, écarts éventuels).",
+      "3. Extraire Besoins et Souffrances puis formaliser le [[Persona]] : traduire les observations en leviers (besoins réels) et irritants (pain points), confronter les constats à l'[[Exploration utilisateur]] et consolider un profil cohérent."
+    ],
+    "exemples_et_cas": [
+      "Icebreaker « Deux vérités, un mensonge » : chaque participant écrit deux vérités et un mensonge sur [[Post-it]] ; le groupe vote pour repérer les mensonges en observant l'écriture ou les thèmes récurrents.",
+      "Cas « DG-Technology » — Jean-Pierre (62 ans, PDG / Fondateur) : ingénieur communicant dirigeant une entreprise industrielle (~220 employés, filiales France/Belgique) confronté aux enjeux de transmission, d'[[Odoo]], de simplicité client et de cohérence savoir-faire / faire-savoir.",
+      "Cas « DG-Technology » — Véronique (45–46 ans, Directrice des Ventes France) : profil orienté chiffre d'affaires, performance et contrôle de l'image, souhaitant élargir l'international et renforcer son leadership commercial face aux tensions de coordination.",
+      "Posture produit et exploration terrain : observer les tâches réelles, les irritants et ce qu'il ne faut pas faire évite de reconstruire un outil redondant lorsqu'une intégration ou un usage existant suffit."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre [[Carte d'empathie]] (analyse préalable d'un profil ou d'une partie prenante) et [[Persona]] (formalisation incarnée et structurée qui en découle).",
+      "Ne pas céder aux biais cognitifs : éviter de prendre un simple « émoji positif » ou ce qui fait plaisir pour un besoin réel, et ne pas mélanger faits observés et suppositions.",
+      "Ne pas laisser l'équipe avancer sans cadre partagé ni recréer à tort un outil déjà couvert par l'existant."
+    ],
+    "actions_pratiques": [
+      "Utiliser systématiquement la [[Carte d'empathie]] pour aligner l'équipe projet sur les besoins et irritants des [[Partie prenante|parties prenantes]] avant de trancher des solutions.",
+      "Distinguer clairement faits et hypothèses dans les analyses de cas (comme le dossier DG-Technology : mind maps, cartes d'empathie et synergies Jean-Pierre / Véronique)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quel est l'objectif de l'icebreaker « Deux vérités, un mensonge » en début d'atelier ?",
+      "reponse": "Détendre le groupe, favoriser l'interconnaissance et instaurer une dynamique collaborative avant un travail intensif."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La ==carte d'empathie== organise l'analyse autour de quatre quadrants (Pense et ressent, Entend, Voit, Dit et fait), complétés par les ==besoins== et les souffrances."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle différence distingue une Carte d'empathie d'un Persona ?",
+      "reponse": "La Carte d'empathie cartographie les perceptions, réalités, besoins et irritants d'un profil en amont, tandis que le Persona formalise un archétype cohérent et incarné pour aligner l'équipe."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Avant de remplir une carte d'empathie en sous-groupe, il est utile de poser un cadre partagé (par exemple via une ==mind map==) pour garantir la cohérence du profil."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quels types d'acteurs englobe la notion de partie prenante ?",
+      "reponse": "Tout acteur interne ou externe impacté par le projet ou influençant son déroulement : direction, filiales, métiers, support, intégrateur, clients, prospects ou non-utilisateurs."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "L'==exploration utilisateur== cherche à comprendre les usages quotidiens, frictions et besoins latents au-delà du simple discours produit."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Quel biais cognitif guette lors du remplissage d'une Carte d'empathie ?",
+      "reponse": "Confondre une réaction agréable ou un signal positif superficiel avec un véritable besoin, ou mélanger faits observés et hypothèses non explicitées."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "Identifier ce qu'on ne doit pas faire évite de ==sur-concevoir== ou de reconstruire un outil déjà existant lorsque l'existant répond au besoin."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quels sont les quatre quadrants centraux d'une Carte d'empathie ?",
+      "options": [
+        "Pense et ressent, Entend, Voit, Dit et fait",
+        "Forces, Faiblesses, Opportunités, Menaces",
+        "Urgent, Important, Déléguable, Éliminable",
+        "Must, Should, Could, Won't"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la Carte d'empathie croise ce que la personne pense/ressent, entend, voit et dit/fait, complété par ses besoins et souffrances.",
+        "Forces, faiblesses, opportunités et menaces correspondent à une matrice SWOT.",
+        "Urgent et important structurent la matrice d'Eisenhower.",
+        "Must, Should, Could et Won't définissent la priorisation MoSCoW."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Pourquoi aligner d'abord le contexte du profil (par exemple via une mind map) avant de remplir la Carte d'empathie en groupe ?",
+      "options": [
+        "Pour éviter que chacun imagine un personnage contradictoire et sécuriser la cohérence de l'analyse",
+        "Pour supprimer les quadrants Voit et Entend",
+        "Pour se passer d'identifier les parties prenantes",
+        "Pour remplacer l'observation terrain par des suppositions"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un socle commun évite les divergences d'interprétation sur le rôle et la situation du profil étudié.",
+        "Les quadrants de la Carte d'empathie restent indispensables pour structurer l'analyse.",
+        "L'identification des parties prenantes reste nécessaire pour situer l'acteur.",
+        "L'analyse doit au contraire distinguer les faits observés des hypothèses."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel risque apparaît si l'on ignore l'existant et les irritants réels lors de l'exploration ?",
+      "options": [
+        "Sur-concevoir ou reconstruire inutilement un outil déjà disponible ou mal adapté aux usages",
+        "Réduire la complexité de la conduite du changement",
+        "Éliminer toute friction entre les filiales",
+        "Rendre superflue la définition des besoins et souffrances"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : partir des usages réels et des limites de l'existant évite de refaire à tort ce qui fonctionne déjà.",
+        "Reconstruire un outil redondant alourdit au contraire les coûts et l'adoption.",
+        "Les tensions entre filiales nécessitent une analyse factuelle des processus et rôles.",
+        "Les besoins et souffrances orientent les choix de conception utiles."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Dans le cas DG-Technology, quel enjeu caractérise particulièrement la posture de Jean-Pierre (PDG / Fondateur) ?",
+      "options": [
+        "L'articulation entre héritage/transmission, structuration via Odoo, simplicité client et cohérence savoir-faire / faire-savoir",
+        "Uniquement la gestion d'une application mobile grand public sans filiales",
+        "L'absence totale de questions d'organisation ou de coordination",
+        "La suppression de toute réflexion sur le positionnement industriel"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : son profil combine vision industrielle, transmission, structuration des processus et clarté de l'offre.",
+        "Le cas porte sur une entreprise industrielle avec des filiales en France et en Belgique.",
+        "La coordination inter-filiales et la structuration font partie des enjeux clés.",
+        "La cohérence entre savoir-faire et faire-savoir est au cœur de la démarche."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cartographier les parties prenantes et bâtir des personas sur le cas DG-Technology",
+    "contexte": "Dans le cadre du dossier DG-Technology (entreprise industrielle d'environ 220 personnes avec des filiales en France et en Belgique, déploiement d'Odoo et enjeux de coordination commerciale et de transmission), deux sous-groupes d'atelier analysent des profils clés (comme Jean-Pierre, PDG/Fondateur, et Véronique, Directrice des Ventes France) afin de préparer la conception de solutions pertinentes.",
+    "questions": [
+      "Comment préparer le sous-groupe et la Carte d'empathie pour éviter les biais et les incohérences de profil ?",
+      "Comment relier les constats (Voit, Entend, Pense/Ressent, Dit/Fait) aux Besoins, Souffrances et au Persona ?"
+    ],
+    "pistes_analyse": [
+      "Poser un cadre commun (mind map) sur le rôle et le contexte avant de remplir la Carte d'empathie, et distinguer faits observés, réactions superficielles et hypothèses.",
+      "Traduire les observations terrain et tensions (filiales, Odoo, simplicité client, leadership commercial) en besoins prioritaires et pain points, puis formaliser un Persona cohérent."
+    ]
+  }
+}
