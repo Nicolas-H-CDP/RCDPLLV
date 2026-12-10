@@ -89,6 +89,12 @@
           "numero": "13",
           "titre": "Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
           "file": "data/geop-gop/13-planification-predictive-reseau-pert-diagramme-de-gantt-et-outils-de-pilotage.json"
+        },
+        {
+          "id": "geop-14",
+          "numero": "14",
+          "titre": "Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
+          "file": "data/geop-gop/14-prise-en-main-projectlibre-dependances-contraintes-et-pilotage.json"
         }
       ]
     },
