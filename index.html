@@ -524,6 +524,9 @@
       border-color: var(--conge-border);
       border-left-color: var(--conge-accent);
     }
+    .agenda-item.has-modif {
+      border-color: rgba(245, 158, 11, 0.55);
+    }
     .agenda-badge.kind-tag-autonomie {
       border-color: rgba(45, 212, 191, 0.55);
       color: var(--autonomie-text);
@@ -533,6 +536,16 @@
       border-color: rgba(244, 114, 182, 0.55);
       color: var(--conge-text);
       background: rgba(244, 114, 182, 0.15);
+    }
+    .agenda-badge.modif-tag {
+      border-color: rgba(245, 158, 11, 0.7);
+      color: #fbbf24;
+      background: rgba(245, 158, 11, 0.16);
+    }
+    .agenda-badge.modif-tag.is-annule {
+      border-color: rgba(248, 113, 113, 0.72);
+      color: #fca5a5;
+      background: rgba(248, 113, 113, 0.17);
     }
     .agenda-main {
       display: flex;
@@ -1196,7 +1209,6 @@
         })
         .sort((a, b) => (a._ms - b._ms) || (a._idx - b._idx));
 
-      // Identifier l'entrée en cours (aujourd'hui) ou la prochaine séance à venir ("next one")
       const currentOrNext = items.find(it => it._timeStatus === "today" || it._timeStatus === "upcoming");
       if (currentOrNext) {
         currentOrNext.isNextOrCurrent = true;
@@ -1559,7 +1571,8 @@
         const unseenInCat = mods.filter(m => !prog.seenModules.includes(m.id)).length;
         const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0
           ? cat.keywords.join(" · ")
-          : (cat.description || "").replace(/\n+/g, " · ");
+          : (cat.description || "").replace(/
++/g, " · ");
 
         return `
           <div class="pack-card" data-cat="${cat.slug}">
@@ -1666,6 +1679,8 @@
       const hasMilestone = Boolean(item.milestone);
       const isNext = Boolean(item.isNextOrCurrent);
       const isPast = item._timeStatus === "past";
+      const hasModif = Boolean(item.modif || item.modifLabel);
+      const isAnnule = item.modif === "annule";
 
       let rowClass = "agenda-item";
       if (isConge) rowClass += " kind-conge";
@@ -1673,10 +1688,15 @@
       else if (isNext) rowClass += " is-next";
       else if (hasMilestone) rowClass += " is-milestone";
       else if (isPast) rowClass += " is-past";
+      if (hasModif) rowClass += " has-modif";
 
       const modKey = (item.modalite || "").toLowerCase();
       const modIcon = MODALITE_ICONS[modKey] || "";
       const modLabel = MODALITE_LABELS[modKey] || item.modalite || "";
+
+      const modifBadge = hasModif
+        ? `<span class="agenda-badge modif-tag ${isAnnule ? "is-annule" : ""}">⚠ ${item.modifLabel || "Attention modif"}</span>`
+        : "";
 
       const kindPermanentBadge = isConge
         ? `<span class="agenda-badge kind-tag-conge">Congé</span>`
@@ -1704,6 +1724,7 @@
             </div>
           </div>
           <div class="agenda-meta">
+            ${modifBadge}
             ${kindPermanentBadge}
             ${statusBadge}
             ${milestoneBadge}
@@ -1722,6 +1743,7 @@
         if (filter === "upcoming") return it._timeStatus !== "past";
         if (filter === "past") return it._timeStatus === "past";
         if (filter === "milestones") return Boolean(it.milestone);
+        if (filter === "modifs") return Boolean(it.modif || it.modifLabel);
         return true;
       });
 
@@ -1735,6 +1757,15 @@
           : `
             <div class="agenda-section">
               <div class="agenda-section-title">Jalons (Start, Évaluation, Jury, Finish) (${filtered.length})</div>
+              <div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div>
+            </div>
+          `;
+      } else if (filter === "modifs") {
+        sectionsHtml = filtered.length === 0
+          ? `<div class="empty-state">Aucune modification d'agenda signalée.</div>`
+          : `
+            <div class="agenda-section">
+              <div class="agenda-section-title" style="color:var(--warn);">Modifications récentes d'agenda (${filtered.length})</div>
               <div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div>
             </div>
           `;
@@ -1775,10 +1806,11 @@
         <div class="section-card" style="margin-bottom:1rem;">
           <h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Agenda de formation</h2>
           <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.85rem;">
-            Repères permanents : <span style="color:var(--conge-text);">rose</span> = congé · <span style="color:var(--autonomie-text);">turquoise</span> = autonomie · <span style="color:var(--milestone-text);">jaune</span> = milestone · <span style="color:var(--ok);">vert</span> = en cours / next one · <span style="color:#9ab0cf;">bleuté grisé</span> = passé.
+            Repères permanents : <span style="color:var(--warn);">ambre</span> = attention modif · <span style="color:var(--conge-text);">rose</span> = congé · <span style="color:var(--autonomie-text);">turquoise</span> = autonomie · <span style="color:var(--milestone-text);">jaune</span> = milestone · <span style="color:var(--ok);">vert</span> = en cours / next one · <span style="color:#9ab0cf;">bleuté grisé</span> = passé.
           </p>
           <div class="agenda-filters">
             <button class="action-btn ${filter === "all" ? "active" : ""}" data-agf="all">Tout (${allItems.length})</button>
+            <button class="action-btn ${filter === "modifs" ? "active" : ""}" data-agf="modifs">Modifications (${allItems.filter(i => Boolean(i.modif || i.modifLabel)).length})</button>
             <button class="action-btn ${filter === "upcoming" ? "active" : ""}" data-agf="upcoming">À venir (${allItems.filter(i => i._timeStatus !== "past").length})</button>
             <button class="action-btn ${filter === "past" ? "active" : ""}" data-agf="past">Passés (${allItems.filter(i => i._timeStatus === "past").length})</button>
             <button class="action-btn ${filter === "milestones" ? "active" : ""}" data-agf="milestones">Milestones (${allItems.filter(i => Boolean(i.milestone)).length})</button>
@@ -2330,7 +2362,7 @@
           const mprog = getModuleProgress(p, m.id);
           const ordered = [
             ...cards.filter(c => !mprog.fcMastered.includes(c.id)),
-            ...cards.filter(c => mprog.fcMastered.includes(c.id))
+            ...cards.filter(c => mp.fcMastered.includes(c.id))
           ];
           const current = ordered[state.fcIndex % ordered.length];
 
