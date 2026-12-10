@@ -101,6 +101,12 @@
           "numero": "15",
           "titre": "Planification avancée sous ProjectLibre et export XML",
           "file": "data/geop-gop/15-projectlibre-planification-xml.json"
+        },
+        {
+          "id": "geop-16",
+          "numero": "16",
+          "titre": "Outils agiles, gestion des risques et méthode PESTEL",
+          "file": "data/geop-gop/16-outils-agiles-et-gestion-des-risques.json"
         }
       ]
     },
