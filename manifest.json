@@ -95,6 +95,12 @@
           "numero": "14",
           "titre": "Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
           "file": "data/geop-gop/14-prise-en-main-projectlibre-dependances-contraintes-et-pilotage.json"
+        },
+        {
+          "id": "geop-15",
+          "numero": "15",
+          "titre": "Planification avancée sous ProjectLibre et export XML",
+          "file": "data/geop-gop/15-projectlibre-planification-xml.json"
         }
       ]
     },
