@@ -1,0 +1,278 @@
+{
+  "numero": "16",
+  "titre": "Outils agiles, gestion des risques et méthode PESTEL",
+  "categorie": {
+    "id": "gestion-projet",
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "resume": {
+    "tldr": [
+      "Prise en main de l'environnement [[Odoo]] (application [[Projet]], vue [[Kanban]], intégration [[ERP]], [[feuille de temps]], facturation et création automatique de tâches par [[e-mail]]) et positionnement face à [[ClickUp]], [[Notion]] et aux outils prédictifs ([[MS Project]], [[ProjectLibre]], [[GanttProject]]) dans une logique [[agile]] ou [[hybride]].",
+      "Maîtrise complète de la [[gestion des risques]] comme processus continu dès le lancement : distinguer [[risque]] ([[menace]] ou [[opportunité]]), [[problème]] (risque avéré) et [[contrainte]] (certitude à 100 %), puis dérouler les 4 phases ([[identifier]], [[évaluer]], [[répondre]], [[suivre]]).",
+      "Structuration de l'identification via le [[brainstorming]], la validation des [[hypothèse]]s, le [[RETEX]], les experts, l'[[IA]], la [[RBS]] (*Risk Breakdown Structure*) et la grille [[PESTEL]], puis priorisation par [[matrice probabilité-impact]] et suivi dans le [[registre des risques]].",
+      "Application concrète lors d'un atelier en sous-groupes sur [[whiteboard]] [[Zoom]] autour d'un projet de [[conférence]] : tri thématique de [[post-it]], formulation [[PESTEL]], [[dot voting]] par étoiles ou cotation [[probabilité]] × [[impact]], classement des 5 risques prioritaires et débriefing sur la séparation des plans d'action."
+    ],
+    "concepts": [
+      {
+        "terme": "Risque (Menace / Opportunité)",
+        "definition": "Événement ou condition incertaine qui, s'il se produit, a un effet positif (opportunité) ou négatif (menace) sur au moins un objectif du projet (périmètre, délai, coût, qualité). Un risque réalisé devient un problème ; une contrainte a une probabilité de 100 %."
+      },
+      {
+        "terme": "Problème & Contrainte",
+        "definition": "Un problème est un risque (menace) qui s'est déjà matérialisé et doit être traité immédiatement. Une contrainte est un élément certain (probabilité de 100 %) qui encadre le projet."
+      },
+      {
+        "terme": "RBS",
+        "definition": "Risk Breakdown Structure : arborescence hiérarchique des sources de risques structurée en 4 familles : Management de projet, Organisation, Externe et Technique."
+      },
+      {
+        "terme": "PESTEL",
+        "definition": "Grille d'analyse des facteurs externes hors du contrôle direct de l'équipe : Politique, Économique, Socioculturel, Technologique, Environnemental et Légal, à formuler en risques liés au périmètre du projet."
+      },
+      {
+        "terme": "Matrice probabilité-impact",
+        "definition": "Croisement de la probabilité d'occurrence et de l'impact sur les objectifs pour calculer la criticité, avec une part de subjectivité et l'usage possible de pondérations / coefficients aggravants sur les enjeux critiques."
+      },
+      {
+        "terme": "Stratégies de réponse aux risques",
+        "definition": "Menaces : Éviter, Atténuer, Transférer ou Accepter. Opportunités : Exploiter, Renforcer/Améliorer, Partager ou Accepter, toujours en vérifiant l'impact sur périmètre, coûts et délais."
+      },
+      {
+        "terme": "Registre des risques",
+        "definition": "Tableau de suivi centralisant chaque risque formulé (cause, événement incertain, conséquence), sa catégorie, sa criticité, sa réponse, son pilote et son statut lors des revues périodiques."
+      },
+      {
+        "terme": "Odoo",
+        "definition": "Suite ERP intégrant la gestion de projet (vue Kanban personnalisable, feuilles de temps, facturation et alias e-mail transformant les messages en tâches), avec validation impérative du lien d'essai EDU sous 2 heures."
+      },
+      {
+        "terme": "Approche hybride",
+        "definition": "Combinaison pragmatique entre planification prédictive (ex. ProjectLibre, MS Project, échanges XML) et suivi agile (flux Kanban, colonnes de statut), en évitant les doubles tableaux non synchronisés."
+      },
+      {
+        "terme": "Dot voting",
+        "definition": "Technique de priorisation collective consistant à répartir un quota d'étoiles ou de points (ex. 6 étoiles par participant sur le whiteboard Zoom) pour faire émerger les risques prioritaires."
+      }
+    ],
+    "methodologie_et_outils": [
+      "**Paramétrage d'[[Odoo]] et limites fonctionnelles** : installer l'application *Projet* depuis le catalogue *Apps*. Lors de la création d'une base d'essai gratuite (`EDU`, sans carte bancaire), **valider impérativement le lien reçu par e-mail dans les 2 heures**, sans quoi l'instance est supprimée et son nom reste verrouillé. Exploiter les atouts ERP d'Odoo (liaison avec les [[feuille de temps]], coûts salariaux, facturation et alias e-mail de projet transformant chaque message en tâche) tout en gardant à l'esprit ses limites en suivi prédictif pur (absence de dépendances directes entre tâches ou de suivi budgétaire complexe).",
+      "**Arbitrage [[prédictif]], [[agile]] et approche [[hybride]]** : ne jamais maintenir deux tableaux de suivi parallèles non synchronisés (perte de temps et incohérences). Les outils prédictifs ([[MS Project]], [[ProjectLibre]], [[GanttProject]]) permettent des échanges au format [[XML]] et l'import de structures [[WBS]] depuis Excel, tandis que les outils agiles en ligne ([[ClickUp]] pour sa richesse fonctionnelle et ses vues multiples, [[Notion]] pour sa flexibilité documentaire/bases de données) privilégient les flux [[Kanban]] (*To Do*, *Doing*, *Done* + étapes personnalisées). Une approche hybride consiste à enrichir un planning prédictif de colonnes de statut visuel.",
+      "**Chaîne de formulation d'un risque (Méthode métalangage)** : transformer tout facteur brut issu de [[PESTEL]] ou de la [[RBS]] en énoncé structuré en 3 temps : **Cause / fait déclencheur** → **Événement incertain** → **Conséquence mesurable sur le projet** (ex. *« En raison de l'inflation sur le papier [cause], le coût d'impression des supports pourrait augmenter de 20 % [incertitude], ce qui entraînerait un dépassement de l'enveloppe communication [conséquence] »*). Filtrer systématiquement les idées pour ne conserver que celles qui impactent directement le périmètre du projet.",
+      "**Animation d'un atelier d'identification et de priorisation sur [[whiteboard]] [[Zoom]]** : 1) Brainstorming individuel silencieusement sur [[post-it]] colorés par participant ; 2) Regroupement en colonnes thématiques et rattachement [[PESTEL]] ; 3) Priorisation collective par [[dot voting]] (ex. 6 étoiles par personne, soit environ la moitié du nombre de colonnes) ou cotation directe [[probabilité]] × [[impact]] (1 à 5) ; 4) Consolidation du Top 5 et export immédiat en PNG/PDF pour sécuriser le livrable.",
+      "**Règle de regroupement ou de séparation des risques** : deux risques proches ne doivent être fusionnés que s'ils appellent **la même réponse et le même pilote**. Dès que les actions de traitement divergent (ex. chercher un co-organisateur vs décaler la date face à un événement concurrent), il faut les maintenir séparés dans le [[registre des risques]]."
+    ],
+    "exemples_et_cas": [
+      "**Atelier pratique sur [[whiteboard]] [[Zoom]] — Organisation d'une [[conférence]]** : à partir d'un cahier des charges de conférence, les sous-groupes ont identifié une douzaine de familles de risques avant de converger vers 5 priorités majeures : 1) **Participation globale insuffisante et équilibre financier tendu** ([[Économique]] : les billets *early bird* sécurisent la trésorerie mais réduisent la marge unitaire) ; 2) **Absence ou faiblesse de couverture [[presse]]** le jour J (manque d'écho médiatique et d'effet d'entraînement) ; 3) **Soutien [[politique]] insuffisant ou dénigrement public** (empêchement d'un ministre/élu, critiques et risque de réallocation budgétaire) ; 4) **Dérapage lié aux [[orateur]]s ou [[prestataire]]s externes** (désistement, maladie, surenchère ou défaillance traiteur/technique) ; 5) **Concurrence d'un événement majeur** à la même date ([[Socioculturel]], ex. grand salon au Forum de Liège captant le public cible), complétés par un risque **Technique** (panne audiovisuelle de salle).",
+      "**Illustration des biais de perception dans l'évaluation** : le formateur illustre la subjectivité de la matrice P × I par des situations concrètes (organisation d'un mariage en Belgique face au risque météo, engagement volontaire, traversée d'une passerelle en verre ou d'un pont suspendu) : à probabilité identique, la perception du danger et l'appétence au risque varient fortement selon l'expérience de chacun.",
+      "**Sensibilité médiatique et gestion d'image** : discussion sur la façon dont un projet peut être fragilisé par des attaques ou polémiques dans la presse (perception de gaspillage d'argent public, reproche d'exclusion d'un public ou campagne controversée), nécessitant une communication proactive et des éléments de langage préparés en amont."
+    ],
+    "points_de_vigilance": [
+      "**Délai d'activation [[Odoo]]** : ne pas créer son environnement d'essai sans pouvoir consulter sa boîte mail dans les 2 heures suivantes, sous peine de perdre définitivement le sous-domaine choisi.",
+      "**Piège de la double saisie** : éviter de piloter simultanément un planning Gantt et un tableau Kanban non connectés ; choisir un outil maître adapté au niveau d'incertitude du projet.",
+      "**Confusion entre symptôme, cause et conséquence** : un facteur PESTEL général (ex. « crise économique » ou « météo ») n'est pas encore un risque exploitable tant qu'on n'a pas précisé l'événement incertain spécifique et son impact concret sur le projet.",
+      "**Opportunités non maîtrisées** : accepter une opportunité sans analyser son effet sur la charge de travail ou les délais peut déstabiliser l'équipe et mettre en péril les livrables initiaux.",
+      "**Fiabilité des outils collaboratifs en ligne** : le [[whiteboard]] Zoom peut subir des ralentissements ou des décalages d'affichage lors des déplacements simultanés de post-it ; toujours réaliser un export PNG/PDF dès qu'une étape est validée."
+    ],
+    "actions_pratiques": [
+      "**Structurer le [[registre des risques]] du projet** : créer un tableau de suivi comportant ID, catégorie ([[RBS]]/[[PESTEL]]), description (cause → événement → conséquence), [[probabilité]] (1–5), [[impact]] (1–5), [[criticité]] pondérée, stratégie de réponse, action préventive, plan de secours, [[pilote]] et date de prochaine revue.",
+      "**Préparer la séance suivante** : venir avec son [[PC]] portable chargé (peu de prises électriques disponibles en salle) pour l'atelier pratique sur les outils et compléter le questionnaire d'auto-perception des rôles en équipe ([[Belbin]])."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-16-01",
+      "titre": "Outils de gestion, approche prédictive vs agile et cycle des risques",
+      "image": "assets/images/geop-gop/16-sketchnote-1.webp",
+      "legende": "Comparaison Odoo, ClickUp et Notion, articulation prédictif/agile et boucle continue Identifier, Évaluer, Répondre, Suivre.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Odoo",
+        "Kanban",
+        "ClickUp",
+        "Notion",
+        "Risque",
+        "Problème"
+      ]
+    },
+    {
+      "id": "sk-16-02",
+      "titre": "Cartographie RBS & PESTEL, matrice P × I, réponses et registre",
+      "image": "assets/images/geop-gop/16-sketchnote-2.webp",
+      "legende": "Vue d'ensemble du management des risques : arborescence RBS, 6 dimensions PESTEL, matrice de criticité, leviers menaces/opportunités et registre.",
+      "section": "concepts",
+      "concepts_lies": [
+        "RBS",
+        "PESTEL",
+        "Matrice probabilité-impact",
+        "Registre des risques",
+        "Menace",
+        "Opportunité"
+      ]
+    },
+    {
+      "id": "sk-16-03",
+      "titre": "Atelier whiteboard Zoom : priorisation des risques d'une conférence",
+      "image": "assets/images/geop-gop/16-sketchnote-3.webp",
+      "legende": "Restitution visuelle du tableau blanc Zoom : regroupement par post-it, vote par étoiles et classement des 5 risques prioritaires.",
+      "section": "exemples_et_cas",
+      "concepts_lies": [
+        "PESTEL",
+        "Risque",
+        "Whiteboard",
+        "Dot voting"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "type": "qa",
+      "question": "Quelle est la différence fondamentale entre un risque, un problème et une contrainte ?",
+      "reponse": "Un risque est un événement incertain (menace ou opportunité) affectant les objectifs ; s'il se réalise, il devient un problème. Une contrainte est une certitude (probabilité de 100 %) qui encadre le projet.",
+      "id": "fc-16-01"
+    },
+    {
+      "type": "cloze",
+      "texte": "Les quatre étapes continues du cycle de management des risques sont : ==identifier==, ==évaluer==, ==répondre== et ==suivre==.",
+      "id": "fc-16-02"
+    },
+    {
+      "type": "qa",
+      "question": "Quelles sont les 4 catégories principales d'une RBS (Risk Breakdown Structure) ?",
+      "reponse": "1. Management de projet, 2. Organisation, 3. Externe et 4. Technique.",
+      "id": "fc-16-03"
+    },
+    {
+      "type": "cloze",
+      "texte": "La grille ==PESTEL== analyse 6 dimensions externes : Politique, Économique, Socioculturel, Technologique, Environnemental et Légal.",
+      "id": "fc-16-04"
+    },
+    {
+      "type": "qa",
+      "question": "Comment formule-t-on proprement un risque en 3 étapes ?",
+      "reponse": "Cause (fait déclencheur) -> Événement incertain -> Conséquence mesurable sur les objectifs du projet.",
+      "id": "fc-16-05"
+    },
+    {
+      "type": "qa",
+      "question": "Quelles sont les quatre stratégies de réponse face à une menace ?",
+      "reponse": "Éviter (supprimer la cause), Atténuer (réduire la probabilité ou l'impact), Transférer (assurance/sous-traitance) et Accepter (avec ou sans réserve pour aléas).",
+      "id": "fc-16-06"
+    },
+    {
+      "type": "qa",
+      "question": "Quelles sont les quatre stratégies de réponse face à une opportunité ?",
+      "reponse": "Exploiter (garantir sa réalisation), Renforcer/Améliorer (augmenter P ou I), Partager (partenariat/co-traitance) et Accepter.",
+      "id": "fc-16-07"
+    },
+    {
+      "type": "cloze",
+      "texte": "Dans une matrice Probabilité × Impact, on applique des ==pondérations== (coefficients aggravants) lorsque les impacts critiques ne peuvent pas être traités de façon symétrique.",
+      "id": "fc-16-08"
+    },
+    {
+      "type": "qa",
+      "question": "Selon quel critère décide-t-on de fusionner ou de séparer deux risques dans le registre ?",
+      "reponse": "Selon la réponse à mettre en œuvre : s'ils exigent des plans d'action ou des pilotes différents, il faut les garder séparés.",
+      "id": "fc-16-09"
+    },
+    {
+      "type": "cloze",
+      "texte": "Lors de la création d'un environnement d'essai Odoo EDU, il faut valider le lien reçu par e-mail sous ==2 heures== pour éviter sa suppression et le blocage du nom.",
+      "id": "fc-16-10"
+    },
+    {
+      "type": "qa",
+      "question": "Quel est le principe du dot voting utilisé lors de l'atelier whiteboard sur Zoom ?",
+      "reponse": "Attribuer à chaque participant un quota fixe de points ou d'étoiles (ex. 6 étoiles pour une douzaine de colonnes) afin de faire émerger collectivement les priorités.",
+      "id": "fc-16-11"
+    },
+    {
+      "type": "qa",
+      "question": "Pourquoi faut-il évaluer l'impact d'une opportunité avant de la saisir ?",
+      "reponse": "Parce qu'elle peut modifier le périmètre, les coûts, la charge de travail ou les délais et risquer de compromettre les objectifs initiaux du projet.",
+      "id": "fc-16-12"
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un fournisseur clé annonce une possible grève qui pourrait retarder la livraison d'un équipement critique de deux semaines. Comment classer et formuler cet élément ?",
+      "options": [
+        "C'est une contrainte externe à intégrer sans plan d'action",
+        "C'est une menace externe (RBS Externe / PESTEL Économique-Social) formulée selon la chaîne cause -> incertitude -> conséquence sur les délais",
+        "C'est un problème déjà avéré nécessitant une clôture immédiate du projet",
+        "C'est une opportunité à partager avec le client"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Option non retenue : L'événement étant incertain et défavorable aux délais, il s'agit d'une menace externe relevant à la fois de la RBS (fournisseurs/sous-traitants) et de l'analyse PESTEL, à formuler avec sa cause, son incertitude et son impact sur le planning.",
+        "L'événement étant incertain et défavorable aux délais, il s'agit d'une menace externe relevant à la fois de la RBS (fournisseurs/sous-traitants) et de l'analyse PESTEL, à formuler avec sa cause, son incertitude et son impact sur le planning.",
+        "Option non retenue : L'événement étant incertain et défavorable aux délais, il s'agit d'une menace externe relevant à la fois de la RBS (fournisseurs/sous-traitants) et de l'analyse PESTEL, à formuler avec sa cause, son incertitude et son impact sur le planning.",
+        "Option non retenue : L'événement étant incertain et défavorable aux délais, il s'agit d'une menace externe relevant à la fois de la RBS (fournisseurs/sous-traitants) et de l'analyse PESTEL, à formuler avec sa cause, son incertitude et son impact sur le planning."
+      ]
+    },
+    {
+      "question": "Dans une matrice Probabilité × Impact de 1 à 5, pourquoi une équipe projet décide-t-elle parfois de pondérer certains scores plutôt que de faire un simple produit P × I ?",
+      "options": [
+        "Pour éliminer toute subjectivité humaine de manière mathématique",
+        "Parce qu'un événement à faible probabilité mais à impact catastrophique (sécurité, conformité, viabilité) exige une priorité plus élevée qu'un risque fréquent à impact mineur",
+        "Parce que le registre des risques interdit les chiffres pairs",
+        "Pour éviter d'avoir à désigner un pilote de risque"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Option non retenue : Un simple produit symétrique donne le même score (5) à (P=5, I=1) et (P=1, I=5). Sur des projets sensibles, des coefficients aggravants donnent plus de poids aux impacts majeurs ou critiques.",
+        "Un simple produit symétrique donne le même score (5) à (P=5, I=1) et (P=1, I=5). Sur des projets sensibles, des coefficients aggravants donnent plus de poids aux impacts majeurs ou critiques.",
+        "Option non retenue : Un simple produit symétrique donne le même score (5) à (P=5, I=1) et (P=1, I=5). Sur des projets sensibles, des coefficients aggravants donnent plus de poids aux impacts majeurs ou critiques.",
+        "Option non retenue : Un simple produit symétrique donne le même score (5) à (P=5, I=1) et (P=1, I=5). Sur des projets sensibles, des coefficients aggravants donnent plus de poids aux impacts majeurs ou critiques."
+      ]
+    },
+    {
+      "question": "Lors de l'atelier sur le whiteboard Zoom consacré à la conférence, quel enseignement méthodologique le formateur a-t-il souligné au sujet du regroupement des risques ?",
+      "options": [
+        "Il faut toujours fusionner tous les risques économiques en une seule ligne",
+        "Il faut regrouper uniquement les risques qui appellent la même action de réponse, et séparer ceux qui nécessitent des réponses distinctes",
+        "Il faut supprimer les risques techniques dès qu'ils ont moins de 3 étoiles",
+        "Il faut calculer des pourcentages précis avant tout brainstorming"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Option non retenue : Le découpage pertinent dans un registre des risques dépend de l'action corrective ou préventive : deux risques ayant des causes ou des réponses différentes (ex. partenariat vs décalage de date) doivent rester distincts.",
+        "Le découpage pertinent dans un registre des risques dépend de l'action corrective ou préventive : deux risques ayant des causes ou des réponses différentes (ex. partenariat vs décalage de date) doivent rester distincts.",
+        "Option non retenue : Le découpage pertinent dans un registre des risques dépend de l'action corrective ou préventive : deux risques ayant des causes ou des réponses différentes (ex. partenariat vs décalage de date) doivent rester distincts.",
+        "Option non retenue : Le découpage pertinent dans un registre des risques dépend de l'action corrective ou préventive : deux risques ayant des causes ou des réponses différentes (ex. partenariat vs décalage de date) doivent rester distincts."
+      ]
+    },
+    {
+      "question": "Quelle bonne pratique permet d'articuler outils prédictifs et outils agiles sans perte d'efficacité ?",
+      "options": [
+        "Maintenir deux tableaux complets mis à jour manuellement chaque soir",
+        "Choisir un outil maître cohérent avec le projet (ou une approche hybride avec colonnes de statut) plutôt que de dupliquer la saisie",
+        "Exporter chaque jour Odoo vers MS Project en PDF",
+        "Désactiver toutes les notifications et revues de suivi"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Option non retenue : Tenir deux systèmes parallèles génère des doublons et des incohérences ; il vaut mieux s'appuyer sur un outil principal ou une approche hybride adaptée.",
+        "Tenir deux systèmes parallèles génère des doublons et des incohérences ; il vaut mieux s'appuyer sur un outil principal ou une approche hybride adaptée.",
+        "Option non retenue : Tenir deux systèmes parallèles génère des doublons et des incohérences ; il vaut mieux s'appuyer sur un outil principal ou une approche hybride adaptée.",
+        "Option non retenue : Tenir deux systèmes parallèles génère des doublons et des incohérences ; il vaut mieux s'appuyer sur un outil principal ou une approche hybride adaptée."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Structuration et pilotage des risques d'une conférence professionnelle régionale",
+    "contexte": "Vous pilotez l'organisation d'une conférence professionnelle régionale accueillant 250 participants, des intervenants externes, des partenaires institutionnels et un traiteur. Le modèle économique repose sur une billetterie avec tarif early bird et une subvention publique conditionnée à la visibilité médiatique de l'événement.",
+    "questions": [
+      "Quels risques économiques, politiques, socioculturels et techniques pouvez-vous identifier et formuler selon la chaîne cause -> événement incertain -> conséquence ?",
+      "Comment évalueriez-vous la criticité de ces risques dans le registre (matrice Probabilité x Impact et éventuelles pondérations) ?",
+      "Quelles stratégies de réponse (éviter, atténuer, transférer, accepter / exploiter, renforcer, partager) et quels pilotes affecteriez-vous à chacun ?"
+    ],
+    "pistes_analyse": [
+      "Cartographier et formuler chaque risque selon la chaîne cause -> événement incertain -> conséquence, en croisant la RBS (Organisation, Externe, Technique) et la grille PESTEL (Économique, Politique, Socioculturel, Technique).",
+      "Évaluer la criticité dans le registre des risques en combinant cotation Probabilité × Impact (1 à 5) et pondération sur les enjeux de viabilité financière et d'image publique.",
+      "Définir des stratégies de réponse différenciées et assigner un pilote par risque : atténuer le risque financier par des paliers tarifaires et du sponsoring, renforcer l'attractivité face à la concurrence, prévoir un orateur de secours (plan B) et lancer une campagne presse ciblée."
+    ]
+  }
+}
