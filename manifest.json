@@ -1,5 +1,43 @@
 {
   "version": 1,
+  "categories": [
+    {
+      "id": "agile",
+      "slug": "agile",
+      "titre": "Méthode Agile",
+      "label": "Méthode Agile"
+    },
+    {
+      "id": "geop-gop",
+      "slug": "geop-gop",
+      "titre": "Gestion de Projet (GEOP-GOP)",
+      "label": "Gestion de Projet (GEOP-GOP)"
+    },
+    {
+      "id": "dt-creativite-ia",
+      "slug": "dt-creativite-ia",
+      "titre": "Design Thinking, Créativité & IA",
+      "label": "Design Thinking, Créativité & IA"
+    },
+    {
+      "id": "soft-skills-com",
+      "slug": "soft-skills-com",
+      "titre": "Soft Skills & Communication",
+      "label": "Soft Skills & Communication"
+    },
+    {
+      "id": "outils-financiers",
+      "slug": "outils-financiers",
+      "titre": "Outils Financiers",
+      "label": "Outils Financiers"
+    },
+    {
+      "id": "coaching-emploi",
+      "slug": "coaching-emploi",
+      "titre": "Coaching & Emploi",
+      "label": "Coaching & Emploi"
+    }
+  ],
   "thematiques": [
     {
       "slug": "agile",
