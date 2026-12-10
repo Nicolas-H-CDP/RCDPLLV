@@ -1,0 +1,259 @@
+{
+  "id": "geop-gop-15-projectlibre-planification-xml",
+  "numero": "15",
+  "thematique": "Gestion de Projet (GEOP-GOP)",
+  "thematique_slug": "geop-gop",
+  "titre": "ProjectLibre, planification et export XML",
+  "sous_titre": "Contraintes, charge vs durée, calendriers, vues et génération de planning via IA",
+  "source_type": "video_cours",
+  "resume": {
+    "tldr": "Démonstration pratique de [[ProjectLibre]] sur un cas de construction et d'un exemple de planification de mariage (samedi 3 juillet 2027) généré au format [[XML]] via un assistant IA (Claude). Le module couvre les [[Contrainte]]s et alertes d'échéance, la distinction entre [[Charge de travail]] (en [[Jour-personne]]) et durée ([[Unité fixe]] vs [[Durée fixe]]), le [[Calendrier de projet]] (jours fériés/congés), les vues [[Diagramme de Gantt]], [[PERT]] (réseau) et [[WBS]], l'aperçu avant impression, les limites de l'outil gratuit face à [[MS Project]] et l'import-export portable [[XML]].",
+    "concepts": [
+      {
+        "terme": "Contrainte",
+        "definition": "Règle ou date cible posée sur une [[Tâche]] (échéance ou limite de disponibilité) générant des signaux visuels ou alertes (ex. losange jaune ou marqueur rouge en cas de dépassement) lorsqu'un glissement de planning menace la date prévue."
+      },
+      {
+        "terme": "Charge de travail",
+        "definition": "Volume d'effort requis pour accomplir une [[Tâche]], exprimé typiquement en [[Jour-personne]] ou en heures, distinct de la [[Durée]] calendaire ou des jours ouvrés."
+      },
+      {
+        "terme": "Jour-personne",
+        "definition": "Unité de mesure de la [[Charge de travail]] correspondant au travail fourni par une personne pendant une journée type. Par exemple, 10 jours-personnes correspondent à 10 jours ouvrés pour 1 personne à 100 %, 20 jours ouvrés à 50 %, ou 5 jours ouvrés avec 2 personnes."
+      },
+      {
+        "terme": "Unité fixe",
+        "definition": "Mode de calcul où la capacité/ressource assignée reste fixe et où la [[Durée]] en jours ouvrés s'ajuste selon la [[Charge de travail]] et le nombre de ressources affectées."
+      },
+      {
+        "terme": "Durée fixe",
+        "definition": "Mode de calcul où la [[Durée]] d'une [[Tâche]] reste constante quelle que soit l'affectation des ressources ; ajouter des personnes augmente alors les [[Coût]]s sans raccourcir la durée."
+      },
+      {
+        "terme": "Calendrier de projet",
+        "definition": "Paramétrage des jours ouvrés, plages horaires (ex. 8h-12h et 13h-17h) et jours fériés/congés (ex. 24 décembre ou 4 janvier) qui régissent la planification des [[Tâche]]s et l'affichage des week-ends."
+      },
+      {
+        "terme": "Chemin critique",
+        "definition": "Chaîne de [[Tâche]]s interdépendantes dont tout retard décale la fin globale du projet, visualisée notamment dans la vue réseau / [[PERT]]."
+      },
+      {
+        "terme": "XML",
+        "definition": "Format structuré et portable permettant de générer un planning (notamment via une IA) et de l'importer dans [[ProjectLibre]] ou [[MS Project]] pour le poursuivre et le modifier."
+      }
+    ],
+    "methodologie_et_outils": [
+      {
+        "nom": "Contraintes, signaux d'échéance et annulation rapide",
+        "description": "Poser des [[Contrainte]]s ou échéances sur une [[Tâche]] pour repérer les dépassements, et utiliser l'annulation immédiate dès qu'une modification de date involontaire survient."
+      },
+      {
+        "nom": "Types de tâches et calendriers dédiés",
+        "description": "Choisir entre [[Unité fixe]], [[Durée fixe]] et travail fixe selon la réalité de la [[Tâche]] ; laisser par défaut la tâche suivre le calendrier des ressources, sauf cas exceptionnels (ex. calcul machine 24h/24)."
+      },
+      {
+        "nom": "Navigation entre vues et impression maîtrisée",
+        "description": "Utiliser le [[Diagramme de Gantt]], la vue réseau ([[PERT]]) pour le [[Chemin critique]], la [[WBS]], les détails/utilisation des ressources et la [[RBS]] ; contrôler systématiquement via l'aperçu avant impression et l'échelle/nombre de pages."
+      },
+      {
+        "nom": "Génération de planning XML via prompt IA",
+        "description": "Rédiger un [[Prompt]] explicite (contexte, date de début, date cible exacte, lots/tâches, format [[XML]]) pour obtenir une base de planning importable dans [[ProjectLibre]] ou [[MS Project]]."
+      }
+    ],
+    "exemples_et_cas": [
+      {
+        "titre": "Peinture d'une maison (10 jours-personnes)",
+        "contexte": "Comparaison concrète entre [[Charge de travail]], [[Unité fixe]] et [[Durée fixe]].",
+        "deroulement": "Pour 10 [[Jour-personne]]s : 1 personne à 100 % = 10 jours ouvrés (2 semaines) ; 1 personne à 50 % = 20 jours ouvrés (4 semaines) ; 2 personnes en [[Unité fixe]] = 5 jours ouvrés (1 semaine). En [[Durée fixe]], la durée reste inchangée malgré l'ajout de ressources et les [[Coût]]s augmentent."
+      },
+      {
+        "titre": "Calcul machine 24h/24",
+        "contexte": "Cas particulier justifiant un [[Calendrier de projet]] spécifique à la [[Tâche]].",
+        "deroulement": "Un ordinateur exécutant des calculs de résistance des matériaux en continu 24h/24, avec facturation horaire d'utilisation, illustre une [[Tâche]] dont le rythme diffère du calendrier classique des personnes."
+      },
+      {
+        "titre": "Organisation d'un mariage (3 juillet 2027) via XML",
+        "contexte": "Démonstration d'un [[Prompt]] adressé à un assistant IA (Claude) pour générer un planning [[XML]].",
+        "deroulement": "À partir d'un [[Prompt]] précisant un démarrage début janvier 2027 et un mariage le samedi 3 juillet 2027, l'IA produit un planning structuré en lots et tâches (préparation, jour J et suites/clôture) exporté en [[XML]] puis ouvert dans [[ProjectLibre]] et [[MS Project]]."
+      }
+    ],
+    "points_de_vigilance": [
+      {
+        "point": "Limites et rafraîchissement d'affichage sur ProjectLibre",
+        "detail": "Outil gratuit pratique pour débuter ou traiter une [[Étude de cas]], mais avec personnalisation des couleurs de barres limitée, masquage des noms de ressources parfois peu intuitif, vérification attentive des [[Surallocation]]s et affichage/calendrier nécessitant parfois fermeture et réouverture."
+      },
+      {
+        "point": "Précision des prompts et contrôle post-import",
+        "detail": "Spécifier explicitement les dates, années et le format [[XML]] dans le [[Prompt]], puis vérifier et ajuster le planning importé."
+      },
+      {
+        "point": "Installation sur macOS",
+        "detail": "Sur Mac (notamment les modèles plus anciens), l'installation d'un programme téléchargé hors store exige d'accorder l'autorisation de sécurité nécessaire."
+      }
+    ],
+    "actions_pratiques": [
+      "Créer un planning pilote dans [[ProjectLibre]] en paramétrant dépendances, [[Contrainte]]s, [[Jour-personne]]s et jours fériés/congés dans le [[Calendrier de projet]].",
+      "Inspecter les vues [[Diagramme de Gantt]], réseau ([[PERT]]) et [[WBS]], et vérifier l'aperçu avant impression avant tout partage ou impression.",
+      "Tester la génération d'un fichier [[XML]] via un [[Prompt]] IA précis puis l'importer dans [[ProjectLibre]] pour l'ajuster à l'[[Étude de cas]].",
+      "Organiser des binômes/petits groupes d'entraide entre stagiaires pour s'exercer et comparer les résultats."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sketchnote-15-01",
+      "titre": "Sketchnote 1 — Contraintes, charge vs durée et calendriers dans ProjectLibre",
+      "image": "assets/images/geop-gop/15-sketchnote-1.png",
+      "legende": "Sketchnote portrait fond blanc pur : contraintes, charge en jours-personnes, unité fixe vs durée fixe et calendriers.",
+      "section": "concepts",
+      "concepts_lies": [
+        "Contrainte",
+        "Charge de travail",
+        "Jour-personne",
+        "Unité fixe",
+        "Durée fixe",
+        "Calendrier de projet"
+      ]
+    },
+    {
+      "id": "sketchnote-15-02",
+      "titre": "Sketchnote 2 — Vues Gantt/PERT/WBS, limites de l'outil et génération XML via IA",
+      "image": "assets/images/geop-gop/15-sketchnote-2.png",
+      "legende": "Sketchnote portrait fond blanc pur : vues Gantt/PERT/WBS, impression, limites de ProjectLibre et workflow IA -> XML.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Chemin critique",
+        "XML"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "type": "qa",
+      "question": "Quelle différence fondamentale sépare la charge de travail (en jours-personnes) de la durée d'une tâche ?",
+      "reponse": "La charge de travail mesure l'effort total nécessaire (ex. en jours-personnes), tandis que la durée mesure le temps écoulé (jours ouvrés ou calendaires) selon les ressources affectées et leur taux d'occupation."
+    },
+    {
+      "type": "cloze",
+      "texte": "Sur une tâche de 10 jours-personnes en ==unité fixe==, 2 personnes à temps plein réalisent l'effort en ==5 jours ouvrés==."
+    },
+    {
+      "type": "qa",
+      "question": "Que se passe-t-il lorsqu'on ajoute des ressources sur une tâche configurée en « durée fixe » ?",
+      "reponse": "La durée prévue reste identique tandis que les coûts liés à l'affectation de ressources supplémentaires augmentent."
+    },
+    {
+      "type": "cloze",
+      "texte": "Par défaut, une tâche suit le calendrier des ==ressources==, sauf cas particuliers comme un calcul machine tournant ==24h/24==."
+    },
+    {
+      "type": "qa",
+      "question": "Quel intérêt présente la vue réseau / PERT dans un logiciel de planification ?",
+      "reponse": "Elle met en évidence l'enchaînement des tâches et le chemin critique (souvent signalé en rouge), où tout retard retarde la fin du projet."
+    },
+    {
+      "type": "cloze",
+      "texte": "Pour déclarer un jour férié ou un congé (comme le 24 décembre ou le 4 janvier), on modifie le ==calendrier== en passant la date en ==temps libre==."
+    },
+    {
+      "type": "qa",
+      "question": "Quelle limite d'affichage ou de personnalisation est soulignée sur ProjectLibre par rapport à MS Project ?",
+      "reponse": "La personnalisation des couleurs de barres du Gantt est très limitée et l'affichage peut parfois nécessiter un rafraîchissement ou une fermeture/réouverture du fichier."
+    },
+    {
+      "type": "cloze",
+      "texte": "Un assistant IA peut produire un planning structuré en ==XML== à partir d'un prompt détaillé afin de l'ouvrir dans ==ProjectLibre== ou MS Project."
+    },
+    {
+      "type": "qa",
+      "question": "Quelle précaution prendre avant d'imprimer ou d'exporter un diagramme de Gantt ?",
+      "reponse": "Toujours vérifier l'aperçu avant impression et régler la mise à l'échelle ou le nombre de pages afin d'obtenir un document lisible."
+    },
+    {
+      "type": "qa",
+      "question": "Quel niveau d'utilisation de ProjectLibre est recommandé pour l'étude de cas ?",
+      "reponse": "Maîtriser les bases essentielles (tâches, durées, dépendances, ressources, calendriers) sans chercher des fonctions complexes superflues."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Une tâche demande 10 jours-personnes. Avec une personne affectée à mi-temps (50 %) en unité fixe, combien de jours ouvrés faut-il ?",
+      "options": [
+        "5 jours ouvrés",
+        "10 jours ouvrés",
+        "20 jours ouvrés",
+        "2 jours ouvrés"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "5 jours ouvrés correspondrait à 2 personnes à 100 % sur une charge de 10 jours-personnes.",
+        "10 jours ouvrés correspond à 1 personne à 100 % (temps plein).",
+        "Exact : à 50 % (0,5 jour-personne par jour ouvré), il faut 20 jours ouvrés pour cumuler 10 jours-personnes.",
+        "2 jours ouvrés ne correspond qu'à 1 jour-personne à mi-temps."
+      ]
+    },
+    {
+      "question": "Quel risque existe si l'on utilise le mode « durée fixe » en ajoutant plusieurs ressources sur une tâche ?",
+      "options": [
+        "La suppression automatique des liens de dépendance",
+        "L'augmentation des coûts sans réduction automatique de la durée",
+        "La désactivation complète des jours fériés du calendrier",
+        "L'impossibilité d'ouvrir un fichier XML"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Les liens de dépendance demeurent gérés indépendamment du type de tâche.",
+        "Exact : la durée reste fixe tandis que les ressources ajoutées font monter les coûts.",
+        "Le calendrier continue de s'appliquer selon les paramètres définis.",
+        "Le format XML reste un format d'échange indépendant de ce mode."
+      ]
+    },
+    {
+      "question": "Comment marquer un jour de congé ponctuel (ex. le 4 janvier) dans le calendrier du projet ?",
+      "options": [
+        "En supprimant toutes les tâches prévues ce jour-là",
+        "En ouvrant le calendrier et en passant la date sélectionnée en temps libre",
+        "En passant l'avancement du projet à 100 %",
+        "En verrouillant le fichier en lecture seule"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Supprimer des tâches modifierait le périmètre même du projet.",
+        "Exact : passer la date en temps libre indique qu'elle n'est pas ouvrée et ajuste la planification.",
+        "L'avancement mesure ce qui est réalisé, pas un jour chômé.",
+        "La lecture seule empêche l'édition sans régler le calendrier."
+      ]
+    },
+    {
+      "question": "Quel réflexe adopter lors de la génération d'un planning XML par une IA ?",
+      "options": [
+        "Rédiger un prompt vague et importer le fichier sans relecture",
+        "Préciser les dates, le contexte et le format XML, puis vérifier et ajuster le planning importé",
+        "Demander uniquement un export image plutôt qu'un fichier XML",
+        "Interdire toute retouche manuelle après l'ouverture dans ProjectLibre"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Un prompt imprécis produit souvent des dates ou lots approximatifs à corriger ensuite.",
+        "Exact : un prompt clair et une vérification après import sécurisent la qualité du planning.",
+        "Le format XML permet l'import structuré des tâches et dates dans l'outil.",
+        "Le fichier généré est une base de travail à adapter au projet réel."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Structurer et vérifier un planning importé en XML dans ProjectLibre",
+    "contexte": "Vous préparez le planning d'un projet concret (événement ou chantier) débutant en janvier avec une date cible précise. Vous générez d'abord une trame au format XML via un prompt IA, puis vous l'ouvrez dans ProjectLibre pour contrôler les calendriers, les jours-personnes, les dépendances et la lisibilité avant partage.",
+    "questions": [
+      "Quelles informations indispensables faut-il indiquer dans le prompt IA pour obtenir un fichier XML exploitable ?",
+      "Quels contrôles devez-vous effectuer dans ProjectLibre après l'import du fichier XML ?",
+      "Comment compenser ou contourner les limites ergonomiques de ProjectLibre lors d'une revue de planning ?"
+    ],
+    "pistes_analyse": [
+      "Préciser le contexte/rôle, la date de début, la date cible exacte, les grandes phases/lots souhaités et le format XML structuré.",
+      "Contrôler la cohérence des dates et dépendances, ajouter les jours fériés/congés dans le calendrier, vérifier charges (jours-personnes) et ressources, et tester l'aperçu avant impression.",
+      "S'appuyer sur les vues adaptées (Gantt, réseau/PERT, WBS), vérifier manuellement les éventuelles surallocations ou décalages d'affichage, et rafraîchir/rouvrir le fichier si nécessaire."
+    ]
+  }
+}
+```[cite: 3]
