@@ -1,0 +1,186 @@
+{
+  "id": "geop-14",
+  "numero": "14",
+  "titre": "Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
+  "categorie": {
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "visuel_global": {
+    "image": "assets/images/geop-gop/14-sketchnote-1.webp",
+    "titre": "14. Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
+    "legende": "Repères essentiels : groupes et liens Prédécesseur, marges libres et contraintes de date, sauvegardes saines, simulation d'impact et suivi d'avancement."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-geop-14-1",
+      "titre": "ProjectLibre : groupes, liens & contraintes",
+      "image": "assets/images/geop-gop/14-sketchnote-1.webp",
+      "legende": "Regroupement hiérarchique (Administration / Gros œuvre), choix du Prédécesseur (groupe vs tâche clé), ajout de marges libres et de contraintes de dates, et sauvegardes régulières.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Groupe de tâches (ligne récapitulative)",
+        "Prédécesseur de groupe vs Prédécesseur de tâche",
+        "Contrainte de date",
+        "Marge libre",
+        "ProjectLibre"
+      ]
+    },
+    {
+      "id": "sk-geop-14-2",
+      "titre": "Pilotage & prévision dans ProjectLibre",
+      "image": "assets/images/geop-gop/14-sketchnote-2.webp",
+      "legende": "Passage des post-it muraux à l'outil, logique de prévision et simulation d'impact, suivi en pourcentage / Avancement conforme et points de vigilance sur les contraintes et suggestions d'IA.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Avancement conforme",
+        "Contrainte de date",
+        "ProjectLibre"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "Structurer et déplacer les groupes avec précision : regrouper les tâches sous un intitulé en gras (ex. Gros œuvre, Administration), ajuster le niveau hiérarchique (hausser/abaisser), couper-coller un groupe entier au-dessus d'un autre et choisir soigneusement si le lien [[Prédécesseur de groupe vs Prédécesseur de tâche|Prédécesseur]] vise un groupe ou une tâche précise pour éviter les décalages lors d'ajouts ultérieurs.",
+      "Ajouter marges libres et contraintes de dates : par défaut, [[ProjectLibre]] calcule les dates au plus tôt en flux tendu ; il faut ménager des [[Marge libre|marges libres]] et poser des [[Contrainte de date|contraintes de date]] (début/fin) si nécessaire, tout en enregistrant régulièrement des copies de sauvegarde à chaque étape saine.",
+      "Utiliser l'outil comme support de prévision et de suivi d'avancement : le planning sert à prévoir et simuler l'impact d'un retard ou d'un aléa, tandis que l'avancement se suit en pourcentage (0 % à 100 %) ou via la fonction [[Avancement conforme]] à la date du jour."
+    ],
+    "concepts": [
+      {
+        "terme": "Groupe de tâches (ligne récapitulative)",
+        "definition": "Ligne en gras munie d'un contrôle de repli (-) permettant de masquer ou afficher le détail des sous-tâches pour obtenir une vue macroscopique du projet."
+      },
+      {
+        "terme": "Prédécesseur de groupe vs Prédécesseur de tâche",
+        "definition": "Lier un groupe entier fait dépendre l'ensemble de ses tâches de la fin du groupe précédent (et l'expose à reculer si de nouvelles tâches sont ajoutées en fin de groupe précédent), alors que lier une tâche précise (ex. Permis de bâtir ou Creuser fondation) ancre le déclenchement sur un événement ciblé ; une tâche sans prédécesseur démarre au début prévu du projet."
+      },
+      {
+        "terme": "Contrainte de date",
+        "definition": "Règle temporelle appliquée à une tâche (par exemple doit démarrer au plus tôt le, au plus tard le, doit finir au plus tôt le, au plus tard le, ou date figée dans le plan) pour tenir compte d'impératifs externes ou de disponibilités rares, indépendamment des seuls prédécesseurs."
+      },
+      {
+        "terme": "Avancement conforme",
+        "definition": "Fonction permettant, à une date donnée (ex. la date du jour), de marquer comme réalisées les tâches prévues jusqu'à cette échéance et de visualiser le pourcentage d'avancement (0 %, 25 %, 50 %, 75 %, 100 %, matérialisé par une barre de progression sur la tâche)."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Gestion des groupes et des [[Prédécesseur de groupe vs Prédécesseur de tâche|prédécesseurs]] dans [[ProjectLibre]] : replier/développer un [[Groupe de tâches (ligne récapitulative)|groupe]] via -/+, sortir une tâche ou créer un nouveau groupe en abaissant/haussant le niveau hiérarchique, couper-coller un groupe complet (ex. au-dessus de Gros œuvre), et choisir judicieusement entre lier au groupe/dernière tâche ou cibler une tâche pivot (ex. Permis de bâtir ou Creuser fondation).",
+      "2. Séquence recommandée de construction et de sauvegarde : (1) atelier préalable sur mur avec post-it et photos puis retranscription dans [[ProjectLibre]], (2) saisie des tâches, groupes et liens avec sauvegarde à chaque version saine, (3) ajout des ressources et coûts avec nouvelle sauvegarde, (4) ajout des [[Marge libre|marges libres]] et [[Contrainte de date|contraintes de dates]] sans se limiter au seul flux tendu.",
+      "3. Lecture de l'avancement prévisionnel vs réel : utiliser [[ProjectLibre]] comme support de prévision et de simulation d'impact (ex. ajouter un jour de retard sur une tâche pour observer l'effet sur le reste du planning) et renseigner le pourcentage de réalisation (0 %, 25 %, 50 %, 75 %, 100 %) ou recourir à [[Avancement conforme]] dans Microsoft Project."
+    ],
+    "exemples_et_cas": [
+      "Ajout du lot Administration avant Gros œuvre & impact des tâches ajoutées : création des tâches Architecte (5 j), Banque (6 j), Terrain (7 j) et Permis de bâtir (8 j), déplacement d'Administration au-dessus de Gros œuvre par couper/coller, lien prédécesseur 1 ; si l'on ajoute des tâches après Permis de bâtir, cibler directement Permis de bâtir ou Creuser fondation évite de décaler indûment l'ancrage choisi.",
+      "Consultant SAP RH très coûteux et rare : consultant à près de 3 000 € / jour (10 jours / mois, indisponible 6 mois en cas de rendez-vous manqué) nécessitant de figer sa date dans le planning et de prévoir un battement en amont (ex. 5 jours libres avant).",
+      "Présence en distanciel et rythme de travail : capture d'écran de la classe collée dans un fichier PowerPoint pour archivage, pause de 15 minutes à 9 h 45 et seconde pause envisagée vers 11 h pour limiter la fatigue devant l'écran."
+    ],
+    "points_de_vigilance": [
+      "Ne pas laisser le planning en flux tendu sans [[Marge libre|marge libre]] ni croire que l'outil ou l'IA empêche les incohérences et les enchaînements irréalistes physiquement.",
+      "Ne pas bricoler sur un fichier corrompu au lieu de repartir d'une sauvegarde saine, ni confondre le fait de figer une date dans l'outil avec la certitude qu'un retard réel n'aura pas lieu."
+    ],
+    "actions_pratiques": [
+      "Enregistrer systématiquement des copies de sauvegarde à chaque palier validé (structure/liens, ressources/coûts, contraintes) et vérifier la cible de chaque lien [[Prédécesseur de groupe vs Prédécesseur de tâche|Prédécesseur]] avant d'ajouter de nouvelles tâches.",
+      "Simuler l'impact d'un retard en modifiant la durée d'une tâche ou son pourcentage d'avancement afin d'observer la répercussion sur l'ensemble du planning."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelle différence existe entre lier un prédécesseur à un groupe entier et le lier à une tâche pivot précise ?",
+      "reponse": "Lier au groupe fait dépendre l'ensemble du groupe de la fin du groupe précédent (et peut reculer si l'on ajoute des tâches en fin de groupe), tandis que lier à une tâche pivot (ex. Permis de bâtir) ancre le lien sur un événement précis."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Un [[Groupe de tâches (ligne récapitulative)|groupe de tâches]] s'affiche en gras avec un contrôle -/+ pour replier ou développer le détail des sous-tâches, et se déplace par couper-coller de la ligne récapitulative."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi est-il conseillé d'enregistrer des copies de sauvegarde successives dans ProjectLibre ?",
+      "reponse": "Parce que les nombreuses options de personnalisation ou des modifications successives peuvent dérégler un planning ; repartir d'une version saine évite de perdre du temps sur un fichier altéré."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Une [[Contrainte de date]] impose une règle temporelle (début/fin au plus tôt, au plus tard ou date figée), mais figer une date dans le plan n'empêche pas un retard réel d'avoir lieu."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Comment utiliser ProjectLibre pour tester la robustesse d'un planning ?",
+      "reponse": "En simulant un aléa (par exemple en ajoutant un jour de retard sur une tâche ou en ajustant un pourcentage d'avancement) afin d'observer l'impact sur les tâches suivantes et la fin du projet."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "La fonction [[Avancement conforme]] permet, à une date donnée (comme la date du jour), de marquer comme réalisées les tâches prévues jusqu'à cette échéance et d'afficher le pourcentage d'avancement."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle précaution permet de déplacer un groupe entier au-dessus d'un autre dans ProjectLibre ?",
+      "options": [
+        "Abaisser si nécessaire, sélectionner la ligne récapitulative en gras, faire Couper puis Coller à l'emplacement souhaité",
+        "Supprimer toutes les sous-tâches et recréer le projet à zéro",
+        "Modifier uniquement la couleur des barres sur le diagramme de Gantt",
+        "Mettre l'avancement à 100 % sur toutes les tâches"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : couper-coller la ligne récapitulative (après avoir ajusté le niveau hiérarchique si besoin) déplace le groupe et sa structure.",
+        "Il n'est pas nécessaire de recréer le projet pour réordonner un groupe.",
+        "Changer l'apparence visuelle ne modifie pas l'ordre ni la hiérarchie des tâches.",
+        "L'avancement en pourcentage indique la réalisation, pas l'ordre hiérarchique des groupes."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Que signifie le fait de figer une date de contrainte sur une tâche très sensible (comme l'intervention d'un consultant rare) ?",
+      "options": [
+        "L'outil signale un conflit si les prédécesseurs dépassent, mais cela n'empêche pas un retard réel d'avoir lieu et ne dispense pas de prévoir un battement",
+        "La tâche ne pourra physiquement jamais prendre de retard sur le terrain",
+        "Toutes les marges libres du projet deviennent automatiquement infinies",
+        "Les prédécesseurs sont supprimés d'office"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la contrainte guide l'alerte de planification, mais il faut aussi prévoir un battement en amont et suivre le réel.",
+        "Un planning ne bloque pas les aléas concrets du terrain.",
+        "Les marges restent liées aux durées, dépendances et contraintes définies.",
+        "Les liens de prédécesseurs restent des informations distinctes des contraintes de date."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel piège faut-il éviter lors de la construction d'un planning dans ProjectLibre ?",
+      "options": [
+        "Laisser le planning en flux tendu sans marge libre ou se fier aveuglément à des suggestions automatiques/IA sans esprit critique",
+        "Enregistrer des copies de sauvegarde à chaque étape saine",
+        "Préparer d'abord les tâches sur un mur avec des post-it avant de les saisir",
+        "Vérifier quel prédécesseur est ciblé avant d'insérer de nouvelles tâches"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : l'absence de marge libre fragilise face aux aléas, et l'outil (ou des suggestions d'IA) peut produire des enchaînements incohérents si l'on ne contrôle pas.",
+        "Les sauvegardes régulières sécurisent le travail contre les fausses manipulations.",
+        "L'atelier post-it puis la saisie structurée facilite la clarté collective.",
+        "Vérifier la cible du lien évite des décalages inattendus."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Structurer et sécuriser un planning de chantier avec dépendances et contraintes",
+    "contexte": "Un projet de construction comprend un lot Administration (Architecte, Banque, Terrain, Permis de bâtir) suivi d'un lot Gros œuvre et de l'intervention d'un spécialiste rare à date critique. De nouvelles tâches d'ajustement risquent d'être insérées en cours de route.",
+    "questions": [
+      "Comment organiser la hiérarchie des groupes, le positionnement d'Administration et le choix des liens Prédécesseur ?",
+      "Comment sécuriser la disponibilité de la ressource rare, gérer les sauvegardes et simuler l'avancement ?"
+    ],
+    "pistes_analyse": [
+      "Structurer les groupes avec lignes récapitulatives, placer Administration avant Gros œuvre via couper-coller, et lier les tâches suivantes à une tâche pivot (ex. Permis de bâtir) plutôt qu'à un groupe susceptible de s'allonger.",
+      "Poser la contrainte de date adaptée avec un battement en amont, conserver des marges libres, enregistrer des sauvegardes à chaque étape saine et utiliser la simulation d'impact ainsi que le suivi en pourcentage (0 % à 100 %) / Avancement conforme."
+    ]
+  }
+}
