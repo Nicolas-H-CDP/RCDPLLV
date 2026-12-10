@@ -1571,7 +1571,8 @@
         const unseenInCat = mods.filter(m => !prog.seenModules.includes(m.id)).length;
         const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0
           ? cat.keywords.join(" · ")
-          : (cat.description || "").replace(/\n+/g, " · ");
+          : (cat.description || "").replace(/
++/g, " · ");
 
         return `
           <div class="pack-card" data-cat="${cat.slug}">
@@ -2361,7 +2362,7 @@
           const mprog = getModuleProgress(p, m.id);
           const ordered = [
             ...cards.filter(c => !mprog.fcMastered.includes(c.id)),
-            ...cards.filter(c => mprog.fcMastered.includes(c.id))
+            ...cards.filter(c => mp.fcMastered.includes(c.id))
           ];
           const current = ordered[state.fcIndex % ordered.length];
 

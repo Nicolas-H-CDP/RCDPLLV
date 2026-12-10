@@ -1,85 +1,589 @@
 {
-  "version": 1,
+  "titre": "COMPAS CDP",
+  "sousTitre": "La boussole du Chef de Projet",
   "categories": [
     {
-      "id": "agile",
-      "slug": "agile",
-      "titre": "Méthode Agile",
-      "label": "Méthode Agile"
-    },
-    {
-      "id": "geop-gop",
+      "id": "gestion-projet",
+      "nom": "Gestion Projet",
+      "keywords": [
+        "Cadrage, périmètre, planning & jalons",
+        "Risques, coûts, gouvernance & livrables"
+      ],
+      "description": "Cadrage, périmètre, planning & jalons\nRisques, coûts, gouvernance & livrables",
       "slug": "geop-gop",
-      "titre": "Gestion de Projet (GEOP-GOP)",
-      "label": "Gestion de Projet (GEOP-GOP)"
+      "modules": [
+        {
+          "id": "geop-01",
+          "numero": "01",
+          "titre": "Profils comportementaux, communication et posture du chef de projet",
+          "file": "data/geop-gop/01-profils-comportementaux-communication-et-posture-chef-de-projet.json"
+        },
+        {
+          "id": "geop-02",
+          "numero": "02",
+          "titre": "Cadrage, causes d'échec et approches prédictif vs agile",
+          "file": "data/geop-gop/02-cadrage-causes-echec-et-approches-predictif-vs-agile.json"
+        },
+        {
+          "id": "geop-03",
+          "numero": "03",
+          "titre": "Architecture du projet prédictif, WBS et gouvernance",
+          "file": "data/geop-gop/03-architecture-du-projet-predictif-wbs-et-gouvernance.json"
+        },
+        {
+          "id": "geop-04",
+          "numero": "04",
+          "titre": "Parties prenantes, matrice pouvoir-intérêt et gouvernance",
+          "file": "data/geop-gop/04-parties-prenantes-matrice-pouvoir-interet-et-gouvernance.json"
+        },
+        {
+          "id": "geop-05",
+          "numero": "05",
+          "titre": "Analyse SWOT, matrice RASCI et valeur du projet",
+          "file": "data/geop-gop/05-analyse-swot-matrice-rasci-et-valeur-du-projet.json"
+        },
+        {
+          "id": "geop-06",
+          "numero": "06",
+          "titre": "Bénéfices, gouvernance multi-projets et analyse des besoins",
+          "file": "data/geop-gop/06-benefices-gouvernance-multi-projets-et-analyse-des-besoins.json"
+        },
+        {
+          "id": "geop-07",
+          "numero": "07",
+          "titre": "Cadrage budget, analyse des besoins et charte de projet",
+          "file": "data/geop-gop/07-cadrage-budget-analyse-des-besoins-et-charte-de-projet.json"
+        },
+        {
+          "id": "geop-08",
+          "numero": "08",
+          "titre": "Entretien de cadrage et structuration par WBS",
+          "file": "data/geop-gop/08-entretien-de-cadrage-et-structuration-par-wbs.json"
+        },
+        {
+          "id": "geop-09",
+          "numero": "09",
+          "titre": "Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
+          "file": "data/geop-gop/09-cadrage-sequence-de-preparation-et-leadership-chef-de-projet.json"
+        },
+        {
+          "id": "geop-10",
+          "numero": "10",
+          "titre": "Profils d'Équipe, Canaux de Communication et Dynamiques Générationnelles",
+          "file": "data/geop-gop/10-profils-equipe-canaux-communication-dynamiques-generationnelles.json"
+        },
+        {
+          "id": "geop-11",
+          "numero": "11",
+          "titre": "Gestion des Désaccords, Dynamique d'Équipe et Clôture de Projet",
+          "file": "data/geop-gop/11-gestion-des-desaccords-dynamique-dequipe-et-cloture-de-projet.json"
+        },
+        {
+          "id": "geop-12",
+          "numero": "12",
+          "titre": "Dynamique d'équipe, coopération et pilotage relationnel en projet",
+          "file": "data/geop-gop/12-dynamique-dequipe-cooperation-et-pilotage-relationnel-en-projet.json"
+        },
+        {
+          "id": "geop-13",
+          "numero": "13",
+          "titre": "Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
+          "file": "data/geop-gop/13-planification-predictive-reseau-pert-diagramme-de-gantt-et-outils-de-pilotage.json"
+        },
+        {
+          "id": "geop-14",
+          "numero": "14",
+          "titre": "Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
+          "file": "data/geop-gop/14-prise-en-main-projectlibre-dependances-contraintes-et-pilotage.json"
+        }
+      ]
     },
     {
-      "id": "dt-creativite-ia",
+      "id": "methode-agile",
+      "nom": "Methode Agile",
+      "keywords": [
+        "Itérations, sprints, backlog & incréments",
+        "Rôles, rituels, flux Kanban & valeur"
+      ],
+      "description": "Itérations, sprints, backlog & incréments\nRôles, rituels, flux Kanban & valeur",
+      "slug": "agile",
+      "modules": [
+        {
+          "id": "agile-01",
+          "numero": "01",
+          "titre": "Introduction à l'Agilité, rôles et Personal Map",
+          "file": "data/agile/01-introduction-agilite-roles-personal-map.json"
+        },
+        {
+          "id": "agile-02",
+          "numero": "02",
+          "titre": "Origines de l'Agilité, Lean et manifeste",
+          "file": "data/agile/02-origines-agilite-lean-manifeste.json"
+        },
+        {
+          "id": "agile-03",
+          "numero": "03",
+          "titre": "Facteurs de succès d'équipe et modèle de Lencioni",
+          "file": "data/agile/03-facteurs-succes-equipe-lencioni.json"
+        },
+        {
+          "id": "agile-04",
+          "numero": "04",
+          "titre": "Manifeste Agile et vision produit",
+          "file": "data/agile/04-manifeste-agile-et-vision-produit.json"
+        },
+        {
+          "id": "agile-05",
+          "numero": "05",
+          "titre": "Oignon agile et cinq couches",
+          "file": "data/agile/05-oignon-agile-et-cinq-couches.json"
+        },
+        {
+          "id": "agile-06",
+          "numero": "06",
+          "titre": "Itération et fondements de Scrum",
+          "file": "data/agile/06-iteration-et-fondements-de-scrum.json"
+        },
+        {
+          "id": "agile-07",
+          "numero": "07",
+          "titre": "Événements Scrum et culture d'équipe",
+          "file": "data/agile/07-evenements-scrum-et-culture-equipe.json"
+        },
+        {
+          "id": "agile-08",
+          "numero": "08",
+          "titre": "Événements, rôles et limites de Scrum",
+          "file": "data/agile/08-evenements-roles-et-limites-de-scrum.json"
+        },
+        {
+          "id": "agile-09",
+          "numero": "09",
+          "titre": "Scrum, LEGO Serious Play et contexte réel",
+          "file": "data/agile/09-scrum-lego-serious-play-et-contexte-reel.json"
+        },
+        {
+          "id": "agile-10",
+          "numero": "10",
+          "titre": "Sens du travail, backlog et estimation agile",
+          "file": "data/agile/10-sens-du-travail-backlog-et-estimation-agile.json"
+        },
+        {
+          "id": "agile-11",
+          "numero": "11",
+          "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
+          "file": "data/agile/11-estimation-agile-velocite-t-shirt-sizing-et-kanban.json"
+        },
+        {
+          "id": "agile-12",
+          "numero": "12",
+          "titre": "Planning Poker, suivi de sprint, Story Mapping et MVP",
+          "file": "data/agile/12-planning-poker-suivi-de-sprint-story-mapping-et-mvp.json"
+        }
+      ]
+    },
+    {
+      "id": "design-thinking-cps",
+      "nom": "Design Thinking & CPS",
+      "keywords": [
+        "Empathie, cadrage, divergence & idéation",
+        "Prototypage, tests utilisateurs & créativité"
+      ],
+      "description": "Empathie, cadrage, divergence & idéation\nPrototypage, tests utilisateurs & créativité",
       "slug": "dt-creativite-ia",
-      "titre": "Design Thinking, Créativité & IA",
-      "label": "Design Thinking, Créativité & IA"
+      "modules": [
+        {
+          "id": "dt-01",
+          "numero": "01",
+          "titre": "Créativité appliquée, cadrage initial et animation d'ateliers créatifs (CPS)",
+          "file": "data/dt-creativite-ia/01-creativite-appliquee-cadrage-et-animation-cps.json"
+        },
+        {
+          "id": "dt-02",
+          "numero": "02",
+          "titre": "Étude de marché, divergence créative et radar créatif",
+          "file": "data/dt-creativite-ia/02-etude-de-marche-divergence-et-radar-creatif.json"
+        },
+        {
+          "id": "dt-03",
+          "numero": "03",
+          "titre": "Profils MBTI, complémentarité d'équipe et garde-fous de pilotage",
+          "file": "data/dt-creativite-ia/03-profils-mbti-et-garde-fous-de-pilotage.json"
+        },
+        {
+          "id": "dt-04",
+          "numero": "04",
+          "titre": "Creative Problem Solving (CPS) : rôles, étapes et implantation",
+          "file": "data/dt-creativite-ia/04-creative-problem-solving-etapes-roles-et-implantation.json"
+        },
+        {
+          "id": "dt-05",
+          "numero": "05",
+          "titre": "Design thinking et approche centrée sur l'utilisateur final",
+          "file": "data/dt-creativite-ia/05-design-thinking-et-approche-centree-utilisateur.json"
+        },
+        {
+          "id": "dt-06",
+          "numero": "06",
+          "titre": "Observation, insights et conduite du changement en design thinking",
+          "file": "data/dt-creativite-ia/06-observation-insights-et-conduite-du-changement.json"
+        },
+        {
+          "id": "dt-07",
+          "numero": "07",
+          "titre": "Étude de cas fil rouge et atelier Speedboat",
+          "file": "data/dt-creativite-ia/07-cas-fil-rouge-et-atelier-speedboat.json"
+        },
+        {
+          "id": "dt-08",
+          "numero": "08",
+          "titre": "Défi conceptuel et analyse des causes racines par les cinq pourquoi",
+          "file": "data/dt-creativite-ia/08-defi-conceptuel-et-cinq-pourquoi.json"
+        },
+        {
+          "id": "dt-09",
+          "numero": "09",
+          "titre": "Carte d'empathie, exploration utilisateur et création de personas",
+          "file": "data/dt-creativite-ia/09-carte-dempathie-exploration-et-personas.json"
+        }
+      ]
     },
     {
-      "id": "soft-skills-com",
+      "id": "soft-skills-communication",
+      "nom": "Soft-Skills & Communication",
+      "keywords": [
+        "Posture, écoute active, facilitation & feedbacks",
+        "Parties prenantes, conflit & leadership"
+      ],
+      "description": "Posture, écoute active, facilitation & feedbacks\nParties prenantes, conflit & leadership",
       "slug": "soft-skills-com",
-      "titre": "Soft Skills & Communication",
-      "label": "Soft Skills & Communication"
+      "modules": []
     },
     {
-      "id": "outils-financiers",
+      "id": "finance-budget",
+      "nom": "Finance & Budget",
+      "keywords": [
+        "Budget prévisionnel, coûts, marges & trésorerie",
+        "Suivi des écarts, rentabilité & arbitrages"
+      ],
+      "description": "Budget prévisionnel, coûts, marges & trésorerie\nSuivi des écarts, rentabilité & arbitrages",
       "slug": "outils-financiers",
-      "titre": "Outils Financiers",
-      "label": "Outils Financiers"
+      "modules": []
     },
     {
-      "id": "coaching-emploi",
+      "id": "coaching",
+      "nom": "Coaching",
+      "keywords": [
+        "Objectifs, questionnement, autonomie & cap",
+        "Leviers d'action, posture & progression"
+      ],
+      "description": "Objectifs, questionnement, autonomie & cap\nLeviers d'action, posture & progression",
       "slug": "coaching-emploi",
-      "titre": "Coaching & Emploi",
-      "label": "Coaching & Emploi"
+      "modules": []
     }
   ],
-  "thematiques": [
+  "agenda": [
     {
-      "slug": "agile",
-      "titre": "Méthode Agile"
+      "date": "23-11-26",
+      "type": "Accueil et team building · GEOP introduction et concept",
+      "professeur": "Caroline Gondry · Johan Parisse",
+      "modalite": "presentiel",
+      "milestone": "start"
     },
     {
-      "slug": "geop-gop",
-      "titre": "Gestion de Projet (GEOP-GOP)"
+      "date": "24-11-26",
+      "type": "GEOP J1: les fondamentaux",
+      "professeur": "Johan Parisse",
+      "modalite": "presentiel"
     },
     {
-      "slug": "dt-creativite-ia",
-      "titre": "Design Thinking, Créativité & IA"
+      "date": "25-11-26",
+      "type": "Méthode agile J1: Outils; méthode; timing et rôles",
+      "professeur": "Stacy Buys",
+      "modalite": "presentiel"
     },
     {
-      "slug": "soft-skills-com",
-      "titre": "Soft Skills & Communication"
+      "date": "26-11-26",
+      "type": "GEOP J2: Cadrage phase de préparation du projet",
+      "professeur": "Johan Parisse",
+      "modalite": "presentiel"
     },
     {
-      "slug": "outils-financiers",
-      "titre": "Outils Financiers"
+      "date": "27-11-26",
+      "type": "Créativité Creative Problem Solving 1",
+      "professeur": "Sophie Racquez",
+      "modalite": "presentiel"
     },
     {
-      "slug": "coaching-emploi",
-      "titre": "Coaching & Emploi"
-    }
-  ],
-  "modules": [
-    {
-      "id": "geop-gop-04-projectlibre-planification-xml",
-      "numero": "04",
-      "thematique": "Gestion de Projet (GEOP-GOP)",
-      "thematique_slug": "geop-gop",
-      "titre": "ProjectLibre, planification et export XML",
-      "fichier": "data/geop-gop/04-projectlibre-planification-xml.json"
+      "date": "30-11-26",
+      "type": "Méthode agile - J 2 mise en place des outils",
+      "professeur": "Stacy Buys",
+      "modalite": "presentiel"
     },
     {
-      "id": "geop-gop-15-projectlibre-planification-xml",
-      "numero": "15",
-      "thematique": "Gestion de Projet (GEOP-GOP)",
-      "thematique_slug": "geop-gop",
-      "titre": "ProjectLibre, planification et export XML",
-      "fichier": "data/geop-gop/15-projectlibre-planification-xml.json"
+      "date": "01-12-26",
+      "type": "Créativité Creative Problem Solving 2",
+      "professeur": "Sophie Racquez",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "02-12-26",
+      "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J1",
+      "professeur": "Carine Dujardin",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "03-12-26",
+      "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J2",
+      "professeur": "Carine Dujardin",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "04-12-26",
+      "type": "GOP3 constitution équipe projet planification",
+      "professeur": "Johan Parisse",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "07-12-26",
+      "type": "Méthode agile - JOUR 3 purge des idées",
+      "professeur": "Stacy Buys",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "08-12-26",
+      "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J3",
+      "professeur": "Carine Dujardin",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "09-12-26",
+      "type": "GOP4 Gantt",
+      "professeur": "Johan Parisse",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "10-12-26",
+      "type": "GOP5 gestion du changement",
+      "professeur": "Johan Parisse",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "11-12-26",
+      "type": "Animer une réunion ou une séance de travail",
+      "professeur": "Christelle Messiant",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "14-12-26",
+      "type": "Animer une réunion ou une séance de travail",
+      "professeur": "Christelle Messiant",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "15-12-26",
+      "type": "Assertivité — Journée annulée",
+      "professeur": "Caroline Gondry",
+      "modalite": "presentiel",
+      "modif": "annule",
+      "modifLabel": "Attention modif · Annulé"
+    },
+    {
+      "date": "16-12-26",
+      "type": "GOP6 budgétisation",
+      "professeur": "Johan Parisse",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "17-12-26",
+      "type": "Méthode agile - JOUR 4 suivi du projet mise en place des outils",
+      "professeur": "Stacy Buys",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "18-12-26",
+      "type": "Assertivité — Changement de formatrice",
+      "professeur": "Isabelle s'heeren",
+      "modalite": "presentiel",
+      "modif": "formateur",
+      "modifLabel": "Attention modif · Changement formateur"
+    },
+    {
+      "date": "21-12-26",
+      "type": "Outils financiers J1",
+      "professeur": "Philippe Desoleil",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "22-12-26",
+      "type": "Congés de fin d'année (pas de cours du 22/12 au 03/01 inclus)",
+      "professeur": "",
+      "modalite": "conge"
+    },
+    {
+      "date": "04-01-27",
+      "type": "GOP 7 contractualisation",
+      "professeur": "Johan Parisse",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "05-01-27",
+      "type": "Initiation à la gestion de conflits — Nouvelle date",
+      "professeur": "Isabelle s'heeren",
+      "modalite": "presentiel",
+      "modif": "date",
+      "modifLabel": "Attention modif · Nouvelle date"
+    },
+    {
+      "date": "06-01-27",
+      "type": "Initiation à la gestion de conflits — Nouvelle date",
+      "professeur": "Isabelle s'heeren",
+      "modalite": "presentiel",
+      "modif": "date",
+      "modifLabel": "Attention modif · Nouvelle date"
+    },
+    {
+      "date": "07-01-27",
+      "type": "Méthode agile JOUR 5",
+      "professeur": "Stacy Buys",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "08-01-27",
+      "type": "Négociation",
+      "professeur": "Jan Melsen",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "11-01-27",
+      "type": "Outils financiers J2",
+      "professeur": "Philippe Desoleil",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "12-01-27",
+      "type": "Méthode agile J6: les livrables",
+      "professeur": "Stacy Buys",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "13-01-27",
+      "type": "GOP8",
+      "professeur": "Johan Parisse",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "14-01-27",
+      "type": "Évaluation mi-parcours — Nouvelle date",
+      "professeur": "Caroline Gondry",
+      "modalite": "presentiel",
+      "milestone": "evaluation",
+      "modif": "date",
+      "modifLabel": "Attention modif · Nouvelle date"
+    },
+    {
+      "date": "15-01-27",
+      "type": "Négociation",
+      "professeur": "Jan Melsen",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "18-01-27",
+      "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J4",
+      "professeur": "Carine Dujardin",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "19-01-27",
+      "type": "GOP 9 - Examen en ligne",
+      "professeur": "Johan Parisse",
+      "modalite": "distanciel",
+      "milestone": "evaluation"
+    },
+    {
+      "date": "20-01-27",
+      "type": "IA et métier",
+      "professeur": "François Meulemans",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "21-01-27",
+      "type": "Prise de parole en public posture",
+      "professeur": "Caroline Gondry",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "22-01-27",
+      "type": "Mon Profil · Coaching recherche d'emploi",
+      "professeur": "Yves Dulieu",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "26-01-27",
+      "type": "Prise de parole en public posture",
+      "professeur": "Caroline Gondry",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "27-01-27",
+      "type": "Mon Profil · Coaching recherche d'emploi",
+      "professeur": "Yves Dulieu",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "28-01-27",
+      "type": "Prise de parole en public posture",
+      "professeur": "Caroline Gondry",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "29-01-27",
+      "type": "Recherche d'emploi",
+      "professeur": "Isabelle s'heeren · Yves Dulieu",
+      "modalite": "presentiel"
+    },
+    {
+      "date": "01-02-27",
+      "type": "Autonomie J1",
+      "professeur": "",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "02-02-27",
+      "type": "Autonomie J2",
+      "professeur": "",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "03-02-27",
+      "type": "Autonomie J3",
+      "professeur": "",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "04-02-27",
+      "type": "Autonomie J4",
+      "professeur": "",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "05-02-27",
+      "type": "Autonomie J5",
+      "professeur": "",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "08-02-27",
+      "type": "Autonomie J6",
+      "professeur": "",
+      "modalite": "distanciel"
+    },
+    {
+      "date": "09-02-27",
+      "type": "Présentation jury · Évaluation finale et clôture administrative de formation",
+      "professeur": "Johan Parisse · Stacy Buys · Caroline Gondry",
+      "modalite": "presentiel",
+      "milestone": "jury"
     }
   ]
 }
