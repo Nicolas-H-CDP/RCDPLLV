@@ -1,7 +1,6 @@
 {
-  "titre": "COMPAS CDP",
-  "sousTitre": "La boussole du Chef de Projet",
-  "descriptionAccueil": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
+  "titre": "COMPAS CPD LLV",
+  "sousTitre": "Choisissez l'une des 6 thématiques ou recherchez un concept clé.",
   "categories": [
     {
       "id": "gestion-projet",
@@ -65,7 +64,7 @@
     },
     {
       "id": "methode-agile",
-      "nom": "Méthode Agile",
+      "nom": "Methode Agile",
       "keywords": [
         "Itérations, sprints, backlog & incréments",
         "Rôles, rituels, flux Kanban & valeur"
@@ -164,6 +163,12 @@
           "file": "data/dt-creativite-ia/01-creativite-appliquee-cadrage-et-animation-cps.json"
         },
         {
+          "id": "dt-01A",
+          "numero": "01A",
+          "titre": "Étude de cas intégrée : conception et pilotage du site de révision",
+          "file": "data/dt-creativite-ia/01A-etude-de-cas-site-de-revision.json"
+        },
+        {
           "id": "dt-02",
           "numero": "02",
           "titre": "Étude de marché, divergence créative et radar créatif",
@@ -204,6 +209,12 @@
           "numero": "08",
           "titre": "Défi conceptuel et analyse des causes racines par les cinq pourquoi",
           "file": "data/dt-creativite-ia/08-defi-conceptuel-et-cinq-pourquoi.json"
+        },
+        {
+          "id": "dt-09",
+          "numero": "09",
+          "titre": "Carte d'empathie, exploration utilisateur et création de personas",
+          "file": "data/dt-creativite-ia/09-carte-dempathie-exploration-et-personas.json"
         }
       ]
     },
@@ -239,407 +250,6 @@
       "description": "Objectifs, questionnement, autonomie & cap\nLeviers d'action, posture & progression",
       "slug": "coaching-emploi",
       "modules": []
-    }
-  ],
-  "agenda": [
-    {
-      "date": "23-11-26",
-      "type": "Gestion Projet",
-      "professeur": "Caroline Gondry, Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": "start"
-    },
-    {
-      "date": "24-11-26",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "25-11-26",
-      "type": "Méthode Agile",
-      "professeur": "Stacy Buys",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "26-11-26",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "27-11-26",
-      "type": "Design Thinking & CPS",
-      "professeur": "Sophie Racquez",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "30-11-26",
-      "type": "Méthode Agile",
-      "professeur": "Stacy Buys",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "01-12-26",
-      "type": "Design Thinking & CPS",
-      "professeur": "Sophie Racquez",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "02-12-26",
-      "type": "Design Thinking & CPS",
-      "professeur": "Carine Dujardin",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "03-12-26",
-      "type": "Design Thinking & CPS",
-      "professeur": "Carine Dujardin",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "04-12-26",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "07-12-26",
-      "type": "Méthode Agile",
-      "professeur": "Stacy Buys",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "08-12-26",
-      "type": "Design Thinking & CPS",
-      "professeur": "Carine Dujardin",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "09-12-26",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "10-12-26",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "11-12-26",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Christelle Messiant",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "14-12-26",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Christelle Messiant",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "15-12-26",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "16-12-26",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "17-12-26",
-      "type": "Méthode Agile",
-      "professeur": "Stacy Buys",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "18-12-26",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "21-12-26",
-      "type": "Finance & Budget",
-      "professeur": "Philippe Desoleil",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "22-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "23-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "24-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "25-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "28-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "29-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "30-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "31-12-26",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "01-01-27",
-      "type": "Congé",
-      "professeur": "",
-      "modalite": "conge",
-      "milestone": null
-    },
-    {
-      "date": "04-01-27",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "distanciel",
-      "milestone": null
-    },
-    {
-      "date": "05-01-27",
-      "type": "Évaluation mi-parcours",
-      "professeur": "Caroline Gondry",
-      "modalite": "distanciel",
-      "milestone": "evaluation"
-    },
-    {
-      "date": "06-01-27",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "07-01-27",
-      "type": "Méthode Agile",
-      "professeur": "Stacy Buys",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "08-01-27",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "11-01-27",
-      "type": "Finance & Budget",
-      "professeur": "Philippe Desoleil",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "12-01-27",
-      "type": "Méthode Agile",
-      "professeur": "Stacy Buys",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "13-01-27",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "14-01-27",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "15-01-27",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Jan Melsen",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "18-01-27",
-      "type": "Design Thinking & CPS",
-      "professeur": "Carine Dujardin",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "19-01-27",
-      "type": "Gestion Projet",
-      "professeur": "Johan Parisse",
-      "modalite": "distanciel",
-      "milestone": "evaluation"
-    },
-    {
-      "date": "20-01-27",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Jan Melsen",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "21-01-27",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "22-01-27",
-      "type": "Coaching",
-      "professeur": "Dulieu Yves",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "25-01-27",
-      "type": "Design Thinking & CPS",
-      "professeur": "Vincent Herregat",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "26-01-27",
-      "type": "Design Thinking & CPS",
-      "professeur": "Vincent Herregat",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "27-01-27",
-      "type": "Coaching",
-      "professeur": "Dulieu Yves",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "28-01-27",
-      "type": "Soft-Skills & Communication",
-      "professeur": "Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "29-01-27",
-      "type": "Coaching",
-      "professeur": "Dulieu Yves",
-      "modalite": "presentiel",
-      "milestone": null
-    },
-    {
-      "date": "01-02-27",
-      "type": "Autonomie",
-      "professeur": "",
-      "modalite": "distanciel",
-      "milestone": null
-    },
-    {
-      "date": "02-02-27",
-      "type": "Autonomie",
-      "professeur": "",
-      "modalite": "distanciel",
-      "milestone": null
-    },
-    {
-      "date": "03-02-27",
-      "type": "Autonomie",
-      "professeur": "",
-      "modalite": "distanciel",
-      "milestone": null
-    },
-    {
-      "date": "04-02-27",
-      "type": "Autonomie",
-      "professeur": "",
-      "modalite": "distanciel",
-      "milestone": null
-    },
-    {
-      "date": "05-02-27",
-      "type": "Autonomie",
-      "professeur": "",
-      "modalite": "distanciel",
-      "milestone": null
-    },
-    {
-      "date": "08-02-27",
-      "type": "Autonomie",
-      "professeur": "",
-      "modalite": "distanciel",
-      "milestone": null
-    },
-    {
-      "date": "09-02-27",
-      "type": "Jury & Clôture",
-      "professeur": "Johan Parisse, Stacy Buys, Caroline Gondry",
-      "modalite": "presentiel",
-      "milestone": "jury"
     }
   ]
 }
