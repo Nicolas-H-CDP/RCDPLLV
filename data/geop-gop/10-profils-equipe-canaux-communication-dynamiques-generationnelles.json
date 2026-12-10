@@ -1,0 +1,189 @@
+{
+  "id": "geop-10",
+  "numero": "10",
+  "titre": "Profils d'Équipe, Canaux de Communication et Dynamiques Générationnelles",
+  "categorie": {
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "visuel_global": {
+    "image": "assets/images/geop-gop/10-sketchnote-1.webp",
+    "titre": "10. Profils d'Équipe, Canaux de Communication et Dynamiques Générationnelles",
+    "legende": "Repères essentiels : complémentarité des profils, règles de communication (synchrone/asynchrone), hygiène numérique et accompagnement des dynamiques générationnelles."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-geop-10-1",
+      "titre": "Profils, Canaux & Dynamiques Générationnelles",
+      "image": "assets/images/geop-gop/10-sketchnote-1.webp",
+      "legende": "Planche sketchnote illustrant la complémentarité des profils, la comparaison entre communication synchrone et asynchrone, les tensions entre gratification immédiate et construction long terme ainsi que le rôle de l'environnement et du manager.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Gratification instantanée",
+        "Dépendance à la Dopamine et aux écrans",
+        "Communication asynchrone",
+        "Contrat psychologique",
+        "Sécurité psychologique et confiance"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "Diversité des profils et complémentarité : une organisation et une équipe projet ont besoin de profils variés (discrets, très fiables, ou plus communicants) ; la performance repose sur la complémentarité et le choix des bons profils selon le contexte.",
+      "Hygiène numérique, lien humain et canaux partagés : l'usage excessif des écrans, des notifications et de la [[Gratification instantanée]] fragilise l'attention, l'écoute et les liens profonds ; il faut convenir ensemble des règles et canaux de communication.",
+      "Nuancer les étiquettes générationnelles et accompagner l'effort : au-delà des clichés générationnels, les différences tiennent beaucoup aux métiers, aux parcours et à l'incertitude du contexte actuel, ce qui impose d'aider chacun à construire de la patience, de la confiance et des compétences durables."
+    ],
+    "concepts": [
+      {
+        "terme": "Gratification instantanée",
+        "definition": "Recherche de réponses, de contenus ou de satisfactions immédiates (livraison rapide, binge-watching, réactions sur les réseaux sociaux) qui contraste avec la temporalité longue de la confiance, des relations solides et de l'épanouissement professionnel."
+      },
+      {
+        "terme": "Dépendance à la Dopamine et aux écrans",
+        "definition": "Mécanisme de récompense rapide déclenché par les notifications, messages et réseaux sociaux qui, lorsqu'il est déséquilibré, nuit à la concentration, aux échanges en face-à-face et aux stratégies de régulation du stress."
+      },
+      {
+        "terme": "Communication asynchrone",
+        "definition": "Échange différé dans le temps (e-mail, message vocal, messagerie) permettant de s'exprimer sans interruption et de répondre à son rythme, mais exposé aux malentendus, aux messages trop longs ou au manque de dialogue interactif si les règles ne sont pas partagées."
+      },
+      {
+        "terme": "Contrat psychologique",
+        "definition": "Attentes implicites et réciprocité entre un collaborateur et son employeur (par exemple loyauté, stabilité et progression sur le long terme), fortement transformées par les restructurations passées et l'incertitude économique actuelle."
+      },
+      {
+        "terme": "Sécurité psychologique et confiance",
+        "definition": "Climat relationnel permettant d'échanger, de demander de l'aide et de coopérer sans crainte d'être jugé ou isolé, nourri par des interactions régulières et une présence authentique."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Composer et gérer la diversité des profils : adapter le casting au cadre projet (tous les profils ne conviennent pas à une équipe projet très transverse ; certains profils discrets et stables excellent dans un poste opérationnel régulier), s'appuyer sur la complémentarité et éviter le « one size fits all ».",
+      "2. Encadrer les canaux et rituels de communication : convenir collectivement des canaux (e-mail, messagerie instantanée, intranet, vocaux), limiter les distractions (téléphones et notifications) lors des temps collectifs pour préserver l'écoute et les échanges informels, et calibrer le format selon l'intention.",
+      "3. Accompagner les dynamiques générationnelles et l'apprentissage : distinguer les quatre leviers autour des jeunes générations (selon Simon Sinek : éducation et valorisation, technologie et [[Dépendance à la Dopamine et aux écrans|Dopamine]], impatience, environnement professionnel) et nuancer les stéréotypes en tenant compte des métiers, parcours et angoisses liées à l'incertitude."
+    ],
+    "exemples_et_cas": [
+      "Collaborateur discret et fiable : salarié peu demandeur d'augmentations supplémentaires ou d'évolution hiérarchique, centré sur sa vie personnelle et son foyer, mais très régulier et fiable au quotidien.",
+      "Évolution des échanges, canaux multiples et immédiateté : bascule vers les réseaux sociaux et les vocaux longs parfois écoutés en accéléré ou ignorés, coexistence e-mail / intranet / Teams source de quiproquos, impatience face aux délais (chargement, binge-watching vs vidéoclub et rembobinage).",
+      "Contexte et angoisses : passage d'une perspective d'emploi perçue comme plus stable vers un environnement incertain avec un flux continu d'informations pesant particulièrement sur les plus jeunes."
+    ],
+    "points_de_vigilance": [
+      "Ne pas imposer ses propres habitudes de communication sans concertation ni réduire une personne à son âge ou à une étiquette générationnelle.",
+      "Ne pas laisser les nouvelles recrues porter seules le sentiment d'incompétence ni confondre visibilité/réactivité numérique et relation profonde construite dans la durée."
+    ],
+    "actions_pratiques": [
+      "Clarifier en équipe les règles du jeu de communication (canaux, délais raisonnables, format attendu) et protéger des temps d'écoute et d'échange sans distraction.",
+      "Soutenir la montée en puissance progressive (découper les étapes, encourager la demande d'aide, valoriser les progrès réguliers et l'acceptation du temps long)."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Pourquoi faut-il adapter la composition d'une équipe projet au contexte et aux profils ?",
+      "reponse": "Parce que tous les profils ne conviennent pas à un fort besoin d'interactions transverses : des profils discrets et stables peuvent exceller dans des rôles opérationnels réguliers, et la complémentarité prime sur un modèle unique."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La ==gratification instantanée== recherche des satisfactions immédiates qui contrastent avec le temps long nécessaire pour bâtir la ==confiance== et des compétences durables."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quels sont les atouts et les limites de la communication asynchrone ?",
+      "reponse": "Elle permet de s'exprimer sans interruption et de répondre à son rythme, mais sans règles partagées elle favorise les malentendus, les messages trop longs ou le manque de dialogue interactif."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Le ==contrat psychologique== désigne les attentes implicites et la réciprocité entre un collaborateur et son employeur, marquées aujourd'hui par davantage d'incertitude."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi limiter les téléphones et notifications pendant les temps collectifs est-il important ?",
+      "reponse": "Pour préserver l'attention, l'écoute active et les échanges informels qui favorisent la sécurité psychologique, la confiance et l'émergence d'idées."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Les quatre leviers évoqués autour des jeunes générations selon Simon Sinek sont l'éducation et la valorisation, la technologie et la ==dopamine==, l'impatience et l'==environnement professionnel==."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Pourquoi faut-il nuancer les étiquettes générationnelles dans l'analyse d'une équipe ?",
+      "reponse": "Parce que les différences dépendent fortement des métiers, des parcours et des personnalités individuelles, même si les inquiétudes face à l'avenir et au flux d'informations touchent particulièrement les plus jeunes."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "La ==sécurité psychologique== permet d'échanger, de demander de l'aide et de coopérer sans crainte d'être jugé ou isolé."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle approche est recommandée pour choisir les canaux de communication d'une équipe ?",
+      "options": [
+        "Convenir ensemble des règles d'usage selon l'intention et les canaux partagés (e-mail, messagerie, intranet, vocaux)",
+        "Imposer le canal préféré du chef de projet sans concertation avec l'équipe",
+        "Multiplier tous les canaux en envoyant le même message long partout",
+        "Privilégier systématiquement les messages vocaux longs plutôt que le dialogue ou un message bref"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : un accord collectif clarifie quel canal sert à quoi et quand, réduisant les quiproquos et la dispersion.",
+        "Imposer un canal sans concertation crée des frictions et des incompréhensions d'usage.",
+        "La multiplication indifférenciée dilue l'attention et augmente les risques d'oubli.",
+        "Le format doit être adapté à l'intention (message court pour une info simple, échange interactif si le dialogue est requis)."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel risque existe lorsqu'on laisse une nouvelle recrue seule face à l'écart entre ses attentes et la réalité du terrain ?",
+      "options": [
+        "Elle peut développer un sentiment d'incompétence, se décourager ou quitter l'organisation",
+        "Elle acquiert automatiquement la maîtrise de tous les processus sans accompagnement",
+        "Les effets de la gratification instantanée disparaissent immédiatement",
+        "Les différences de métiers et de parcours deviennent sans impact"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : sans repères ni soutien pour découper les étapes et demander de l'aide, le décalage avec le terrain peut décourager ou provoquer un départ.",
+        "La montée en compétence demande un accompagnement progressif et du temps.",
+        "La régulation de l'attention et des habitudes numériques s'inscrit dans la durée.",
+        "Les métiers et parcours restent des facteurs structurants majeurs."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Comment interpréter la notion de complémentarité des profils dans une équipe ?",
+      "options": [
+        "Valoriser la diversité des sensibilités, rythmes et rôles (profils discrets fiables comme profils très communicants) selon le contexte",
+        "Rechercher uniquement des profils identiques et hyper-communicants pour tous les postes",
+        "Considérer qu'un collaborateur discret et peu demandeur d'évolution hiérarchique n'a pas de valeur projet",
+        "Appliquer une méthode unique (« one size fits all ») à tous les membres"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la complémentarité consiste à associer des profils variés et à adapter le rôle au contexte.",
+        "Un modèle unique néglige des compétences et stabilités précieuses.",
+        "La discrétion ou l'absence d'ambition hiérarchique n'empêche en rien la fiabilité et la contribution.",
+        "Le « one size fits all » ignore les besoins et modes de fonctionnement propres à chacun."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Harmoniser la communication et l'intégration d'une équipe multi-profils",
+    "contexte": "Une équipe projet rassemble des collaborateurs aux habitudes numériques variées (certains privilégient l'e-mail, d'autres la messagerie instantanée, l'intranet ou les vocaux), des profils discrets mais très fiables ainsi que des recrues plus récentes confrontées à l'incertitude et aux sollicitations d'écran.",
+    "questions": [
+      "Quelles règles de communication et d'hygiène d'attention mettre en place collectivement ?",
+      "Comment accompagner la complémentarité des profils et la montée en confiance des recrues ?"
+    ],
+    "pistes_analyse": [
+      "Définir ensemble quel canal utiliser selon l'intention et l'urgence, encourager des messages clairs et proportionnés, et réduire les distractions numériques lors des temps collectifs pour favoriser l'écoute et les échanges informels.",
+      "Valoriser la complémentarité des profils au-delà des clichés générationnels, renforcer la sécurité psychologique et soutenir une montée en puissance progressive (étapes claires, droit de demander de l'aide, reconnaissance régulière)."
+    ]
+  }
+}

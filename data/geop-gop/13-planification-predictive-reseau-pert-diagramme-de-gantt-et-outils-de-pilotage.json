@@ -1,0 +1,221 @@
+{
+  "id": "geop-13",
+  "numero": "13",
+  "titre": "Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
+  "categorie": {
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "visuel_global": {
+    "image": "assets/images/geop-gop/13-sketchnote-1.webp",
+    "titre": "13. Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
+    "legende": "Repères essentiels : exercice précédent, Réseau PERT & Chemin critique, Estimation PERT, Diagramme de Gantt & jalons, Référence de planning, ProjectLibre et Odoo."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-geop-13-1",
+      "titre": "Résultat de l'exercice précédent — Charte de fonctionnement & dynamique d'équipe",
+      "image": "assets/images/geop-gop/13-sketchnote-1.webp",
+      "legende": "Planche sketchnote issue de l'exercice précédent (synthèse des 5 règles de charte de fonctionnement et repères relationnels en amont de la planification).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Référence de planning",
+        "Jalon",
+        "Diagramme de Gantt"
+      ]
+    },
+    {
+      "id": "sk-geop-13-2",
+      "titre": "Réseau PERT, Chemin critique et Estimation PERT",
+      "image": "assets/images/geop-gop/13-sketchnote-2.webp",
+      "legende": "Schéma d'un réseau fléché avec dates au plus tôt/au plus tard, mise en évidence du chemin à marge nulle et encadré de la formule (O + 4M + P) / 6.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Réseau PERT",
+        "Chemin critique",
+        "Estimation PERT",
+        "Marge libre"
+      ]
+    },
+    {
+      "id": "sk-geop-13-3",
+      "titre": "Diagramme de Gantt, jalons et Référence de planning",
+      "image": "assets/images/geop-gop/13-sketchnote-3.webp",
+      "legende": "Vue d'ensemble d'un planning avec barres, marges, jalons internes/externes, comparaison à la référence et repères d'outils (ProjectLibre, Odoo).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Diagramme de Gantt",
+        "Jalon",
+        "Référence de planning",
+        "ProjectLibre",
+        "Odoo"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "Il vaut mieux annoncer une échéance réaliste avec des [[Marge libre|marges]] de sécurité et livrer en avance que promettre un planning trop serré et accumuler les retards aux dépens de la satisfaction durable.",
+      "Le [[Réseau PERT]] (avec [[Chemin critique]]) et le [[Diagramme de Gantt]] (avec [[Jalon|Jalon]]) permettent de visualiser les dépendances, les marges et l'avancement réel face à la [[Référence de planning]].",
+      "Les logiciels de gestion de projet comme [[ProjectLibre]] (gratuit, orienté approche prédictive) et [[Odoo]] (ERP intégré orienté approche Agile, avec formations et bac à sable) complètent la pratique."
+    ],
+    "concepts": [
+      {
+        "terme": "Marge libre",
+        "definition": "Degré de liberté ou réserve de temps placée à des endroits stratégiques d'un planning afin d'absorber des aléas ou petits retards sans compromettre les échéances clés."
+      },
+      {
+        "terme": "Réseau PERT",
+        "definition": "Représentation graphique en réseau où les flèches figurent les activités (avec leur lettre et durée) et les nœuds (cercles) marquent le début ou la fin d'événements, afin de déterminer les dates au plus tôt, au plus tard et les marges."
+      },
+      {
+        "terme": "Chemin critique",
+        "definition": "Succession d'activités dont la marge est nulle (date au plus tard - date au plus tôt = 0) ; tout retard sur ce chemin se répercute directement sur la date de fin du projet."
+      },
+      {
+        "terme": "Estimation PERT",
+        "definition": "Formule pondérée permettant d'évaluer une durée incertaine à partir de trois scénarios : optimiste (O), le plus probable (M, Most probable) et pessimiste (P), selon la formule (O + 4M + P) / 6."
+      },
+      {
+        "terme": "Diagramme de Gantt",
+        "definition": "Représentation visuelle des tâches sur un calendrier sous forme de barres horizontales, mettant en évidence les durées, dépendances, responsabilités, marges et jalons."
+      },
+      {
+        "terme": "Jalon",
+        "definition": "Événement ou point de décision significatif de durée nulle (souvent figuré par un losange), distingué en jalon externe (lié au client ou à un tiers) et jalon interne (coordination et validation d'équipe)."
+      },
+      {
+        "terme": "Référence de planning",
+        "definition": "Planning initial approuvé servant de base de comparaison pour mesurer les écarts et piloter l'avancement réel par rapport aux prévisions actualisées."
+      },
+      {
+        "terme": "ProjectLibre",
+        "definition": "Logiciel libre et gratuit de gestion de projet (multi-OS : Windows, Mac, Linux), adapté à la planification structurée avec dépendances de tâches et attribution des ressources."
+      },
+      {
+        "terme": "Odoo",
+        "definition": "Suite ERP modulaire intégrant plusieurs domaines (CRM, site web, facturation, marketing, projet) sur une base de données commune, incluant un module de gestion de projet orienté Agile, un portail de formation et un espace de démonstration."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Calcul sur un [[Réseau PERT]] et identification du [[Chemin critique]] : (1) dates au plus tôt (gauche vers droite) en démarrant à 0 (précédent + durée, et valeur maximale en cas de convergence) ; (2) dates au plus tard (droite vers gauche) à partir de la date de fin (ex. 12) en soustrayant la durée (valeur minimale en cas de divergence/convergence vers l'arrière) ; (3) marges = date au plus tard - date au plus tôt, le [[Chemin critique]] correspondant aux événements à marge nulle (ex. 12 unités de temps sur A - C - F - H - I - J - K, marge de 2 pour B, marge de 1 pour D/E).",
+      "2. [[Estimation PERT]] d'une durée incertaine : appliquer (O + 4M + P) / 6 (optimiste O, le plus probable M, pessimiste P) et l'écart-type approximatif (P - O) / 6 pour dimensionner les marges selon l'incertitude.",
+      "3. Lecture et exploitation du [[Diagramme de Gantt]] et des [[Jalon|jalons]] : distinguer jalons externes (client/tiers : autorisation, livraison, recette) et jalons internes (équipe : conception validée, essais, revue ou Rétrospective) ; adapter le niveau de détail selon l'audience (équipe, direction/sponsor, client) ; piloter les écarts face à la [[Référence de planning]] en ajustant ressources ou périmètre (ex. Matrice MoSCoW, éléments Could).",
+      "4. Outils présentés : [[ProjectLibre]] (gratuit, planification prédictive, alternative libre à MS Project) et [[Odoo]] (accès étudiant « copier en tant qu'étudiant » sans carte bancaire, valable 2 ans, module Project orienté Agile, formations/certifications et bac à sable prérempli)."
+    ],
+    "exemples_et_cas": [
+      "Livraison en avance vs retard répété & impression d'affiches : promettre un délai irréaliste sous pression dégrade la confiance, alors qu'une marge permet de livrer plus tôt et d'obtenir des recommandations ; sur l'impression d'affiches avec O = 4 j, M = 6 j et P = 14 j : (4 + 4×6 + 14)/6 = 7 jours (écart-type ≈ 1,7 jour).",
+      "Origine du Gantt, site web & jalons industriels : diagramme né autour de 1907 (tableaux muraux avec fiches), séquençage de site web (marché, benchmark, fonctions/CMS, charte, photos, contenu, BDD, SEO, mise en ligne) et jalons industriels externes (cahier des charges détaillé, qualification acheteur, autorisation de production) vs internes (dessin pièce, sous-ensemble, prototype, outillage, premières matières, première sortie d'usine).",
+      "Référence de planning sur événement & Odoo vs outil spécialisé : comparaison de la référence approuvée et de la prévision actualisée à Aujourd'hui (Communication, Inscriptions exposants, Installation salle), et intérêt d'une base unique [[Odoo]] (CRM, site web, facturation, marketing) face à un outil dédié comme Mailchimp."
+    ],
+    "points_de_vigilance": [
+      "Ne pas céder systématiquement à l'urgence sans alerter sur les risques de non-tenabilité ni juger qu'un retard sur une tâche condamne tout le projet sans vérifier marges et arbitrages.",
+      "Ne pas improviser tardivement les jalons/réunions clés ni modifier la [[Référence de planning]] sans décision formalisée (en anticipant les délais d'achat/approvisionnement).",
+      "Sur [[Odoo]], ne pas cliquer sur « Essai gratuit » au lieu de « Copier en tant qu'étudiant » (risque de facturation après échéance ou demande de carte bancaire)."
+    ],
+    "actions_pratiques": [
+      "Télécharger et installer [[ProjectLibre]] (en gérant les autorisations système si nécessaire, notamment sur macOS, ou via environnement adapté).",
+      "Créer l'accès [[Odoo]] via le lien officiel en mode étudiant (sans carte bancaire) et explorer le bac à sable ainsi que les cours, en préparant les exercices pratiques de planification de la séance suivante."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Comment identifie-t-on le Chemin critique sur un réseau PERT ?",
+      "reponse": "En calculant les dates au plus tôt (gauche vers droite, max en convergence) et au plus tard (droite vers gauche, min en remontant), puis la marge (date au plus tard - date au plus tôt) : les étapes à marge nulle forment le Chemin critique."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "La formule d'[[Estimation PERT]] pondère trois scénarios — optimiste (O), le plus probable (M) et pessimiste (P) — selon ==(O + 4M + P) / 6==."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelle différence distingue un jalon externe d'un jalon interne ?",
+      "reponse": "Un jalon externe concerne un engagement, une livraison ou une validation vis-à-vis du client ou d'un tiers, tandis qu'un jalon interne rythme la coordination, les validations et les revues au sein de l'équipe."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "La [[Référence de planning]] correspond au planning initial approuvé qui sert de base pour comparer l'avancement réel et les prévisions actualisées."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi est-il recommandé d'annoncer une échéance réaliste avec des marges plutôt qu'un planning trop serré ?",
+      "reponse": "Pour absorber les aléas sans multiplier les reports de date, préserver la confiance et permettre éventuellement de livrer en avance."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Sur [[Odoo]], il faut choisir l'option ==copier en tant qu'étudiant== (sans carte bancaire) plutôt que l'essai gratuit afin d'éviter une facturation après échéance."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Avec O = 4 jours, M = 6 jours et P = 14 jours, quelle est la durée estimée par la formule PERT ?",
+      "options": [
+        "7 jours ((4 + 24 + 14) / 6 = 42 / 6)",
+        "8 jours ((4 + 6 + 14) / 3)",
+        "6 jours (uniquement la valeur la plus probable M)",
+        "10 jours ((4 + 14) / 2)"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : (4 + 4×6 + 14) / 6 = 42 / 6 = 7 jours, avec un écart-type approximatif de (14 - 4) / 6 ≈ 1,7 jour.",
+        "La formule PERT pondère M par 4 et divise par 6, pas par 3.",
+        "M seul ne tient pas compte de l'asymétrie entre l'estimation optimiste et l'estimation pessimiste.",
+        "La moyenne simple des extrêmes ne pondère pas le scénario le plus probable."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel est l'impact d'un retard sur une activité située sur le Chemin critique (marge nulle) ?",
+      "options": [
+        "Il se répercute directement sur la date de fin du projet en l'absence d'arbitrage ou de rattrapage",
+        "Il n'a aucun effet sur la date de fin car les marges compensent automatiquement",
+        "Il réduit automatiquement la durée des tâches suivantes",
+        "Il supprime le besoin de suivre la Référence de planning"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : sur le Chemin critique, la marge est nulle ; tout glissement non compensé décale la fin du projet.",
+        "Seules les activités disposant d'une marge peuvent absorber un retard sans décaler l'échéance suivante.",
+        "Les durées ne diminuent pas automatiquement sans plan d'action ou arbitrage.",
+        "La Référence de planning reste indispensable pour mesurer les écarts."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel levier peut aider à résorber un glissement de planning tout en préservant l'essentiel ?",
+      "options": [
+        "Ajuster les ressources ou arbitrer le périmètre (par exemple via la Matrice MoSCoW en allégeant des éléments Could)",
+        "Supprimer tous les jalons du Diagramme de Gantt",
+        "Ignorer les écarts jusqu'à la clôture du projet",
+        "Modifier la Référence de planning sans concertation ni gouvernance"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : revoir l'affectation des ressources ou prioriser le périmètre (ex. éléments Could) permet de retrouver de la marge de manœuvre.",
+        "Les jalons sont essentiels au pilotage et à la visibilité des points clés.",
+        "Attendre la fin empêche d'agir à temps sur les dérives.",
+        "La modification de la référence doit suivre les règles de gouvernance convenues."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Fiabiliser le planning et le pilotage d'un projet soumis à des aléas de livraison",
+    "contexte": "Un projet comportant une création graphique, l'impression de supports et des validations internes/externes subit des incertitudes de délais chez un fournisseur ainsi qu'une demande de délai raccourci par le commanditaire.",
+    "questions": [
+      "Comment estimer les durées incertaines, identifier le Chemin critique et structurer les jalons sur le Gantt ?",
+      "Comment piloter les écarts face à la Référence de planning et outiller le suivi avec ProjectLibre et Odoo ?"
+    ],
+    "pistes_analyse": [
+      "Appliquer l'Estimation PERT ((O + 4M + P)/6) et l'écart-type approximatif ((P - O)/6) pour calibrer les marges, construire le Réseau PERT afin d'isoler le Chemin critique (marge nulle), et positionner des jalons externes (client/tiers) et internes (équipe) dès le départ.",
+      "Comparer l'avancement réel à la Référence de planning, agir tôt via l'ajustement des ressources ou l'arbitrage de périmètre (Matrice MoSCoW), et utiliser ProjectLibre pour la planification prédictive ainsi qu'Odoo (accès étudiant, bac à sable) pour le suivi intégré/Agile."
+    ]
+  }
+}

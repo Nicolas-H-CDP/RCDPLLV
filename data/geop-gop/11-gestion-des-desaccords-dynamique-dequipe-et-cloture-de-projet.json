@@ -1,0 +1,179 @@
+{
+  "id": "geop-11",
+  "numero": "11",
+  "titre": "Gestion des Désaccords, Dynamique d'Équipe et Clôture de Projet",
+  "categorie": {
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "visuel_global": {
+    "image": "assets/images/geop-gop/11-sketchnote-1.webp",
+    "titre": "11. Gestion des Désaccords, Dynamique d'Équipe et Clôture de Projet",
+    "legende": "Repères essentiels : désaccords et régulation continue, Feedback en 4 étapes et reconnaissance, maturité d'équipe et Clôture de projet."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-geop-11-1",
+      "titre": "Feedback, Dynamique d'Équipe & Clôture Projet",
+      "image": "assets/images/geop-gop/11-sketchnote-1.webp",
+      "legende": "Planche sketchnote illustrant la démarche de Feedback en 4 étapes, les phases de maturité d'équipe (normalisation, performance, séparation/Clôture de projet) et les essentiels de la clôture (transmission, leçons, célébration et budget).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Rétrospective et mini-Rétrospective",
+        "Feedback structuré",
+        "Phase de normalisation",
+        "Phase de performance",
+        "Phase de séparation et Clôture de projet"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "Clarifier, décider et ajuster en continu : les désaccords viennent souvent d'un manque de clarification ; en mode Agile autogéré, les réunions quotidiennes, les [[Rétrospective et mini-Rétrospective|Rétrospectives]] et les [[Rétrospective et mini-Rétrospective|mini-Rétrospectives]] permettent de traiter vite les écarts et de capitaliser sur les bonnes pratiques.",
+      "Structurer le [[Feedback structuré|Feedback]] et ancrer la reconnaissance : un [[Feedback structuré|Feedback]] efficace repose sur des faits observables, leurs conséquences, l'écoute et un accord daté, tout en étant renforcé par une reconnaissance régulière du travail bien fait.",
+      "Soigner la maturité collective et la clôture : de la [[Phase de normalisation|normalisation]] à la [[Phase de performance|performance]] puis à la [[Phase de séparation et Clôture de projet|séparation]], la fin de projet exige transmission, pérennisation, leçons apprises et célébration adaptée au budget restant."
+    ],
+    "concepts": [
+      {
+        "terme": "Rétrospective et mini-Rétrospective",
+        "definition": "Temps d'analyse collective sur la manière de travailler pour tirer des leçons et des best practices ; la mini-Rétrospective permet d'en faire dès la fin d'une réunion longue ou d'une séquence sans attendre la fin d'un cycle entier."
+      },
+      {
+        "terme": "Feedback structuré",
+        "definition": "Méthode de régulation constructive (variante DESC) articulée autour de l'exposé des faits observables, des conséquences sur le travail ou la coopération, de l'écoute du point de vue de l'autre et d'un accord d'action assorti d'une échéance."
+      },
+      {
+        "terme": "Phase de normalisation",
+        "definition": "Stade où les règles de travail sont partagées, les interfaces clarifiées et les difficultés exprimées ouvertement ; le chef de projet soutient l'autonomie tout en veillant au respect des règles collectives."
+      },
+      {
+        "terme": "Phase de performance",
+        "definition": "Stade de maturité où la coordination est plus autonome, l'information circule librement et les problèmes sont résolus ensemble ; le chef de projet facilite les arbitrages et protège les conditions de travail."
+      },
+      {
+        "terme": "Phase de séparation et Clôture de projet",
+        "definition": "Étape finale consacrée au transfert des connaissances et livrables, à la capitalisation des leçons, à la pérennisation/maintenance de la solution et à la reconnaissance des contributions."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Traiter les désaccords et gouverner collectivement : distinguer les thèmes, les intérêts et les interprétations ; faire convenir l'équipe des règles de décision (y compris hors unanimité) ; utiliser en Agile autogéré les réunions quotidiennes et multiplier les [[Rétrospective et mini-Rétrospective|Rétrospectives]] ou [[Rétrospective et mini-Rétrospective|mini-Rétrospectives]] pour diffuser les enseignements.",
+      "2. Conduire un [[Feedback structuré|Feedback]] et ancrer la crédibilité : (1) établir les faits observables sans jugement, (2) expliquer les conséquences sur le travail ou la coopération, (3) écouter le point de vue de l'autre, (4) conclure sur un accord d'action daté (ex. d'ici un mois), tout en entretenant la reconnaissance positive régulière et la réciprocité.",
+      "3. Accompagner la maturité et la [[Phase de séparation et Clôture de projet|Clôture de projet]] : passer de la [[Phase de normalisation|normalisation]] à la [[Phase de performance|performance]] puis à la [[Phase de séparation et Clôture de projet|séparation]] ; organiser le transfert des livrables et connaissances, capitaliser les leçons, assurer maintenance et pérennisation, et calibrer la célébration selon le reliquat budgétaire réel."
+    ],
+    "exemples_et_cas": [
+      "Mini-Rétrospective en fin de séquence longue : tirer immédiatement des enseignements à l'issue d'une réunion longue sans attendre la fin d'un cycle complet pour appliquer et partager rapidement de bonnes pratiques.",
+      "Accord d'action daté : formaliser un engagement précis sur une horizon défini (par exemple sur un mois) pour vérifier l'évolution concrète après un [[Feedback structuré|Feedback]].",
+      "Célébrations et maîtrise du budget : projet de réorganisation RH clôturé avec un reliquat budgétaire permettant une célébration aisée, face à un projet initialement très doté où des réunions coûteuses (Las Vegas, Faro, Monaco) ont épuisé les marges au point de conclure autour de sandwichs."
+    ],
+    "points_de_vigilance": [
+      "Ne pas attendre trop longtemps pour faire le point en laissant les frictions s'accumuler jusqu'à la fin d'un cycle.",
+      "Ne pas donner un [[Feedback structuré|Feedback]] uniquement quand ça va mal, sans reconnaissance régulière du travail accompli.",
+      "Ne pas négliger la [[Phase de séparation et Clôture de projet|Clôture de projet]] par fatigue ni dépenser le budget trop tôt (déplacements, réunions) sans vision de fin."
+    ],
+    "actions_pratiques": [
+      "Instaurer des points de régulation courts (quotidien et [[Rétrospective et mini-Rétrospective|mini-Rétrospectives]] ciblées) et appliquer la trame en 4 temps lors d'un [[Feedback structuré|Feedback]].",
+      "Planifier la [[Phase de séparation et Clôture de projet|Clôture de projet]] dès la fin de réalisation : passation, maintenance, ancrage des nouvelles habitudes, retour d'expérience et célébration proportionnée au budget restant."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quel est l'intérêt d'une mini-Rétrospective dès la fin d'une réunion longue ?",
+      "reponse": "Tirer immédiatement des enseignements et bonnes pratiques sans attendre la fin d'un cycle complet, afin de les appliquer et les partager rapidement."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Un ==feedback structuré== (variante DESC) articule les ==faits== observables, leurs conséquences, l'écoute de l'autre et un accord d'action assorti d'une échéance."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Pourquoi faut-il entretenir la reconnaissance positive avant d'avoir à formuler un Feedback correctif ?",
+      "reponse": "Parce qu'un Feedback passe beaucoup mieux et gagne en crédibilité lorsque la valorisation du travail bien fait et la confiance relationnelle sont déjà présentes."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "En ==phase de normalisation==, les règles sont partagées et les difficultés exprimées ouvertement, tandis qu'en ==phase de performance== l'équipe coordonne plus librement et résout ensemble les problèmes."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quels éléments essentiels doivent être sécurisés lors de la Clôture de projet ?",
+      "reponse": "Le transfert des livrables et connaissances, la capitalisation des leçons apprises, la maintenance/pérennisation et une célébration adaptée au budget restant."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "Dépenser le budget trop tôt sans vision de fin (par exemple en ==réunions== ou déplacements coûteux) risque de réduire les marges disponibles pour finaliser et célébrer la clôture."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelles sont les quatre étapes de la conduite d'un Feedback structuré ?",
+      "options": [
+        "Établir les faits, expliquer les conséquences, écouter le point de vue de l'autre, conclure sur un accord et une échéance",
+        "Formuler un reproche global, comparer aux autres collègues, trancher seul, reporter sans date",
+        "Commencer par la sanction, ignorer le contexte, imposer une règle, clore sans suivi",
+        "Débattre des opinions personnelles, éviter les conséquences, conclure par un vœu général"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : partir des faits observables et des conséquences, écouter l'autre puis fixer un accord daté rend le Feedback clair, constructif et vérifiable.",
+        "Les reproches globaux et l'absence d'écoute créent de la défensive et nuisent à la coopération.",
+        "Un accord sans échéance précise rend le suivi flou et peu engageant.",
+        "L'analyse gagne à s'appuyer sur des faits observables et des impacts concrets."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel rôle joue le chef de projet en phase de performance ?",
+      "options": [
+        "Faciliter les arbitrages et protéger les conditions de travail d'une équipe devenue plus autonome",
+        "Décider seul de chaque détail opérationnel à la place de l'équipe",
+        "Attendre la fin du projet pour évoquer toute friction ou amélioration",
+        "Supprimer toute forme de transmission ou de capitalisation en fin de parcours"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : lorsque l'équipe coordonne efficacement et résout les problèmes ensemble, le chef de projet appuie les arbitrages et protège le cadre de travail.",
+        "Le micro-contrôle freine l'autonomie acquise par l'équipe.",
+        "Traiter tôt les écarts évite l'accumulation des difficultés.",
+        "La capitalisation et la transmission restent essentielles jusqu'à la clôture."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quel piège guette lors de la Clôture de projet ?",
+      "options": [
+        "Bâcler la transmission, les leçons apprises, la maintenance et l'ancrage par fatigue ou manque de budget restant",
+        "Vérifier la passation des livrables et la pérennisation des nouvelles habitudes",
+        "Adapter la célébration au reliquat budgétaire réel",
+        "Partager les bonnes pratiques tirées du projet"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la lassitude de fin de projet ou un budget épuisé trop tôt peut faire oublier la passation, la maintenance et l'ancrage durable.",
+        "La passation des livrables et l'ancrage des usages font partie des bonnes pratiques de clôture.",
+        "Proportionner la célébration au budget disponible évite les dérives.",
+        "Capitaliser et partager les leçons renforce l'apprentissage collectif."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Réguler un désaccord d'équipe, donner un Feedback et préparer la clôture",
+    "contexte": "En fin de phase de réalisation d'un projet collectif, des désaccords apparaissent sur la façon de trancher certains arbitrages, un collaborateur répète un écart de coopération et l'équipe approche de la clôture avec une fatigue marquée et une enveloppe restante limitée.",
+    "questions": [
+      "Comment traiter les désaccords et mener le Feedback avec le collaborateur concerné ?",
+      "Comment sécuriser la fin de cycle (maturité et Clôture de projet) malgré la fatigue et le budget restant ?"
+    ],
+    "pistes_analyse": [
+      "Clarifier thèmes, intérêts et interprétations, convenir des règles de décision, s'appuyer sur des rituels courts (quotidien, Rétrospective / mini-Rétrospective) et mener un Feedback en 4 temps (faits, conséquences, écoute, accord daté) adossé à la reconnaissance régulière.",
+      "Accompagner le passage vers la séparation/Clôture en organisant le transfert des livrables et connaissances, la capitalisation des leçons, la maintenance et l'ancrage durable, ainsi qu'une célébration adaptée au budget restant."
+    ]
+  }
+}

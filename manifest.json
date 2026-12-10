@@ -65,6 +65,30 @@
           "numero": "09",
           "titre": "Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
           "file": "data/geop-gop/09-cadrage-sequence-de-preparation-et-leadership-chef-de-projet.json"
+        },
+        {
+          "id": "geop-10",
+          "numero": "10",
+          "titre": "Profils d'Équipe, Canaux de Communication et Dynamiques Générationnelles",
+          "file": "data/geop-gop/10-profils-equipe-canaux-communication-dynamiques-generationnelles.json"
+        },
+        {
+          "id": "geop-11",
+          "numero": "11",
+          "titre": "Gestion des Désaccords, Dynamique d'Équipe et Clôture de Projet",
+          "file": "data/geop-gop/11-gestion-des-desaccords-dynamique-dequipe-et-cloture-de-projet.json"
+        },
+        {
+          "id": "geop-12",
+          "numero": "12",
+          "titre": "Dynamique d'équipe, coopération et pilotage relationnel en projet",
+          "file": "data/geop-gop/12-dynamique-dequipe-cooperation-et-pilotage-relationnel-en-projet.json"
+        },
+        {
+          "id": "geop-13",
+          "numero": "13",
+          "titre": "Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
+          "file": "data/geop-gop/13-planification-predictive-reseau-pert-diagramme-de-gantt-et-outils-de-pilotage.json"
         }
       ]
     },

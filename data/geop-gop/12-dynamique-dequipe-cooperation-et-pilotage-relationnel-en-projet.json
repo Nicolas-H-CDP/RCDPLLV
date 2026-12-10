@@ -1,0 +1,203 @@
+{
+  "id": "geop-12",
+  "numero": "12",
+  "titre": "Dynamique d'équipe, coopération et pilotage relationnel en projet",
+  "categorie": {
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "supports": [],
+  "visuel_global": {
+    "image": "assets/images/geop-gop/12-sketchnote-1.webp",
+    "titre": "12. Dynamique d'équipe, coopération et pilotage relationnel en projet",
+    "legende": "Repères essentiels : leviers de coopération, rôles en groupe, intervention précoce sur les comportements gênants, obstacles récurrents et Rétrospective."
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-geop-12-1",
+      "titre": "Fondations de la coopération & rôles en groupe",
+      "image": "assets/images/geop-gop/12-sketchnote-1.webp",
+      "legende": "Schéma central reliant la Sécurité psychologique, la clarté du cap/des rôles et la reconnaissance, encadré par les rôles orientés tâche, coopération et les comportements perturbateurs.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Sécurité psychologique",
+        "Rôle centré sur la tâche",
+        "Rôle centré sur la coopération",
+        "Pouvoir de nuisance",
+        "Charte de fonctionnement"
+      ]
+    },
+    {
+      "id": "sk-geop-12-2",
+      "titre": "Freins, régulation et Rétrospective",
+      "image": "assets/images/geop-gop/12-sketchnote-2.webp",
+      "legende": "Cartographie des 5 obstacles à la coopération, de la boucle d'intervention précoce du chef de projet et du cycle de Rétrospective / Start, Stop, Keep.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Sécurité psychologique",
+        "Pouvoir de nuisance",
+        "Rétrospective",
+        "Start, Stop, Keep",
+        "Charte de fonctionnement"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "La coopération efficace repose sur un cap clair, des responsabilités explicites, des ressources adaptées, une [[Sécurité psychologique]] et une reconnaissance régulière des contributions.",
+      "Une équipe performante équilibre des comportements orientés vers la tâche et vers la coopération, tout en prévenant ou régulant les attitudes contre-productives dès leur apparition.",
+      "Les freins majeurs à la coopération (flou sur le résultat collectif, fuite des responsabilités, faible engagement, évitement des débats et perte de confiance) se combattent par des règles explicites, l'arbitrage et la [[Rétrospective]]."
+    ],
+    "concepts": [
+      {
+        "terme": "Sécurité psychologique",
+        "definition": "Capacité pour chaque membre de s'exprimer, signaler une erreur ou un désaccord sans crainte d'humiliation ni de moquerie, favorisant l'apprentissage collectif et le droit à l'erreur."
+      },
+      {
+        "terme": "Rôle centré sur la tâche",
+        "definition": "Comportement orienté vers l'efficacité et l'avancement concret du travail (proposer, clarifier, synthétiser, rechercher de l'information)."
+      },
+      {
+        "terme": "Rôle centré sur la coopération",
+        "definition": "Comportement régulateur et relationnel (« mettre de l'huile dans les rouages ») qui consiste à écouter, encourager, stimuler, tempérer et concilier."
+      },
+      {
+        "terme": "Pouvoir de nuisance",
+        "definition": "Attitude consistant à bloquer l'avancement ou à capter l'attention/les décisions pour devenir incontournable au détriment du collectif."
+      },
+      {
+        "terme": "Rétrospective",
+        "definition": "Pratique issue de l'Agilité (applicable à tout type de projet) structurée pour ouvrir, retracer les faits, comprendre, décider et clôturer afin d'améliorer continuellement le fonctionnement de l'équipe."
+      },
+      {
+        "terme": "Start, Stop, Keep",
+        "definition": "Format d'analyse et de feedback permettant d'identifier collectivement ce qu'il faut commencer à faire, arrêter de faire et conserver."
+      },
+      {
+        "terme": "Charte de fonctionnement",
+        "definition": "Accord initial définissant les règles du jeu, les engagements comportementaux et le mode de collaboration attendus de tous les membres (charte projet relationnelle)."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Conditions favorisant la coopération : réunir (1) la clarté du cap (objectif et priorités explicites), (2) la clarté des rôles et décisions (responsabilités, capacité de décision, marges d'initiative), (3) les moyens disponibles (compétences et ressources accessibles), (4) la [[Sécurité psychologique|sécurité relationnelle]] (signaler une erreur ou un désaccord sans humiliation ni sarcasme), et (5) le pilotage et la reconnaissance (retours réguliers, transparence, valorisation des contributions).",
+      "2. Typologie des comportements en groupe : observer des rôles contextuels plutôt que des étiquettes figées — [[Rôle centré sur la tâche|rôles centrés sur la tâche]] (proposer, clarifier, synthétiser, chercher l'information), [[Rôle centré sur la coopération|rôles centrés sur la coopération]] (écouter, encourager, stimuler, réguler, tempérer, concilier) et comportements perturbateurs / freins (interrompre, monopoliser la parole, éviter les décisions, dévaloriser, évitement ou [[Pouvoir de nuisance]]).",
+      "3. Intervention face à un comportement gênant : (1) observer et intervenir tôt avant l'accumulation des non-dits, (2) comprendre sans présumer de la mauvaise volonté (vérifier la conscience de l'impact), (3) informer factuellement et dépassionner avec un cadre clair et une échéance de réévaluation (2 semaines ou 1 mois), (4) assumer l'arbitrage et limiter l'exposition du groupe en cas de [[Pouvoir de nuisance]] non corrigé.",
+      "4. Obstacles récurrents à la coopération : inattention au résultat collectif, évitement des responsabilités, faible engagement (poser des décisions claires même sans consensus total), évitement des débats (encourager le désaccord sur les idées) et manque de confiance.",
+      "5. Déroulé de la [[Rétrospective]] : suivre cinq phases — ouvrir, retracer, comprendre, décider et clôturer — en complément de la revue de livrables/thèmes pour améliorer la manière de travailler ensemble (ex. format [[Start, Stop, Keep]])."
+    ],
+    "exemples_et_cas": [
+      "Humour sarcastique et monopolisation / « mode professeur » : remarque humoristique blessant un collègue sensible, prise de parole monopolisée par intention constructive ou registre magistral d'ultra-experts décrochant le groupe.",
+      "Évitement, absence aux réunions et autocensure : collègue signalant un « gros problème » en fin de tour de table pour qu'un autre prenne la tâche, responsable de production absent des réunions préparatoires imposant ses règles de sécurité à la dernière minute, ou recadrage excessif menant à l'autocensure.",
+      "Exercice collectif en sous-groupes : deux salles pendant 45 minutes (pause incluse) pour définir les 5 règles indispensables d'une [[Charte de fonctionnement]] en vue d'un cas d'étude ou projet de défense devant jury."
+    ],
+    "points_de_vigilance": [
+      "Ne pas laisser s'accumuler les irritants jusqu'à l'explosion ni chercher uniquement à punir plutôt qu'à améliorer.",
+      "Ne pas manquer de constance dans l'application des règles (risque de perte de légitimité ou, à l'inverse, de recadrage trop brutal créant de l'autocensure).",
+      "Ne pas fermer les yeux sur l'inaction manifeste d'un membre ni subir le blocage d'un valideur incontournable sans clarifier les responsabilités."
+    ],
+    "actions_pratiques": [
+      "Formaliser dès le démarrage une [[Charte de fonctionnement]] partagée et relue régulièrement, et instaurer des points de [[Rétrospective]] réguliers (ex. [[Start, Stop, Keep]]).",
+      "Distribuer activement la parole lors des tours de table (y compris en permettant de dire qu'on n'a rien à ajouter) et comparer les 5 priorités retenues entre sous-groupes."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelles sont les cinq conditions clés qui favorisent la coopération durable dans une équipe ?",
+      "reponse": "La clarté du cap, la clarté des rôles et décisions, la disponibilité des moyens, la sécurité relationnelle (sans humiliation ni sarcasme) et un pilotage transparent assorti de reconnaissance."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Les comportements [[Rôle centré sur la tâche|centrés sur la tâche]] font avancer le travail concret, tandis que les comportements [[Rôle centré sur la coopération|centrés sur la coopération]] fluidifient les relations et préviennent les blocages."
+    },
+    {
+      "id": "fc-03",
+      "type": "qa",
+      "question": "Quelles sont les quatre étapes d'intervention du chef de projet face à un comportement gênant ?",
+      "reponse": "Observer et intervenir tôt, comprendre sans présumer de la mauvaise volonté, informer factuellement et dépassionner avec une échéance de suivi (2 semaines ou 1 mois), puis assumer l'arbitrage si nécessaire."
+    },
+    {
+      "id": "fc-04",
+      "type": "cloze",
+      "texte": "Le format [[Start, Stop, Keep]] invite l'équipe à identifier collectivement ce qu'il faut commencer à faire, arrêter de faire et conserver."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Pourquoi faut-il distinguer le débat sur les idées des comportements perturbateurs ?",
+      "reponse": "Le désaccord sur les idées doit être encouragé pour faire émerger de meilleures solutions, alors que l'évitement des débats, la fuite des responsabilités ou le pouvoir de nuisance freinent l'équipe."
+    },
+    {
+      "id": "fc-06",
+      "type": "cloze",
+      "texte": "La [[Rétrospective]] suit cinq grandes phases : ouvrir, retracer, comprendre, décider et clôturer."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Quelle posture adopter en premier lorsqu'un membre adopte un comportement gênant (par exemple monopoliser la parole ou utiliser l'humour sarcastique) ?",
+      "options": [
+        "Intervenir tôt, chercher à comprendre sans présumer de la mauvaise volonté et exposer les faits avec diplomatie",
+        "Attendre la fin du projet en espérant que le groupe s'adapte seul",
+        "Réagir de manière agressive et humiliante devant toute l'équipe",
+        "Ignorer systématiquement le problème même s'il bloque la coopération"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : intervenir tôt, vérifier la conscience de l'impact sans présumer de mauvaise volonté et poser un cadre factuel avec échéance favorise une régulation durable.",
+        "Attendre laisse les tensions et les non-dits s'accumuler.",
+        "Un recadrage brutal ou humiliant brise la sécurité psychologique et provoque l'autocensure.",
+        "Fermer les yeux sur un dysfonctionnement manifeste fait perdre sa crédibilité au pilotage."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Quel est l'objectif principal d'une Charte de fonctionnement établie au démarrage ?",
+      "options": [
+        "Poser ensemble les règles du jeu, engagements comportementaux et modes de collaboration attendus",
+        "Remplacer toute discussion ou rétrospective ultérieure",
+        "Imposer des sanctions disciplinaires à la place de l'arbitrage",
+        "Supprimer la distinction entre rôles orientés tâche et rôles orientés coopération"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : la charte clarifie les attentes et engagements partagés dès le départ pour sécuriser la coopération.",
+        "Le fonctionnement collectif se relit et s'ajuste régulièrement, notamment via des Rétrospectives.",
+        "La charte vise d'abord l'alignement et la coopération plutôt que la seule sanction.",
+        "Observer les deux registres (tâche et coopération) reste utile pour équilibrer l'équipe."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Quelles sont les cinq phases du déroulé d'une Rétrospective ?",
+      "options": [
+        "Ouvrir, retracer, comprendre, décider et clôturer",
+        "Planifier, budgéter, exécuter, livrer, archiver",
+        "Identifier, évaluer, sanctionner, ignorer, clore",
+        "Observer, contredire, imposer, trancher, oublier"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Bonne réponse : ces cinq étapes structurent l'analyse collective de la manière de travailler pour aboutir à des décisions concrètes.",
+        "Ces termes correspondent davantage à un cycle de réalisation ou de gestion de projet qu'au déroulé d'une Rétrospective.",
+        "Une Rétrospective vise l'amélioration continue collective et non la sanction ou l'ignorance.",
+        "La compréhension partagée et la décision collective sont au cœur de la démarche."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Reconstruire la coopération dans une équipe confrontée aux silences et aux blocages",
+    "contexte": "Dans une équipe projet préparant un cas d'étude devant jury, certains membres monopolisent la parole sur un ton magistral, d'autres restent silencieux par autocensure après des remarques piquantes, et des points de validation tardifs ralentissent l'avancement.",
+    "questions": [
+      "Quelles règles et pratiques mettre en place dès le démarrage et en cours de route pour restaurer la sécurité psychologique et l'équilibre des rôles ?",
+      "Comment structurer la régulation des comportements gênants et l'amélioration continue de l'équipe ?"
+    ],
+    "pistes_analyse": [
+      "Formaliser une Charte de fonctionnement partagée, clarifier le cap, les rôles et les responsabilités de validation, distribuer la parole avec bienveillance lors des tours de table et encourager le débat constructif sur les idées.",
+      "Intervenir tôt et factuellement face aux écarts avec une échéance de suivi (2 semaines à 1 mois), assumer l'arbitrage lorsque nécessaire, et conduire des Rétrospectives en 5 phases (ouvrir, retracer, comprendre, décider, clôturer) avec un format comme Start, Stop, Keep."
+    ]
+  }
+}
