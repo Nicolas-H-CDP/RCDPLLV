@@ -1571,8 +1571,7 @@
         const unseenInCat = mods.filter(m => !prog.seenModules.includes(m.id)).length;
         const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0
           ? cat.keywords.join(" · ")
-          : (cat.description || "").replace(/
-+/g, " · ");
+          : (cat.description || "").replace(/\n+/g, " · ");
 
         return `
           <div class="pack-card" data-cat="${cat.slug}">
