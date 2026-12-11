@@ -1,54 +1,83 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 490" width="960" height="490" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
-  <rect width="960" height="490" rx="16" fill="#0f1117"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 530" width="960" height="530" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+  <rect width="960" height="530" rx="16" fill="#0f1117" />
   <text x="32" y="42" fill="#eef1f8" font-size="22" font-weight="700">Suivi, Itérations (Groupe de testeurs) &amp; Gestion des risques</text>
   <text x="32" y="66" fill="#9aa4bf" font-size="14">Amélioration continue nourrie par les retours de la promo et la maîtrise des aléas</text>
 
-  <!-- Iteration Loop -->
-  <rect x="32" y="92" width="896" height="152" rx="12" fill="#171a23" stroke="#38bdf8"/>
-  <text x="52" y="118" fill="#38bdf8" font-size="13" font-weight="700">BOUCLE D'ITÉRATION AVEC GROUPE DE TESTEURS</text>
+  
+  <rect x="32" y="90" width="896" height="154" rx="12" fill="#171a23" stroke="#38bdf8" />
+  <text x="52" y="116" fill="#38bdf8" font-size="13" font-weight="700">BOUCLE D'ITÉRATION AVEC GROUPE DE TESTEURS</text>
 
-  <rect x="52" y="134" width="185" height="90" rx="8" fill="#1d212d" stroke="#2c3244"/>
-  <text x="66" y="158" fill="#eef1f8" font-size="13" font-weight="700">1. Socle (MVP)</text>
-  <text x="66" y="180" fill="#9aa4bf" font-size="12">Thématiques, résumés,</text>
-  <text x="66" y="198" fill="#9aa4bf" font-size="12">flashcards, quiz, agenda</text>
+  <rect x="52" y="132" width="185" height="92" rx="8" fill="#1d212d" stroke="#2c3244" />
+  <text x="66" y="156" fill="#eef1f8" font-size="13" font-weight="700">1. Socle (MVP)</text>
+  <text x="66" y="178" fill="#9aa4bf" font-size="12">Thématiques, résumés,</text>
+  <text x="66" y="196" fill="#9aa4bf" font-size="12">flashcards, quiz, agenda</text>
 
-  <text x="249" y="184" fill="#38bdf8" font-size="20" font-weight="700">→</text>
+  <text x="249" y="182" fill="#38bdf8" font-size="20" font-weight="700">→</text>
 
-  <rect x="275" y="134" width="195" height="90" rx="8" fill="#1d212d" stroke="#2c3244"/>
-  <text x="289" y="158" fill="#eef1f8" font-size="13" font-weight="700">2. Tests &amp; Feedback</text>
-  <text x="289" y="180" fill="#9aa4bf" font-size="12">Usage mobile/PC, repérage</text>
-  <text x="289" y="198" fill="#9aa4bf" font-size="12">des frictions &amp; ambiguïtés</text>
+  <rect x="275" y="132" width="195" height="92" rx="8" fill="#1d212d" stroke="#2c3244" />
+  <text x="289" y="156" fill="#eef1f8" font-size="13" font-weight="700">2. Tests &amp; Feedback</text>
+  <text x="289" y="178" fill="#9aa4bf" font-size="12">Usage mobile/PC, repérage</text>
+  <text x="289" y="196" fill="#9aa4bf" font-size="12">des frictions &amp; ambiguïtés</text>
 
-  <text x="482" y="184" fill="#38bdf8" font-size="20" font-weight="700">→</text>
+  <text x="482" y="182" fill="#38bdf8" font-size="20" font-weight="700">→</text>
 
-  <rect x="508" y="134" width="195" height="90" rx="8" fill="#1d212d" stroke="#2c3244"/>
-  <text x="522" y="158" fill="#eef1f8" font-size="13" font-weight="700">3. Ajustements ciblés</text>
-  <text x="522" y="180" fill="#9aa4bf" font-size="12">Quiz mélangés, alertes</text>
-  <text x="522" y="198" fill="#9aa4bf" font-size="12">agenda, fiches Ressources</text>
+  <rect x="508" y="132" width="195" height="92" rx="8" fill="#1d212d" stroke="#2c3244" />
+  <text x="522" y="156" fill="#eef1f8" font-size="13" font-weight="700">3. Ajustements ciblés</text>
+  <text x="522" y="178" fill="#9aa4bf" font-size="12">Quiz mélangés, alertes</text>
+  <text x="522" y="196" fill="#9aa4bf" font-size="12">agenda, fiches Ressources</text>
 
-  <text x="715" y="184" fill="#38bdf8" font-size="20" font-weight="700">→</text>
+  <text x="715" y="182" fill="#38bdf8" font-size="20" font-weight="700">→</text>
 
-  <rect x="741" y="134" width="169" height="90" rx="8" fill="#1d212d" stroke="#34d399"/>
-  <text x="755" y="158" fill="#34d399" font-size="13" font-weight="700">4. Nouvelle version</text>
-  <text x="755" y="180" fill="#9aa4bf" font-size="12">Déploiement continu</text>
-  <text x="755" y="198" fill="#9aa4bf" font-size="12">au rythme des cours</text>
+  <rect x="741" y="132" width="169" height="92" rx="8" fill="#1d212d" stroke="#34d399" />
+  <text x="755" y="156" fill="#34d399" font-size="13" font-weight="700">4. Nouvelle version</text>
+  <text x="755" y="178" fill="#9aa4bf" font-size="12">Déploiement continu</text>
+  <text x="755" y="196" fill="#9aa4bf" font-size="12">au rythme des cours</text>
 
-  <!-- Risks Table-like Cards -->
-  <rect x="32" y="266" width="286" height="192" rx="12" fill="#1d212d" stroke="#f59e0b"/>
-  <text x="48" y="294" fill="#fbbf24" font-size="13" font-weight="700">RISQUE 1 : CHANGEMENTS D'AGENDA</text>
-  <text x="48" y="318" fill="#eef1f8" font-size="12">Annulations, nouvelles dates ou changements de formateur en cours de route.</text>
-  <text x="48" y="352" fill="#34d399" font-size="12" font-weight="700">Parade mise en place :</text>
-  <text x="48" y="372" fill="#9aa4bf" font-size="12">Mise à jour centralisée dans manifest.json et badges/filtres dédiés dans l'agenda.</text>
+  
+  <rect x="32" y="264" width="286" height="234" rx="12" fill="#1d212d" stroke="#f59e0b" />
+  <text x="48" y="292" fill="#fbbf24" font-size="12.5" font-weight="700">RISQUE 1 : CHANGEMENTS D'AGENDA</text>
+  <text x="48" y="318" fill="#eef1f8" font-size="12">
+    <tspan x="48" dy="0">Annulations, nouvelles dates ou</tspan>
+    <tspan x="48" dy="18">changements de formateur en</tspan>
+    <tspan x="48" dy="18">cours de formation.</tspan>
+  </text>
+  <line x1="48" y1="372" x2="302" y2="372" stroke="#2c3244" stroke-width="1" />
+  <text x="48" y="394" fill="#34d399" font-size="12" font-weight="700">Parade mise en place :</text>
+  <text x="48" y="416" fill="#9aa4bf" font-size="12">
+    <tspan x="48" dy="0">Mise à jour centralisée dans</tspan>
+    <tspan x="48" dy="18">manifest.json avec badges et</tspan>
+    <tspan x="48" dy="18">filtres dédiés dans l'agenda.</tspan>
+  </text>
 
-  <rect x="337" y="266" width="286" height="192" rx="12" fill="#1d212d" stroke="#f59e0b"/>
-  <text x="353" y="294" fill="#fbbf24" font-size="13" font-weight="700">RISQUE 2 : AMBIGUÏTÉ PÉDAGOGIQUE</text>
-  <text x="353" y="318" fill="#eef1f8" font-size="12">Interprétation différente d'une notion (ex. T-Shirt Sizing vs taille vêtement).</text>
-  <text x="353" y="352" fill="#34d399" font-size="12" font-weight="700">Parade mise en place :</text>
-  <text x="353" y="372" fill="#9aa4bf" font-size="12">Clarification explicite, schémas visuels et encart rappelant que les supports officiels font foi.</text>
+  
+  <rect x="337" y="264" width="286" height="234" rx="12" fill="#1d212d" stroke="#f59e0b" />
+  <text x="353" y="292" fill="#fbbf24" font-size="12.5" font-weight="700">RISQUE 2 : AMBIGUÏTÉ PÉDAGOGIQUE</text>
+  <text x="353" y="318" fill="#eef1f8" font-size="12">
+    <tspan x="353" dy="0">Confusion possible sur une notion</tspan>
+    <tspan x="353" dy="18">(ex. T-Shirt Sizing vs taille</tspan>
+    <tspan x="353" dy="18">réelle d'un vêtement).</tspan>
+  </text>
+  <line x1="353" y1="372" x2="607" y2="372" stroke="#2c3244" stroke-width="1" />
+  <text x="353" y="394" fill="#34d399" font-size="12" font-weight="700">Parade mise en place :</text>
+  <text x="353" y="416" fill="#9aa4bf" font-size="12">
+    <tspan x="353" dy="0">Clarification explicite, schémas</tspan>
+    <tspan x="353" dy="18">visuels et rappel que les supports</tspan>
+    <tspan x="353" dy="18">officiels font toujours foi.</tspan>
+  </text>
 
-  <rect x="642" y="266" width="286" height="192" rx="12" fill="#1d212d" stroke="#f59e0b"/>
-  <text x="658" y="294" fill="#fbbf24" font-size="13" font-weight="700">RISQUE 3 : DÉRIVE DE PÉRIMÈTRE</text>
-  <text x="658" y="318" fill="#eef1f8" font-size="12">Ajouter trop de fonctions complexes et ralentir la mise à jour des cours.</text>
-  <text x="658" y="352" fill="#34d399" font-size="12" font-weight="700">Parade mise en place :</text>
-  <text x="658" y="372" fill="#9aa4bf" font-size="12">Architecture statique modulaire, périmètre In/Out assumé et itérations courtes.</text>
+  
+  <rect x="642" y="264" width="286" height="234" rx="12" fill="#1d212d" stroke="#f59e0b" />
+  <text x="658" y="292" fill="#fbbf24" font-size="12.5" font-weight="700">RISQUE 3 : DÉRIVE DE PÉRIMÈTRE</text>
+  <text x="658" y="318" fill="#eef1f8" font-size="12">
+    <tspan x="658" dy="0">Ajouter trop de fonctionnalités</tspan>
+    <tspan x="658" dy="18">complexes et freiner la mise</tspan>
+    <tspan x="658" dy="18">en ligne rapide des cours.</tspan>
+  </text>
+  <line x1="658" y1="372" x2="912" y2="372" stroke="#2c3244" stroke-width="1" />
+  <text x="658" y="394" fill="#34d399" font-size="12" font-weight="700">Parade mise en place :</text>
+  <text x="658" y="416" fill="#9aa4bf" font-size="12">
+    <tspan x="658" dy="0">Architecture statique modulaire,</tspan>
+    <tspan x="658" dy="18">périmètre In/Out assumé et</tspan>
+    <tspan x="658" dy="18">itérations courtes ciblées.</tspan>
+  </text>
 </svg>
