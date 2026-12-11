@@ -1,0 +1,244 @@
+{
+  "id": "soft-02",
+  "numero": "02",
+  "titre": "Animation de réunion, facilitation visuelle et sketchnoting",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "Rôle de l'animateur : cadrer la réunion (contexte, objectif, question ouverte), stimuler la participation tout en recadrant les dérives, structurer les idées et conclure sur des décisions et actions validées.",
+      "Principe du [[Sketchnoting]] : pas besoin de savoir dessiner artistiquement ; la maîtrise de formes de base (carré, triangle, cercle, point, ligne) et le [[Double codage]] (croquis + mot) suffisent pour créer un langage visuel commun.",
+      "Pratique et mémorisation : le tracé lent, en un seul trait fermé, sur feuille blanche en mode paysage favorise la précision, la concentration et l'ancrage mémoriel."
+    ],
+    "concepts": [
+      {
+        "terme": "Fiche animateur",
+        "definition": "Cadre d'intervention structurant la conduite d'une réunion ou d'une animation : lancement cadré, stimulation des échanges, structuration visuelle, reformulation, conclusion et validation des prochaines étapes."
+      },
+      {
+        "terme": "Question ouverte",
+        "definition": "Question formulée pour lancer le débat et solliciter des réponses élaborées (ex. « Quelles sont les premières étapes du projet ? »), par opposition à une question fermée qui enferme l'échange dans un simple « oui » ou « non »."
+      },
+      {
+        "terme": "Sketchnoting",
+        "definition": "Technique de prise de notes visuelle combinant croquis simples, schémas et mots-clés (inspirée des codes de la bande dessinée pour aller droit au but), utilisée notamment en gestion de projet et en informatique pour clarifier des systèmes, processus ou flux."
+      },
+      {
+        "terme": "Facilitation visuelle",
+        "definition": "Acte d'animer ou d'accompagner un groupe en réunion en produisant des représentations visuelles collectives ; la formule facilitation visuelle est privilégiée en Belgique (par distinction avec facilitation graphique en France)."
+      },
+      {
+        "terme": "Double codage",
+        "definition": "Association systématique d'une représentation visuelle (pictogramme ou croquis) et d'un mot-clé (placé à côté, au-dessus ou en dessous) afin de renforcer la compréhension et d'éviter les ambiguïtés d'interprétation."
+      },
+      {
+        "terme": "Iceberg",
+        "definition": "Métaphore visuelle distinguant la partie visible d'une situation ou d'un projet (symptômes, faits apparents) et sa partie immergée (causes cachées, enjeux sous-jacents), complémentaire d'analyses de causes profondes comme les [[Cinq pourquoi]]."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Les 5 temps clés de la [[Fiche animateur]] — 1. Lancer la réunion : rappeler le contexte et l'objectif précis (clarifier les premières étapes, lancer un projet, faire un brainstorming), puis poser une [[Question ouverte]] liée à cet objectif pour lancer la réflexion collective.",
+      "Les 5 temps clés de la [[Fiche animateur]] — 2. Faire participer et recadrer : stimuler la prise de parole de chacun et relancer avec des phrases clés (« Qui a d'autres idées ? », « Qui veut compléter ? », « Quelqu'un a une autre expérience à partager ? ») ; vérifier l'adhésion (« Est-ce que tout le monde est d'accord ? ») tout en recadrant rapidement si la discussion s'emballe ou dévie.",
+      "Les 5 temps clés de la [[Fiche animateur]] — 3. Structurer les idées : organiser visuellement les apports (via une mind map ou du [[Sketchnoting]]), éventuellement avec l'appui d'un scribeur dédié à la prise de notes, et reformuler régulièrement (« Si je résume... »).",
+      "Les 5 temps clés de la [[Fiche animateur]] — 4. Conclure et valider les actions : rappeler les décisions actées, formaliser les prochaines actions (« Les prochaines étapes sont... ») pour faciliter la rédaction du PV, et obtenir une validation explicite des actions et de leurs échéances.",
+      "Support et outil du [[Sketchnoting]] : utiliser une feuille blanche sans lignes ni quadrillage orientée en mode paysage (sans ordinateur) avec un marqueur noir à trait épais (ex. marqueur rechargeable) en traçant suffisamment grand pour éviter les micro-détails et garantir la lisibilité à distance.",
+      "Géométrie de base et règle du trait : tout représenter à partir de formes simples (carré, rectangle, cercle, ovale, triangle, point et ligne) tracées lentement en un seul trait fermé en visant le point d'arrivée du regard, en privilégiant la 2D et le [[Double codage]].",
+      "Répertoire de pictogrammes Temps et planification : horloge/heure (horaires ou instant précis), réveil/alarme (échéance, fin de séquence ou deadline), minuteur/chronomètre (temps imparti par phase), agenda/calendrier (date précise ou durée globale en jours).",
+      "Répertoire de pictogrammes Outils, documents et suivi : crayon (prise de notes, contribution active), téléphone/ordinateur (communication, outils numériques, travail à distance), clé/clé anglaise/outils (leviers, réglages, boîte à outils projet), livre/dossier/enveloppe/feuille cornée (documentation, dossier administratif, post-it), rapport (synthèse chiffrée ou liste de points validés).",
+      "Répertoire de pictogrammes Navigation, objectifs et risques : plan/carte routière (avancement actuel dans le projet), cible avec flèche (objectif visé / cible précise), ampoule (idée, créativité, brainstorming), loupe (investigation, recherche, point d'attention), lieux (maison, bâtiment/entreprise, usine), bombe vs requin (risque projet vs danger/menace) et [[Iceberg]] (visible vs caché)."
+    ],
+    "exemples_et_cas": [
+      "Lancement d'une réunion de cadrage : annoncer l'objectif (« clarifier les premières étapes du projet ») immédiatement suivi d'une [[Question ouverte]] (« Quelles sont les premières étapes du projet ? » ou « Que devons-nous faire en priorité ? »).",
+      "L'exercice du chien (« Pierre » et « Laurent ») : demander à deux participants d'imaginer un « chien » montre que le même mot évoque des images mentales différentes (berger malinois vs akita), démontrant l'utilité de matérialiser et partager les représentations visuelles.",
+      "Échauffement moteur au tracé : tracer des séries de carrés, rectangles (verticaux et horizontaux), triangles variés, cercles et ovales en un seul trait fermé, puis tracer des lignes horizontales et verticales en visant le point d'arrivée avec les yeux.",
+      "La tasse à café vs tasse de café : illustrer la précision visuelle et linguistique (présence ou non de liquide et de fumée), puis esquisser une tasse minimaliste en quelques secondes pour prouver qu'un pictogramme simple suffit à être compris.",
+      "Construction d'un vélo en formes géométriques de base : partir des deux roues (cercles), des axes (pédalier et moyeux) et des triangles du cadre (en laissant le troisième triangle ouvert côté roue arrière pour suggérer la rotation), avec variantes (vélo d'enfant à petites roues, vélo de course).",
+      "Adaptation sectorielle (cas Infrabel) : adapter le pictogramme du train (locomotive classique, wagons ou rame profilée type TGV) selon le secteur d'activité et le public visé."
+    ],
+    "points_de_vigilance": [
+      "Poser des questions fermées au démarrage : elles bloquent la dynamique collective sur un simple « oui » ou « non » au lieu d'ouvrir l'exploration.",
+      "Laisser dériver les débats ou les désaccords : lorsqu'une relance ou une vérification d'accord déclenche une longue contre-argumentation, l'animateur doit recadrer avec bienveillance vers l'objectif.",
+      "Dessiner trop petit avec un marqueur épais : cela produit des « pâtés » d'encre illisibles ; il faut dessiner grand et supprimer les détails superflus.",
+      "Abuser de la perspective 3D en direct : une 3D mal maîtrisée ralentit le rythme de la [[Facilitation visuelle]] et fausse les proportions ; rester en 2D sauf lorsque la forme l'exige (ordinateur, dossier).",
+      "Négliger la logistique et le matériel : vérifier avant la séance la stabilité de l'affichage/connexion (câble HDMI) et l'état des marqueurs (rechargés sans excès d'encre, feuilles de réserve, plan B).",
+      "Confondre risque et danger : utiliser des pictogrammes distincts (bombe pour le risque projet, requin pour le danger ou la menace) afin de clarifier la nature de l'enjeu."
+    ],
+    "actions_pratiques": [
+      "Pratiquer régulièrement l'échauffement moteur : consacrer quelques minutes à tracer des formes simples en un seul trait fermé et reproduire les pictogrammes clés de gestion de projet jusqu'à les automatiser.",
+      "Appliquer systématiquement le [[Double codage]] : accompagner chaque croquis d'un mot-clé lisible lors des prises de notes visuelles ou restitutions d'équipe.",
+      "Préparer la [[Fiche animateur]] avant chaque séance : rédiger à l'avance l'objectif précis et une [[Question ouverte]] d'accroche, puis clôturer par le rappel des décisions, les prochaines étapes et leur validation collective."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "soft-02-sk-1",
+      "titre": "Fiche Animateur : Le Rôle en Réunion",
+      "image": "assets/images/soft-skills-com/02-sketchnote-1.webp",
+      "legende": "Parcours visuel en 4 temps : lancer avec une question ouverte, faire participer et recadrer, structurer les idées (Double codage) et conclure en validant les actions.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Fiche animateur",
+        "Question ouverte",
+        "Sketchnoting",
+        "Facilitation visuelle",
+        "Double codage"
+      ]
+    },
+    {
+      "id": "soft-02-sk-2",
+      "titre": "Sketchnoting : Formes de Base & Pictogrammes Projet",
+      "image": "assets/images/soft-skills-com/02-sketchnote-2.webp",
+      "legende": "L'alphabet visuel en un seul trait fermé (carré, rectangle, triangle, cercle, ligne) et le répertoire des pictogrammes projet (temps, outils, objectifs, lieux, risques et Iceberg).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Sketchnoting",
+        "Double codage",
+        "Iceberg",
+        "Cinq pourquoi"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "soft-02-fc-1",
+      "type": "qa",
+      "question": "Quelles sont les 4 grandes étapes de la Fiche animateur pour conduire une réunion efficacement ?",
+      "reponse": "1. Lancer la réunion (contexte, objectif et question ouverte) ; 2. Faire participer et recadrer ; 3. Structurer les idées (visuellement et par reformulation) ; 4. Conclure et valider les prochaines actions."
+    },
+    {
+      "id": "soft-02-fc-2",
+      "type": "qa",
+      "question": "Pourquoi privilégier une question ouverte plutôt qu'une question fermée au lancement d'une réunion ?",
+      "reponse": "Parce qu'une question ouverte (« Quelles sont les premières étapes du projet ? ») lance le débat et sollicite des réponses élaborées, tandis qu'une question fermée bloque l'échange sur un simple « oui » ou « non »."
+    },
+    {
+      "id": "soft-02-fc-3",
+      "type": "cloze",
+      "texte": "En Belgique, on privilégie l'expression ==facilitation visuelle== (plutôt que facilitation graphique en France) pour désigner l'animation d'un groupe appuyée par des représentations visuelles collectives."
+    },
+    {
+      "id": "soft-02-fc-4",
+      "type": "qa",
+      "question": "Qu'est-ce que le Double codage en Sketchnoting et quel est son intérêt ?",
+      "reponse": "C'est l'association d'un pictogramme (croquis) et d'un mot-clé placé à côté, au-dessus ou en dessous, afin d'aligner les représentations mentales et d'éviter toute ambiguïté d'interprétation."
+    },
+    {
+      "id": "soft-02-fc-5",
+      "type": "cloze",
+      "texte": "L'alphabet visuel du Sketchnoting repose sur 6 formes géométriques de base : carré, rectangle, triangle, cercle/ovale, ==point== et ==ligne==."
+    },
+    {
+      "id": "soft-02-fc-6",
+      "type": "qa",
+      "question": "Quelle est la règle d'or du tracé pour gagner en netteté et en précision lors d'un dessin en direct ?",
+      "reponse": "Tracer lentement en un seul trait continu et bien fermer la forme, en visant du regard le point d'arrivée (horizontal, vertical ou sens d'aisance)."
+    },
+    {
+      "id": "soft-02-fc-7",
+      "type": "qa",
+      "question": "Quel support et quel outil sont recommandés pour pratiquer le Sketchnoting en séance ?",
+      "reponse": "Une feuille blanche sans lignes ni quadrillage orientée en mode paysage (sans ordinateur) et un marqueur noir à trait épais (ex. rechargeable) en dessinant assez grand pour éviter les pâtés."
+    },
+    {
+      "id": "soft-02-fc-8",
+      "type": "cloze",
+      "texte": "L'exercice du « chien » (imaginé différemment par Pierre et Laurent) démontre qu'un même mot évoque des ==images mentales== différentes, d'où la nécessité de dessiner pour s'aligner."
+    },
+    {
+      "id": "soft-02-fc-9",
+      "type": "qa",
+      "question": "Comment distinguer visuellement un Risque projet d'un Danger immédiat dans le répertoire de pictogrammes ?",
+      "reponse": "On utilise une bombe pour symboliser un risque projet (aléa potentiel à anticiper) et un requin pour représenter un danger ou une menace directe."
+    },
+    {
+      "id": "soft-02-fc-10",
+      "type": "qa",
+      "question": "Que représente le pictogramme de l'Iceberg en gestion de projet ?",
+      "reponse": "La distinction entre la partie visible d'une situation (faits apparents) et sa partie immergée (causes cachées, enjeux sous-jacents), en complément d'outils comme les Cinq pourquoi."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Vous démarrez une réunion de cadrage avec votre équipe projet. Quelle formulation d'ouverture respecte le mieux les principes de la Fiche animateur ?",
+      "options": [
+        "« Notre objectif ce matin est de clarifier le lancement : quelles sont selon vous les premières étapes prioritaires du projet ? »",
+        "« Bonjour à tous, est-ce que tout le monde a bien lu le cahier des charges ? »",
+        "« Nous avons beaucoup de points à voir, qui souhaite prendre la parole en premier sur ce qu'il a fait hier ? »",
+        "« Êtes-vous d'accord pour dire que le planning initial est trop serré ? »"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : cette entrée en matière pose clairement le contexte et l'objectif, puis ouvre immédiatement la réflexion collective avec une question ouverte.",
+        "Faux : c'est une question fermée qui appelle uniquement un « oui » ou un « non » et risque de bloquer la dynamique de départ.",
+        "Faux : l'objectif de la séance n'est pas rappelé et la question est trop floue, favorisant les digressions.",
+        "Faux : cette question fermée oriente la réponse vers un « oui/non » et risque de déclencher un débat défensif dès la première minute."
+      ]
+    },
+    {
+      "question": "Lors d'un atelier de facilitation visuelle au paperboard, vos pictogrammes deviennent illisibles et bavent à distance. Quelle correction appliquer en priorité ?",
+      "options": [
+        "Dessiner plus grand avec un marqueur à trait épais, en un seul trait fermé 2D et sans micro-détails",
+        "Utiliser un stylo à bille fin pour ajouter davantage de détails et d'ombres en 3D",
+        "Passer sur une feuille quadrillée en format portrait pour aligner les petits dessins",
+        "Supprimer tous les mots-clés autour des croquis pour alléger la feuille"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : un tracé ample en 2D, réalisé en un seul trait fermé avec un marqueur épais et sans détails superflus, garantit une lisibilité immédiate en salle.",
+        "Faux : un stylo fin est illisible à distance et les détails en 3D ralentissent inutilement la prise de notes en direct.",
+        "Faux : le Sketchnoting privilégie la feuille blanche sans quadrillage orientée en mode paysage pour libérer l'espace.",
+        "Faux : supprimer les mots-clés brise le Double codage et crée des risques d'ambiguïté d'interprétation."
+      ]
+    },
+    {
+      "question": "Sur un schéma projet, vous souhaitez distinguer un aléa potentiel (retard fournisseur probable) d'une menace critique déjà présente, tout en pointant des causes cachées. Quels pictogrammes associer ?",
+      "options": [
+        "Une bombe pour le risque, un requin pour le danger et un iceberg pour les causes cachées",
+        "Une ampoule pour le risque, une cible pour le danger et une horloge pour les causes cachées",
+        "Un réveil pour le risque, un crayon pour le danger et un vélo pour les causes cachées",
+        "Une loupe pour le risque, un dossier pour le danger et une maison pour les causes cachées"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : la bombe symbolise le risque projet, le requin matérialise le danger/menace, et l'iceberg illustre la partie immergée (causes profondes).",
+        "Faux : l'ampoule représente l'idée/créativité, la cible l'objectif et l'horloge l'horaire.",
+        "Faux : le réveil désigne une deadline, le crayon la prise de notes et le vélo un exercice de construction géométrique.",
+        "Faux : la loupe symbolise l'investigation, le dossier la documentation et la maison un lieu."
+      ]
+    },
+    {
+      "question": "En milieu de réunion, une relance sur l'adhésion du groupe déclenche une vive contre-argumentation qui s'éloigne du sujet. Quelle posture l'animateur doit-il adopter ?",
+      "options": [
+        "Recadrer avec bienveillance vers l'objectif initial, reformuler les points d'accord et noter les prochaines étapes à valider",
+        "Laisser le débat se poursuivre librement jusqu'à épuisement des arguments",
+        "Interrompre la séance et reporter toutes les décisions par courriel sans synthèse",
+        "Passer directement à la conclusion sans reformuler les échanges précédents"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : le rôle de l'animateur est de maintenir le cap sur l'objectif, recadrer les dérives, structurer/reformuler et sécuriser la validation des actions.",
+        "Faux : laisser dériver les échanges fait perdre le fil de l'objectif et génère de la frustration.",
+        "Faux : interrompre sans synthèse ni validation prive l'équipe d'un cadre d'action clair.",
+        "Faux : l'étape de structuration et reformulation (« Si je résume... ») est indispensable avant de conclure."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cadrer un atelier projet bloqué par des malentendus et des dérives",
+    "contexte": "Vous animez une réunion de 45 minutes réunissant des profils techniques et métiers autour d'un nouveau processus logistique. Lors de la séance précédente, chacun utilisait les mêmes mots (« flux », « urgence », « validation ») avec des représentations mentales différentes, les questions fermées bloquaient la participation et la discussion a dévié sur des détails opérationnels sans qu'aucune action ne soit validée.",
+    "questions": [
+      "Comment structurez-vous l'ouverture et le déroulé de votre animation à l'aide des 4 temps de la Fiche animateur ?",
+      "Quels principes de Sketchnoting et de Double codage mettez-vous en œuvre au paperboard pour aligner les visions du groupe ?",
+      "Quels pictogrammes projet mobilisez-vous pour cartographier les objectifs, les échéances, les risques et les causes profondes ?"
+    ],
+    "pistes_analyse": [
+      "Conduite selon la Fiche animateur : démarrer en rappelant le contexte et l'objectif précis, puis poser une question ouverte d'accroche (« Quelles étapes clés devons-nous sécuriser pour ce flux ? »). Stimuler les participants discrets via des relances ouvertes, recadrer les digressions techniques, reformuler régulièrement (« Si je résume... ») et conclure en faisant valider collectivement chaque action et son échéance.",
+      "Pratique du Sketchnoting en direct : travailler sur feuille blanche en mode paysage avec un marqueur noir épais en traçant grand et en 2D (formes géométriques simples en un seul trait fermé). Appliquer systématiquement le Double codage (pictogramme + mot-clé lisible) pour lever l'ambiguïté des termes métiers.",
+      "Mobilisation du répertoire visuel : utiliser la cible pour l'objectif commun, le plan/carte routière pour situer l'avancement, le réveil et le calendrier pour les deadlines, la bombe pour les risques potentiels vs le requin pour les dangers critiques, et le schéma de l'Iceberg pour distinguer les blocages visibles de leurs causes profondes."
+    ]
+  }
+}

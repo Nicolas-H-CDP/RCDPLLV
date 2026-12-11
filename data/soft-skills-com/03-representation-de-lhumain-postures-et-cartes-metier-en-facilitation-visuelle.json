@@ -1,0 +1,231 @@
+{
+  "id": "soft-03",
+  "numero": "03",
+  "titre": "Représentation de l'humain, postures et cartes métier en facilitation visuelle",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "Proportions et animation corporelle : utiliser la tête comme unité de mesure (environ 2 hauteurs de tête pour le buste, 3 pour les jambes, bras longs) et animer marche/course par l'inclinaison du tronc et de la tête.",
+      "Travail en plans et sans croisement : dessiner d'abord l'élément au premier plan ou l'accessoire/support, puis positionner le personnage sans croiser les lignes ni surcharger en détails.",
+      "Bustes, mains et cartes métier : représenter des groupes ou des rôles via des bustes rapides (en « U » inversé), des gestes/mains expressifs et des cartes métier où le personnage passe devant le cadre."
+    ],
+    "concepts": [
+      {
+        "terme": "Étalon de proportions",
+        "definition": "Référence de taille et de proportions choisie au début d'une série (avec des formes de base comme le rectangle, le cercle ou le triangle) afin de décliner des personnages cohérents sur une même planche."
+      },
+      {
+        "terme": "Inclinaison dynamique",
+        "definition": "Principe selon lequel le mouvement (marche, course, appui vers l'avant ou l'arrière) est piloté par l'impulsion et l'inclinaison de la tête et du buste, l'angle accentuant l'impression de vitesse."
+      },
+      {
+        "terme": "Gestion des plans",
+        "definition": "Organisation de la superposition des éléments (avant-plan / arrière-plan) sans croiser les traits de façon confuse, par exemple en traçant l'objet ou le support avant le personnage, ou en laissant un décalage entre le personnage et le panneau."
+      },
+      {
+        "terme": "Buste en « U » inversé",
+        "definition": "Forme simplifiée permettant d'esquisser rapidement une personne ou un groupe (par superposition/décalage) pour représenter des rôles, des équipes ou des interactions sans dessiner tout le corps."
+      },
+      {
+        "terme": "Carte métier",
+        "definition": "Représentation d'un rôle ou d'un métier combinant un buste, des accessoires/attributs caractéristiques, un mot-clé ([[Double codage]]) et un encadré réduit en arrière-plan afin de faire ressortir le personnage au premier plan."
+      },
+      {
+        "terme": "Crayon comme outil d'hésitation",
+        "definition": "Usage ponctuel du crayon à papier pour tâtonner ou structurer une idée complexe avant de tracer au marqueur, tandis que le marqueur favorise l'engagement direct et la netteté en séance."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Construire un personnage complet et l'animer en 2D — 1. Définir l'[[Étalon de proportions]] : partir d'une tête (souvent ovale pour distinguer face et profil) comme repère : environ 2 hauteurs de tête pour le buste et 3 hauteurs de tête pour les jambes, avec des bras longs (descendant sous le bassin) et des membres articulés à mi-hauteur (pliage 50-50).",
+      "Construire un personnage complet et l'animer en 2D — 2. Garder des personnages simples et non genrés : privilégier des formes géométriques (carré/rectangle, cercle/ovale, triangle) épurées, sans surcharger les détails ni imposer un genre par défaut.",
+      "Construire un personnage complet et l'animer en 2D — 3. Animer par l'[[Inclinaison dynamique]] : mettre le personnage de profil en 2D et incliner la tête et le buste dans la continuité : légère inclinaison pour la marche, inclinaison plus marquée pour la course, avec un pliage naturel des articulations (genoux, coudes) et des lignes de mouvement inspirées de la BD.",
+      "Construire un personnage complet et l'animer en 2D — 4. Soigner la posture et l'accessoire : adapter l'inclinaison du buste et le pliage des jambes/bras selon la situation (travail assis à l'ordinateur légèrement penché en avant, assis en tailleur/méditation, etc.).",
+      "Bustes en facilitation visuelle : tracer un trait en [[Buste en « U » inversé]] (ou forme simple) avec la tête au-dessus ; superposer ou décaler plusieurs bustes pour représenter rapidement des participants, une équipe ou un groupe projet.",
+      "Visage et regard : indiquer la position du nez/regard, de petites barres ou des traits minimalistes (éviter les détails superflus) pour montrer l'attention, la direction du regard ou la relation/distance entre personnes.",
+      "Mains et gestes expressifs : utiliser des formes simples type « moufle » ou la position du pouce (mains ouvertes, levées, poing fermé, doigt pointé) pour exprimer l'accueil, le stop/blocage, la validation, l'appel à la parole ou la direction.",
+      "[[Carte métier]] : associer un buste, un attribut/accessoire et un mot-clé ([[Double codage]]), avec la carte en arrière-plan rétrécie pour laisser le personnage passer devant et illustrer un rôle, une fonction ou une posture dans un atelier ou un récit projet.",
+      "Ordre de tracé selon la [[Gestion des plans]] — Objet / instrument tenu ou joué : tracer d'abord l'objet ou l'instrument (ex. guitare, bêche), puis placer le personnage de manière cohérente derrière/autour afin d'éviter les croisements parasites.",
+      "Ordre de tracé selon la [[Gestion des plans]] — Couvre-chef / accessoire de tête : dessiner d'abord le chapeau, casque ou couvre-chef, puis intégrer la tête en dessous pour qu'il soit bien posé et non plaqué par-dessus.",
+      "Ordre de tracé selon la [[Gestion des plans]] — Personnage devant un panneau ou une carte : réduire ou décaler le cadre/panneau en arrière-plan afin de laisser le personnage et ses accessoires ressortir au premier plan."
+    ],
+    "exemples_et_cas": [
+      "Poste de travail informatique : représenter une table et un ordinateur, puis un personnage au buste légèrement incliné vers l'avant, jambes pliées et bras ramenés vers le clavier.",
+      "Méditation / posture « zen » : poser le buste en position assise au sol, croiser les jambes (ou adopter une posture assise simple) et placer les mains posées sur les jambes ou jointes.",
+      "Vélo (balade vs vélo de course) : construire d'abord le vélo (deux roues, axes/pédalier, cadre en triangles), puis placer le personnage sur la selle : buste plus droit en balade, buste plus penché vers l'avant sur un vélo de course, avec adaptation de la taille des roues (ex. petites roues pour un vélo d'enfant).",
+      "Scène d'action / conflit ou réussite : illustrer deux postures (attaque/défense ou échange) avec des lignes de mouvement et des accessoires simples (ex. épée ou gestes), ou un saut de joie avec bras levés et lignes de mouvement sous les pieds/le sol.",
+      "Musique / chant et métier en action : adapter la posture et l'accessoire au style ou au métier (guitare, micro, synthétiseur ou contrebasse pour la musique ; nageur avec lignes d'eau/gouttes ; jardinage avec une bêche).",
+      "Exemples de [[Carte métier]] travaillés en groupe : avocat (dossier, balance/justice), journaliste (micro, bloc/actualité), chef de projet (planning/Gantt, post-it, cible, dossiers/budget/ressources), électricien (casque, outils/électricité) et cuisinier (toque/chapeau, tablier, ustensile/casserole)."
+    ],
+    "points_de_vigilance": [
+      "Buste trop court et bras mal placés : un personnage avec un buste écrasé et des jambes minuscules paraît peu stable et difficile à animer.",
+      "Multiplier les lignes croisées ou les articulations incohérentes : éviter les croisements de traits confus ou les pliages anatomiquement impossibles (ex. sens du genou ou du coude).",
+      "Remplir ou barrer en direct : ne pas noircir ou rayer les formes pendant une animation ; garder le trait lisible et poursuivre l'esquisse.",
+      "Dessiner trop petit pour le marqueur : réduire excessivement la taille (notamment sur les cartes métier) empêche de garder un trait net avec un marqueur épais.",
+      "Confondre les formes d'objets en 2D : par exemple, une poêle vue de dessus peut ressembler à une raquette de tennis ; le [[Double codage]] (ajouter le mot) ou un choix de vue plus clair (comme une casserole) lève l'ambiguïté.",
+      "Rester figé dans les stéréotypes sans recul : les stéréotypes (ex. cravate, outils, tenue) aident à comprendre vite en exercice, tout en rappelant que les rôles et les personnes (y compris le rôle de chef de projet, par exemple dans le secteur associatif) sont variés."
+    ],
+    "actions_pratiques": [
+      "S'entraîner sur une planche en paysage : tracer un personnage étalon respectant les proportions (tête, buste, jambes longues), puis le décliner dans plusieurs postures et actions.",
+      "Pratiquer les bustes et gestes en série : esquisser rapidement des bustes en « U » inversé, des positions de mains et des cartes métier en gardant le personnage au premier plan.",
+      "Privilégier la clarté et l'impact humain : utiliser des croquis simples et expressifs en réunion ou en animation pour favoriser l'engagement et la mémorisation des participants."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "soft-03-sk-1",
+      "titre": "Proportions & Animation de Personnages",
+      "image": "assets/images/soft-skills-com/03-sketchnote-1.webp",
+      "legende": "Proportions basées sur la tête, inclinaison pour la marche et la course, scènes d'action/accessoires (bureau/PC, vélo, saut, action/mouvement, musique, jardinage) et cartes métier.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Sketchnoting",
+        "Facilitation visuelle",
+        "Double codage"
+      ]
+    },
+    {
+      "id": "soft-03-sk-2",
+      "titre": "Bustes, Mains & Cartes Métier",
+      "image": "assets/images/soft-skills-com/03-sketchnote-2.webp",
+      "legende": "Bustes en « U » inversé pour groupes et rôles, gestes/mains expressifs et cartes métier avec passage au premier plan.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Sketchnoting",
+        "Facilitation visuelle",
+        "Double codage"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "soft-03-fc-1",
+      "type": "qa",
+      "question": "Quelles sont les proportions de référence (en hauteurs de tête) pour dessiner un personnage complet équilibré ?",
+      "reponse": "1 tête (souvent ovale), environ 2 hauteurs de tête pour le buste et 3 hauteurs de tête pour les jambes, avec des bras longs descendant sous le bassin et des membres articulés à mi-hauteur (50-50)."
+    },
+    {
+      "id": "soft-03-fc-2",
+      "type": "qa",
+      "question": "Qu'est-ce qu'un étalon de proportions en facilitation visuelle ?",
+      "reponse": "C'est une référence de taille et de proportions choisie au début d'une série (à partir de formes de base) afin de décliner des personnages cohérents sur toute une planche."
+    },
+    {
+      "id": "soft-03-fc-3",
+      "type": "cloze",
+      "texte": "En 2D de profil, le mouvement d'un personnage (marche ou course) est piloté par l'==inclinaison de la tête et du buste==, complétée par le pliage des articulations et des lignes de vitesse."
+    },
+    {
+      "id": "soft-03-fc-4",
+      "type": "qa",
+      "question": "Dans quel ordre tracer un personnage qui tient un objet (guitare, bêche) ou porte un couvre-chef (casque, toque) ?",
+      "reponse": "Toujours tracer d'abord l'objet, l'instrument ou le couvre-chef au premier plan, puis positionner le personnage ou la tête autour/en dessous afin d'éviter tout croisement de lignes parasite."
+    },
+    {
+      "id": "soft-03-fc-5",
+      "type": "cloze",
+      "texte": "Pour esquisser rapidement un participant ou un groupe sans dessiner tout le corps, on trace un buste en ==« U » inversé== surmonté d'un cercle pour la tête, que l'on superpose ou décale."
+    },
+    {
+      "id": "soft-03-fc-6",
+      "type": "qa",
+      "question": "Comment construit-on une Carte métier efficace en sketchnoting ?",
+      "reponse": "On combine un buste, des attributs/accessoires caractéristiques et un mot-clé (Double codage), en réduisant et décalant l'encadré en arrière-plan pour laisser le personnage passer au premier plan."
+    },
+    {
+      "id": "soft-03-fc-7",
+      "type": "qa",
+      "question": "Quelle est la différence d'usage entre le crayon à papier et le marqueur en facilitation visuelle ?",
+      "reponse": "Le crayon sert ponctuellement d'outil d'hésitation pour tâtonner ou structurer une idée complexe avant le tracé, tandis que le marqueur favorise l'engagement direct et la netteté en séance."
+    },
+    {
+      "id": "soft-03-fc-8",
+      "type": "cloze",
+      "texte": "Pour éviter qu'une poêle vue de dessus ne soit confondue avec une raquette de tennis en 2D, on applique le ==Double codage== (croquis + mot-clé) ou on choisit une vue plus explicite."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Vous souhaitez dessiner en direct un personnage en train de courir vers un objectif sur votre paperboard. Quel principe produit immédiatement l'impression de vitesse ?",
+      "options": [
+        "Incliner fortement la tête et le buste vers l'avant en 2D de profil, plier les genoux/coudes à mi-hauteur et ajouter des lignes de mouvement",
+        "Dessiner le personnage parfaitement droit de face en ajoutant des détails musculaires et des ombres en 3D",
+        "Raccourcir le buste et les jambes pour que le personnage paraisse plus compact sur la feuille",
+        "Tracer d'abord le cadre de l'objectif par-dessus les bras du personnage"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : l'inclinaison dynamique du tronc et de la tête dans la continuité, associée aux articulations pliées et aux lignes de vitesse inspirées de la BD, traduit immédiatement la course.",
+        "Faux : un personnage droit et figé de face ne communique aucun élan, et les détails 3D ralentissent le tracé en direct.",
+        "Faux : un buste écrasé et des jambes courtes rendent le personnage instable et difficile à animer.",
+        "Faux : croiser les lignes du cadre par-dessus le personnage nuit à la lisibilité des plans."
+      ]
+    },
+    {
+      "question": "Lors d'un atelier, vous devez représenter un technicien portant un casque de chantier et tenant un outil, devant un encadré « Carte métier ». Quel ordre de tracé évite les traits parasites ?",
+      "options": [
+        "Tracer d'abord le casque et l'outil, puis le buste/la tête en dessous, et enfin le cadre rétréci en arrière-plan",
+        "Tracer un grand rectangle fermé, puis dessiner la tête à l'intérieur et plaquer le casque par-dessus",
+        "Dessiner le personnage en entier puis barrer et noircir les traits qui se chevauchent",
+        "Tracer le buste très petit dans un coin pour faire tenir tout le cadre autour"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : la gestion des plans impose de tracer d'abord l'élément au premier plan (casque, outil), d'intégrer le personnage autour/en dessous, puis de placer la carte en arrière-plan sans croiser les lignes.",
+        "Faux : plaquer le casque par-dessus la tête ou enfermer le personnage dans un cadre fait passer le décor devant l'humain et crée des croisements.",
+        "Faux : il ne faut jamais rayer ou noircir des erreurs en direct ; on garde le trait propre et lisible.",
+        "Faux : dessiner trop petit avec un marqueur épais rend le pictogramme illisible."
+      ]
+    },
+    {
+      "question": "Vous voulez illustrer rapidement une équipe projet de 6 personnes en réunion sans perdre de temps sur l'anatomie. Quelle technique est la plus adaptée ?",
+      "options": [
+        "Superposer et décaler des bustes en « U » inversé surmontés de têtes simples avec un trait minimaliste pour orienter le regard",
+        "Dessiner 6 personnages complets de 7 têtes de haut avec leurs mains détaillées à cinq doigts",
+        "Représenter uniquement des flèches sans aucune figure humaine",
+        "Tracer 6 visages très détaillés au stylo fin dans un coin de la feuille"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : le buste en « U » inversé superposé/décalé permet d'esquisser un groupe en quelques secondes tout en rendant les interactions et regards lisibles.",
+        "Faux : dessiner 6 corps complets détaillés prendrait beaucoup trop de temps en animation en direct.",
+        "Faux : intégrer l'humain renforce l'engagement et la mémorisation des participants.",
+        "Faux : un tracé trop petit ou trop détaillé est illisible à distance."
+      ]
+    },
+    {
+      "question": "En atelier cuisine ou gestion de projet, vous dessinez un ustensile rond avec un manche vu de dessus et les participants hésitent entre une poêle et une raquette. Comment lever l'ambiguïté ?",
+      "options": [
+        "Appliquer le Double codage en écrivant le mot-clé à côté ou opter pour un angle de vue plus explicite (ex. une casserole de profil)",
+        "Colorier entièrement l'intérieur de l'objet en noir au marqueur épais",
+        "Effacer le dessin et renoncer à illustrer les objets en facilitation visuelle",
+        "Ajouter une perspective 3D complexe avec des ombres portées"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : le Double codage (croquis + mot-clé) et le choix d'une silhouette caractéristique lèvent immédiatement toute confusion en 2D.",
+        "Faux : noircir la forme alourdit le visuel sans clarifier ce qu'elle représente.",
+        "Faux : les objets simples sont très utiles dès lors qu'ils sont accompagnés d'un mot-clé.",
+        "Faux : la 3D complexe est déconseillée en direct car elle ralentit le rythme et fausse les proportions."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Cartographier les parties prenantes et postures d'un projet en atelier",
+    "contexte": "Vous animez un atelier de lancement rassemblant quatre profils clés autour d'un projet de rénovation : le chef de projet, l'électricien, le client commanditaire et un groupe d'usagers. Vous disposez d'un paperboard et d'un marqueur noir épais pour rendre visibles les rôles, les interactions et la dynamique d'avancement.",
+    "questions": [
+      "Comment construisez-vous les cartes métier du chef de projet et de l'électricien en respectant la gestion des plans et le Double codage ?",
+      "Comment représentez-vous le groupe d'usagers et leur attention envers le projet sans surcharger votre planche ?",
+      "Comment illustrez-vous un personnage en action (ex. un participant en mouvement vers l'objectif) en utilisant l'étalon de proportions ?"
+    ],
+    "pistes_analyse": [
+      "Cartes métier au premier plan : tracer d'abord les attributs caractéristiques (casque et outil pour l'électricien ; planning/cible ou dossier pour le chef de projet), intégrer le buste en « U » inversé et la tête en dessous, inscrire le titre du rôle (Double codage) et dessiner le cadre de la carte rétréci en arrière-plan sans croiser les traits.",
+      "Représentation rapide du groupe d'usagers : esquisser une série de bustes en « U » inversé superposés et décalés, surmontés de têtes simples avec un nez ou un trait minimaliste orientant leur regard vers la cible du projet, accompagnés d'une main ouverte ou levée pour symboliser l'accueil et la participation.",
+      "Personnage en mouvement : définir un étalon de proportions (1 tête ovale, buste de 2 têtes, jambes de 3 têtes, bras longs), le placer de profil en 2D avec une inclinaison dynamique de la tête et du buste vers l'avant, plier les coudes et genoux à mi-hauteur (50-50) et ajouter quelques lignes de vitesse."
+    ]
+  }
+}

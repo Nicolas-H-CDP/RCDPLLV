@@ -269,7 +269,32 @@
       ],
       "description": "Posture, écoute active, facilitation & feedbacks\nParties prenantes, conflit & leadership",
       "slug": "soft-skills-com",
-      "modules": []
+      "modules": [
+        {
+          "id": "soft-01",
+          "numero": "01",
+          "titre": "Animer une réunion ou une séance de travail avec le Visual thinking",
+          "file": "data/soft-skills-com/01-animer-une-reunion-ou-seance-de-travail-avec-le-visual-thinking.json"
+        },
+        {
+          "id": "soft-02",
+          "numero": "02",
+          "titre": "Animation de réunion, facilitation visuelle et sketchnoting",
+          "file": "data/soft-skills-com/02-animation-de-reunion-facilitation-visuelle-et-sketchnoting.json"
+        },
+        {
+          "id": "soft-03",
+          "numero": "03",
+          "titre": "Représentation de l'humain, postures et cartes métier en facilitation visuelle",
+          "file": "data/soft-skills-com/03-representation-de-lhumain-postures-et-cartes-metier-en-facilitation-visuelle.json"
+        },
+        {
+          "id": "soft-04",
+          "numero": "04",
+          "titre": "Distinguer les personnes, créer un avatar et mettre en volume en sketchnoting",
+          "file": "data/soft-skills-com/04-distinguer-les-personnes-creer-un-avatar-et-mettre-en-volume-en-sketchnoting.json"
+        }
+      ]
     },
     {
       "id": "finance-budget",
@@ -292,30 +317,6 @@
       "description": "Objectifs, questionnement, autonomie & cap\nLeviers d'action, posture & progression",
       "slug": "coaching-emploi",
       "modules": []
-    },
-    {
-      "id": "ressources",
-      "nom": "Ressources",
-      "keywords": [
-        "Agile hors IT, T-Shirt Sizing & vélocité",
-        "Retour d'expérience CDP, WBS, risques & tests"
-      ],
-      "description": "Agile hors IT, T-Shirt Sizing & vélocité\nRetour d'expérience CDP, WBS, risques & tests",
-      "slug": "ressources",
-      "modules": [
-        {
-          "id": "res-01",
-          "numero": "R01",
-          "titre": "Agile & Scrum hors IT : collection capsule de mode",
-          "file": "data/ressources/01-agile-scrum-hors-it-collection-capsule.json"
-        },
-        {
-          "id": "res-02",
-          "numero": "R02",
-          "titre": "Retour d'expérience : piloter COMPASS CDP comme un vrai projet",
-          "file": "data/ressources/02-retour-experience-piloter-compass-cdp.json"
-        }
-      ]
     }
   ],
   "agenda": [

@@ -1,0 +1,251 @@
+{
+  "id": "soft-01",
+  "numero": "01",
+  "titre": "Animer une réunion ou une séance de travail avec le Visual thinking",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "Aligne et capte l'attention en direct : la [[Pensée visuelle]] (Visual thinking) matérialise les idées au fil de l'échange pour construire une vision commune, éviter les boucles de discussion stériles et limiter le décrochage lié aux présentations linéaires ou aux chiffres bruts.",
+      "Structure la réunion autour d'un objectif clair : avant de réunir des participants, il faut vérifier la pertinence de la réunion, définir le Pourquoi / Quoi / Comment, envoyer un ordre du jour et sélectionner les bons interlocuteurs.",
+      "Clarifie les rôles et assure le suivi : distinguer l'animation, la facilitation, le [[Timekeeper]] et la [[Prise de notes graphique]] (scribeur), puis formaliser le compte rendu, le plan d'action et l'évaluation post-réunion garantit des résultats concrets."
+    ],
+    "concepts": [
+      {
+        "terme": "Pensée visuelle",
+        "definition": "Approche (Visual thinking) consistant à représenter et expliquer des idées visuellement (croquis, cartes, schémas en direct) pour aligner les perceptions, faciliter la compréhension mutuelle, favoriser la mémorisation et faire émerger l'[[Intelligence collective]]."
+      },
+      {
+        "terme": "Design thinking",
+        "definition": "Processus d'innovation et de résolution de problème centré sur l'humain et mobilisé en gestion de projet, partageant avec la [[Pensée visuelle]] la logique d'explicitation visuelle des idées."
+      },
+      {
+        "terme": "Bubble map",
+        "definition": "Outil de cartographie visuelle rapide (carte à bulles) où le thème ou la question est placé au centre et entouré d'idées notées en vrac, sans hiérarchie ni ordre imposé, idéal pour un [[Brainstorming]] initial synthétique."
+      },
+      {
+        "terme": "Mind map",
+        "definition": "Représentation arborescente et structurée (carte heuristique) autour d'un sujet central où l'ordre, la hiérarchie et les liens logiques entre branches sont déterminants."
+      },
+      {
+        "terme": "Miro",
+        "definition": "Tableau blanc collaboratif numérique permettant la co-création, l'usage de notes adhésives virtuelles et l'[[Intelligence collective]] à distance ou en hybride."
+      },
+      {
+        "terme": "Prise de notes graphique",
+        "definition": "Action de cartographier en direct les propos et idées échangés pendant la séance (graphic recording) afin que l'information ne passe pas uniquement par le filtre individuel du rédacteur de compte rendu."
+      },
+      {
+        "terme": "Timekeeper",
+        "definition": "Rôle chargé de suivre le chronomètre et l'avancement par rapport à l'ordre du jour en signalant les dérives de timing sur chaque point, et pas uniquement l'heure de la pause."
+      },
+      {
+        "terme": "Rétroplanning",
+        "definition": "Planification construite à rebours à partir d'une échéance cible pour répartir les actions, les responsabilités et les délais."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Avant la réunion — Valider la nécessité : vérifier si le sujet concerne plusieurs personnes ou une seule, et si un courriel ou une note d'information ne suffit pas.",
+      "Avant la réunion — Définir l'intention (Pourquoi / Quoi / Comment) : clarifier l'objectif de la séance (information, revue d'avancement de projet, [[Brainstorming]], résolution de problème, prise de décision) et l'adapter au contexte et au public.",
+      "Avant la réunion — Préparer et partager l'ordre du jour : préciser les objectifs, les points à traiter, le cadre horaire et le lieu avant la réunion (en veillant à ne pas multiplier des réunions récurrentes sans matière).",
+      "Avant la réunion — Sélectionner les bons participants : identifier les décideurs clés, les experts et les personnes concernées par les résultats, tout en arbitrant entre présence en salle, participation à distance ou consultation préalable.",
+      "Avant la réunion — Soigner la logistique et le cadre : réserver une salle adaptée au nombre de participants et au matériel (affichage extérieur clair, tableau, flipchart, projecteur, outils collaboratifs comme [[Miro]], matériel d'atelier), planifier à un horaire pertinent (éviter la fatigue post-déjeuner pour les séances stratégiques ou créatives) et ménager des pauses ou des formats de 50 minutes.",
+      "Pendant la réunion — Répartir clairement les 4 rôles pour éviter les chevauchements : l'Animateur dirige vers la production, structure la dynamique, distribue la parole et prévient les conflits ; le Facilitateur aide le groupe à coopérer et relance les échanges (cumuler gestion de projet et facilitation complique la posture neutre) ; le [[Timekeeper]] veille au timing sur chaque point ; le Scribeur assure la [[Prise de notes graphique]] en binôme avec l'animateur.",
+      "Pendant la réunion — Appliquer les bonnes pratiques d'attention : limiter les écrans distrayants et les diapositives denses, privilégier des mots-clés synthétiques (« parler dessiné ») plutôt que de longues phrases sur les cartes visuelles, et vulgariser les propos d'experts.",
+      "Après la réunion — Suivi, livrables et évaluation : rédiger et diffuser le compte rendu (PV) et le plan d'action (« qui fait quoi, pour quand ») en vérifiant la faisabilité réelle (charge, coûts, délais, [[Rétroplanning]]), planifier les points de contrôle et évaluer à la fois l'atteinte des objectifs et la qualité du fonctionnement collectif.",
+      "Choisir le format visuel selon la nature de l'information : cartographies et organigrammes pour les acteurs et rôles (Qui) ; croquis de plan et schémas d'étapes pour les espaces et parcours (Où / séquences) ; flux de travail et relations de cause à effet pour le fonctionnement (Comment / Pourquoi) ; infographies lisibles pour la synthèse chiffrée."
+    ],
+    "exemples_et_cas": [
+      "Atelier en 4 sous-groupes sur [[Bubble map]] (format A3, marqueurs épais, 15–20 min) : Groupe 1 (Avant : préparation matérielle, invitations, ordre du jour, salle, rôles, disponibilité, silences téléphoniques, timing, catering) ; Groupe 2 (Pendant : traces visuelles, [[Timekeeper]], animation, système de décision, écoute pacifique, respect de l'ordre du jour, vulgarisation, prise de parole équilibrée) ; Groupe 3 (Après : évaluation de l'effet, PV et plan d'action immédiat, faisabilité/délais/coûts, [[Rétroplanning]], « qui fait quoi ») ; Groupe 4 (Contre-exemple de la pire réunion : absence de préparation, téléphones, décisions déjà actées ailleurs, absence d'ordre du jour ou de PV, salle en doublon, matériel non testé).",
+      "Décision prise hors réunion par un manager absent : un groupe échange et s'accorde en réunion, mais un responsable absent tranche finalement autrement, créant frustration et déconnexion entre discussion collective et décision.",
+      "Promesse de délai irréaliste en agence : en réunion client, un responsable annonce un délai de production de packagings en deux mois et surestime les capacités de l'entreprise, faisant peser une pression irréaliste sur l'équipe d'exécution.",
+      "Réunions enchaînées et visioconférences sans transition : enchaînement de réunions sans pause ni marge de 5 minutes (notamment à distance), provoquant retards, fatigue et perte d'attention."
+    ],
+    "points_de_vigilance": [
+      "Confondre [[Bubble map]] et [[Mind map]] : la [[Bubble map]] sert à collecter des idées en vrac sans ordre ni tri ; le [[Mind map]] impose une structuration hiérarchique et ordonnée.",
+      "Réduire la démarche à de « simples jeux » d'animation : l'enjeu porte sur des outils professionnels d'animation et de visualisation au service du travail et de la décision.",
+      "Lancer une réunion sans objectif clair ou avec un ordre du jour absent : cause principale de réunions inutiles, de dérives hors sujet et de refus de participation.",
+      "Sous-estimer l'impact de l'absence des personnes concernées : décider d'un travail sans consulter ou impliquer les personnes qui le réalisent ou en subissent les conséquences nuit à la motivation et à la faisabilité.",
+      "Mélanger réunion de travail et pause repas (lunch meeting) : sans cadre clair, l'objectif de travail peut être dilué ou mal vécu selon les habitudes de chacun.",
+      "Valider des engagements sans vérifier la faisabilité réelle : une action notée au plan d'action doit être réaliste dans les délais et ressources disponibles."
+    ],
+    "actions_pratiques": [
+      "Appliquer systématiquement le filtre utilité + objectif (Pourquoi / Quoi / Comment) + ordre du jour avant d'envoyer une invitation de réunion.",
+      "Utiliser la [[Bubble map]] (mots-clés synthétiques, sans longues phrases) pour capter rapidement les idées en groupe, et réserver le [[Mind map]] aux phases de structuration et d'organisation.",
+      "Clarifier en début de séance qui anime, qui facilite, qui tient le temps ([[Timekeeper]]) et comment se fait la [[Prise de notes graphique]] / le compte rendu.",
+      "Formaliser systématiquement en fin de réunion les actions (« qui fait quoi, pour quand »), vérifier leur faisabilité et prévoir une courte évaluation de l'efficacité de la séance."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "soft-01-sk-1",
+      "titre": "Visual Thinking & Réunion",
+      "image": "assets/images/soft-skills-com/01-sketchnote-1.webp",
+      "legende": "Fondements de la pensée visuelle, différence Bubble Map vs Mind Map, Miro et Design Thinking.",
+      "section": "concepts",
+      "concepts_lies": [
+        "Pensée visuelle",
+        "Design thinking",
+        "Bubble map",
+        "Mind map",
+        "Miro",
+        "Intelligence collective"
+      ]
+    },
+    {
+      "id": "soft-01-sk-2",
+      "titre": "Cycle de Réunion & Rôles",
+      "image": "assets/images/soft-skills-com/01-sketchnote-2.webp",
+      "legende": "Séquence Avant / Pendant / Après, rôles clés (Animation, Facilitation, Timekeeper, Scribe) et familles de croquis visuels.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Timekeeper",
+        "Prise de notes graphique",
+        "Rétroplanning",
+        "Brainstorming"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "soft-01-fc-1",
+      "type": "qa",
+      "question": "Quel est le bénéfice principal de la Pensée visuelle (Visual thinking) lors d'une réunion ?",
+      "reponse": "Matérialiser les idées en direct (croquis, schémas, cartes) pour aligner les perceptions, capter l'attention, éviter les boucles de discussion stériles et favoriser la mémorisation."
+    },
+    {
+      "id": "soft-01-fc-2",
+      "type": "qa",
+      "question": "Quelle différence fondamentale distingue une Bubble map d'un Mind map ?",
+      "reponse": "La Bubble map collecte des idées en vrac autour d'un centre sans ordre ni hiérarchie (idéal en brainstorming initial), tandis que le Mind map impose une arborescence structurée et hiérarchisée."
+    },
+    {
+      "id": "soft-01-fc-3",
+      "type": "cloze",
+      "texte": "Avant d'envoyer une invitation de réunion, il faut vérifier sa nécessité et définir l'intention selon le triptyque ==Pourquoi / Quoi / Comment== accompagnée d'un ordre du jour."
+    },
+    {
+      "id": "soft-01-fc-4",
+      "type": "qa",
+      "question": "Quelle est la différence de posture entre l'Animateur et le Facilitateur en réunion ?",
+      "reponse": "L'Animateur dirige vers la production, structure la dynamique, distribue la parole et peut émettre des idées ; le Facilitateur adopte une posture neutre pour aider le groupe à coopérer et faire émerger les solutions collectives."
+    },
+    {
+      "id": "soft-01-fc-5",
+      "type": "cloze",
+      "texte": "Pour être réellement efficace, le ==Timekeeper== signale les dérives de timing sur chaque point de l'ordre du jour et pas uniquement l'heure de la pause."
+    },
+    {
+      "id": "soft-01-fc-6",
+      "type": "qa",
+      "question": "Pourquoi associer un Scribeur (prise de notes graphique) en binôme avec l'animateur ?",
+      "reponse": "Pour alléger la charge cognitive de l'animateur, capturer l'essentiel en direct (« parler dessiné ») et éviter que le compte rendu ne passe uniquement par le filtre individuel d'un rédacteur."
+    },
+    {
+      "id": "soft-01-fc-7",
+      "type": "cloze",
+      "texte": "Sur une carte visuelle de réunion, il faut privilégier des ==mots-clés synthétiques== plutôt que de longues phrases afin de maintenir la lisibilité et l'attention."
+    },
+    {
+      "id": "soft-01-fc-8",
+      "type": "qa",
+      "question": "Quels formats visuels privilégier selon qu'on représente des acteurs (Qui), des étapes (Où/séquences) ou un fonctionnement (Comment) ?",
+      "reponse": "Cartographies ou organigrammes pour les acteurs (Qui) ; croquis de plan ou schémas d'étapes pour les parcours (Où/séquences) ; flux de travail et relations cause-effet pour le fonctionnement (Comment)."
+    },
+    {
+      "id": "soft-01-fc-9",
+      "type": "qa",
+      "question": "Que faut-il vérifier impérativement avant de valider une action dans le plan d'action post-réunion ?",
+      "reponse": "Sa faisabilité réelle en termes de charge de travail, de coûts et de délais avec les personnes concernées (notamment via un rétroplanning)."
+    },
+    {
+      "id": "soft-01-fc-10",
+      "type": "cloze",
+      "texte": "L'évaluation post-réunion mesure à la fois l'atteinte des ==objectifs / résultats== et la qualité du ==fonctionnement collectif== (ordre du jour, préparation, décisions actées)."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Vous lancez une séance d'idéation ouverte de 15 minutes pour recueillir un maximum de pistes brutes autour d'un problème sans encore les classer. Quel outil visuel est le plus adapté ?",
+      "options": [
+        "Une Bubble map (carte à bulles)",
+        "Un Mind map hiérarchique complet",
+        "Un diagramme de Gantt détaillé",
+        "Un tableau chiffré exhaustif sur diapositives"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : la Bubble map place le thème au centre et accueille les idées en vrac sans hiérarchie ni ordre imposé, ce qui libère la divergence initiale.",
+        "Faux : le Mind map impose d'emblée une structure arborescente et ordonnée, plus adaptée à la phase de structuration qu'au recueil brut.",
+        "Faux : le diagramme de Gantt sert à ordonnancer des tâches planifiées dans le temps, pas à explorer des idées brutes.",
+        "Faux : les tableaux denses et diapositives linéaires favorisent le décrochage et freinent la créativité collective."
+      ]
+    },
+    {
+      "question": "Pourquoi est-il délicat pour un chef de projet d'endosser simultanément le rôle de Facilitateur lors d'un atelier de décision sensible ?",
+      "options": [
+        "Parce que le cumul complique le maintien de la posture neutre nécessaire pour faire émerger les solutions du groupe",
+        "Parce que le Facilitateur n'a pas le droit de préparer l'ordre du jour avant la séance",
+        "Parce que le Facilitateur doit uniquement surveiller le chronomètre sans parler",
+        "Parce que la facilitation interdit tout recours aux supports visuels"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : le chef de projet a souvent des enjeux propres sur le contenu ou les arbitrages, ce qui rend difficile la neutralité attendue du facilitateur.",
+        "Faux : la préparation de l'ordre du jour fait partie du cadrage amont et n'est pas interdite.",
+        "Faux : la gestion du temps relève spécifiquement du rôle de Timekeeper.",
+        "Faux : au contraire, le facilitateur s'appuie volontiers sur des supports visuels collaboratifs pour stimuler la coopération."
+      ]
+    },
+    {
+      "question": "Lors d'une réunion d'avancement, le groupe s'accorde sur une solution, mais un manager absent annule la décision le lendemain. Quel dysfonctionnement illustré en cours cela révèle-t-il ?",
+      "options": [
+        "Une sélection défaillante des décideurs clés en amont, créant frustration et déconnexion entre discussion et décision",
+        "Un manque de pause café toutes les 50 minutes",
+        "Une confusion entre Mind map et organigramme",
+        "Une utilisation excessive du tableau blanc collaboratif Miro"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : ne pas associer ou consulter préalablement le décideur clé vide la réunion de sa portée décisionnelle et démotive l'équipe.",
+        "Faux : les pauses préservent l'attention mais ne corrigent pas l'absence d'un décideur clé.",
+        "Faux : il ne s'agit pas d'un problème de choix de schéma mais de gouvernance et de casting des participants.",
+        "Faux : l'outil numérique n'est pas en cause lorsque le décideur est absent du processus."
+      ]
+    },
+    {
+      "question": "Quelle pratique garantit que le plan d'action issu d'une réunion client ou interne soit tenable par l'équipe ?",
+      "options": [
+        "Vérifier la faisabilité réelle (charge, coûts, délais, rétroplanning) avec les exécutants avant de figer les engagements",
+        "Annoncer un délai ambitieux au client pour stimuler la vitesse de l'équipe",
+        "Rédiger des phrases très longues sur le flipchart pendant la séance",
+        "Enchaîner directement avec la réunion suivante sans rédiger de compte rendu"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : valider la charge et les délais réels avec les personnes qui exécutent évite les promesses irréalistes et sécurise le plan d'action.",
+        "Faux : promettre un délai irréaliste sans consulter l'équipe génère une pression contre-productive et des risques d'échec.",
+        "Faux : il faut au contraire privilégier des mots-clés synthétiques pour la lisibilité visuelle.",
+        "Faux : sans PV ni plan d'action diffusé, les décisions restent floues et sans suivi."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Redresser une réunion de lancement de projet enlisée",
+    "contexte": "Vous êtes chef de projet sur le lancement d'une nouvelle offre produit. La semaine précédente, une première réunion d'1h30 sans ordre du jour précis a réuni 12 personnes : trois managers absents ont ensuite remis en cause les pistes évoquées, le commercial a promis au client une livraison sous 6 semaines sans consulter la production, et aucun compte rendu n'a été envoyé. Vous devez animer la séance de recadrage de 50 minutes.",
+    "questions": [
+      "Quelles actions menez-vous avant la séance pour éviter de reproduire l'échec de la première réunion ?",
+      "Comment répartissez-vous les rôles et quels supports visuels utilisez-vous pendant les 50 minutes ?",
+      "Comment sécurisez-vous les engagements à l'issue de la réunion ?"
+    ],
+    "pistes_analyse": [
+      "Avant la séance : clarifier l'intention (Pourquoi / Quoi / Comment : valider un rétroplanning réaliste), diffuser un ordre du jour minuté, convoquer les décideurs clés et les référents production/commercial (ou les consulter en amont), et préparer un support visuel (flipchart ou tableau Miro).",
+      "Pendant la séance : dissocier les rôles entre Animateur, Facilitateur (posture neutre), Timekeeper (alerte par point de l'ordre du jour) et Scribeur (prise de notes graphique par mots-clés). Utiliser une Bubble map rapide pour recenser les contraintes de production, puis un schéma d'étapes / rétroplanning pour aligner tout le monde.",
+      "Après la séance : co-valider la faisabilité des délais et charges avec l'équipe d'exécution avant toute promesse client, diffuser immédiatement le PV et le plan d'action (« qui fait quoi, pour quand ») et réaliser une courte évaluation de l'efficacité de la réunion."
+    ]
+  }
+}

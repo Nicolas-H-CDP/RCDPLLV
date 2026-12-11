@@ -1,0 +1,233 @@
+{
+  "id": "soft-04",
+  "numero": "04",
+  "titre": "Distinguer les personnes, créer un avatar et mettre en volume en sketchnoting",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "Distinguer rapidement une équipe : utiliser des [[Repères d'identification rapides]] simples (coiffures, barbes ou boucs, lunettes, motifs ou légendes) et réserver la couleur à l'appartenance d'équipe, aux rôles ou à la hiérarchie d'information.",
+      "Créer un [[Avatar en portrait]] : écrire d'abord le prénom en bas, tracer le buste et une partie de la tête, placer les traits essentiels (yeux, oreilles, accessoires, implantation puis contour des cheveux, vêtements) sans surcharge ni sourcils superflus.",
+      "Assurer la [[Mise en volume]] avec parcimonie : écrire et tracer en noir pour le contraste maximal, fixer une source lumineuse cohérente (gauche ou droite), utiliser la couleur pour l'ombre propre ou la hiérarchie et le gris pour l'ombre portée et l'ancrage au sol."
+    ],
+    "concepts": [
+      {
+        "terme": "Repères d'identification rapides",
+        "definition": "Signes distinctifs stylisés permettant de différencier des membres d'une équipe ou des profils sur une planche (coiffures, barbes ou boucs, lunettes, accessoires, motifs ou légendes d'équipe), plutôt que de chercher le réalisme."
+      },
+      {
+        "terme": "Avatar en portrait",
+        "definition": "Portrait simplifié et expressif réalisé en format portrait (souvent offert à un binôme lors d'un exercice), construit étape par étape en capturant les traits essentiels d'une personne."
+      },
+      {
+        "terme": "Mise en volume",
+        "definition": "Passage d'un tracé plat en 2D à une impression de relief et d'ancrage à l'aide de la lumière, de l'ombre et de touches de couleur maîtrisées."
+      },
+      {
+        "terme": "Ombre propre vs ombre portée",
+        "definition": "L'ombre propre (ou mise en couleur sur la surface ou l'objet) donne du volume à l'élément lui-même, tandis que l'ombre portée (en gris, sur le mur ou sous forme de ligne ou trace au sol) ancre l'objet ou le personnage dans l'espace."
+      },
+      {
+        "terme": "Hiérarchisation par la couleur et contraste",
+        "definition": "Usage intentionnel d'un nombre limité de couleurs contrastant avec le noir (incluant des couleurs complémentaires opposées sur le cercle chromatique, comme le bleu et l'orange, ou des codes type feu tricolore) pour distinguer l'essentiel du secondaire et renforcer la lisibilité à distance."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Distinguer des personnes ou des rôles — Varier les attributs faciaux et capillaires : jouer sur les coiffures, la longueur ou la forme de barbe ou de bouc, la forme des lunettes ou les accessoires (ex. boucles d'oreilles), en restant épuré et en évitant de surcharger l'espace restreint de la tête.",
+      "Distinguer des personnes ou des rôles — Utiliser des motifs ou une légende : associer un motif ou un code visuel à un groupe ou un service (ex. équipe de production vs management) ou à un rôle, complété par une légende grâce au [[Double codage]].",
+      "Distinguer des personnes ou des rôles — S'appuyer sur la couleur : réserver les couleurs à des fonctions précises (différents postes, appartenances d'équipe ou niveaux de priorité et de risque) plutôt qu'à un coloriage décoratif tous azimuts.",
+      "Créer un [[Avatar en portrait]] en 5 étapes : (1) inscrire le prénom en bas de la feuille en format portrait ; (2) tracer le buste (largeur adaptée à la morphologie) et la base de la tête en taille suffisante ; (3) poser les repères du visage (deux traits simples pour les yeux, uniquement les oreilles visibles, accessoires) ; (4) définir la ligne d'implantation des cheveux (sans monter trop haut ni ajouter de sourcils superflus) puis tracer le contour extérieur ; (5) styliser le vêtement en quelques traits caractéristiques et offrir le portrait.",
+      "Structurer la palette en [[Sketchnoting]] : utiliser le noir (plutôt que le bleu d'école) pour les textes et contours principaux afin de maximiser le contraste, limiter la palette (noir + gris + 1 à 2 couleurs, maximum trois marqueurs en direct) et privilégier des couleurs contrastantes ou complémentaires (ex. bleu/orange) ou hiérarchiques (rouge/orange/vert).",
+      "Appliquer la [[Mise en volume]] et l'ancrage : fixer un seul côté d'éclairage cohérent (gauche ou droite) sur toute la planche, appliquer la couleur ou l'ombre propre sur les surfaces pleines (avec marqueur biseauté sur le plat) et le gris pour l'ombre portée et la ligne de sol (uniquement sous les personnages complets, jamais sous un buste sans pieds)."
+    ],
+    "exemples_et_cas": [
+      "Distinguer les membres d'un groupe : différencier des collègues ou camarades (barbe plus ou moins fournie, bouc, lunettes à montures distinctes, boucles d'oreilles ou motifs d'équipe) tout en gardant un style rapide et lisible.",
+      "Atelier d'avatars en binômes ou trinômes : tirer ou choisir un partenaire (avec ajustement en trinôme lorsque l'effectif est impair), écrire son prénom en bas de feuille, dessiner son [[Avatar en portrait]] étape par étape puis afficher et offrir les portraits.",
+      "Démo « canette » et « fusée / formateur / magicien » : définir une source de lumière (gauche ou droite), tracer l'ombre propre sur la surface de la canette ou de l'objet et ajouter l'ombre portée grise sur le mur ou sous forme d'ancrage au sol.",
+      "Hiérarchisation d'une scène : mettre en valeur le personnage central ou l'élément clé (ex. le formateur ou le chef de projet et ses éléments prioritaires) avec une couleur dédiée, tandis que les figurants ou éléments secondaires restent plus discrets en gris.",
+      "Surface pleine vs trait fin : constater qu'une ligne simple (un fil) ou les rayons d'un vélo sans pneu plein n'offrent pas de surface pleine à ombrer, contrairement à une tête, une caisse, un pneu ou un vêtement."
+    ],
+    "points_de_vigilance": [
+      "Faire un avatar trop petit : un visage trop réduit ne laisse pas de place pour positionner proprement les yeux, les oreilles, les lunettes ou l'implantation capillaire.",
+      "Ajouter des détails superflus ou des sourcils inutiles : surcharger le visage, la barbe ou les vêtements alourdit le tracé et ralentit l'exécution en direct.",
+      "Inverser ou multiplier les sources de lumière : placer des ombres contradictoires sur une même planche casse la cohérence visuelle.",
+      "Utiliser trop de couleurs ou des teintes peu contrastées : multiplier les couleurs sans intention ou choisir une teinte trop sombre (comme un mauve foncé) nuit à la lisibilité à distance.",
+      "Tenter de mettre en volume un trait fin : une simple ligne ou un cadre filaire sans surface ne se prête pas au remplissage d'ombre comme une forme pleine ; par ailleurs, un buste sans pieds ne s'ancre pas au sol.",
+      "Traverser l'encre d'un marqueur trop chargé : un marqueur très rechargé peut traverser la feuille ou baver ; tester le rendu et aligner proprement les planches lors de l'affichage collectif."
+    ],
+    "actions_pratiques": [
+      "Construire son propre [[Avatar en portrait]] de référence : réaliser un avatar simple et reconnaissable (par exemple pour ses supports ou présentations) en appliquant la méthode étape par étape.",
+      "S'entraîner à la [[Mise en volume]] en 2 à 3 couleurs : refaire des planches d'objets et de personnages en choisissant un sens de lumière, en contrastant au noir et en utilisant la couleur et le gris pour hiérarchiser et ancrer.",
+      "Observer l'effet à distance : prendre du recul sur ses planches (et les afficher collectivement) pour vérifier que le message, la hiérarchie et les personnages restent lisibles de loin."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "soft-04-sk-1",
+      "titre": "Distinguer les rôles & créer un avatar",
+      "image": "assets/images/soft-skills-com/04-sketchnote-1.webp",
+      "legende": "Repères distinctifs d'équipe (coiffures, barbes, lunettes, motifs et légendes), processus en 5 étapes de création d'avatar en portrait et règles de superposition au premier plan sans croiser les lignes.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Sketchnoting",
+        "Facilitation visuelle",
+        "Double codage"
+      ]
+    },
+    {
+      "id": "soft-04-sk-2",
+      "titre": "Couleurs, ombres & mise en volume",
+      "image": "assets/images/soft-skills-com/04-sketchnote-2.webp",
+      "legende": "Primauté du noir et palette limitée (1 à 2 couleurs contrastées), choix d'une source de lumière cohérente, distinction entre ombre propre et ombre portée et ancrage au sol.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Sketchnoting",
+        "Facilitation visuelle",
+        "Double codage"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "soft-04-fc-1",
+      "type": "qa",
+      "question": "Quels repères visuels simples permettent de distinguer rapidement les membres d'une équipe en sketchnoting ?",
+      "reponse": "Les coiffures, les barbes ou boucs, les lunettes, les accessoires (ex. boucles d'oreilles), ainsi que les motifs ou légendes d'équipe, en réservant la couleur aux rôles ou à l'appartenance."
+    },
+    {
+      "id": "soft-04-fc-2",
+      "type": "qa",
+      "question": "À quel usage précis doit-on réserver la couleur lorsqu'on dessine des personnages ou une équipe ?",
+      "reponse": "À une fonction précise : distinguer des rôles, des postes, une appartenance d'équipe ou une hiérarchie de priorité/risque, plutôt que d'effectuer un coloriage décoratif."
+    },
+    {
+      "id": "soft-04-fc-3",
+      "type": "qa",
+      "question": "Quelle est la toute première étape pour créer un avatar en portrait lors d'un atelier ?",
+      "reponse": "Inscrire d'abord le prénom de la personne représentée dans le bas de la feuille orientée en format portrait."
+    },
+    {
+      "id": "soft-04-fc-4",
+      "type": "cloze",
+      "texte": "Lors de la création d'un avatar, on repère d'abord la ligne d'implantation des cheveux sans monter trop haut pour préserver la hauteur du front, et sans ajouter de ==sourcils superflus==."
+    },
+    {
+      "id": "soft-04-fc-5",
+      "type": "qa",
+      "question": "Pourquoi faut-il tracer une tête suffisamment grande lors de la création d'un avatar ?",
+      "reponse": "Pour disposer de l'espace nécessaire à l'intérieur du visage afin de placer lisiblement les yeux, les oreilles visibles, les lunettes et l'implantation capillaire sans surcharge."
+    },
+    {
+      "id": "soft-04-fc-6",
+      "type": "qa",
+      "question": "Pourquoi privilégie-t-on le noir plutôt que le bleu d'école pour le texte et les contours principaux en sketchnoting ?",
+      "reponse": "Parce que le noir offre un contraste maximal sur fond blanc, ce qui garantit une meilleure lisibilité à distance et facilite la mémorisation."
+    },
+    {
+      "id": "soft-04-fc-7",
+      "type": "cloze",
+      "texte": "En sketchnoting en direct, on limite sa palette à noir + gris + une à deux couleurs (maximum ==trois marqueurs==) pour éviter la surcharge visuelle et rester réactif."
+    },
+    {
+      "id": "soft-04-fc-8",
+      "type": "qa",
+      "question": "Quelle est la différence entre l'ombre propre et l'ombre portée ?",
+      "reponse": "L'ombre propre (appliquée sur la surface de l'objet ou du personnage) donne du relief interne à l'élément, tandis que l'ombre portée (en gris sur le mur ou au sol) l'ancre dans l'espace."
+    },
+    {
+      "id": "soft-04-fc-9",
+      "type": "qa",
+      "question": "Quelle règle régit le choix de la source de lumière sur une planche visuelle ?",
+      "reponse": "Il faut fixer un seul côté d'éclairage cohérent (gauche ou droite) et le conserver sur l'ensemble de la planche pour éviter les ombres contradictoires."
+    },
+    {
+      "id": "soft-04-fc-10",
+      "type": "cloze",
+      "texte": "Une ligne de sol grise permet d'ancrer un personnage complet dans l'espace, alors qu'un ==buste sans pieds== ne s'ancre jamais au sol."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Lors d'un exercice en binôme, vous devez réaliser l'avatar d'un collègue en format portrait. Quel enchaînement respecte la méthode enseignée ?",
+      "options": [
+        "Écrire son prénom en bas de la feuille, tracer le buste et une tête assez grande, placer deux traits pour les yeux et les oreilles visibles, puis tracer l'implantation et le contour des cheveux avant le vêtement",
+        "Dessiner d'abord les sourcils et les cils en détail dans un petit cercle, colorier le visage avec quatre marqueurs différents, puis inscrire le prénom tout en haut",
+        "Tracer d'abord le cadre extérieur de la coiffure, ajouter systématiquement les deux oreilles et des sourcils marqués, puis réduire la taille du buste",
+        "Dessiner un personnage complet en pied au centre de la feuille et ancrer son buste par une ligne grise"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : on commence par écrire le prénom en bas de la feuille portrait, on dimensionne suffisamment le buste et la tête, on place les traits essentiels (yeux simples, oreilles réellement visibles, accessoires), puis la ligne d'implantation capillaire avant le contour des cheveux et le vêtement.",
+        "Faux : faire un visage trop petit, ajouter des sourcils superflus et multiplier les couleurs nuit à la lisibilité et ralentit le tracé.",
+        "Faux : on repère d'abord la ligne d'implantation des cheveux (sans monter trop haut) avant le contour extérieur, et on ne dessine que les oreilles visibles.",
+        "Faux : l'avatar se réalise en format portrait (buste et tête) et un buste sans pieds ne reçoit pas d'ancrage au sol."
+      ]
+    },
+    {
+      "question": "Vous animez une séance au paperboard et souhaitez assurer une lisibilité maximale à distance tout en hiérarchisant les informations. Quelle palette choisissez-vous ?",
+      "options": [
+        "Du noir pour les textes et contours principaux, du gris pour les ombres portées et éléments secondaires, et une à deux couleurs contrastées (ex. bleu et orange) réservées aux éléments clés",
+        "Du bleu d'école pour l'ensemble des textes et cinq couleurs vives différentes réparties équitablement sur chaque personnage et encadré",
+        "Uniquement un marqueur mauve foncé pour les contours et un marqueur jaune pâle pour le texte principal",
+        "Deux sources de lumière opposées (gauche et droite) avec des ombres propres en noir plein sur tous les traits fins"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : le noir maximise le contraste sur fond blanc, le gris assure l'ancrage et le retrait des éléments secondaires, et 1 à 2 couleurs contrastantes (comme bleu/orange ou un code feu tricolore) guident l'œil vers l'essentiel.",
+        "Faux : le bleu d'école manque de contraste à distance et multiplier les couleurs sans intention crée une surcharge visuelle.",
+        "Faux : une teinte trop sombre ou trop pâle manque de contraste et rend la lecture difficile de loin.",
+        "Faux : il faut garder une seule source de lumière cohérente sur toute la planche et ne jamais remplir d'ombre un simple trait fin."
+      ]
+    },
+    {
+      "question": "Quelle distinction fondamentale s'applique entre l'ombre propre et l'ombre portée lors de la mise en volume d'un objet ou d'un personnage ?",
+      "options": [
+        "L'ombre propre (ou mise en couleur sur la surface pleine) donne du relief à l'objet lui-même, tandis que l'ombre portée (en gris sur le mur ou en ligne au sol) l'ancre dans l'espace",
+        "L'ombre propre se trace toujours en noir sous les pieds d'un buste, tandis que l'ombre portée se colorie à l'intérieur des yeux de l'avatar",
+        "L'ombre propre s'applique uniquement sur les traits fins comme les rayons d'un vélo, tandis que l'ombre portée sert à écrire les titres",
+        "L'ombre propre et l'ombre portée doivent être placées de part et d'autre de l'objet pour équilibrer la feuille"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : la mise en couleur ou l'ombre propre sur la surface pleine du côté opposé à la lumière crée le volume interne, alors que l'ombre portée grise sur le mur ou au sol ancre l'élément.",
+        "Faux : un buste sans pieds ne s'ancre jamais au sol, et on ne surchage pas l'intérieur des yeux d'un avatar.",
+        "Faux : un trait fin ou un rayon de vélo sans surface pleine ne se prête pas à la mise en volume.",
+        "Faux : les deux ombres doivent obéir à une même et unique source de lumière (gauche ou droite)."
+      ]
+    },
+    {
+      "question": "Sur une même planche de facilitation visuelle, vous dessinez un chef de projet en pied avec une caisse à outils, un buste d'intervenant et un vélo aux rayons fins. Où devez-vous appliquer un ancrage au sol et une mise en volume ?",
+      "options": [
+        "Ancrer au sol uniquement le chef de projet en pied et la caisse (avec du gris cohérent avec la source de lumière), et ombrer uniquement les surfaces pleines (tête, vêtement, caisse, pneu) sans ombrer le buste au sol ni les rayons fins",
+        "Tracer une ligne de sol grise sous le buste d'intervenant pour éviter qu'il ne flotte et colorier en volume chaque rayon fin du vélo",
+        "Ombrer la caisse à gauche et le chef de projet à droite pour dynamiser la composition",
+        "Utiliser un marqueur très chargé pour repasser trois fois sur les contours fins afin de créer du relief"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : seuls les éléments reposant au sol (personnage complet, caisse) reçoivent un ancrage gris, et seule une surface pleine peut être mise en volume selon une source de lumière unique.",
+        "Faux : un buste sans pieds ne s'ancre pas au sol et un trait fin (rayon) n'offre pas de surface pleine à ombrer.",
+        "Faux : inverser le sens des ombres sur une même planche détruit la cohérence lumineuse.",
+        "Faux : un marqueur trop chargé risque de traverser la feuille ou de baver sans créer de mise en volume propre."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Mettre en scène une équipe projet et ses priorités sur paperboard",
+    "contexte": "Vous animez un point d'avancement avec un commanditaire, deux développeurs et un responsable qualité. Vous souhaitez représenter l'équipe sur un paperboard de manière immédiatement lisible à 5 mètres, en mettant en avant le responsable qualité (porteur d'un point d'alerte critique) tout en gardant les autres profils identifiables.",
+    "questions": [
+      "Comment différenciez-vous rapidement les quatre personnes sans tomber dans le réalisme ni surcharger les visages ?",
+      "Comment appliquez-vous la règle des couleurs et du contraste pour hiérarchiser le responsable qualité par rapport aux autres membres ?",
+      "Comment mettez-vous la scène en volume et en cohérence spatiale sur votre planche ?"
+    ],
+    "pistes_analyse": [
+      "Différenciation rapide des profils : jouer sur des repères d'identification simples et épurés (coiffures variées, barbe ou bouc, lunettes, boucles d'oreilles) et ajouter un motif ou une courte légende d'équipe/rôle (Double codage), en veillant à garder des têtes suffisamment grandes et sans sourcils superflus.",
+      "Hiérarchisation par la couleur et contraste : tracer tous les contours et textes en noir pour maximiser la lisibilité à distance, limiter la palette à 2–3 marqueurs maximum, mettre en valeur le responsable qualité et son point d'alerte avec une couleur dédiée contrastante (ex. orange ou rouge) et laisser les figurants secondaires plus discrets en gris.",
+      "Mise en volume et ancrage cohérents : définir une source de lumière unique (par exemple en haut à gauche) pour toute la planche, appliquer l'ombre propre sur les surfaces pleines (vêtements, objets, encadrés) du côté opposé à la lumière, et tracer une ombre portée grise au sol uniquement sous les personnages dessinés en pied (jamais sous les simples bustes)."
+    ]
+  }
+}
