@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+  <rect width="960" height="480" rx="16" fill="#0f1117"/>
+  <text x="32" y="42" fill="#eef1f8" font-size="22" font-weight="700">Vélocité sur 3 Sprints — Collection capsule</text>
+  <text x="32" y="66" fill="#9aa4bf" font-size="14">Points engagés vs points réellement Done • Moyenne observée : 13,67 pts/sprint</text>
+
+  <!-- Chart area -->
+  <rect x="32" y="90" width="580" height="350" rx="12" fill="#171a23" stroke="#2c3244"/>
+  <!-- Grid lines -->
+  <line x1="95" y1="370" x2="575" y2="370" stroke="#2c3244" stroke-width="1.5"/>
+  <line x1="95" y1="295" x2="575" y2="295" stroke="#2c3244" stroke-dasharray="4 4"/>
+  <line x1="95" y1="220" x2="575" y2="220" stroke="#2c3244" stroke-dasharray="4 4"/>
+  <line x1="95" y1="145" x2="575" y2="145" stroke="#2c3244" stroke-dasharray="4 4"/>
+  <text x="52" y="374" fill="#9aa4bf" font-size="12">0 pt</text>
+  <text x="46" y="299" fill="#9aa4bf" font-size="12">10 pts</text>
+  <text x="46" y="224" fill="#9aa4bf" font-size="12">20 pts</text>
+  <text x="46" y="149" fill="#9aa4bf" font-size="12">25 pts</text>
+
+  <!-- Average line ~13.67 pts -> y = 370 - 13.67 * 7.5 = 267.5 -->
+  <line x1="95" y1="267" x2="575" y2="267" stroke="#f59e0b" stroke-width="2" stroke-dasharray="6 4"/>
+  <text x="422" y="261" fill="#fbbf24" font-size="12" font-weight="700">Moyenne : 13,67 pts/sprint</text>
+
+  <!-- Sprint 1: Engaged 21 (height 157.5 -> y=212.5), Done 13 (height 97.5 -> y=272.5) -->
+  <rect x="125" y="212" width="44" height="158" rx="4" fill="#38bdf8" opacity="0.45"/>
+  <text x="135" y="204" fill="#7dd3fc" font-size="12" font-weight="700">21</text>
+  <rect x="175" y="272" width="44" height="98" rx="4" fill="#34d399"/>
+  <text x="187" y="264" fill="#34d399" font-size="12" font-weight="700">13</text>
+  <text x="142" y="396" fill="#eef1f8" font-size="13" font-weight="700">Sprint 1</text>
+  <text x="132" y="414" fill="#9aa4bf" font-size="11">Manteau XL reporté</text>
+
+  <!-- Sprint 2: Engaged 13 (y=272), Done 13 (y=272) -->
+  <rect x="285" y="272" width="44" height="98" rx="4" fill="#38bdf8" opacity="0.45"/>
+  <text x="297" y="264" fill="#7dd3fc" font-size="12" font-weight="700">13</text>
+  <rect x="335" y="272" width="44" height="98" rx="4" fill="#34d399"/>
+  <text x="347" y="264" fill="#34d399" font-size="12" font-weight="700">13</text>
+  <text x="302" y="396" fill="#eef1f8" font-size="13" font-weight="700">Sprint 2</text>
+  <text x="286" y="414" fill="#9aa4bf" font-size="11">Engagement ajusté</text>
+
+  <!-- Sprint 3: Engaged 15 (height 112.5 -> y=257.5), Done 15 (y=257.5) -->
+  <rect x="445" y="257" width="44" height="113" rx="4" fill="#38bdf8" opacity="0.45"/>
+  <text x="457" y="249" fill="#7dd3fc" font-size="12" font-weight="700">15</text>
+  <rect x="495" y="257" width="44" height="113" rx="4" fill="#34d399"/>
+  <text x="507" y="249" fill="#34d399" font-size="12" font-weight="700">15</text>
+  <text x="462" y="396" fill="#eef1f8" font-size="13" font-weight="700">Sprint 3</text>
+  <text x="448" y="414" fill="#9aa4bf" font-size="11">Cadence rodée</text>
+
+  <!-- Right summary panel -->
+  <rect x="632" y="90" width="296" height="350" rx="12" fill="#1d212d" stroke="#2c3244"/>
+  <text x="652" y="122" fill="#eef1f8" font-size="16" font-weight="700">Lecture &amp; Prévision</text>
+
+  <rect x="652" y="142" width="256" height="84" rx="8" fill="#171a23"/>
+  <text x="666" y="166" fill="#34d399" font-size="12" font-weight="700">VÉLOCITÉ RÉELLE (DONE)</text>
+  <text x="666" y="190" fill="#eef1f8" font-size="13">(13 + 13 + 15) ÷ 3 = 13,67 pts</text>
+  <text x="666" y="210" fill="#9aa4bf" font-size="12">Soit ~14 pts / sprint de 2 semaines</text>
+
+  <rect x="652" y="242" width="256" height="92" rx="8" fill="#171a23"/>
+  <text x="666" y="266" fill="#38bdf8" font-size="12" font-weight="700">PROJECTION SUR LE RESTE</text>
+  <text x="666" y="290" fill="#eef1f8" font-size="13">Reste à faire : 28 points</text>
+  <text x="666" y="310" fill="#eef1f8" font-size="13">28 ÷ 14 ≈ 2 Sprints (4 semaines)</text>
+
+  <rect x="652" y="350" width="256" height="72" rx="8" fill="#171a23" stroke="#f59e0b"/>
+  <text x="666" y="374" fill="#fbbf24" font-size="12" font-weight="700">ENSEIGNEMENT CLÉ</text>
+  <text x="666" y="396" fill="#9aa4bf" font-size="12">Ajuster l'engagement sur le réel</text>
+  <text x="666" y="412" fill="#9aa4bf" font-size="12">évite la surcharge et fiabilise la suite.</text>
+</svg>

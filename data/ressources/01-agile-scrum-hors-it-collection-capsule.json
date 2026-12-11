@@ -1,0 +1,143 @@
+{
+  "id": "res-01",
+  "type": "ressource",
+  "categorie": {
+    "id": "ressources",
+    "nom": "Ressources",
+    "slug": "ressources"
+  },
+  "numero": "R01",
+  "titre": "Agile & Scrum hors IT : collection capsule de mode",
+  "resume": {
+    "tldr": [
+      "Scrum et l'estimation relative s'appliquent très bien à un projet créatif et industriel : ici, une collection capsule automne-hiver de 12 pièces prête pour le showroom acheteurs en 6 semaines (3 sprints de 2 semaines).",
+      "Le [[T-Shirt Sizing (effort vs taille vêtement)]] (XS = 1, S = 2, M = 3, L = 5, XL = 8) mesure la complexité et l'effort de réalisation en atelier, jamais la taille physique du vêtement en boutique.",
+      "Seules les pièces respectant la [[Definition of Done (atelier mode)]] (patronage validé, prototype cousu, essayage réalisé, fiche technique prête) comptent dans la [[Vélocité en sprint]] (moyenne : 13,67 pts/sprint)."
+    ],
+    "concepts": [
+      {
+        "terme": "Product Goal (capsule showroom)",
+        "definition": "Objectif produit : livrer une collection capsule cohérente de 12 pièces (manteaux, pulls, pantalons, accessoires) prête pour le showroom acheteurs dans un délai de 6 semaines."
+      },
+      {
+        "terme": "T-Shirt Sizing (effort vs taille vêtement)",
+        "definition": "Échelle d'estimation relative (XS=1, S=2, M=3, L=5, XL=8) fondée sur la complexité du patronage, la technicité/matière et les essayages — à ne pas confondre avec la taille portée (XS, S, M, L, XL en boutique)."
+      },
+      {
+        "terme": "Definition of Done (atelier mode)",
+        "definition": "Critères d'achèvement d'une pièce : patronage validé, prototype cousu, essayage mannequin effectué et fiche technique prête."
+      },
+      {
+        "terme": "Vélocité en sprint",
+        "definition": "Somme des points des éléments réellement terminés (Done) à la fin d'un sprint. Sur les 3 sprints : 13 pts, puis 13 pts, puis 15 pts (moyenne : 13,67 pts/sprint)."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Rôles Scrum adaptés : Directrice de Collection (Product Owner qui priorise selon l'impact commercial, les tendances et les matières), Chef de projet / Facilitateur (Scrum Master qui lève les blocages et protège du cadrage dispersé), et équipe pluridisciplinaire (modéliste, prototypiste, styliste, approvisionnement matières, responsable essayage/fitting).",
+      "Cadence de 3 sprints de 2 semaines avec réajustement de l'engagement à partir de la vélocité réelle plutôt que d'un optimisme théorique.",
+      "Estimation relative en points inspirés de Fibonacci (1, 2, 3, 5, 8) plutôt qu'en heures rigides, plus fiables face aux aléas de coupe ou de matière."
+    ],
+    "exemples_et_cas": [
+      "Sprint 1 (21 pts engagés) : un retard de tissu bloque l'essayage final du manteau XL (8 pts) ; la pièce n'est pas Done et ne compte pas. Seuls la surchemise L (5 pts), 2 pantalons M (6 pts) et 1 bonnet S (2 pts) sont validés = vélocité de 13 pts.",
+      "Sprint 2 (13 pts engagés) : l'équipe aligne son engagement sur la vélocité réelle (13 pts) pour clôturer le manteau XL (8 pts) et réaliser 1 pull L (5 pts) dans les temps.",
+      "Sprint 3 (15 pts engagés) : l'atelier est rodé et intègre 1 veste L (5 pts), 2 hauts M (6 pts), des variations/finitions XS/S (3 pts) et 1 accessoire XS (1 pt), pour une moyenne globale de 13,67 pts/sprint.",
+      "Prévision : avec un reste à faire de 28 points et une vélocité moyenne d'environ 14 pts/sprint, il faut environ 2 sprints (4 semaines) supplémentaires."
+    ],
+    "points_de_vigilance": [
+      "Piège classique à clarifier : ne pas confondre la taille du vêtement (ex. un manteau en petite taille ou un t-shirt en grande taille) avec la taille d'effort (XS à XL). Un manteau croisé doublé vaut XL (8 pts) même si le mannequin porte une petite taille ; une déclinaison coloris sur patron validé vaut XS (1 pt) même si la pièce finale est grande.",
+      "Ne pas compter un travail partiel (patron coupé mais essayage non fait) comme terminé si la Definition of Done n'est pas atteinte.",
+      "Si besoin pour éviter toute confusion en séance, rappeler qu'on peut lire XS–XL comme un simple indice d'effort de 1 à 8."
+    ],
+    "actions_pratiques": [
+      "Expliciter dès la première minute d'une animation que XS/S/M/L/XL mesure la complexité de travail et non la taille du produit fini.",
+      "Formaliser une Definition of Done claire et partagée avant le Sprint 1 pour éviter les « presque finis ».",
+      "Utiliser la vélocité observée (et la répriorisation du backlog par le Product Owner) pour absorber les retards fournisseurs ou retours showroom."
+    ]
+  },
+  "visuel_global": {
+    "image": "assets/ressources/schema-roles-scrum-mode.svg",
+    "titre": "Vue globale — Scrum & estimation en atelier mode",
+    "legende": "Product Goal (12 pièces / 6 semaines), rôles clés et critères Definition of Done."
+  },
+  "visuels": [
+    {
+      "image": "assets/ressources/schema-roles-scrum-mode.svg",
+      "section": "methodologie_et_outils",
+      "titre": "Schéma 1 — Rôles Scrum & Definition of Done (Collection capsule)",
+      "legende": "Lien entre Product Goal, Product Owner, Scrum Master, équipe et critères Done."
+    },
+    {
+      "image": "assets/ressources/schema-sizing-vs-taille.svg",
+      "section": "points_de_vigilance",
+      "titre": "Schéma 2 — Taille d'effort (XS–XL) ≠ Taille physique du vêtement",
+      "legende": "Échelle 1–2–3–5–8 et clarification pour éviter toute confusion entre effort atelier et taille portée."
+    },
+    {
+      "image": "assets/ressources/schema-velocite-3-sprints.svg",
+      "section": "exemples_et_cas",
+      "titre": "Schéma 3 — Vélocité sur 3 sprints (moyenne 13,67 pts/sprint)",
+      "legende": "Suivi des points engagés vs points Done et report du manteau XL au Sprint 2."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "res-01-fc-1",
+      "type": "qa",
+      "question": "Pourquoi le T-Shirt Sizing peut-il prêter à confusion dans un exemple lié à la mode ?",
+      "reponse": "Parce que les labels XS/S/M/L/XL peuvent être confondus avec la taille physique du vêtement en boutique alors qu'ils mesurent ici la complexité et l'effort de réalisation en atelier."
+    },
+    {
+      "id": "res-01-fc-2",
+      "type": "cloze",
+      "texte": "Dans la collection capsule, la vélocité moyenne sur les 3 sprints est de ==13,67== points par sprint (13, 13 et 15 points validés Done)."
+    },
+    {
+      "id": "res-01-fc-3",
+      "type": "qa",
+      "question": "Quelles sont les 4 conditions de la Definition of Done d'une pièce dans ce cas ?",
+      "reponse": "Patronage validé, prototype cousu, essayage mannequin effectué et fiche technique prête."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Au Sprint 1, le manteau XL (8 pts) a son patron coupé mais l'essayage final est reporté au Sprint 2 faute de tissu. Combien de points rapporte-t-il au Sprint 1 ?",
+      "options": [
+        "0 point, car il ne respecte pas la Definition of Done",
+        "4 points, correspondant au travail déjà réalisé",
+        "8 points, puisqu'il était engagé sur le Sprint 1"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : un élément n'est comptabilisé dans la vélocité que lorsqu'il est totalement terminé selon la Definition of Done.",
+        "Non : la vélocité ne récompense pas l'avancement partiel sans validation complète.",
+        "Non : l'engagement initial (21 pts) n'équivaut pas aux points validés Done (13 pts)."
+      ]
+    },
+    {
+      "question": "Quelle est la principale différence entre 'taille du vêtement' et 'T-Shirt Sizing' en estimation Agile ?",
+      "options": [
+        "Le T-Shirt Sizing évalue l'effort relatif et la complexité de réalisation, pas la taille portée",
+        "La taille du vêtement détermine automatiquement le nombre de points de story",
+        "Le T-Shirt Sizing ne s'applique qu'aux accessoires"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : un petit vêtement très technique peut demander plus d'effort qu'une grande pièce simple.",
+        "Non : la complexité technique, les retouches et la matière pèsent davantage que la taille finale.",
+        "Non : l'échelle XS à XL s'applique à toute la collection selon la complexité de travail."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Arbitrage de sprint après un retard matière",
+    "contexte": "À l'issue du Sprint 1, la vélocité réelle est de 13 points au lieu des 21 engagés, et le manteau XL (8 points) reste à finaliser. Le reste du catalogue représente 28 points.",
+    "questions": [
+      "Comment le Scrum Master et la Product Owner doivent-ils calibrer l'engagement du Sprint 2 ?",
+      "Quel intérêt y a-t-il à s'appuyer sur la vélocité observée plutôt que sur la promesse initiale de 21 points ?"
+    ],
+    "pistes_analyse": [
+      "Calibrer le Sprint 2 autour de la vélocité observée (13 points) en intégrant la clôture du manteau XL (8 points) et un élément compatible (pull L = 5 points).",
+      "Éviter la surcharge chronique et sécuriser des livrables réellement terminés (Done) pour fiabiliser les prévisions."
+    ]
+  }
+}

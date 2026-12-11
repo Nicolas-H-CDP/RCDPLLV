@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 480" width="960" height="480" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+  <rect width="960" height="480" rx="16" fill="#0f1117"/>
+  <text x="32" y="42" fill="#eef1f8" font-size="22" font-weight="700">COMPASS CDP — Cadrage &amp; Périmètre (In / Out)</text>
+  <text x="32" y="66" fill="#9aa4bf" font-size="14">Clarifier l'intention du projet, les livrables inclus et les limites explicites</text>
+
+  <!-- Objectif -->
+  <rect x="32" y="90" width="896" height="76" rx="12" fill="#171a23" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="52" y="116" fill="#38bdf8" font-size="13" font-weight="700">OBJECTIF DU PROJET</text>
+  <text x="52" y="140" fill="#eef1f8" font-size="14">Offrir à la promotion un compagnon de révision structuré (résumés, flashcards, quiz, lexique, agenda, ressources)</text>
+  <text x="52" y="158" fill="#9aa4bf" font-size="12">pour consolider les acquis du parcours Chef de Projet et préparer les évaluations et le jury.</text>
+
+  <!-- IN Scope -->
+  <rect x="32" y="188" width="438" height="256" rx="12" fill="#1d212d" stroke="#34d399" stroke-width="1.5"/>
+  <text x="52" y="218" fill="#34d399" font-size="14" font-weight="700">DANS LE PÉRIMÈTRE (IN SCOPE)</text>
+  <text x="52" y="248" fill="#eef1f8" font-size="13">✓ Synthèses par thématique &amp; module (concepts, outils, cas)</text>
+  <text x="52" y="274" fill="#eef1f8" font-size="13">✓ Flashcards, quiz aléatoires &amp; défi quiz transverse</text>
+  <text x="52" y="300" fill="#eef1f8" font-size="13">✓ Lexique dédoublonné &amp; recherche rapide</text>
+  <text x="52" y="326" fill="#eef1f8" font-size="13">✓ Agenda dynamique avec jalons &amp; modifications</text>
+  <text x="52" y="352" fill="#eef1f8" font-size="13">✓ Suivi local de progression (localStorage) sans compte</text>
+  <text x="52" y="378" fill="#eef1f8" font-size="13">✓ Fiches Ressources (cas concrets &amp; retour d'expérience)</text>
+
+  <!-- OUT Scope -->
+  <rect x="490" y="188" width="438" height="256" rx="12" fill="#1d212d" stroke="#f87171" stroke-width="1.5"/>
+  <text x="510" y="218" fill="#f87171" font-size="14" font-weight="700">HORS PÉRIMÈTRE (OUT OF SCOPE)</text>
+  <text x="510" y="248" fill="#eef1f8" font-size="13">✕ Remplacement des supports officiels de formation</text>
+  <text x="510" y="274" fill="#eef1f8" font-size="13">✕ Authentification utilisateur ou base de données distante</text>
+  <text x="510" y="300" fill="#eef1f8" font-size="13">✕ Infrastructure serveur lourde (hébergement statique)</text>
+  <text x="510" y="326" fill="#eef1f8" font-size="13">✕ Prise de décision officielle sur le planning ou l'évaluation</text>
+  <rect x="510" y="352" width="398" height="72" rx="8" fill="#171a23"/>
+  <text x="524" y="378" fill="#fde047" font-size="12" font-weight="700">Garde-fou qualité</text>
+  <text x="524" y="398" fill="#9aa4bf" font-size="12">Les supports des formateurs, consignes officielles</text>
+  <text x="524" y="414" fill="#9aa4bf" font-size="12">et notes personnelles font toujours foi en cas de doute.</text>
+</svg>

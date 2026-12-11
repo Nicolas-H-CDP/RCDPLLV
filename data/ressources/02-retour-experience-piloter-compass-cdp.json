@@ -1,0 +1,129 @@
+{
+  "id": "res-02",
+  "type": "ressource",
+  "categorie": {
+    "id": "ressources",
+    "nom": "Ressources",
+    "slug": "ressources"
+  },
+  "numero": "R02",
+  "titre": "Retour d'expérience : piloter COMPASS CDP comme un vrai projet",
+  "resume": {
+    "tldr": [
+      "COMPASS CDP a été conçu comme une réponse concrète aux besoins de révision et de suivi d'agenda de la promotion Chef de Projet, en appliquant les méthodes du cours.",
+      "Le cadrage explicite du périmètre (In/Out), la matrice pouvoir-intérêt des parties prenantes et le découpage en WBS (4 lots) ont permis de garder un outil léger, clair et évolutif.",
+      "L'intégration d'un groupe de testeurs et les boucles de feedback ont orienté les améliorations (clarté pédagogique, ergonomie quiz/agenda, transparence des limites d'usage)."
+    ],
+    "concepts": [
+      {
+        "terme": "Cadrage & Périmètre (In / Out)",
+        "definition": "Définition explicite de ce que le projet inclut (synthèses, flashcards, quiz, lexique, agenda dynamique, ressources) et exclut (remplacement des supports officiels, serveur/base de données complexe, gestion de comptes)."
+      },
+      {
+        "terme": "Matrice Pouvoir / Intérêt",
+        "definition": "Cartographie des parties prenantes (porteur du projet, groupe de testeurs, camarades de promo, formateurs, visiteurs externes) pour ajuster l'implication et la communication."
+      },
+      {
+        "terme": "WBS (Work Breakdown Structure)",
+        "definition": "Structuration du projet en 4 lots orientés livrables : (1) Cadrage & architecture, (2) Contenus & pédagogie, (3) Interface & suivi local, (4) Qualité, tests & déploiement."
+      },
+      {
+        "terme": "Gouvernance & Qualité pédagogique",
+        "definition": "Règles de fiabilité et de transparence : encart de limites d'usage rappelant que les supports et consignes de formation font foi, validation par les pairs et mises à jour pilotées par manifest.json."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Lot 1 — Cadrage & Architecture : définition du périmètre MVP, structure modulaire en JSON et fichier central manifest.json.",
+      "Lot 2 — Contenus & Pédagogie : structuration des fiches, concepts cliquables/infobulles, flashcards, quiz, études de cas et ressources complémentaires.",
+      "Lot 3 — Interface & Suivi local : navigation par thématique, recherche, lexique dédoublonné, agenda avec filtres et suivi de progression dans localStorage.",
+      "Lot 4 — Qualité, Tests & Déploiement : retours du groupe de testeurs, corrections d'ergonomie, mentions d'usage et publication sur GitHub Pages."
+    ],
+    "exemples_et_cas": [
+      "Cadrage du périmètre : livrer un compagnon de révision accessible immédiatement sans inscription ni infrastructure lourde, tout en précisant clairement qu'il ne remplace pas le cadre officiel de formation.",
+      "Groupe de testeurs : implication de camarades de promo pour éprouver la lecture sur mobile/desktop, la compréhension des quiz et la pertinence des schémas.",
+      "Itérations sur le feedback : mélange aléatoire des options de quiz, réinitialisation ciblée (module / thématique), suivi des modifications d'agenda et clarification des exemples agiles."
+    ],
+    "points_de_vigilance": [
+      "Scope creep (dérive de périmètre) : éviter d'ajouter des fonctionnalités complexes qui alourdiraient la maintenance au détriment de l'essentiel.",
+      "Alignement pédagogique : rappeler systématiquement que les supports officiels, les formateurs et les notes personnelles font foi en cas d'écart ou d'ambiguïté.",
+      "Maintenabilité de l'agenda et des modules : centraliser les métadonnées et dates clés dans manifest.json pour limiter les oublis lors des évolutions de planning."
+    ],
+    "actions_pratiques": [
+      "Formaliser systématiquement le périmètre In/Out dès le démarrage d'un projet, même court ou personnel.",
+      "S'appuyer sur un groupe de testeurs représentatif pour détecter tôt les ambiguïtés de langage ou les frictions d'usage.",
+      "Documenter ses propres réalisations avec les grilles de gestion de projet (WBS, parties prenantes, risques) pour valoriser ses acquis en soutenance ou entretien."
+    ]
+  },
+  "visuel_global": {
+    "image": "assets/ressources/schema-compass-cadrage-perimetre.svg",
+    "titre": "Vue globale — Pilotage projet de COMPASS CDP",
+    "legende": "Cadrage, périmètre In/Out, parties prenantes, WBS et amélioration continue."
+  },
+  "visuels": [
+    {
+      "image": "assets/ressources/schema-compass-cadrage-perimetre.svg",
+      "section": "tldr",
+      "titre": "Schéma 1 — Cadrage du projet & Périmètre (In / Out)",
+      "legende": "Objectifs du projet COMPASS CDP et frontières explicites du périmètre."
+    },
+    {
+      "image": "assets/ressources/schema-compass-parties-prenantes.svg",
+      "section": "concepts",
+      "titre": "Schéma 2 — Analyse des parties prenantes (Matrice Pouvoir / Intérêt)",
+      "legende": "Positionnement du porteur, du groupe de testeurs, de la promotion et des formateurs."
+    },
+    {
+      "image": "assets/ressources/schema-compass-wbs.svg",
+      "section": "methodologie_et_outils",
+      "titre": "Schéma 3 — Découpage WBS du projet COMPASS CDP",
+      "legende": "4 lots de travail structurés autour des livrables clés."
+    },
+    {
+      "image": "assets/ressources/schema-compass-iterations-risques.svg",
+      "section": "exemples_et_cas",
+      "titre": "Schéma 4 — Boucle d'itération, groupe de testeurs & gestion des risques",
+      "legende": "Évolutions pilotées par les retours utilisateurs et maîtrise des risques."
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "res-02-fc-1",
+      "type": "qa",
+      "question": "Quel rôle joue la frontière 'Hors périmètre (Out)' dans COMPASS CDP ?",
+      "reponse": "Elle évite la dérive fonctionnelle (scope creep), maintient l'outil léger sans serveur complexe et rappelle que les supports officiels de formation font foi."
+    },
+    {
+      "id": "res-02-fc-2",
+      "type": "cloze",
+      "texte": "Le projet COMPASS CDP est structuré en ==4== lots principaux dans sa WBS : cadrage/architecture, contenus/pédagogie, interface/suivi local et qualité/tests/déploiement."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Pourquoi intégrer un groupe de testeurs de la promotion en cours de route ?",
+      "options": [
+        "Pour repérer tôt les frictions d'usage, ambiguïtés pédagogiques et besoins d'ajustement en conditions réelles",
+        "Pour supprimer la nécessité de relire les contenus et l'agenda",
+        "Pour transférer toute la maintenance du site aux formateurs"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : le feedback d'utilisateurs proches du terrain permet d'ajuster l'ergonomie et la clarté de façon ciblée.",
+        "Non : la relecture et la vérification restent indispensables.",
+        "Non : COMPASS CDP reste un outil d'entraide et de révision porté par son créateur."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Faire évoluer COMPASS CDP face aux retours de la promo",
+    "contexte": "Après la mise en ligne d'une première version, des camarades apprécient les quiz et l'agenda, mais signalent des changements de dates en formation et une ambiguïté sur un exemple agile.",
+    "questions": [
+      "Quelles actions concrètes mettre en place pour traiter ces deux retours sans alourdir le site ?",
+      "Comment positionner ces ajustements dans une démarche de gouvernance et de gestion des risques ?"
+    ],
+    "pistes_analyse": [
+      "Mettre à jour manifest.json pour les modifications d'agenda et ajouter une ressource dédiée clarifiant l'exemple agile.",
+      "Documenter ces itérations comme des réponses maîtrisées aux risques d'obsolescence et d'incompréhension pédagogique."
+    ]
+  }
+}

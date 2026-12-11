@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 520" width="960" height="520" font-family="DejaVu Sans, Arial, Helvetica, sans-serif">
+  <rect width="960" height="520" rx="16" fill="#0f1117"/>
+  <text x="32" y="42" fill="#eef1f8" font-size="22" font-weight="700">Scrum &amp; Definition of Done — Collection capsule mode</text>
+  <text x="32" y="66" fill="#9aa4bf" font-size="14">Objectif produit (Product Goal) : 12 pièces prêtes pour le showroom acheteurs en 6 semaines (3 sprints de 2 semaines)</text>
+
+  <!-- Product Goal Banner -->
+  <rect x="32" y="86" width="896" height="54" rx="10" fill="#171a23" stroke="#38bdf8" stroke-width="1.5"/>
+  <text x="52" y="110" fill="#38bdf8" font-size="12" font-weight="700">PRODUCT GOAL</text>
+  <text x="52" y="129" fill="#eef1f8" font-size="14" font-weight="600">Collection capsule automne-hiver (12 pièces : manteaux, pulls, pantalons, accessoires) livrée pour le showroom en 6 semaines</text>
+
+  <!-- Roles -->
+  <rect x="32" y="162" width="284" height="175" rx="12" fill="#1d212d" stroke="#2c3244"/>
+  <text x="48" y="188" fill="#38bdf8" font-size="13" font-weight="700">PRODUCT OWNER</text>
+  <text x="48" y="210" fill="#eef1f8" font-size="15" font-weight="700">Directrice de Collection</text>
+  <text x="48" y="236" fill="#9aa4bf" font-size="13">• Priorise le Product Backlog</text>
+  <text x="48" y="258" fill="#9aa4bf" font-size="13">• Arbitre selon tendances &amp; impact</text>
+  <text x="48" y="280" fill="#9aa4bf" font-size="13">• Valide la cohérence commerciale</text>
+  <text x="48" y="302" fill="#9aa4bf" font-size="13">• Adapte les priorités entre sprints</text>
+
+  <rect x="338" y="162" width="284" height="175" rx="12" fill="#1d212d" stroke="#2c3244"/>
+  <text x="354" y="188" fill="#f59e0b" font-size="13" font-weight="700">SCRUM MASTER</text>
+  <text x="354" y="210" fill="#eef1f8" font-size="15" font-weight="700">Chef de projet / Facilitateur</text>
+  <text x="354" y="236" fill="#9aa4bf" font-size="13">• Veille au rythme des rituels</text>
+  <text x="354" y="258" fill="#9aa4bf" font-size="13">• Lève les blocages (ex. retard tissu)</text>
+  <text x="354" y="280" fill="#9aa4bf" font-size="13">• Protège l'équipe de la dispersion</text>
+  <text x="354" y="302" fill="#9aa4bf" font-size="13">• Favorise l'amélioration continue</text>
+
+  <rect x="644" y="162" width="284" height="175" rx="12" fill="#1d212d" stroke="#2c3244"/>
+  <text x="660" y="188" fill="#34d399" font-size="13" font-weight="700">ÉQUIPE DE RÉALISATION</text>
+  <text x="660" y="210" fill="#eef1f8" font-size="15" font-weight="700">Atelier pluridisciplinaire</text>
+  <text x="660" y="236" fill="#9aa4bf" font-size="13">• Styliste &amp; modéliste</text>
+  <text x="660" y="258" fill="#9aa4bf" font-size="13">• Prototypiste &amp; mercerie</text>
+  <text x="660" y="280" fill="#9aa4bf" font-size="13">• Approvisionnement matières</text>
+  <text x="660" y="302" fill="#9aa4bf" font-size="13">• Responsable essayage (fitting)</text>
+
+  <!-- DoD Box -->
+  <rect x="32" y="358" width="896" height="130" rx="12" fill="#171a23" stroke="#34d399" stroke-width="1.5"/>
+  <text x="52" y="384" fill="#34d399" font-size="13" font-weight="700">DEFINITION OF DONE (DoD) — CRITÈRES POUR COMPTER DANS LA VÉLOCITÉ</text>
+  <rect x="52" y="400" width="200" height="68" rx="8" fill="#1d212d" stroke="#2c3244"/>
+  <text x="64" y="426" fill="#eef1f8" font-size="13" font-weight="700">1. Patronage validé</text>
+  <text x="64" y="446" fill="#9aa4bf" font-size="12">Coupe &amp; volumes OK</text>
+
+  <rect x="268" y="400" width="200" height="68" rx="8" fill="#1d212d" stroke="#2c3244"/>
+  <text x="280" y="426" fill="#eef1f8" font-size="13" font-weight="700">2. Prototype cousu</text>
+  <text x="280" y="446" fill="#9aa4bf" font-size="12">Assemblage &amp; finitions</text>
+
+  <rect x="484" y="400" width="200" height="68" rx="8" fill="#1d212d" stroke="#2c3244"/>
+  <text x="496" y="426" fill="#eef1f8" font-size="13" font-weight="700">3. Essayage effectué</text>
+  <text x="496" y="446" fill="#9aa4bf" font-size="12">Fitting &amp; retouches OK</text>
+
+  <rect x="700" y="400" width="208" height="68" rx="8" fill="#1d212d" stroke="#2c3244"/>
+  <text x="712" y="426" fill="#eef1f8" font-size="13" font-weight="700">4. Fiche technique prête</text>
+  <text x="712" y="446" fill="#9aa4bf" font-size="12">Dossier prêt pour production</text>
+</svg>

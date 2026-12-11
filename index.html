@@ -416,11 +416,11 @@
       border-radius: 999px;
       white-space: nowrap;
     }
-    .sketchnote-box img { max-width: 100%; max-height: 220px; width: 100%; object-fit: contain; display: block; margin: 0.45rem auto 0; border-radius: 8px; cursor: zoom-in; background: #fff; padding: 0.35rem; }
+    .sketchnote-box img { max-width: 100%; max-height: 260px; width: 100%; object-fit: contain; display: block; margin: 0.45rem auto 0; border-radius: 8px; cursor: zoom-in; background: #0f1117; padding: 0.35rem; }
     .sketchnote-caption { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.55rem; }
 
     .visual-hero-card { background: var(--bg-card); border: 1px solid var(--accent); border-radius: var(--radius); padding: 1.15rem; margin-bottom: 1.15rem; width: 100%; min-width: 0; }
-    .visual-hero-card img { width: 100%; max-height: 420px; object-fit: contain; background: #fff; border-radius: 10px; padding: 0.45rem; margin: 0.65rem 0; cursor: zoom-in; display: block; }
+    .visual-hero-card img { width: 100%; max-height: 420px; object-fit: contain; background: #0f1117; border-radius: 10px; padding: 0.45rem; margin: 0.65rem 0; cursor: zoom-in; display: block; }
     .visual-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 0.9rem; width: 100%; }
     .visual-thumb-card {
       background: var(--bg-card);
@@ -435,7 +435,7 @@
       transition: border-color 0.15s, transform 0.12s, background 0.15s;
     }
     .visual-thumb-card:hover { background: var(--bg-card-hover); border-color: var(--accent); transform: translateY(-2px); }
-    .visual-thumb-card img { width: 100%; height: 155px; object-fit: contain; background: #fff; border-radius: 8px; padding: 0.3rem; display: block; }
+    .visual-thumb-card img { width: 100%; height: 155px; object-fit: contain; background: #0f1117; border-radius: 8px; padding: 0.3rem; display: block; }
     .visual-thumb-sec { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); font-weight: 700; }
     .visual-thumb-title { font-size: 0.94rem; font-weight: 700; line-height: 1.3; }
     .visual-thumb-leg { font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; }
@@ -472,8 +472,8 @@
 
     .modal-backdrop { position: fixed; inset: 0; background: rgba(8, 10, 15, 0.84); display: none; place-items: center; padding: 0.85rem; z-index: 100; }
     .modal-backdrop.open { display: grid; }
-    .modal-box { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); max-width: 880px; width: 100%; max-height: 92vh; overflow-y: auto; padding: 1.2rem; }
-    .modal-box img { max-width: 100%; max-height: 75vh; object-fit: contain; border-radius: 8px; background: #fff; padding: 0.4rem; display: block; margin: 0.75rem auto; }
+    .modal-box { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); max-width: 920px; width: 100%; max-height: 92vh; overflow-y: auto; padding: 1.2rem; }
+    .modal-box img { max-width: 100%; max-height: 75vh; object-fit: contain; border-radius: 8px; background: #0f1117; padding: 0.4rem; display: block; margin: 0.75rem auto; }
     .modal-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.6rem; margin-top: 1.1rem; }
     .empty-state { text-align: center; padding: 2rem 1rem; color: var(--text-muted); background: var(--bg-card); border: 1px dashed var(--border); border-radius: var(--radius); }
 
@@ -564,7 +564,8 @@
       "dt-creativite-ia": "assets/tiles/design-thinking-cps",
       "soft-skills-com": "assets/tiles/soft-skills-communication",
       "outils-financiers": "assets/tiles/finance-budget",
-      "coaching-emploi": "assets/tiles/coaching"
+      "coaching-emploi": "assets/tiles/coaching",
+      "ressources": "assets/tiles/ressources"
     };
 
     const SECTION_LABELS = {
@@ -582,17 +583,18 @@
       "dt-creativite-ia": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>`,
       "soft-skills-com": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>`,
       "outils-financiers": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>`,
-      "coaching-emploi": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`
+      "coaching-emploi": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`,
+      "ressources": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>`
     };
 
     function renderCategoryIcon(slug) {
       const base = TILE_BASES[slug];
-      if (!base) return `<div class="pack-icon">${ICONS[slug] || ""}</div>`;
+      if (!base) return `<div class="pack-icon">${ICONS[slug] || ICONS["ressources"]}</div>`;
       return `<img class="pack-icon-img js-tile-img" src="${base}.jpg" data-slug="${slug}" data-step="0" alt="" />`;
     }
 
     function bindTileImageFallbacks() {
-      const exts = [".jpg", ".jpeg", ".png"];
+      const exts = [".jpg", ".jpeg", ".png", ".webp"];
       document.querySelectorAll(".js-tile-img").forEach(img => {
         img.addEventListener("error", () => {
           const slug = img.dataset.slug;
@@ -604,7 +606,7 @@
           } else {
             const div = document.createElement("div");
             div.className = "pack-icon";
-            div.innerHTML = ICONS[slug] || "";
+            div.innerHTML = ICONS[slug] || ICONS["ressources"];
             img.replaceWith(div);
           }
         });
@@ -854,7 +856,9 @@
 
     function renderTopStats() {
       const prog = loadProgress();
-      const allMods = state.manifest ? state.manifest.categories.flatMap(c => c.modules || []) : [];
+      const allMods = state.manifest
+        ? state.manifest.categories.filter(c => c.slug !== "ressources").flatMap(c => c.modules || [])
+        : [];
       let totalPct = 0;
       if (allMods.length > 0) {
         totalPct = Math.round(
@@ -1056,7 +1060,7 @@
         const pct = count === 0 ? 0 : Math.round(
           mods.reduce((acc, m) => acc + calcModulePercent(getModuleProgress(prog, m.id)), 0) / count
         );
-        const unseenInCat = mods.filter(m => !prog.seenModules.includes(m.id)).length;
+        const unseenInCat = cat.slug === "ressources" ? 0 : mods.filter(m => !prog.seenModules.includes(m.id)).length;
         const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0
           ? cat.keywords.join(" · ")
           : (cat.description || "").replace(/\n+/g, " · ");
@@ -1075,7 +1079,7 @@
             </div>
             <div class="pack-foot">
               <div class="progress-meta">
-                <span>${count} ${count > 1 ? "modules disponibles" : "module disponible"}</span>
+                <span>${count} ${count > 1 ? (cat.slug === "ressources" ? "ressources disponibles" : "modules disponibles") : (cat.slug === "ressources" ? "ressource disponible" : "module disponible")}</span>
                 <span>${pct}%</span>
               </div>
               <div class="progress-track">
@@ -1089,7 +1093,7 @@
       document.getElementById("app").innerHTML = `
         <section class="hero">
           <h1>Que voulez-vous réviser aujourd'hui ?</h1>
-          <p>${state.manifest?.descriptionAccueil || "Choisissez l'une des 6 thématiques ou recherchez un concept clé."}</p>
+          <p>${state.manifest?.descriptionAccueil || "Choisissez une thématique ou la section Ressources, ou recherchez un concept clé."}</p>
           <div class="search-box">
             <input type="search" id="global-search" class="search-input" placeholder="Rechercher un module ou un concept (ex. WBS, Scrum, Divergence...)" value="${state.searchQuery.replace(/"/g, "&quot;")}" />
           </div>
@@ -1107,6 +1111,10 @@
             <button class="action-btn" id="open-agenda-btn">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
               <span>Agenda</span>
+            </button>
+            <button class="action-btn" id="open-ressources-btn">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+              <span>Ressources</span>
             </button>
           </div>
         </section>
@@ -1148,6 +1156,11 @@
       document.getElementById("open-challenge-btn").addEventListener("click", startChallenge);
       document.getElementById("open-lexique-btn").addEventListener("click", () => { state.view = "lexique"; render(); });
       document.getElementById("open-agenda-btn").addEventListener("click", () => { state.view = "agenda"; render(); });
+      document.getElementById("open-ressources-btn").addEventListener("click", () => {
+        state.categorySlug = "ressources";
+        state.view = "category";
+        render();
+      });
     }
 
     function renderAgendaItemHtml(item) {
@@ -1290,7 +1303,9 @@
         mp.fcTotal = (data.flashcards || []).length;
         mp.quizTotal = (data.quiz || []).length;
         prog.modules[modMeta.id] = mp;
-        prog.lastModule = modMeta;
+        if (data.categorie?.slug !== "ressources") {
+          prog.lastModule = modMeta;
+        }
         if (!prog.seenModules.includes(modMeta.id)) prog.seenModules.push(modMeta.id);
         saveProgress(prog);
 
@@ -1315,7 +1330,7 @@
         : mods.map(m => {
             const mp = getModuleProgress(prog, m.id);
             const pct = calcModulePercent(mp);
-            const isNew = !prog.seenModules.includes(m.id);
+            const isNew = cat.slug !== "ressources" && !prog.seenModules.includes(m.id);
             return `
               <div class="module-row" data-id="${m.id}">
                 <div class="module-left">
@@ -1324,7 +1339,7 @@
                     <div class="module-title">${m.titre}</div>
                     <div class="module-badges">
                       ${isNew ? `<span class="mini-tag new" style="display:inline-flex;align-items:center;">${NEW_BADGE_ICON}</span>` : ""}
-                      <span class="mini-tag ${mp.read ? "done" : ""}">${mp.read ? "Module lu" : "À lire"}</span>
+                      <span class="mini-tag ${mp.read ? "done" : ""}">${mp.read ? "Fiche lue" : "À lire"}</span>
                       <span class="mini-tag">${mp.fcMastered.length}/${mp.fcTotal || "?"} flashcards</span>
                       <span class="mini-tag">${mp.quizBest !== null ? `Quiz : ${mp.quizBest}/${mp.quizTotal}` : "Quiz non fait"}</span>
                     </div>
@@ -1340,10 +1355,10 @@
 
       document.getElementById("app").innerHTML = `
         <div class="nav-row">
-          <button id="back-home">← Retour aux 6 thématiques</button>
+          <button id="back-home">← Retour à l'accueil</button>
           <div class="nav-actions">
-            ${hasCatProgress ? `<button class="ghost-warn" id="reset-cat-btn">Réinitialiser la thématique</button>` : ""}
-            <span class="pill">${mods.length} ${mods.length > 1 ? "modules" : "module"}</span>
+            ${hasCatProgress ? `<button class="ghost-warn" id="reset-cat-btn">Réinitialiser</button>` : ""}
+            <span class="pill">${mods.length} ${mods.length > 1 ? "éléments" : "élément"}</span>
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">
@@ -1460,7 +1475,7 @@
         <div class="section-card"><h3>Actions & À retenir pour la pratique</h3>${renderList(r.actions_pratiques)}${renderVisualsForSection("actions_pratiques")}</div>
         <div style="display:flex;justify-content:flex-end;margin-top:1rem;">
           <button class="${mp.read ? "ok-btn" : "primary"}" id="mark-read-btn">
-            ${mp.read ? "✓ Synthèse marquée comme lue" : "Marquer ce module comme lu"}
+            ${mp.read ? "✓ Fiche marquée comme lue" : "Marquer comme lu"}
           </button>
         </div>
       `;
@@ -1475,7 +1490,7 @@
       const globalHtml = globalVisual ? `
         <div class="visual-hero-card">
           <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;">
-            <span class="visual-thumb-sec">Vue globale du chapitre</span>
+            <span class="visual-thumb-sec">Vue globale</span>
             <span class="zoom-hint">🔍 Cliquer pour agrandir</span>
           </div>
           <h3 style="font-size:1.12rem;margin-top:0.25rem;">${globalVisual.titre}</h3>
@@ -1486,7 +1501,7 @@
 
       const gridHtml = sectionVisuals.length > 0 ? `
         <div style="margin-bottom:0.65rem;font-size:0.88rem;color:var(--text-muted);">
-          Vignettes par notion clé (${sectionVisuals.length}) — cliquez sur une carte pour l'agrandir :
+          Schémas associés (${sectionVisuals.length}) — cliquez sur une carte pour l'agrandir :
         </div>
         <div class="visual-grid">
           ${sectionVisuals.map(v => {
@@ -1644,8 +1659,8 @@
         <div class="nav-row">
           <button id="back-cat">← Retour à ${d.categorie.nom}</button>
           <div class="nav-actions">
-            ${hasModProgress ? `<button class="ghost-warn" id="reset-mod-btn">Recommencer ce module</button>` : ""}
-            <span class="pill">Thématique : <strong>${d.categorie.nom}</strong></span>
+            ${hasModProgress ? `<button class="ghost-warn" id="reset-mod-btn">Recommencer</button>` : ""}
+            <span class="pill">Section : <strong>${d.categorie.nom}</strong></span>
           </div>
         </div>
 
@@ -1662,7 +1677,7 @@
           ${visualsInfo.totalCount > 0 ? `
             <button class="action-btn ${state.tab === "visuels" ? "active" : ""}" data-tab="visuels">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span>Le module en image (${visualsInfo.totalCount})</span>
+              <span>Schémas &amp; visuels (${visualsInfo.totalCount})</span>
             </button>
           ` : ""}
           <button class="action-btn ${state.tab === "flashcards" ? "active" : ""}" data-tab="flashcards">
@@ -1789,7 +1804,7 @@
     async function startChallenge() {
       hideHoverPopover();
       await preloadAllModules();
-      const allMods = state.manifest.categories.flatMap(c => c.modules || []);
+      const allMods = state.manifest.categories.filter(c => c.slug !== "ressources").flatMap(c => c.modules || []);
       const pool = [];
       for (const m of allMods) {
         const data = state.cache[m.file];
@@ -1927,7 +1942,7 @@
           <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
             <input type="search" id="lexique-search" class="search-input" style="flex:1 1 220px;min-width:0;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme ou une définition..." value="${state.lexiqueQuery.replace(/"/g, "&quot;")}" />
             <select id="lexique-cat-filter" style="flex:1 1 180px;min-width:0;max-width:100%;background:var(--bg-elev);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;">
-              <option value="all" ${state.lexiqueCat === "all" ? "selected" : ""}>Toutes les thématiques</option>
+              <option value="all" ${state.lexiqueCat === "all" ? "selected" : ""}>Toutes les sections</option>
               ${cats.map(c => `<option value="${c.slug}" ${state.lexiqueCat === c.slug ? "selected" : ""}>${c.nom}</option>`).join("")}
             </select>
           </div>
@@ -1989,4 +2004,3 @@
   </script>
 </body>
 </html>
-```[cite: 4, 5]
