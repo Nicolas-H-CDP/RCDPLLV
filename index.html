@@ -6,7 +6,6 @@
   <title>COMPASS CDP — La boussole du Chef de Projet</title>
   <meta name="description" content="La boussole du Chef de Projet" />
 
-  <!-- Open Graph / WhatsApp / Réseaux sociaux -->
   <meta property="og:type" content="website" />
   <meta property="og:site_name" content="COMPASS CDP" />
   <meta property="og:title" content="COMPASS CDP" />
@@ -17,13 +16,11 @@
   <meta property="og:image:height" content="512" />
   <meta property="og:image:alt" content="Icône boussole COMPASS CDP" />
 
-  <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
   <meta name="twitter:title" content="COMPASS CDP" />
   <meta name="twitter:description" content="La boussole du Chef de Projet" />
   <meta name="twitter:image" content="https://nicolas-h-cdp.github.io/RCDPLLV/og-icon.png" />
 
-  <!-- Favicon & Icône écran d'accueil -->
   <link rel="icon" type="image/png" href="og-icon.png" />
   <link rel="apple-touch-icon" href="og-icon.png" />
   <style>
@@ -87,10 +84,7 @@
       word-wrap: break-word;
     }
 
-    img, svg {
-      max-width: 100%;
-    }
-
+    img, svg { max-width: 100%; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     button {
@@ -124,10 +118,7 @@
       gap: 0.42rem;
       min-width: 0;
     }
-    .action-btn svg {
-      flex-shrink: 0;
-      opacity: 0.92;
-    }
+    .action-btn svg { flex-shrink: 0; opacity: 0.92; }
     .action-btn.active {
       background: var(--accent);
       border-color: var(--accent);
@@ -142,7 +133,6 @@
       padding: 1.1rem 1.1rem 3rem;
     }
 
-    /* Header */
     header.topbar {
       display: flex;
       flex-wrap: wrap;
@@ -156,13 +146,7 @@
       margin-bottom: 1.5rem;
       width: 100%;
     }
-    .brand {
-      display: flex;
-      align-items: center;
-      gap: 0.75rem;
-      cursor: pointer;
-      min-width: 0;
-    }
+    .brand { display: flex; align-items: center; gap: 0.75rem; cursor: pointer; min-width: 0; }
     .brand-logo {
       width: 38px;
       height: 38px;
@@ -177,14 +161,7 @@
     .brand-title { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
     .brand-sub { font-size: 0.78rem; color: var(--text-muted); }
 
-    .stats-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.55rem;
-      font-size: 0.8rem;
-      min-width: 0;
-    }
+    .stats-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; font-size: 0.8rem; min-width: 0; }
     .pill {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -200,29 +177,10 @@
     .pill.rank { border-color: rgba(56, 189, 248, 0.4); color: var(--accent); background: var(--accent-soft); }
     .pill.new-badge { border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); background: var(--new-icon-soft); font-weight: 600; }
 
-    /* Hero & Search */
-    .hero {
-      text-align: center;
-      padding: 1rem 0.25rem 1.6rem;
-    }
-    .hero h1 {
-      font-size: clamp(1.45rem, 3vw, 2.1rem);
-      font-weight: 750;
-      letter-spacing: -0.02em;
-      margin-bottom: 0.45rem;
-    }
-    .hero p {
-      color: var(--text-muted);
-      max-width: 620px;
-      margin: 0 auto 1.1rem;
-      font-size: 0.94rem;
-    }
-    .search-box {
-      width: 100%;
-      max-width: 540px;
-      margin: 0 auto 1.1rem;
-      position: relative;
-    }
+    .hero { text-align: center; padding: 1rem 0.25rem 1.6rem; }
+    .hero h1 { font-size: clamp(1.45rem, 3vw, 2.1rem); font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.45rem; }
+    .hero p { color: var(--text-muted); max-width: 620px; margin: 0 auto 1.1rem; font-size: 0.94rem; }
+    .search-box { width: 100%; max-width: 540px; margin: 0 auto 1.1rem; position: relative; }
     .search-input {
       width: 100%;
       background: var(--bg-elev);
@@ -236,32 +194,11 @@
       transition: border-color 0.15s;
     }
     .search-input:focus { border-color: var(--accent); }
-    .search-results {
-      width: 100%;
-      max-width: 680px;
-      margin: 0 auto 1.4rem;
-      text-align: left;
-      display: flex;
-      flex-direction: column;
-      gap: 0.5rem;
-    }
-    .search-results:empty {
-      display: none;
-    }
-    .hero-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.65rem;
-    }
+    .search-results { width: 100%; max-width: 680px; margin: 0 auto 1.4rem; text-align: left; display: flex; flex-direction: column; gap: 0.5rem; }
+    .search-results:empty { display: none; }
+    .hero-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; }
 
-    /* Grid 6 packs */
-    .packs-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr));
-      gap: 0.95rem;
-      width: 100%;
-    }
+    .packs-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 295px), 1fr)); gap: 0.95rem; width: 100%; }
     .pack-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -274,17 +211,8 @@
       min-width: 0;
       transition: border-color 0.15s, background 0.15s, transform 0.12s;
     }
-    .pack-card:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--accent);
-      transform: translateY(-2px);
-    }
-    .pack-head {
-      display: flex;
-      align-items: flex-start;
-      gap: 0.85rem;
-      min-width: 0;
-    }
+    .pack-card:hover { background: var(--bg-card-hover); border-color: var(--accent); transform: translateY(-2px); }
+    .pack-head { display: flex; align-items: flex-start; gap: 0.85rem; min-width: 0; }
     .pack-icon {
       width: 52px;
       height: 52px;
@@ -305,19 +233,8 @@
       flex-shrink: 0;
       background: #12161F;
     }
-    .pack-title-row {
-      display: flex;
-      justify-content: space-between;
-      align-items: flex-start;
-      gap: 0.5rem;
-      min-width: 0;
-    }
-    .pack-title {
-      font-weight: 700;
-      font-size: 1.05rem;
-      line-height: 1.3;
-      min-width: 0;
-    }
+    .pack-title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; min-width: 0; }
+    .pack-title { font-weight: 700; font-size: 1.05rem; line-height: 1.3; min-width: 0; }
     .new-icon-badge {
       width: 24px;
       height: 24px;
@@ -340,51 +257,14 @@
       overflow: hidden;
     }
     .pack-foot { margin-top: auto; display: flex; flex-direction: column; gap: 0.45rem; }
-    .progress-meta {
-      display: flex;
-      justify-content: space-between;
-      font-size: 0.8rem;
-      color: var(--text-muted);
-    }
-    .progress-track {
-      height: 7px;
-      background: var(--bg);
-      border-radius: 999px;
-      overflow: hidden;
-      border: 1px solid var(--border);
-    }
-    .progress-fill {
-      height: 100%;
-      background: linear-gradient(90deg, var(--accent), var(--ok));
-      border-radius: 999px;
-      transition: width 0.25s ease;
-    }
+    .progress-meta { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
+    .progress-track { height: 7px; background: var(--bg); border-radius: 999px; overflow: hidden; border: 1px solid var(--border); }
+    .progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--ok)); border-radius: 999px; transition: width 0.25s ease; }
 
-    /* Breadcrumb / Back */
-    .nav-row {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      margin-bottom: 1.2rem;
-      width: 100%;
-    }
-    .nav-actions {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.55rem;
-      min-width: 0;
-    }
+    .nav-row { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 1.2rem; width: 100%; }
+    .nav-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; min-width: 0; }
 
-    /* Module list (01, 02, 03...) */
-    .modules-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.8rem;
-      width: 100%;
-    }
+    .modules-list { display: flex; flex-direction: column; gap: 0.8rem; width: 100%; }
     .module-row {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -400,25 +280,10 @@
       min-width: 0;
       transition: border-color 0.15s, background 0.15s;
     }
-    .module-row:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--accent);
-    }
-    .module-left {
-      display: flex;
-      align-items: center;
-      gap: 0.95rem;
-      min-width: 0;
-      flex: 1 1 220px;
-    }
-    .module-left > div:last-child {
-      min-width: 0;
-      flex: 1;
-    }
-    .module-progress-col {
-      min-width: 110px;
-      text-align: right;
-    }
+    .module-row:hover { background: var(--bg-card-hover); border-color: var(--accent); }
+    .module-left { display: flex; align-items: center; gap: 0.95rem; min-width: 0; flex: 1 1 220px; }
+    .module-left > div:last-child { min-width: 0; flex: 1; }
+    .module-progress-col { min-width: 110px; text-align: right; }
     .num-badge {
       width: 44px;
       height: 44px;
@@ -433,55 +298,16 @@
       place-items: center;
       flex-shrink: 0;
     }
-    .module-title {
-      font-weight: 700;
-      font-size: 1.01rem;
-      overflow-wrap: anywhere;
-    }
-    .module-badges {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.4rem;
-      margin-top: 0.35rem;
-      font-size: 0.76rem;
-    }
-    .mini-tag {
-      padding: 0.14rem 0.55rem;
-      border-radius: 999px;
-      background: var(--bg);
-      border: 1px solid var(--border);
-      color: var(--text-muted);
-      max-width: 100%;
-    }
+    .module-title { font-weight: 700; font-size: 1.01rem; overflow-wrap: anywhere; }
+    .module-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.35rem; font-size: 0.76rem; }
+    .mini-tag { padding: 0.14rem 0.55rem; border-radius: 999px; background: var(--bg); border: 1px solid var(--border); color: var(--text-muted); max-width: 100%; }
     .mini-tag.done { background: var(--ok-soft); border-color: rgba(52, 211, 153, 0.4); color: var(--ok); }
     .mini-tag.new { background: var(--new-icon-soft); border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); font-weight: 600; }
 
-    /* Agenda */
-    .agenda-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.5rem;
-      margin-bottom: 1.1rem;
-      width: 100%;
-    }
-    .agenda-section {
-      margin-bottom: 1.4rem;
-      width: 100%;
-    }
-    .agenda-section-title {
-      font-size: 1.05rem;
-      font-weight: 700;
-      margin-bottom: 0.65rem;
-      display: flex;
-      align-items: center;
-      gap: 0.5rem;
-    }
-    .agenda-list {
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-      width: 100%;
-    }
+    .agenda-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem; width: 100%; }
+    .agenda-section { margin-bottom: 1.4rem; width: 100%; }
+    .agenda-section-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem; }
+    .agenda-list { display: flex; flex-direction: column; gap: 0.55rem; width: 100%; }
     .agenda-item {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -495,66 +321,18 @@
       gap: 0.75rem;
       min-width: 0;
     }
-    .agenda-item.is-past {
-      background: var(--past-bg);
-      border-color: var(--past-border);
-      border-left-color: #64748b;
-      color: var(--past-text);
-    }
-    .agenda-item.is-past .agenda-type {
-      color: #a9b8cf;
-    }
-    .agenda-item.is-next {
-      background: var(--next-bg);
-      border-color: var(--next-border);
-      border-left-color: var(--ok);
-    }
-    .agenda-item.is-milestone {
-      background: var(--milestone-bg);
-      border-color: var(--milestone-border);
-      border-left-color: #facc15;
-    }
-    .agenda-item.kind-autonomie {
-      background: var(--autonomie-bg);
-      border-color: var(--autonomie-border);
-      border-left-color: var(--autonomie-accent);
-    }
-    .agenda-item.kind-conge {
-      background: var(--conge-bg);
-      border-color: var(--conge-border);
-      border-left-color: var(--conge-accent);
-    }
-    .agenda-item.has-modif {
-      border-color: rgba(245, 158, 11, 0.55);
-    }
-    .agenda-badge.kind-tag-autonomie {
-      border-color: rgba(45, 212, 191, 0.55);
-      color: var(--autonomie-text);
-      background: rgba(45, 212, 191, 0.14);
-    }
-    .agenda-badge.kind-tag-conge {
-      border-color: rgba(244, 114, 182, 0.55);
-      color: var(--conge-text);
-      background: rgba(244, 114, 182, 0.15);
-    }
-    .agenda-badge.modif-tag {
-      border-color: rgba(245, 158, 11, 0.7);
-      color: #fbbf24;
-      background: rgba(245, 158, 11, 0.16);
-    }
-    .agenda-badge.modif-tag.is-annule {
-      border-color: rgba(248, 113, 113, 0.72);
-      color: #fca5a5;
-      background: rgba(248, 113, 113, 0.17);
-    }
-    .agenda-main {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.75rem;
-      min-width: 0;
-      flex: 1 1 260px;
-    }
+    .agenda-item.is-past { background: var(--past-bg); border-color: var(--past-border); border-left-color: #64748b; color: var(--past-text); }
+    .agenda-item.is-past .agenda-type { color: #a9b8cf; }
+    .agenda-item.is-next { background: var(--next-bg); border-color: var(--next-border); border-left-color: var(--ok); }
+    .agenda-item.is-milestone { background: var(--milestone-bg); border-color: var(--milestone-border); border-left-color: #facc15; }
+    .agenda-item.kind-autonomie { background: var(--autonomie-bg); border-color: var(--autonomie-border); border-left-color: var(--autonomie-accent); }
+    .agenda-item.kind-conge { background: var(--conge-bg); border-color: var(--conge-border); border-left-color: var(--conge-accent); }
+    .agenda-item.has-modif { border-color: rgba(245, 158, 11, 0.55); }
+    .agenda-badge.kind-tag-autonomie { border-color: rgba(45, 212, 191, 0.55); color: var(--autonomie-text); background: rgba(45, 212, 191, 0.14); }
+    .agenda-badge.kind-tag-conge { border-color: rgba(244, 114, 182, 0.55); color: var(--conge-text); background: rgba(244, 114, 182, 0.15); }
+    .agenda-badge.modif-tag { border-color: rgba(245, 158, 11, 0.7); color: #fbbf24; background: rgba(245, 158, 11, 0.16); }
+    .agenda-badge.modif-tag.is-annule { border-color: rgba(248, 113, 113, 0.72); color: #fca5a5; background: rgba(248, 113, 113, 0.17); }
+    .agenda-main { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; min-width: 0; flex: 1 1 260px; }
     .agenda-date {
       font-variant-numeric: tabular-nums;
       font-weight: 700;
@@ -565,26 +343,10 @@
       border: 1px solid rgba(255, 255, 255, 0.08);
       white-space: nowrap;
     }
-    .agenda-type {
-      font-weight: 700;
-      font-size: 0.98rem;
-      overflow-wrap: anywhere;
-    }
-    .agenda-prof {
-      font-size: 0.85rem;
-      color: var(--text-muted);
-      overflow-wrap: anywhere;
-    }
-    .agenda-item.is-past .agenda-prof {
-      color: #7c8da8;
-    }
-    .agenda-meta {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.45rem;
-      min-width: 0;
-    }
+    .agenda-type { font-weight: 700; font-size: 0.98rem; overflow-wrap: anywhere; }
+    .agenda-prof { font-size: 0.85rem; color: var(--text-muted); overflow-wrap: anywhere; }
+    .agenda-item.is-past .agenda-prof { color: #7c8da8; }
+    .agenda-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; min-width: 0; }
     .agenda-badge {
       display: inline-flex;
       align-items: center;
@@ -598,92 +360,22 @@
       color: var(--text);
       white-space: nowrap;
     }
-    .agenda-badge.mod-presentiel {
-      border-color: rgba(56, 189, 248, 0.4);
-      color: #7dd3fc;
-      background: rgba(56, 189, 248, 0.12);
-    }
-    .agenda-badge.mod-distanciel {
-      border-color: rgba(167, 139, 250, 0.45);
-      color: #c4b5fd;
-      background: rgba(167, 139, 250, 0.12);
-    }
-    .agenda-badge.mod-conge {
-      border-color: rgba(148, 163, 184, 0.4);
-      color: #cbd5e1;
-      background: rgba(148, 163, 184, 0.14);
-    }
-    .agenda-badge.status-next {
-      border-color: var(--ok);
-      color: var(--ok);
-      background: var(--ok-soft);
-    }
-    .agenda-badge.milestone-tag {
-      border-color: rgba(250, 204, 21, 0.65);
-      color: var(--milestone-text);
-      background: rgba(250, 204, 21, 0.16);
-    }
+    .agenda-badge.mod-presentiel { border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; background: rgba(56, 189, 248, 0.12); }
+    .agenda-badge.mod-distanciel { border-color: rgba(167, 139, 250, 0.45); color: #c4b5fd; background: rgba(167, 139, 250, 0.12); }
+    .agenda-badge.mod-conge { border-color: rgba(148, 163, 184, 0.4); color: #cbd5e1; background: rgba(148, 163, 184, 0.14); }
+    .agenda-badge.status-next { border-color: var(--ok); color: var(--ok); background: var(--ok-soft); }
+    .agenda-badge.milestone-tag { border-color: rgba(250, 204, 21, 0.65); color: var(--milestone-text); background: rgba(250, 204, 21, 0.16); }
 
-    .lex-card-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: baseline;
-      gap: 0.4rem;
-      margin-bottom: 0.35rem;
-      min-width: 0;
-    }
-    .lex-card-term {
-      color: var(--accent);
-      font-size: 1rem;
-      min-width: 0;
-      overflow-wrap: anywhere;
-    }
-    .lex-loc-badge {
-      border-radius: 6px;
-      padding: 0.16rem 0.52rem;
-      font-size: 0.74rem;
-      display: inline-block;
-      max-width: 100%;
-      overflow-wrap: anywhere;
-    }
+    .lex-card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.4rem; margin-bottom: 0.35rem; min-width: 0; }
+    .lex-card-term { color: var(--accent); font-size: 1rem; min-width: 0; overflow-wrap: anywhere; }
+    .lex-loc-badge { border-radius: 6px; padding: 0.16rem 0.52rem; font-size: 0.74rem; display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
 
-    /* Tabs inside module */
-    .tabs {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.55rem;
-      margin-bottom: 1.3rem;
-      border-bottom: 1px solid var(--border);
-      padding-bottom: 0.85rem;
-      width: 100%;
-    }
+    .tabs { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.3rem; border-bottom: 1px solid var(--border); padding-bottom: 0.85rem; width: 100%; }
 
-    /* Course content + hover tooltip exclusively in course summaries */
-    .section-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.2rem;
-      margin-bottom: 0.95rem;
-      width: 100%;
-      min-width: 0;
-    }
-    .section-card h3 {
-      font-size: 1.04rem;
-      margin-bottom: 0.7rem;
-      color: #fff;
-    }
-    .section-card ul {
-      padding-left: 1.2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.52rem;
-    }
-    .section-card li,
-    .section-card p {
-      overflow-wrap: anywhere;
-    }
+    .section-card { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.2rem; margin-bottom: 0.95rem; width: 100%; min-width: 0; }
+    .section-card h3 { font-size: 1.04rem; margin-bottom: 0.7rem; color: #fff; }
+    .section-card ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.52rem; }
+    .section-card li, .section-card p { overflow-wrap: anywhere; }
     .concept-hover {
       position: relative;
       display: inline;
@@ -695,9 +387,7 @@
       font-weight: 600;
       cursor: help;
     }
-    .concept-hover:hover {
-      background: rgba(56, 189, 248, 0.24);
-    }
+    .concept-hover:hover { background: rgba(56, 189, 248, 0.24); }
     .hover-popover {
       position: fixed;
       z-index: 150;
@@ -710,44 +400,13 @@
       pointer-events: none;
       display: none;
     }
-    .hover-popover.visible {
-      display: block;
-    }
-    .hover-popover-title {
-      font-weight: 700;
-      font-size: 0.92rem;
-      color: var(--accent);
-      margin-bottom: 0.25rem;
-    }
-    .hover-popover-def {
-      font-size: 0.84rem;
-      color: var(--text);
-      line-height: 1.45;
-    }
-    .hover-popover-src {
-      margin-top: 0.45rem;
-      font-size: 0.74rem;
-      color: var(--text-muted);
-    }
+    .hover-popover.visible { display: block; }
+    .hover-popover-title { font-weight: 700; font-size: 0.92rem; color: var(--accent); margin-bottom: 0.25rem; }
+    .hover-popover-def { font-size: 0.84rem; color: var(--text); line-height: 1.45; }
+    .hover-popover-src { margin-top: 0.45rem; font-size: 0.74rem; color: var(--text-muted); }
 
-    /* Vignette intégrée dans le résumé */
-    .sketchnote-box {
-      margin-top: 1rem;
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.85rem;
-      width: 100%;
-      min-width: 0;
-    }
-    .sketchnote-head {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: space-between;
-      align-items: center;
-      gap: 0.5rem;
-      margin-bottom: 0.35rem;
-    }
+    .sketchnote-box { margin-top: 1rem; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.85rem; width: 100%; min-width: 0; }
+    .sketchnote-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; }
     .zoom-hint {
       font-size: 0.74rem;
       color: var(--accent);
@@ -757,51 +416,12 @@
       border-radius: 999px;
       white-space: nowrap;
     }
-    .sketchnote-box img {
-      max-width: 100%;
-      max-height: 220px;
-      width: 100%;
-      object-fit: contain;
-      display: block;
-      margin: 0.45rem auto 0;
-      border-radius: 8px;
-      cursor: zoom-in;
-      background: #fff;
-      padding: 0.35rem;
-    }
-    .sketchnote-caption {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      margin-top: 0.55rem;
-    }
+    .sketchnote-box img { max-width: 100%; max-height: 220px; width: 100%; object-fit: contain; display: block; margin: 0.45rem auto 0; border-radius: 8px; cursor: zoom-in; background: #fff; padding: 0.35rem; }
+    .sketchnote-caption { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.55rem; }
 
-    /* Vue "Le cours en image" (Global + Grille de mini-vignettes) */
-    .visual-hero-card {
-      background: var(--bg-card);
-      border: 1px solid var(--accent);
-      border-radius: var(--radius);
-      padding: 1.15rem;
-      margin-bottom: 1.15rem;
-      width: 100%;
-      min-width: 0;
-    }
-    .visual-hero-card img {
-      width: 100%;
-      max-height: 420px;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 10px;
-      padding: 0.45rem;
-      margin: 0.65rem 0;
-      cursor: zoom-in;
-      display: block;
-    }
-    .visual-grid {
-      display: grid;
-      grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr));
-      gap: 0.9rem;
-      width: 100%;
-    }
+    .visual-hero-card { background: var(--bg-card); border: 1px solid var(--accent); border-radius: var(--radius); padding: 1.15rem; margin-bottom: 1.15rem; width: 100%; min-width: 0; }
+    .visual-hero-card img { width: 100%; max-height: 420px; object-fit: contain; background: #fff; border-radius: 10px; padding: 0.45rem; margin: 0.65rem 0; cursor: zoom-in; display: block; }
+    .visual-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 0.9rem; width: 100%; }
     .visual-thumb-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -814,47 +434,13 @@
       min-width: 0;
       transition: border-color 0.15s, transform 0.12s, background 0.15s;
     }
-    .visual-thumb-card:hover {
-      background: var(--bg-card-hover);
-      border-color: var(--accent);
-      transform: translateY(-2px);
-    }
-    .visual-thumb-card img {
-      width: 100%;
-      height: 155px;
-      object-fit: contain;
-      background: #fff;
-      border-radius: 8px;
-      padding: 0.3rem;
-      display: block;
-    }
-    .visual-thumb-sec {
-      font-size: 0.72rem;
-      text-transform: uppercase;
-      letter-spacing: 0.05em;
-      color: var(--accent);
-      font-weight: 700;
-    }
-    .visual-thumb-title {
-      font-size: 0.94rem;
-      font-weight: 700;
-      line-height: 1.3;
-    }
-    .visual-thumb-leg {
-      font-size: 0.8rem;
-      color: var(--text-muted);
-      line-height: 1.4;
-    }
+    .visual-thumb-card:hover { background: var(--bg-card-hover); border-color: var(--accent); transform: translateY(-2px); }
+    .visual-thumb-card img { width: 100%; height: 155px; object-fit: contain; background: #fff; border-radius: 8px; padding: 0.3rem; display: block; }
+    .visual-thumb-sec { font-size: 0.72rem; text-transform: uppercase; letter-spacing: 0.05em; color: var(--accent); font-weight: 700; }
+    .visual-thumb-title { font-size: 0.94rem; font-weight: 700; line-height: 1.3; }
+    .visual-thumb-leg { font-size: 0.8rem; color: var(--text-muted); line-height: 1.4; }
 
-    /* Flashcards */
-    .fc-wrap {
-      width: 100%;
-      max-width: 640px;
-      margin: 0 auto;
-      display: flex;
-      flex-direction: column;
-      gap: 1rem;
-    }
+    .fc-wrap { width: 100%; max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
     .fc-card {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -870,178 +456,36 @@
       user-select: none;
       width: 100%;
     }
-    .fc-type {
-      font-size: 0.75rem;
-      text-transform: uppercase;
-      letter-spacing: 0.06em;
-      color: var(--text-muted);
-      margin-bottom: 0.75rem;
-    }
+    .fc-type { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 0.75rem; }
     .fc-text { font-size: 1.1rem; font-weight: 600; overflow-wrap: anywhere; }
-    .fc-answer {
-      margin-top: 1.1rem;
-      padding-top: 1rem;
-      border-top: 1px solid var(--border);
-      color: var(--ok);
-      font-size: 0.98rem;
-      overflow-wrap: anywhere;
-    }
-    .cloze-blank {
-      background: var(--accent-soft);
-      border: 1px dashed var(--accent);
-      color: var(--accent);
-      padding: 0.1rem 0.55rem;
-      border-radius: 6px;
-    }
-    .cloze-revealed {
-      background: var(--ok-soft);
-      border: 1px solid var(--ok);
-      color: var(--ok);
-      padding: 0.1rem 0.55rem;
-      border-radius: 6px;
-      font-weight: 700;
-    }
-    .fc-controls {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: center;
-      gap: 0.65rem;
-    }
+    .fc-answer { margin-top: 1.1rem; padding-top: 1rem; border-top: 1px solid var(--border); color: var(--ok); font-size: 0.98rem; overflow-wrap: anywhere; }
+    .cloze-blank { background: var(--accent-soft); border: 1px dashed var(--accent); color: var(--accent); padding: 0.1rem 0.55rem; border-radius: 6px; }
+    .cloze-revealed { background: var(--ok-soft); border: 1px solid var(--ok); color: var(--ok); padding: 0.1rem 0.55rem; border-radius: 6px; font-weight: 700; }
+    .fc-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; }
 
-    /* Quiz */
-    .quiz-q {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.2rem;
-      margin-bottom: 0.95rem;
-      width: 100%;
-      min-width: 0;
-    }
-    .quiz-options {
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-      margin-top: 0.8rem;
-    }
-    .opt-btn {
-      text-align: left;
-      background: var(--bg-elev);
-      padding: 0.75rem 1rem;
-      width: 100%;
-      white-space: normal;
-      overflow-wrap: anywhere;
-    }
+    .quiz-q { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.2rem; margin-bottom: 0.95rem; width: 100%; min-width: 0; }
+    .quiz-options { display: flex; flex-direction: column; gap: 0.55rem; margin-top: 0.8rem; }
+    .opt-btn { text-align: left; background: var(--bg-elev); padding: 0.75rem 1rem; width: 100%; white-space: normal; overflow-wrap: anywhere; }
     .opt-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
     .opt-btn.wrong { background: var(--err-soft); border-color: var(--err); color: var(--err); }
-    .opt-exp {
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      margin-top: 0.3rem;
-      padding-left: 0.4rem;
-      overflow-wrap: anywhere;
-    }
+    .opt-exp { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.3rem; padding-left: 0.4rem; overflow-wrap: anywhere; }
 
-    /* Modal / Lightbox */
-    .modal-backdrop {
-      position: fixed;
-      inset: 0;
-      background: rgba(8, 10, 15, 0.84);
-      display: none;
-      place-items: center;
-      padding: 0.85rem;
-      z-index: 100;
-    }
+    .modal-backdrop { position: fixed; inset: 0; background: rgba(8, 10, 15, 0.84); display: none; place-items: center; padding: 0.85rem; z-index: 100; }
     .modal-backdrop.open { display: grid; }
-    .modal-box {
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      max-width: 880px;
-      width: 100%;
-      max-height: 92vh;
-      overflow-y: auto;
-      padding: 1.2rem;
-    }
-    .modal-box img {
-      max-width: 100%;
-      max-height: 75vh;
-      object-fit: contain;
-      border-radius: 8px;
-      background: #fff;
-      padding: 0.4rem;
-      display: block;
-      margin: 0.75rem auto;
-    }
-    .modal-actions {
-      display: flex;
-      flex-wrap: wrap;
-      justify-content: flex-end;
-      gap: 0.6rem;
-      margin-top: 1.1rem;
-    }
-    .empty-state {
-      text-align: center;
-      padding: 2rem 1rem;
-      color: var(--text-muted);
-      background: var(--bg-card);
-      border: 1px dashed var(--border);
-      border-radius: var(--radius);
-    }
+    .modal-box { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius); max-width: 880px; width: 100%; max-height: 92vh; overflow-y: auto; padding: 1.2rem; }
+    .modal-box img { max-width: 100%; max-height: 75vh; object-fit: contain; border-radius: 8px; background: #fff; padding: 0.4rem; display: block; margin: 0.75rem auto; }
+    .modal-actions { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 0.6rem; margin-top: 1.1rem; }
+    .empty-state { text-align: center; padding: 2rem 1rem; color: var(--text-muted); background: var(--bg-card); border: 1px dashed var(--border); border-radius: var(--radius); }
 
-    /* Disclaimer dépliable en fin de page */
-    footer.site-disclaimer {
-      margin-top: 2.2rem;
-      font-size: 0.84rem;
-      color: var(--text-muted);
-      width: 100%;
-    }
-    footer.site-disclaimer details {
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.65rem 0.95rem;
-      transition: border-color 0.15s;
-    }
-    footer.site-disclaimer details[open] {
-      border-color: #3a4259;
-    }
-    footer.site-disclaimer summary {
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      font-weight: 500;
-      user-select: none;
-    }
-    footer.site-disclaimer summary::-webkit-details-marker {
-      display: none;
-    }
-    footer.site-disclaimer summary::after {
-      content: "+";
-      font-size: 1.1rem;
-      line-height: 1;
-      opacity: 0.75;
-      flex-shrink: 0;
-    }
-    footer.site-disclaimer details[open] summary::after {
-      content: "−";
-    }
-    .disclaimer-body {
-      margin-top: 0.75rem;
-      padding-top: 0.75rem;
-      border-top: 1px solid var(--border);
-      line-height: 1.55;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-    }
-    .disclaimer-body strong {
-      color: var(--text);
-      font-weight: 600;
-    }
+    footer.site-disclaimer { margin-top: 2.2rem; font-size: 0.84rem; color: var(--text-muted); width: 100%; }
+    footer.site-disclaimer details { background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.65rem 0.95rem; transition: border-color 0.15s; }
+    footer.site-disclaimer details[open] { border-color: #3a4259; }
+    footer.site-disclaimer summary { cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; font-weight: 500; user-select: none; }
+    footer.site-disclaimer summary::-webkit-details-marker { display: none; }
+    footer.site-disclaimer summary::after { content: "+"; font-size: 1.1rem; line-height: 1; opacity: 0.75; flex-shrink: 0; }
+    footer.site-disclaimer details[open] summary::after { content: "−"; }
+    .disclaimer-body { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border); line-height: 1.55; display: flex; flex-direction: column; gap: 0.55rem; }
+    .disclaimer-body strong { color: var(--text); font-weight: 600; }
 
     @media (max-width: 600px) {
       .container { padding: 0.75rem 0.75rem 2.5rem; }
@@ -1111,18 +555,8 @@
       conge: `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M18 8h1a4 4 0 0 1 0 8h-1"/><path d="M2 8h16v9a4 4 0 0 1-4 4H6a4 4 0 0 1-4-4V8z"/><line x1="6" y1="1" x2="6" y2="4"/><line x1="10" y1="1" x2="10" y2="4"/><line x1="14" y1="1" x2="14" y2="4"/></svg>`
     };
 
-    const MODALITE_LABELS = {
-      presentiel: "Présentiel",
-      distanciel: "Distanciel",
-      conge: "Congé"
-    };
-
-    const MILESTONE_LABELS = {
-      start: "Start",
-      finish: "Finish",
-      evaluation: "Évaluation",
-      jury: "Jury"
-    };
+    const MODALITE_LABELS = { presentiel: "Présentiel", distanciel: "Distanciel", conge: "Congé" };
+    const MILESTONE_LABELS = { start: "Start", finish: "Finish", evaluation: "Évaluation", jury: "Jury" };
 
     const TILE_BASES = {
       "geop-gop": "assets/tiles/gestion-projet",
@@ -1282,9 +716,7 @@
         .sort((a, b) => (a._ms - b._ms) || (a._idx - b._idx));
 
       const currentOrNext = items.find(it => it._timeStatus === "today" || it._timeStatus === "upcoming");
-      if (currentOrNext) {
-        currentOrNext.isNextOrCurrent = true;
-      }
+      if (currentOrNext) currentOrNext.isNextOrCurrent = true;
 
       return items;
     }
@@ -1312,9 +744,7 @@
 
     window.addEventListener("scroll", hideHoverPopover, { passive: true });
     document.addEventListener("touchstart", (e) => {
-      if (!e.target.closest(".concept-hover")) {
-        hideHoverPopover();
-      }
+      if (!e.target.closest(".concept-hover")) hideHoverPopover();
     }, { passive: true });
 
     function loadProgress() {
@@ -1347,9 +777,7 @@
     function resetModuleProgress(modId) {
       const prog = loadProgress();
       delete prog.modules[modId];
-      if (prog.lastModule && prog.lastModule.id === modId) {
-        prog.lastModule = null;
-      }
+      if (prog.lastModule && prog.lastModule.id === modId) prog.lastModule = null;
       saveProgress(prog);
       if (state.view === "module" && state.moduleMeta && state.moduleMeta.id === modId) {
         state.fcIndex = 0;
@@ -1363,12 +791,8 @@
     function resetCategoryProgress(cat) {
       const prog = loadProgress();
       const modIds = (cat.modules || []).map(m => m.id);
-      modIds.forEach(id => {
-        delete prog.modules[id];
-      });
-      if (prog.lastModule && modIds.includes(prog.lastModule.id)) {
-        prog.lastModule = null;
-      }
+      modIds.forEach(id => { delete prog.modules[id]; });
+      if (prog.lastModule && modIds.includes(prog.lastModule.id)) prog.lastModule = null;
       saveProgress(prog);
       render();
     }
@@ -1416,12 +840,8 @@
     function calcModulePercent(mp) {
       let score = 0;
       if (mp.read) score += 25;
-      if (mp.fcTotal && mp.fcTotal > 0) {
-        score += Math.round((mp.fcMastered.length / mp.fcTotal) * 35);
-      }
-      if (mp.quizBest !== null && mp.quizTotal > 0) {
-        score += Math.round((mp.quizBest / mp.quizTotal) * 40);
-      }
+      if (mp.fcTotal && mp.fcTotal > 0) score += Math.round((mp.fcMastered.length / mp.fcTotal) * 35);
+      if (mp.quizBest !== null && mp.quizTotal > 0) score += Math.round((mp.quizBest / mp.quizTotal) * 40);
       return Math.min(100, score);
     }
 
@@ -1519,9 +939,7 @@
           sourceLabel: state.moduleData ? `${state.moduleData.categorie.nom} • ${state.moduleMeta.numero}` : ""
         };
       }
-      if (state.globalConcepts[cleaned]) {
-        return state.globalConcepts[cleaned];
-      }
+      if (state.globalConcepts[cleaned]) return state.globalConcepts[cleaned];
       return null;
     }
 
@@ -1580,9 +998,7 @@
           const inConcepts = cached && (cached.resume?.concepts || []).some(c =>
             (c.terme || "").toLowerCase().includes(q) || (c.definition || "").toLowerCase().includes(q)
           );
-          if (inTitle || inConcepts) {
-            results.push({ cat, mod: m, matchType: inTitle ? "Module" : "Concept" });
-          }
+          if (inTitle || inConcepts) results.push({ cat, mod: m, matchType: inTitle ? "Module" : "Concept" });
         });
       });
       return results;
@@ -1643,8 +1059,7 @@
         const unseenInCat = mods.filter(m => !prog.seenModules.includes(m.id)).length;
         const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0
           ? cat.keywords.join(" · ")
-          : (cat.description || "").replace(/
-+/g, " · ");
+          : (cat.description || "").replace(/\n+/g, " · ");
 
         return `
           <div class="pack-card" data-cat="${cat.slug}">
@@ -1731,16 +1146,8 @@
       }
 
       document.getElementById("open-challenge-btn").addEventListener("click", startChallenge);
-
-      document.getElementById("open-lexique-btn").addEventListener("click", () => {
-        state.view = "lexique";
-        render();
-      });
-
-      document.getElementById("open-agenda-btn").addEventListener("click", () => {
-        state.view = "agenda";
-        render();
-      });
+      document.getElementById("open-lexique-btn").addEventListener("click", () => { state.view = "lexique"; render(); });
+      document.getElementById("open-agenda-btn").addEventListener("click", () => { state.view = "agenda"; render(); });
     }
 
     function renderAgendaItemHtml(item) {
@@ -1769,19 +1176,15 @@
       const modifBadge = hasModif
         ? `<span class="agenda-badge modif-tag ${isAnnule ? "is-annule" : ""}">⚠ ${item.modifLabel || "Attention modif"}</span>`
         : "";
-
       const kindPermanentBadge = isConge
         ? `<span class="agenda-badge kind-tag-conge">Congé</span>`
         : (isAutonomie ? `<span class="agenda-badge kind-tag-autonomie">Autonomie</span>` : "");
-
       const statusBadge = isNext
         ? `<span class="agenda-badge status-next">${item._timeStatus === "today" ? "En cours" : "Next one"}</span>`
         : "";
-
       const milestoneBadge = hasMilestone
         ? `<span class="agenda-badge milestone-tag">★ ${MILESTONE_LABELS[item.milestone] || item.milestone}</span>`
         : "";
-
       const modBadge = modLabel
         ? `<span class="agenda-badge mod-${modKey}">${modIcon}<span>${modLabel}</span></span>`
         : "";
@@ -1826,46 +1229,18 @@
       if (filter === "milestones") {
         sectionsHtml = filtered.length === 0
           ? `<div class="empty-state">Aucun jalon (milestone) trouvé.</div>`
-          : `
-            <div class="agenda-section">
-              <div class="agenda-section-title">Jalons (Start, Évaluation, Jury, Finish) (${filtered.length})</div>
-              <div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div>
-            </div>
-          `;
+          : `<div class="agenda-section"><div class="agenda-section-title">Jalons (Start, Évaluation, Jury, Finish) (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`;
       } else if (filter === "modifs") {
         sectionsHtml = filtered.length === 0
           ? `<div class="empty-state">Aucune modification d'agenda signalée.</div>`
-          : `
-            <div class="agenda-section">
-              <div class="agenda-section-title" style="color:var(--warn);">Modifications récentes d'agenda (${filtered.length})</div>
-              <div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div>
-            </div>
-          `;
+          : `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--warn);">Modifications récentes d'agenda (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`;
       } else {
         const upBlock = (filter === "all" || filter === "upcoming")
-          ? `
-            <div class="agenda-section">
-              <div class="agenda-section-title" style="color:var(--ok);">À venir / En cours (${upcomingItems.length})</div>
-              ${upcomingItems.length === 0
-                ? `<div class="empty-state">Aucune séance à venir.</div>`
-                : `<div class="agenda-list">${upcomingItems.map(renderAgendaItemHtml).join("")}</div>`
-              }
-            </div>
-          `
+          ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--ok);">À venir / En cours (${upcomingItems.length})</div>${upcomingItems.length === 0 ? `<div class="empty-state">Aucune séance à venir.</div>` : `<div class="agenda-list">${upcomingItems.map(renderAgendaItemHtml).join("")}</div>`}</div>`
           : "";
-
         const pastBlock = (filter === "all" || filter === "past")
-          ? `
-            <div class="agenda-section">
-              <div class="agenda-section-title" style="color:var(--past-text);">Passés (${pastItems.length})</div>
-              ${pastItems.length === 0
-                ? `<div class="empty-state">Aucune séance passée.</div>`
-                : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`
-              }
-            </div>
-          `
+          ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--past-text);">Passés (${pastItems.length})</div>${pastItems.length === 0 ? `<div class="empty-state">Aucune séance passée.</div>` : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`}</div>`
           : "";
-
         sectionsHtml = `${upBlock}${pastBlock}`;
       }
 
@@ -1874,7 +1249,6 @@
           <button id="back-home">← Retour à l'accueil</button>
           <span class="pill">Agenda • <strong>${allItems.length}</strong> entrées</span>
         </div>
-
         <div class="section-card" style="margin-bottom:1rem;">
           <h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Agenda de formation</h2>
           <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.85rem;">
@@ -1888,20 +1262,12 @@
             <button class="action-btn ${filter === "milestones" ? "active" : ""}" data-agf="milestones">Milestones (${allItems.filter(i => Boolean(i.milestone)).length})</button>
           </div>
         </div>
-
         ${sectionsHtml}
       `;
 
-      document.getElementById("back-home").addEventListener("click", () => {
-        state.view = "home";
-        render();
-      });
-
+      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       document.querySelectorAll("[data-agf]").forEach(btn => {
-        btn.addEventListener("click", () => {
-          state.agendaFilter = btn.dataset.agf;
-          render();
-        });
+        btn.addEventListener("click", () => { state.agendaFilter = btn.dataset.agf; render(); });
       });
     }
 
@@ -1991,17 +1357,9 @@
       `;
 
       bindTileImageFallbacks();
-
-      document.getElementById("back-home").addEventListener("click", () => {
-        state.view = "home";
-        render();
-      });
-
+      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       const resetCatBtn = document.getElementById("reset-cat-btn");
-      if (resetCatBtn) {
-        resetCatBtn.addEventListener("click", () => confirmResetCategory(cat));
-      }
-
+      if (resetCatBtn) resetCatBtn.addEventListener("click", () => confirmResetCategory(cat));
       document.querySelectorAll(".module-row").forEach(row => {
         row.addEventListener("click", () => {
           const meta = mods.find(m => m.id === row.dataset.id);
@@ -2034,22 +1392,13 @@
       };
 
       (d.sketchnotes || []).forEach(s => pushIfValid(s, s.section || ""));
-
-      const secKeys = [
-        "tldr",
-        "concepts",
-        "methodologie_et_outils",
-        "exemples_et_cas",
-        "points_de_vigilance",
-        "actions_pratiques"
-      ];
+      const secKeys = ["tldr", "concepts", "methodologie_et_outils", "exemples_et_cas", "points_de_vigilance", "actions_pratiques"];
       secKeys.forEach(key => {
         const secVisuel = d[`visuel_${key}`] || d.resume?.[`visuel_${key}`];
         if (secVisuel) pushIfValid(secVisuel, key);
         const secVisuels = d[`visuels_${key}`] || d.resume?.[`visuels_${key}`];
         if (Array.isArray(secVisuels)) secVisuels.forEach(v => pushIfValid(v, key));
       });
-
       (d.visuels || []).forEach(v => pushIfValid(v, v.section || ""));
 
       const seen = new Set();
@@ -2059,8 +1408,7 @@
         return true;
       });
 
-      const totalCount = (globalVisual ? 1 : 0) + dedupedSections.length;
-      return { globalVisual, sectionVisuals: dedupedSections, totalCount };
+      return { globalVisual, sectionVisuals: dedupedSections, totalCount: (globalVisual ? 1 : 0) + dedupedSections.length };
     }
 
     function renderVisualBoxHtml(vis) {
@@ -2079,9 +1427,7 @@
 
     function renderVisualsForSection(sectionName) {
       const { sectionVisuals } = getModuleVisuals(state.moduleData);
-      const matches = sectionVisuals.filter(s => s.section === sectionName);
-      if (matches.length === 0) return "";
-      return matches.map(renderVisualBoxHtml).join("");
+      return sectionVisuals.filter(s => s.section === sectionName).map(renderVisualBoxHtml).join("");
     }
 
     function openLightbox(src, title) {
@@ -2103,48 +1449,15 @@
       const concepts = r.concepts || [];
       const prog = loadProgress();
       const mp = getModuleProgress(prog, state.moduleMeta.id);
-
       const renderList = (items) => `<ul>${(items || []).map(i => `<li>${formatConcepts(i, concepts)}</li>`).join("")}</ul>`;
 
       return `
-        <div class="section-card">
-          <h3>L'essentiel en 3 points</h3>
-          ${renderList(r.tldr)}
-          ${renderVisualsForSection("tldr")}
-        </div>
-
-        <div class="section-card">
-          <h3>Concepts clés & Définitions</h3>
-          <ul>
-            ${concepts.map(c => `<li><strong>${c.terme}</strong> : ${formatConcepts(c.definition, concepts)}</li>`).join("")}
-          </ul>
-          ${renderVisualsForSection("concepts")}
-        </div>
-
-        <div class="section-card">
-          <h3>Méthodologie, Outils & Processus</h3>
-          ${renderList(r.methodologie_et_outils)}
-          ${renderVisualsForSection("methodologie_et_outils")}
-        </div>
-
-        <div class="section-card">
-          <h3>Exemples concrets & Cas évoqués</h3>
-          ${renderList(r.exemples_et_cas)}
-          ${renderVisualsForSection("exemples_et_cas")}
-        </div>
-
-        <div class="section-card">
-          <h3>Points de vigilance / Pièges à éviter</h3>
-          ${renderList(r.points_de_vigilance)}
-          ${renderVisualsForSection("points_de_vigilance")}
-        </div>
-
-        <div class="section-card">
-          <h3>Actions & À retenir pour la pratique</h3>
-          ${renderList(r.actions_pratiques)}
-          ${renderVisualsForSection("actions_pratiques")}
-        </div>
-
+        <div class="section-card"><h3>L'essentiel en 3 points</h3>${renderList(r.tldr)}${renderVisualsForSection("tldr")}</div>
+        <div class="section-card"><h3>Concepts clés & Définitions</h3><ul>${concepts.map(c => `<li><strong>${c.terme}</strong> : ${formatConcepts(c.definition, concepts)}</li>`).join("")}</ul>${renderVisualsForSection("concepts")}</div>
+        <div class="section-card"><h3>Méthodologie, Outils & Processus</h3>${renderList(r.methodologie_et_outils)}${renderVisualsForSection("methodologie_et_outils")}</div>
+        <div class="section-card"><h3>Exemples concrets & Cas évoqués</h3>${renderList(r.exemples_et_cas)}${renderVisualsForSection("exemples_et_cas")}</div>
+        <div class="section-card"><h3>Points de vigilance / Pièges à éviter</h3>${renderList(r.points_de_vigilance)}${renderVisualsForSection("points_de_vigilance")}</div>
+        <div class="section-card"><h3>Actions & À retenir pour la pratique</h3>${renderList(r.actions_pratiques)}${renderVisualsForSection("actions_pratiques")}</div>
         <div style="display:flex;justify-content:flex-end;margin-top:1rem;">
           <button class="${mp.read ? "ok-btn" : "primary"}" id="mark-read-btn">
             ${mp.read ? "✓ Synthèse marquée comme lue" : "Marquer ce module comme lu"}
@@ -2248,9 +1561,7 @@
     function getCurrentModuleShuffledQuiz() {
       const rawQuestions = state.moduleData.quiz || [];
       const salt = state.quizAttemptSalt || 0;
-      return rawQuestions.map((q, qi) =>
-        getShuffledQuizQuestion(q, `${state.moduleMeta.id}::${qi}::${salt}`)
-      );
+      return rawQuestions.map((q, qi) => getShuffledQuizQuestion(q, `${state.moduleMeta.id}::${qi}::${salt}`));
     }
 
     function renderQuizTab() {
@@ -2274,9 +1585,7 @@
                   else if (oi === chosen) cls += " wrong";
                 }
                 return `
-                  <button class="${cls}" data-qi="${qi}" data-oi="${oi}" ${answered ? "disabled" : ""}>
-                    ${opt}
-                  </button>
+                  <button class="${cls}" data-qi="${qi}" data-oi="${oi}" ${answered ? "disabled" : ""}>${opt}</button>
                   ${answered && (oi === q.bonne_reponse || oi === chosen) ? `<div class="opt-exp">${q.explications[oi] || ""}</div>` : ""}
                 `;
               }).join("")}
@@ -2294,34 +1603,22 @@
           <button id="quiz-reset">Recommencer</button>
         </div>
         ${qHtml}
-        ${allAnswered ? `
-          <div class="section-card" style="text-align:center;border-color:var(--accent);">
-            <h3>Résultat : ${score} / ${questions.length}</h3>
-            <p style="color:var(--text-muted);margin-top:0.35rem;">Votre meilleur score est enregistré localement.</p>
-          </div>
-        ` : ""}
+        ${allAnswered ? `<div class="section-card" style="text-align:center;border-color:var(--accent);"><h3>Résultat : ${score} / ${questions.length}</h3><p style="color:var(--text-muted);margin-top:0.35rem;">Votre meilleur score est enregistré localement.</p></div>` : ""}
       `;
     }
 
     function renderCasTab() {
       const cas = state.moduleData.etude_de_cas;
-      if (!cas) {
-        return `<div class="empty-state">Aucune étude de cas disponible pour ce module.</div>`;
-      }
-
+      if (!cas) return `<div class="empty-state">Aucune étude de cas disponible pour ce module.</div>`;
       return `
         <div class="section-card">
           <h3>Étude de cas : ${cas.titre}</h3>
           <p style="margin-bottom:0.9rem;">${cas.contexte}</p>
           <strong style="display:block;margin-bottom:0.4rem;">Questions de réflexion :</strong>
-          <ul style="margin-bottom:1rem;">
-            ${(cas.questions || []).map(q => `<li>${q}</li>`).join("")}
-          </ul>
+          <ul style="margin-bottom:1rem;">${(cas.questions || []).map(q => `<li>${q}</li>`).join("")}</ul>
           <details>
             <summary style="cursor:pointer;color:var(--accent);font-weight:600;">Afficher les pistes d'analyse</summary>
-            <ul style="margin-top:0.65rem;">
-              ${(cas.pistes_analyse || []).map(p => `<li>${p}</li>`).join("")}
-            </ul>
+            <ul style="margin-top:0.65rem;">${(cas.pistes_analyse || []).map(p => `<li>${p}</li>`).join("")}</ul>
           </details>
         </div>
       `;
@@ -2392,15 +1689,10 @@
       });
 
       const resetModBtn = document.getElementById("reset-mod-btn");
-      if (resetModBtn) {
-        resetModBtn.addEventListener("click", () => confirmResetModule(m));
-      }
+      if (resetModBtn) resetModBtn.addEventListener("click", () => confirmResetModule(m));
 
       document.querySelectorAll(".tabs .action-btn").forEach(btn => {
-        btn.addEventListener("click", () => {
-          state.tab = btn.dataset.tab;
-          render();
-        });
+        btn.addEventListener("click", () => { state.tab = btn.dataset.tab; render(); });
       });
 
       if (state.tab === "cours" || state.tab === "visuels") {
@@ -2434,7 +1726,7 @@
           const mprog = getModuleProgress(p, m.id);
           const ordered = [
             ...cards.filter(c => !mprog.fcMastered.includes(c.id)),
-            ...cards.filter(c => mp.fcMastered.includes(c.id))
+            ...cards.filter(c => mprog.fcMastered.includes(c.id))
           ];
           const current = ordered[state.fcIndex % ordered.length];
 
@@ -2554,12 +1846,7 @@
         </div>
         <h2 style="margin-bottom:1rem;">Défi Quiz transverse</h2>
         ${qHtml}
-        ${allAnswered ? `
-          <div class="section-card" style="text-align:center;border-color:var(--accent);">
-            <h3>Résultat du défi : ${score} / ${pool.length}</h3>
-            <p style="color:var(--text-muted);margin-top:0.35rem;">Relancez un nouveau tirage pour tester d'autres notions.</p>
-          </div>
-        ` : ""}
+        ${allAnswered ? `<div class="section-card" style="text-align:center;border-color:var(--accent);"><h3>Résultat du défi : ${score} / ${pool.length}</h3><p style="color:var(--text-muted);margin-top:0.35rem;">Relancez un nouveau tirage pour tester d'autres notions.</p></div>` : ""}
       `;
 
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
@@ -2648,10 +1935,7 @@
         <div id="lexique-results">${renderLexiqueList(state.lexiqueQuery, state.lexiqueCat)}</div>
       `;
 
-      document.getElementById("back-home").addEventListener("click", () => {
-        state.view = "home";
-        render();
-      });
+      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
 
       const searchEl = document.getElementById("lexique-search");
       const filterEl = document.getElementById("lexique-cat-filter");
@@ -2705,3 +1989,4 @@
   </script>
 </body>
 </html>
+```[cite: 4, 5]
