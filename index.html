@@ -3,23 +3,23 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>COMPAS CDP — La boussole du Chef de Projet</title>
+  <title>COMPASS CDP — La boussole du Chef de Projet</title>
   <meta name="description" content="La boussole du Chef de Projet" />
 
   <!-- Open Graph / WhatsApp / Réseaux sociaux -->
   <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="COMPAS CDP" />
-  <meta property="og:title" content="COMPAS CDP" />
+  <meta property="og:site_name" content="COMPASS CDP" />
+  <meta property="og:title" content="COMPASS CDP" />
   <meta property="og:description" content="La boussole du Chef de Projet" />
   <meta property="og:image" content="https://nicolas-h-cdp.github.io/RCDPLLV/og-icon.png" />
   <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="512" />
   <meta property="og:image:height" content="512" />
-  <meta property="og:image:alt" content="Icône boussole COMPAS CDP" />
+  <meta property="og:image:alt" content="Icône boussole COMPASS CDP" />
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="COMPAS CDP" />
+  <meta name="twitter:title" content="COMPASS CDP" />
   <meta name="twitter:description" content="La boussole du Chef de Projet" />
   <meta name="twitter:image" content="https://nicolas-h-cdp.github.io/RCDPLLV/og-icon.png" />
 
@@ -1059,9 +1059,9 @@
   <div class="container">
     <header class="topbar">
       <div class="brand" id="home-btn" title="Retour à l'accueil">
-        <img class="pack-icon-img" id="brand-logo-img" src="icon.PNG" alt="Icône COMPAS CDP" onerror="if(this.dataset.fb!=='1'){this.dataset.fb='1';this.src='og-icon.png';}else{this.outerHTML='<div class=&quot;brand-logo&quot; aria-hidden=&quot;true&quot;><svg width=&quot;22&quot; height=&quot;22&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.9&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;9&quot;/><polygon points=&quot;15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5&quot;/></svg></div>';}" />
+        <img class="pack-icon-img" id="brand-logo-img" src="icon.PNG" alt="Icône boussole COMPASS CDP" onerror="if(this.dataset.fb!=='1'){this.dataset.fb='1';this.src='og-icon.png';}else{this.outerHTML='<div class=&quot;brand-logo&quot; aria-hidden=&quot;true&quot;><svg width=&quot;22&quot; height=&quot;22&quot; viewBox=&quot;0 0 24 24&quot; fill=&quot;none&quot; stroke=&quot;currentColor&quot; stroke-width=&quot;1.9&quot; stroke-linecap=&quot;round&quot; stroke-linejoin=&quot;round&quot;><circle cx=&quot;12&quot; cy=&quot;12&quot; r=&quot;9&quot;/><polygon points=&quot;15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5&quot;/></svg></div>';}" />
         <div>
-          <div class="brand-title" id="brand-title">COMPAS CDP</div>
+          <div class="brand-title" id="brand-title">COMPASS CDP</div>
           <div class="brand-sub" id="brand-sub">La boussole du Chef de Projet</div>
         </div>
       </div>
@@ -1073,11 +1073,11 @@
     <footer class="site-disclaimer" aria-label="Mentions et limites d'utilisation">
       <details>
         <summary>
-          <span>Notes &amp; limites d’usage — synthèse assistée par IA (à croiser avec vos propres notes et supports officiels)</span>
+          <span>Notes &amp; limites d’usage du site COMPASS CDP</span>
         </summary>
         <div class="disclaimer-body">
           <p>
-            <strong>COMPAS CDP</strong> est un espace de révision élaboré à partir de notes de cours personnelles,
+            <strong>COMPASS CDP</strong> est un espace de révision élaboré à partir de notes de cours personnelles,
             synthétisées et structurées avec l’assistance d’une IA. Il représente <strong>une approche parmi d’autres</strong>
             pour aborder le programme et organiser ses révisions, et ne remplace ni les supports officiels ni le cadre
             pédagogique de la formation.
@@ -1643,7 +1643,8 @@
         const unseenInCat = mods.filter(m => !prog.seenModules.includes(m.id)).length;
         const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0
           ? cat.keywords.join(" · ")
-          : (cat.description || "").replace(/\n+/g, " · ");
+          : (cat.description || "").replace(/
++/g, " · ");
 
         return `
           <div class="pack-card" data-cat="${cat.slug}">
@@ -2681,7 +2682,7 @@
         const res = await fetch("manifest.json?v=" + Date.now(), { cache: "no-store" });
         if (!res.ok) throw new Error("manifest.json introuvable");
         state.manifest = await res.json();
-        const appTitle = state.manifest?.titre || "COMPAS CDP";
+        const appTitle = state.manifest?.titre || "COMPASS CDP";
         const appSubTitle = state.manifest?.sousTitre || "La boussole du Chef de Projet";
         document.title = `${appTitle} — ${appSubTitle}`;
         const brandTitleEl = document.getElementById("brand-title");
