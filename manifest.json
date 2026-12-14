@@ -293,6 +293,18 @@
           "numero": "04",
           "titre": "Distinguer les personnes, créer un avatar et mettre en volume en sketchnoting",
           "file": "data/soft-skills-com/04-distinguer-les-personnes-creer-un-avatar-et-mettre-en-volume-en-sketchnoting.json"
+        },
+        {
+          "id": "soft-05",
+          "numero": "05",
+          "titre": "Facilitation visuelle : pictogrammes, métaphores et animation de réunion",
+          "file": "data/soft-skills-com/05-facilitation-visuelle-pictogrammes-metaphores-et-animation-de-reunion.json"
+        },
+        {
+          "id": "soft-06",
+          "numero": "06",
+          "titre": "Avatars stylisés, typographie et grammaire de planche en facilitation visuelle",
+          "file": "data/soft-skills-com/06-avatars-stylises-typographie-et-grammaire-de-planche-en-facilitation-visuelle.json"
         }
       ]
     },

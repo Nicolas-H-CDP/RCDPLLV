@@ -1,0 +1,241 @@
+{
+  "id": "soft-05",
+  "numero": "05",
+  "titre": "Facilitation visuelle : pictogrammes, métaphores et animation de réunion",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "Exprimer l'implicite et l'abstrait : Le [[Photolangage]] et les métaphores visuelles aident les participants (y compris les plus réservés) à formuler des ressentis, des tensions d'équipe ou des concepts abstraits sans passer uniquement par un discours direct.",
+      "Privilégier la clarté 2D en direct : En réunion, le dessin sert à structurer et faire visualiser l'échange en temps réel (avec [[Double codage]]), en restant simple, en 2D, sans surcharge ni coloriage chronophage.",
+      "Distinguer les rôles et les nuances de sens : Clarifier les rôles d'animation ([[Facilitateur]], [[Scribe]], [[Timekeeper]]) et adapter le pictogramme au contexte précis (ex. un type d'achat, de réunion ou de solitude)."
+    ],
+    "concepts": [
+      {
+        "terme": "Photolangage",
+        "definition": "Technique d'animation visuelle reposant sur des cartes (illustrations ou photographies, comme le jeu Dixit) choisies par les participants pour répondre à une question ouverte, exprimer un ressenti, une humeur d'équipe, un feedback ou lancer un brainstorming. La pertinence repose avant tout sur la formulation de la question."
+      },
+      {
+        "terme": "Facilitation visuelle",
+        "definition": "Usage du dessin et de schémas simples en direct pendant une réunion pour poser un repère commun, maintenir l'engagement des participants (éviter l'évasion vers les écrans) et faire émerger des échanges collectifs."
+      },
+      {
+        "terme": "Double codage",
+        "definition": "Association d'un repère visuel (pictogramme ou croquis) et du mot correspondant afin de renforcer la compréhension immédiate et la mémorisation."
+      },
+      {
+        "terme": "Métaphore visuelle",
+        "definition": "Représentation symbolique ou analogique utilisée pour matérialiser un concept abstrait ou un sujet sensible (ex. illustrer un blocage, une évolution ou un rapport de force) afin d'en faire un objet de discussion partagé."
+      },
+      {
+        "terme": "Facilitateur",
+        "definition": "Personne qui guide le cadre et le processus de l'échange avec neutralité, sans imposer ses propres réponses ni orienter artificiellement le résultat."
+      },
+      {
+        "terme": "Scribe",
+        "definition": "Rôle consistant à capter et organiser visuellement les idées, mots-clés ou schémas au fil de la discussion (pouvant être assuré par une autre personne ou combiné avec l'animation selon le contexte)."
+      },
+      {
+        "terme": "Timekeeper",
+        "definition": "Rôle chargé du suivi du temps et du rythme des séquences afin de maintenir le cadre de la réunion."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Démarrage et recueil de ressentis par [[Photolangage]] — Étape 1 (Poser une intention claire) : Formuler une ou deux questions ciblées (ex. état d'esprit du matin, ressenti sur une séance précédente) ; c'est la question qui oriente l'usage des cartes.",
+      "Démarrage et recueil de ressentis par [[Photolangage]] — Étape 2 (Permettre le choix partagé) : Inviter chacun à repérer visuellement une ou plusieurs cartes sans accaparer physiquement la carte si d'autres participants souhaitent s'appuyer sur la même image.",
+      "Démarrage et recueil de ressentis par [[Photolangage]] — Étape 3 (Faire émerger le sens) : Laisser chaque personne expliquer le lien entre l'image (ou ses détails) et son vécu, créant un espace d'expression accessible même aux profils plus discrets.",
+      "Rôles en réunion et jeu de rôle : Articuler [[Facilitateur]], [[Scribe]] et [[Timekeeper]] pour soutenir la dynamique collective, notamment lors de mises en situation actives (ex. jeu de rôle autour du Mind mapping).",
+      "Règles du Picto challenge en 2D : Travailler en 2D à partir de formes géométriques de base fermées et de traits nets plutôt que de chercher le réalisme ; appliquer systématiquement le [[Double codage]].",
+      "Couleur, ombrage et transformation : Utiliser la couleur à l'intérieur pour donner du volume ou du relief, et le gris à l'extérieur pour créer l'ombre portée ou détacher l'avant-plan de l'arrière-plan (sans « colorier » l'ensemble) ; transformer un essai maladroit plutôt que de le barrer.",
+      "Traduire un concept abstrait en [[Métaphore visuelle]] (2 temps) : (1) Questionner l'évocation (« À quoi cela me fait-il penser ? ») puis (2) Vérifier la faisabilité (« Qu'est-ce que j'imagine savoir représenter simplement en direct ? »), en explorant trois axes (ex. pour le vent : Mythologie avec Éole/nuage qui souffle, Nature avec feuilles/vagues/tornade, Outils et objets avec éolienne/manche à air/voilier)."
+    ],
+    "exemples_et_cas": [
+      "Pictogrammes d'objets, de personnages et d'actions : Bouteille, voilier, personne qui réfléchit (buste ou personnage entier, référence au Penseur de Rodin), fleur, pompier (casque, bandes sur la tenue, lance d'incendie), lampe de chevet allumée, cadeau, éolienne (attention au nombre de pales pour rester lisible) et éléphant (évoquant aussi la métaphore de l'éléphant en réunion).",
+      "Achats (nuances de contexte) : Caddie (courses quotidiennes / pouvoir d'achat), sacs de shopping (achats compulsifs ou plaisir) versus billets, pièces, caisse ou panier d'achat (contexte professionnel / entreprise).",
+      "Réunion (dynamique et posture) : Personnes autour d'une table ronde ou d'un cercle (égalité et participation) versus configuration hiérarchique (« réunion avec le boss »), illustrant l'écart entre imposition et facilitation.",
+      "Développement : Croissance progressive (graine qui germe et devient plante, évolution illustrée par des étapes ou des flèches), à adapter selon qu'il s'agit de développement personnel, économique ou organisationnel.",
+      "Solitude : Personne isolée sur un rocher ou une île (solitude choisie ou subie, référence à Seul au monde) versus personne isolée au milieu d'un groupe ou d'une foule.",
+      "Liberté : Chaînes brisées, oiseau ou cage ouverte avec envol, ou personnage qui s'affranchit ; la statue de la Liberté est une piste délicate à rendre lisible rapidement en croquis (risque de confusion avec une couronne de roi si le cadrage n'est pas explicite)."
+    ],
+    "points_de_vigilance": [
+      "Confondre l'objet et le concept : Si l'on dessine une éolienne ou un ventilateur pour parler du vent ou de l'énergie, veiller à ce que le propos reste centré sur le concept visé et non sur l'objet lui-même.",
+      "Surcharger ou ralentir le tracé en direct : Trop de détails, la 3D complexe ou des marqueurs trop épais sur une petite zone créent des « pâtés », allongent l'exécution devant le public et font perdre l'attention.",
+      "Utiliser des symboles ambigus sans précaution : Un même motif peut renvoyer à une autre idée (ex. une colombe évoquant la paix plutôt que la liberté, ou une couronne plutôt que la statue de la Liberté) ; vérifier que le visuel reste immédiatement compréhensible.",
+      "Imposer au lieu de faciliter : En animation de réunion, guider le processus sans forcer les participants à valider une réponse préformatée."
+    ],
+    "actions_pratiques": [
+      "Constituer une banque personnelle de pictogrammes 2D sur des notions récurrentes en réunion (réunion, décision/blocage, progression/développement, tension/compétition, isolement) en privilégiant le [[Double codage]].",
+      "Tester des jeux de cartes visuels (type Dixit ou cartes illustrées/photographiques imprimables) en préparant à l'avance 1 ou 2 questions ciblées de check-in ou de débriefing d'équipe.",
+      "S'entraîner à tracer grand, lisible et en un temps court (sur feuille, paperboard ou tableau blanc) afin de gagner en fluidité lors des animations en direct."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-soft-05-01",
+      "titre": "Fondamentaux de la facilitation visuelle",
+      "image": "assets/images/soft-skills-com/05-sketchnote-01.webp",
+      "legende": "Photolangage & cartes Dixit, les 3 rôles clés en réunion (Facilitateur, Scribe, Timekeeper), règles du Picto challenge 2D (Double codage) et technique couleur à l'intérieur vs gris à l'extérieur.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Photolangage",
+        "Facilitation visuelle",
+        "Facilitateur",
+        "Scribe",
+        "Timekeeper",
+        "Double codage"
+      ]
+    },
+    {
+      "id": "sk-soft-05-02",
+      "titre": "Concepts abstraits et métaphores en facilitation visuelle",
+      "image": "assets/images/soft-skills-com/05-sketchnote-02.webp",
+      "legende": "Cartographie d'un concept abstrait (« le vent » selon Mythologie, Nature et Objets/Utilité) et contrastes visuels adaptés au contexte (achats, réunions, développement, solitude, liberté).",
+      "section": "exemples_et_cas",
+      "concepts_lies": [
+        "Métaphore visuelle"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "fc-soft-05-01",
+      "type": "qa",
+      "question": "Quel est le facteur déterminant de la pertinence d'une séquence de Photolangage ?",
+      "reponse": "La formulation précise et ciblée d'une ou deux questions ouvertes qui orientent l'usage et l'interprétation des cartes."
+    },
+    {
+      "id": "fc-soft-05-02",
+      "type": "cloze",
+      "texte": "En Photolangage, on invite les participants à repérer une carte sans l'accaparer physiquement afin de permettre le ==choix partagé== d'une même image par plusieurs personnes."
+    },
+    {
+      "id": "fc-soft-05-03",
+      "type": "qa",
+      "question": "Quels sont les trois rôles clés d'animation d'une réunion en facilitation visuelle et leurs fonctions ?",
+      "reponse": "Le Facilitateur (guide le cadre et le processus avec neutralité), le Scribe (capte et organise visuellement les idées) et le Timekeeper (suit le temps et le rythme)."
+    },
+    {
+      "id": "fc-soft-05-04",
+      "type": "cloze",
+      "texte": "Le ==Double codage== consiste à associer un repère visuel (pictogramme ou croquis) et le mot correspondant pour renforcer la compréhension immédiate et la mémorisation."
+    },
+    {
+      "id": "fc-soft-05-05",
+      "type": "qa",
+      "question": "Quelle est la règle d'utilisation de la couleur et du gris dans le Picto challenge 2D ?",
+      "reponse": "Mettre la couleur à l'intérieur des formes pour donner du volume/focus, et le gris à l'extérieur pour créer l'ombre portée et détacher les plans, sans colorier toute la surface."
+    },
+    {
+      "id": "fc-soft-05-06",
+      "type": "cloze",
+      "texte": "Face à un essai de dessin maladroit en direct, la règle du Picto challenge 2D consiste à ==transformer ou ajuster le tracé== plutôt que de le barrer."
+    },
+    {
+      "id": "fc-soft-05-07",
+      "type": "qa",
+      "question": "Quelles sont les deux étapes pour traduire un concept abstrait en métaphore visuelle ?",
+      "reponse": "1) Questionner l'évocation (« À quoi cela me fait-il penser ? ») ; 2) Vérifier la faisabilité (« Qu'est-ce que j'imagine savoir représenter simplement en direct ? »)."
+    },
+    {
+      "id": "fc-soft-05-08",
+      "type": "qa",
+      "question": "Quels sont les trois axes d'exploration illustrés par l'exemple du « vent » pour représenter l'invisible ?",
+      "reponse": "La mythologie (Éole, nuage qui souffle), la nature (feuilles emportées, vagues, tornade, manche à air) et les outils/objets (éolienne, voilier, ventilateur)."
+    },
+    {
+      "id": "fc-soft-05-09",
+      "type": "qa",
+      "question": "Pourquoi le dessin en direct (facilitation visuelle) doit-il rester simple, en 2D et sans détails excessifs ?",
+      "reponse": "Pour exécuter le tracé rapidement sans perdre l'attention du groupe, éviter les « pâtés » avec les marqueurs épais et maintenir la lisibilité à distance."
+    },
+    {
+      "id": "fc-soft-05-10",
+      "type": "cloze",
+      "texte": "Lorsqu'on utilise un objet (comme une éolienne) pour illustrer une notion abstraite (le vent ou l'énergie), il faut veiller à ne pas confondre ==l'objet et le concept== dans le discours."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Lors du démarrage d'une réunion par Photolangage (cartes type Dixit), quelle pratique garantit l'efficacité de l'exercice ?",
+      "options": [
+        "Poser une ou deux questions ciblées et permettre le choix visuel partagé d'une même carte",
+        "Demander à chaque participant de prendre physiquement une carte unique et de la garder cachée",
+        "Imposer la signification officielle de chaque carte avant le tour de table",
+        "Utiliser uniquement des graphiques chiffrés pour éviter les interprétations subjectives"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : c'est l'intention portée par la question qui oriente l'usage des cartes, et le choix non exclusif permet à plusieurs personnes de s'appuyer sur la même image.",
+        "Faux : accaparer physiquement la carte empêche d'autres participants qui s'y reconnaissent de l'utiliser.",
+        "Faux : le principe du Photolangage est de laisser émerger le sens personnel que chaque participant projette sur l'image.",
+        "Faux : l'objectif est justement d'exprimer l'implicite, les ressentis et les représentations subjectives."
+      ]
+    },
+    {
+      "question": "Dans la technique d'ombrage et de mise en valeur du Picto challenge 2D, comment applique-t-on la couleur et le gris ?",
+      "options": [
+        "Couleur à l'intérieur des formes pour le volume et gris à l'extérieur pour l'ombre portée",
+        "Gris à l'intérieur des formes pour le remplissage et couleur vive tout autour du contour",
+        "Coloriage intégral de chaque pictogramme en 3D pour un rendu réaliste",
+        "Utilisation exclusive du feutre noir sans aucune nuance ni texte associé"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Correct : la couleur intérieure donne du relief et du focus, tandis que le gris extérieur crée l'ombre portée et sépare l'avant-plan de l'arrière-plan.",
+        "Faux : c'est l'inverse ; le gris extérieur joue le rôle d'ombre portée.",
+        "Faux : le coloriage intégral et la 3D complexe sont chronophages en direct et ralentissent l'animation.",
+        "Faux : le Double codage (mot + dessin) et les touches de couleur/gris structurent la lisibilité."
+      ]
+    },
+    {
+      "question": "Vous souhaitez illustrer la notion d'« achats » dans un contexte d'investissement d'entreprise (B2B) lors d'un atelier. Quel pictogramme est le plus pertinent ?",
+      "options": [
+        "Des billets, des pièces, une caisse ou un bon/panier de commande professionnel",
+        "Un caddie de supermarché rempli de provisions",
+        "Une personne portant plusieurs sacs de boutiques de mode",
+        "Une statue de la Liberté stylisée avec une couronne"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : adapter le pictogramme au contexte précis (ici financier/entreprise) évite les contresens sémantiques.",
+        "Faux : le caddie renvoie plutôt aux courses alimentaires et au pouvoir d'achat des ménages.",
+        "Faux : les sacs de boutiques évoquent davantage le shopping ou les achats compulsifs.",
+        "Faux : ce symbole est hors sujet et ambigu en croquis rapide."
+      ]
+    },
+    {
+      "question": "En facilitation visuelle d'une réunion d'équipe, quelle posture distingue le Facilitateur ?",
+      "options": [
+        "Il guide le cadre et le processus d'échange avec neutralité sans imposer ses propres réponses",
+        "Il décide seul des solutions retenues et dicte au Scribe ce qu'il faut valider",
+        "Il se concentre uniquement sur le chronomètre sans intervenir sur la dynamique du groupe",
+        "Il réalise des illustrations artistiques détaillées pendant que le groupe débat sans cadre"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Parfait : le Facilitateur est garant du cadre, de l'écoute et de l'émergence collective en restant neutre sur le fond.",
+        "Faux : imposer ses réponses relève d'une posture directive/hiérarchique et non de la facilitation.",
+        "Faux : le suivi strict du temps est le rôle spécifique du Timekeeper.",
+        "Faux : la facilitation visuelle privilégie des schémas simples au service de la structuration de l'échange."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Débloquer une réunion d'équipe tendue grâce au Photolangage et à la facilitation visuelle",
+    "contexte": "Vous animez une réunion de lancement d'une nouvelle phase de projet réunissant 8 collaborateurs aux profils variés (experts techniques réservés, managers directifs et nouveaux arrivants). Lors de la phase précédente, des tensions non dites sont apparues autour de la répartition de la charge et d'une sensation de fonctionnement trop vertical. Vous disposez d'un jeu de cartes de Photolangage (type Dixit) et d'un grand tableau blanc avec des marqueurs noir, gris et une couleur d'accent.",
+    "questions": [
+      "Comment structurer les 10 premières minutes avec le Photolangage pour libérer la parole sans braquer les participants ?",
+      "Comment répartir les trois rôles clés (Facilitateur, Scribe, Timekeeper) et quelles règles de tracé 2D appliquer au tableau pour cartographier les enjeux ?",
+      "Quelles métaphores visuelles contrastées pouvez-vous dessiner en direct pour illustrer le passage d'un fonctionnement hiérarchique bloqué à une coopération fluide ?"
+    ],
+    "pistes_analyse": [
+      "Démarrage par Photolangage : formuler une question ouverte ciblée (« Quelle image illustre votre vécu de la phase précédente et celle qui représente ce que vous souhaitez pour la suite ? »), inviter au choix visuel partagé sans accaparer les cartes, et laisser chaque participant exprimer son ressenti sans jugement.",
+      "Répartition des rôles et tracé 2D : désigner un Timekeeper (cadence des séquences), un Scribe (capture visuelle au tableau) et assurer le rôle de Facilitateur neutre. Dessiner en 2D avec des formes fermées simples, appliquer le Double codage (icône + mot-clé), utiliser la couleur à l'intérieur pour les priorités et le gris à l'extérieur pour les ombres, et transformer toute maladresse de trait sans rature.",
+      "Métaphores visuelles contrastées : opposer une réunion verticale (« boss » face à une rangée) à une table ronde égalitaire ; illustrer le blocage par des chaînes ou un mur et la progression souhaitée par des chaînes brisées, une graine qui germe par étapes ou un voilier captant le vent grâce à des repères d'orientation partagés."
+    ]
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "id": "soft-06",
+  "numero": "06",
+  "titre": "Avatars stylisés, typographie et grammaire de planche en facilitation visuelle",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "Aller à l'essentiel plutôt qu'au réalisme : pour dessiner un [[Avatar visuel|avatar]], un titre ou un schéma en direct, la simplicité et la lisibilité priment sur le détail artistique ou la virtuosité graphique (qui ralentit et alourdit le propos).",
+      "Écrire d'abord, contenir et séparer ensuite : on trace toujours le texte et les idées avant d'ajouter les [[Contenant visuel|contenants]] (bannières, bulles, cadres) et on place les [[Séparateur visuel|séparateurs]] en fin de construction pour garder les éléments en avant-plan.",
+      "Guider le regard et soigner la lisibilité : privilégier la [[Typographie sans empattement|typographie sans empattement]] (écriture bâton/imprimée) pour les présentations et panneaux, conserver les accents sur les majuscules, utiliser une palette sobre et structurer le parcours de lecture."
+    ],
+    "concepts": [
+      {
+        "terme": "Avatar visuel",
+        "definition": "Représentation simplifiée et expressive d'une personne (souvent un participant, un intervenant ou soi-même) centrée sur quelques traits distinctifs (lunettes, barbe, posture, sourire) pour favoriser l'identification rapide et l'esprit d'équipe."
+      },
+      {
+        "terme": "Typographie sans empattement",
+        "definition": "Famille de caractères aux traits nets et réguliers, sans petites terminaisons (« pattes ») aux extrémités (ex. Verdana, Arial), recommandée pour la lisibilité rapide, les panneaux et les présentations."
+      },
+      {
+        "terme": "Typographie avec empattement",
+        "definition": "Famille de caractères dotée de petites terminaisons aux extrémités des traits (ex. Times New Roman, Garamond), historiquement liée à l'imprimerie et associée à un registre plus classique ou traditionnel."
+      },
+      {
+        "terme": "Ombre portée",
+        "definition": "Effet visuel obtenu en décalant légèrement un tracé ou une lettre (souvent vers la droite et/ou le bas) afin de créer du relief et de détacher le titre ou l'élément du fond."
+      },
+      {
+        "terme": "Grammaire visuelle",
+        "definition": "Ensemble des repères graphiques (flèches, connecteurs, chemins, numéros, séparateurs) qui organisent les relations entre les idées et indiquent l'ordre de lecture."
+      },
+      {
+        "terme": "Contenant visuel",
+        "definition": "Enveloppe graphique (bannière/ruban, bulle de parole ou de pensée, feuille épinglée, ampoule, cadre) tracée après le contenu pour regrouper et hiérarchiser l'information."
+      },
+      {
+        "terme": "Séparateur visuel",
+        "definition": "Ligne (continue, pointillée, ondulée ou colorée) tracée en fin de planche pour structurer l'espace sans enfermer les idées dans des cases rigides."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Créer un [[Avatar visuel|avatar]] ou un portrait en direct : identifier les éléments discriminants (forme des lunettes, barbe légère, coupe, posture comme les bras croisés, sourire) sans se perdre dans les micro-détails (comme un motif de maille répétitif) ni chercher la prouesse d'un illustrateur professionnel.",
+      "Créer du lien collectif : l'exercice de dessiner un collègue (ex. réaliser plusieurs versions d'un même collègue ou offrir son croquis signé) renforce la cohésion et la bienveillance.",
+      "Écrire pour les autres (éviter l'« écriture liste de course ») : en présentations et panneaux, privilégier une [[Typographie sans empattement|écriture bâton / imprimée sans empattement]], suffisamment grande et contrastée (noir sur blanc), en évitant l'écriture cursive attachée sur les grands tableaux car elle est moins lisible pour tous. Pour les publics « dys » (dyslexie, dysphasie), privilégier une police sans empattement et arrondie (type Comic Sans) avec une taille de corps confortable.",
+      "Garder les accents en majuscules : mettre systématiquement les accents sur les lettres majuscules (É, È, À, Ç) évite les ambiguïtés de sens.",
+      "Exercice de calibrage : s'entraîner à tracer des majuscules condensées et régulières (par exemple entre deux repères d'environ 3 cm) avant de décliner un mot en majuscules, en capitale + minuscules bâton, avec marqueur biseauté, en lettres creuses, avec simulation d'empattements ([[Typographie avec empattement]]) ou en cursive.",
+      "Construire la [[Grammaire visuelle|grammaire]], les [[Contenant visuel|contenants]] et la mise en page : (1) déposer le contenu avant le contenant pour ne jamais manquer de place en fin de mot ; (2) relier et orienter le regard avec des flèches (simples, épaisses, pointillées pour une alternative ou une sortie de cycle, ou en volume), connecteurs, chemins ou pas et numérotation (1, 2, 3… ou sens de lecture linéaire / en serpent) ; (3) jouer sur les plans et le poids visuel (couleur à l'intérieur des sujets, [[Ombre portée|ombre portée]] ou gris pour le relief ou l'arrière-plan, palette limitée à noir + 1 ou 2 couleurs) ; (4) poser les [[Séparateur visuel|séparateurs]] en dernier."
+    ],
+    "exemples_et_cas": [
+      "Avatars et portraits d'équipe : variations autour d'un même collègue (lunettes plus ou moins larges, barbe stylisée, sourire, reflets, bras croisés) et échanges de croquis signés.",
+      "Déclinaison d'un mot-test : choisir un mot de longueur moyenne (ex. voiture, achat, projet, amour, formation, fleur, Noël) et le décliner selon le style et le volume ([[Ombre portée]] décalée vers la droite, lettres creuses, simulation d'empattement ou cursive).",
+      "Cycle de vie et sortie de cycle : illustrer un processus cyclique (comme le recyclage du papier) avec une flèche pointillée montrant qu'à un moment donné, la matière sort du cycle.",
+      "Bulles de parole vs pensée : placer la pointe de la bulle vers la bouche ou le personnage pour la parole, et utiliser de petites bulles rondes pour la pensée, afin d'illustrer par exemple un décalage entre ce qu'on dit (yes) et ce qu'on pense (no), ou un consensus/résultat commun.",
+      "Contenants adaptés au sens : une ampoule ou des cases à cocher pour des idées de brainstorming, un livre pour une bibliographie, ou un ruban/bannière (montant, descendant ou courbe) pour un titre."
+    ],
+    "points_de_vigilance": [
+      "Tracer le [[Contenant visuel|contenant]] avant le texte : cela provoque fréquemment un manque d'espace en fin de titre ou de mot.",
+      "Tracer les cadres et [[Séparateur visuel|séparateurs]] trop tôt : découper la feuille dès le départ fige l'espace et peut gêner l'organisation des idées.",
+      "Faire des bulles « molles » ou ambiguës : soigner le raccord entre la bulle et le personnage pour éviter toute confusion graphique.",
+      "Surcharger en couleurs ou en détails : trop de traits parasites, de 3D complexe ou de teintes nuit à la compréhension immédiate en réunion."
+    ],
+    "actions_pratiques": [
+      "Préparer ses titres en amont : écrire les grands titres (ex. sur bannière/ruban) et vérifier la lisibilité en lettres bâton/imprimées avec accents.",
+      "Pratiquer le duo « texte d'abord, cadre ensuite » lors de l'atelier de Mind mapping de l'après-midi.",
+      "Tester différents parcours de lecture (linéaire, numéroté, en chemin/serpent) selon le type de réunion à animer."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "soft-06-sk-01",
+      "titre": "Avatars, typographie, connecteurs et contenants en facilitation visuelle",
+      "image": "assets/images/soft-skills-com/06-sketchnote-1.webp",
+      "legende": "Synthèse visuelle des avatars simplifiés, règles typo (sans-serif/serif, accents, ombres portées), grammaire (flèches, pointillés, séparateurs) et contenants tracés après le texte.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Avatar visuel",
+        "Typographie sans empattement",
+        "Typographie avec empattement",
+        "Ombre portée",
+        "Grammaire visuelle",
+        "Contenant visuel",
+        "Séparateur visuel"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "soft-06-fc-01",
+      "type": "qa",
+      "question": "Quel principe prime lorsqu'on dessine un avatar ou un schéma en direct en facilitation visuelle ?",
+      "reponse": "La simplicité et la lisibilité priment toujours sur le réalisme ou la virtuosité graphique, qui ralentissent et alourdissent le propos."
+    },
+    {
+      "id": "soft-06-fc-02",
+      "type": "cloze",
+      "texte": "En facilitation visuelle, on trace toujours le ==texte et les idées== avant d'ajouter les contenants (bannières, bulles, cadres) afin de ne jamais manquer de place."
+    },
+    {
+      "id": "soft-06-fc-03",
+      "type": "qa",
+      "question": "À quel moment de la construction d'une planche trace-t-on les séparateurs visuels ?",
+      "reponse": "En tout dernier (en fin de planche), afin de structurer l'espace sans figer la page ni enfermer les éléments principaux."
+    },
+    {
+      "id": "soft-06-fc-04",
+      "type": "qa",
+      "question": "Quelle famille typographique privilégier pour les présentations, panneaux et grands tableaux, et pourquoi ?",
+      "reponse": "La typographie sans empattement (écriture bâton / imprimée, sans « pattes » aux extrémités), car elle offre une lisibilité rapide à distance."
+    },
+    {
+      "id": "soft-06-fc-05",
+      "type": "cloze",
+      "texte": "Pour faciliter la lecture des publics « dys » (dyslexie, dysphasie), on privilégie une police ==sans empattement et arrondie== (type Comic Sans) avec une taille de corps confortable."
+    },
+    {
+      "id": "soft-06-fc-06",
+      "type": "qa",
+      "question": "Pourquoi faut-il conserver les accents sur les lettres majuscules sur une planche visuelle ?",
+      "reponse": "Pour éviter les ambiguïtés de sens et garantir une lecture immédiate et sans hésitation par tous les participants."
+    },
+    {
+      "id": "soft-06-fc-07",
+      "type": "qa",
+      "question": "Comment réalise-t-on un effet d'ombre portée efficace sur un titre en facilitation visuelle ?",
+      "reponse": "En décalant légèrement un tracé ou du gris vers la droite et/ou le bas afin de créer du relief et de détacher l'élément du fond."
+    },
+    {
+      "id": "soft-06-fc-08",
+      "type": "cloze",
+      "texte": "Sur une planche, une ==flèche pointillée== permet d'indiquer un chemin alternatif, une option ou une sortie de cycle."
+    },
+    {
+      "id": "soft-06-fc-09",
+      "type": "qa",
+      "question": "Comment distingue-t-on graphiquement une bulle de parole d'une bulle de pensée ?",
+      "reponse": "La bulle de parole possède une pointe dirigée vers la bouche/le personnage, tandis que la bulle de pensée est reliée par de petits ronds."
+    },
+    {
+      "id": "soft-06-fc-10",
+      "type": "qa",
+      "question": "Quelle règle de gestion des couleurs garantit la clarté d'une planche de facilitation ?",
+      "reponse": "Limiter la palette (noir + 1 ou 2 couleurs symboliques), placer la couleur à l'intérieur des sujets clés et réserver le gris aux ombres et éléments secondaires."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Lors de l'animation d'un atelier, vous voulez encadrer un titre dans un ruban dessiné au marqueur. Quel est le bon ordre d'exécution ?",
+      "options": [
+        "Écrire d'abord le titre en lettres bâton, puis tracer le ruban et ses plis autour du texte",
+        "Tracer d'abord le ruban en haut de la feuille pour réserver l'espace, puis ajuster la taille des lettres à l'intérieur",
+        "Tracer simultanément le cadre et les séparateurs de page avant d'écrire le moindre mot",
+        "Écrire le titre en écriture cursive attachée puis l'entourer d'un cadre épais multicolore"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : écrire le contenu avant le contenant garantit que le texte ne sera jamais coincé ni coupé en fin de mot.",
+        "Piège classique : tracer le contenant en premier provoque très souvent un manque de place en fin de titre.",
+        "Poser les séparateurs dès le départ fige la mise en page et empêche l'organisation fluide des idées.",
+        "L'écriture cursive attachée est peu lisible à distance sur un panneau et la surcharge de couleurs nuit à la clarté."
+      ]
+    },
+    {
+      "question": "Pour rendre une planche de synthèse lisible par l'ensemble d'une équipe (y compris des personnes dyslexiques) et exploitable en photo, quel choix typographique est recommandé ?",
+      "options": [
+        "Une écriture bâton sans empattement, suffisamment grande, contrastée, avec des accents sur les majuscules",
+        "Une typographie avec empattements (style Times New Roman) en majuscules non accentuées pour gagner de la place",
+        "Une écriture cursive personnelle rapide (« liste de course ») pour capturer toutes les nuances orales",
+        "Des lettres en 3D complexe avec quatre couleurs différentes par mot pour attirer l'attention"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : les caractères sans empattement (et arrondis pour les publics dys), bien contrastés et accentués même en capitales maximisent la lisibilité collective.",
+        "Les empattements sont moins adaptés à la lecture rapide sur panneau, et l'absence d'accents sur les majuscules crée des ambiguïtés.",
+        "L'écriture « liste de course » n'est compréhensible que par son auteur et devient illisible en photo.",
+        "La 3D complexe et la multiplication des couleurs ralentissent la prise de notes et surchargent visuellement la planche."
+      ]
+    },
+    {
+      "question": "Dans la grammaire visuelle d'une planche de facilitation, à quoi servent respectivement une flèche pointillée et les séparateurs de zones ?",
+      "options": [
+        "La flèche pointillée indique une alternative ou une sortie de cycle ; les séparateurs sont tracés en dernier pour structurer l'espace sans l'enfermer",
+        "La flèche pointillée marque l'étape obligatoire n°1 ; les séparateurs doivent être tracés en premier pour quadriller la feuille",
+        "La flèche pointillée remplace les bulles de pensée ; les séparateurs servent à souligner les fautes d'orthographe",
+        "La flèche pointillée indique un blocage définitif ; les séparateurs doivent toujours être entourés d'une ombre portée"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : les pointillés traduisent une option ou une sortie de boucle (ex. recyclage), et les séparateurs finaux organisent la lecture sans rigidifier la planche.",
+        "Quadriller la feuille dès le début contraint l'espace et empêche d'adapter la mise en page au fil des échanges.",
+        "Les bulles de pensée utilisent de petits cercles reliés au personnage, pas des flèches pointillées.",
+        "Les séparateurs restent des lignes sobres (continues, pointillées ou ondulées) posées en fin de construction."
+      ]
+    },
+    {
+      "question": "Vous souhaitez dessiner en direct les avatars des participants d'un groupe projet pour favoriser la cohésion. Quelle approche adopter ?",
+      "options": [
+        "Capter uniquement 2 ou 3 traits distinctifs (lunettes, barbe, coupe, posture) en quelques traits simples et expressifs",
+        "Reproduire fidèlement les proportions anatomiques et les motifs des vêtements pour valoriser chaque personne",
+        "Utiliser exactement le même bonhomme neutre sans aucun attribut pour éviter toute comparaison",
+        "Dessiner des portraits réalistes au crayon gris avant la réunion puis les colorier en 5 teintes pendant les débats"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : quelques repères discriminants suffisent pour une identification immédiate, bienveillante et rapide en direct.",
+        "Chercher le réalisme ou les micro-détails (ex. motifs de maille) ralentit considérablement la facilitation visuelle.",
+        "Un bonhomme totalement générique ne permet pas d'identifier les intervenants ni de créer le lien d'équipe lié à l'avatar.",
+        "Le dessin en direct doit rester rapide, stylisé et exécuté en temps réel avec une palette sobre."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Refonte d'un support de rétrospective visuelle en réunion d'équipe",
+    "contexte": "Vous animez une rétrospective de 45 minutes avec une équipe projet de 8 personnes (dont un collègue dyslexique). Au début de la séance, vous tracez au marqueur noir quatre grands cadres rectangulaires rigides sur le paperboard, puis vous écrivez les titres en écriture cursive attachée sans accents sur les majuscules. Très vite, le titre « ÉVALUATION DU SPRINT » dépasse du premier cadre, les flèches entre les idées se croisent dans tous les sens, vous utilisez 5 couleurs différentes et vous passez 4 minutes à dessiner en détail le pull rayé d'un participant.",
+    "questions": [
+      "Identifiez quatre erreurs de grammaire visuelle, de typographie et de construction commises lors de cette animation.",
+      "Proposez la séquence méthodologique exacte pour reconstruire cette planche de manière claire, lisible et dynamique."
+    ],
+    "pistes_analyse": [
+      "Erreurs identifiées : (1) tracer les contenants/cadres avant d'écrire le texte, ce qui fait déborder le titre ; (2) utiliser l'écriture cursive attachée sans accents sur les majuscules, nuisant à la lisibilité collective et particulièrement au collègue dyslexique ; (3) surcharger la palette (5 couleurs) et l'espace (flèches désordonnées sans parcours de lecture clair) ; (4) chercher le détail inutile (pull rayé) au lieu d'un avatar simplifié basé sur quelques traits distinctifs.",
+      "Séquence recommandée : (1) rédiger d'abord les titres et idées en lettres bâton sans empattement (arrondies, contrastées noir sur blanc, majuscules accentuées) ; (2) entourer ensuite les titres de rubans/bannières et les idées de contenants adaptés (ampoules, bulles de parole/pensée) ; (3) guider le regard avec un parcours structuré (numéros 1-2-3 ou chemin), des flèches lisibles (pointillées pour les alternatives), une couleur intérieure sur les sujets clés et une ombre portée grise pour la hiérarchie ; (4) tracer les séparateurs en tout dernier."
+    ]
+  }
+}
