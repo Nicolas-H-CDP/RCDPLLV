@@ -1,0 +1,254 @@
+{
+  "id": "soft-07",
+  "numero": "07",
+  "titre": "Créativité, structures visuelles et sketchnoting",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "Créativité et [[Warm-up]] : la créativité consiste à changer de point de vue et à penser hors du cadre (think outside the box) ; un [[Warm-up]] dynamise l'attention et favorise le rebond collectif sans censure.",
+      "Trois grandes familles de structures visuelles : le choix de la mise en page dépend de l'information à transmettre et des questions clés : [[Structure linéaire]] (comparaison, évolution temporelle), [[Structure radiale]] (cycle, description sans ordre strict) ou [[Structure chemin]] (progression, narration).",
+      "Méthode [[Sketchnote]] en 7 étapes : partir de la lecture et du tri des idées, tracer une grille légère au crayon, associer mots-clés et pictogrammes ([[Double codage]]), puis soigner contrastes, couleurs sémantiques et plans de lecture."
+    ],
+    "concepts": [
+      {
+        "terme": "Warm-up",
+        "definition": "Exercice court d'échauffement (apparenté à l'[[Icebreaker]]) utilisé en début de séance ou après une pause pour activer l'énergie, la concentration et la créativité du groupe."
+      },
+      {
+        "terme": "Icebreaker",
+        "definition": "Activité brise-glace courte et ludique qui facilite l'entrée en matière, la détente et la mise en dynamique collective d'un groupe."
+      },
+      {
+        "terme": "Brainstorming",
+        "definition": "Temps de génération collective d'idées basé sur la divergence et le rebond sans jugement ni censure immédiate."
+      },
+      {
+        "terme": "Métaphore visuelle",
+        "definition": "Représentation imagée et narrative (ex. montagne, iceberg, bateau/speedboat, chemin) qui sert de support de Storytelling pour embarquer une équipe, aligner les visions et faciliter la compréhension."
+      },
+      {
+        "terme": "Structure linéaire",
+        "definition": "Organisation alignée (colonnes, ligne du temps ou tableau à double entrée) adaptée aux comparaisons, oppositions, séquences chronologiques ou suivis d'avancement."
+      },
+      {
+        "terme": "Structure radiale",
+        "definition": "Organisation centrée autour d'un noyau ou d'un titre central, utilisée pour représenter un [[Cycle]] récurrent ou une description multiaxiale ([[Bubble map]] / carte à bulles)."
+      },
+      {
+        "terme": "Structure chemin",
+        "definition": "Parcours guidé reliant des étapes ou notions dans un ordre de lecture progressif (ascendant, descendant ou en parcours/Journey)."
+      },
+      {
+        "terme": "Double codage",
+        "definition": "Association complémentaire de l'élément visuel (pictogramme, schéma) et du mot-clé court afin de renforcer la mémorisation et d'éviter les ambiguïtés d'interprétation à distance."
+      },
+      {
+        "terme": "Sketchnote",
+        "definition": "Prise de notes visuelle combinant typographie, pictogrammes, cadres, connecteurs et hiérarchie spatiale pour synthétiser et restituer une information."
+      },
+      {
+        "terme": "Lecture en Z",
+        "definition": "Trajectoire visuelle naturelle sur une affiche ou un panneau (haut gauche vers haut droit, diagonale vers le bas gauche, puis bas droit où se place souvent la conclusion ou l'appel à l'action)."
+      },
+      {
+        "terme": "Lecture en F",
+        "definition": "Trajectoire de lecture fréquente sur le web ou les pages longues, marquée par un balayage horizontal en haut suivi d'une descente verticale plus rapide."
+      },
+      {
+        "terme": "SWOT",
+        "definition": "Matrice structurée croisant forces, faiblesses, opportunités et menaces, souvent présentée sous forme de grille ou tableau à double entrée."
+      },
+      {
+        "terme": "Kanban",
+        "definition": "Visualisation du flux de travail par colonnes d'état d'avancement (par exemple à faire, en cours, terminé) pour suivre la progression des tâches."
+      },
+      {
+        "terme": "Cycle",
+        "definition": "Enchaînement récurrent ou boucle fermée d'étapes qui se répètent dans le temps ou dans un processus."
+      },
+      {
+        "terme": "Bubble map",
+        "definition": "Carte à bulles reliant des éléments descriptifs ou caractéristiques autour d'un sujet central sans contrainte d'ordre stricte."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Cadrer le style de réunion avant d'animer : clarifier l'intention de la séance avant de lancer l'animation (information / présentation d'informations ; coordination / avancement de projet ; [[Brainstorming]] / génération d'idées ; résolution de problèmes ; collaboration ou échange plus informel).",
+      "Privilégier le format paysage pour élargir le champ de vision global, éviter de morceler la vue d'ensemble et faciliter la photographie ou le partage numérique (contrairement au flipchart vertical souvent moins pratique pour la continuité et le partage).",
+      "Choisir la [[Structure linéaire]] (deux colonnes, plusieurs colonnes, tableau à double entrée type [[SWOT]], ligne du temps / [[Kanban]] / rétroplanning) pour comparer ou opposer (plus/moins) ou suivre une évolution temporelle / un enchaînement d'étapes (comment, quand).",
+      "Choisir la [[Structure radiale]] ([[Cycle]] / boucle fermée, carte à bulles / [[Bubble map]] symétrique ou asymétrique) pour décrire un sujet sans ordre strict (quoi, listes de compétences, caractéristiques) ou illustrer un [[Cycle]] récurrent (quand / boucle).",
+      "Choisir la [[Structure chemin]] (parcours progressif, montée/escalier, [[Lecture en Z]] ou [[Lecture en F]]) pour montrer une progression, un cheminement ou hiérarchiser l'attention (comment ça évolue, où mener le regard).",
+      "Appliquer le processus de création d'une planche [[Sketchnote]] en 7 étapes : (1) lire le support (texte, vidéo, podcast ou présentation) individuellement ; (2) surligner les idées et mots-clés essentiels (faire le tri plutôt que tout recopier) ; (3) partager et répartir le travail en binôme ou trinôme ; (4) choisir la structure pertinente pour raconter l'histoire et inscrire le titre ; (5) tracer la grille de mise en page au crayon ; (6) poser mots-clés et pictogrammes selon le [[Double codage]] ; (7) finaliser avec liens, cadres, couleurs et contrastes.",
+      "Soigner la hiérarchie visuelle et les contrastes : distinguer trois plans de lecture (avant-plan avec parcours/phases/éléments centraux, contenus associés, encadrements/arrière-plans), attribuer un rôle sémantique clair à une palette limitée (noir + gris + 1 ou 2 couleurs) et varier l'épaisseur des marqueurs (biseau, trait fin, trait épais)."
+    ],
+    "exemples_et_cas": [
+      "[[Warm-up]] collectif « La pomme dans tous ses états » : exercice en petits groupes sur une grille de 16 cases (4 × 4), à tour de rôle dans un ordre fixe, en rebondissant sur les idées des autres et en sortant du sens littéral unique (objets, expressions, détournements, jeux de mots ou sons associés).",
+      "[[Métaphore visuelle]] de la montagne / du chemin : visualiser le point de départ, les jalons, les pauses/étapes, les risques et l'objectif final.",
+      "[[Métaphore visuelle]] de l'iceberg / de l'oignon : explorer ce qui est visible en surface versus ce qui se cache en profondeur ou au cœur d'un problème (ex. démarche des 5 pourquoi).",
+      "[[Métaphore visuelle]] du bateau / Speedboat : représenter l'objectif (cap/île), les moteurs/voiles (forces, opportunités), les freins/ancres et les menaces ou vérifications en cours de route.",
+      "Atelier de traduction visuelle sur A3 paysage : à partir d'un texte sur les cinq étapes d'une gestion de projet efficace, chaque groupe a sélectionné les idées clés, choisi une structure (linéaire, chemin, Speedboat/parcours), réparti les rôles (croquis, texte, mise en couleur/zones) et présenté sa démarche."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre [[Bubble map]] (carte à bulles) et Mind map : une carte à bulles regroupe des éléments descriptifs ou des listes sans contrainte d'ordre stricte, tandis qu'une Mind map obéit à des règles plus structurées où l'ordre et l'hiérarchie des branches comptent.",
+      "Éviter la surcharge de texte ou l'absence totale de mots : de longues phrases alourdissent la planche et s'écrivent mal avec un gros marqueur ; à l'inverse, des pictogrammes seuls sans [[Double codage]] peuvent devenir incompréhensibles quelques semaines plus tard ou pour un lecteur externe.",
+      "Ne pas laisser les détails finaux casser l'élan : les finitions et micro-détails demandent du temps en fin de réalisation et peuvent faire perdre la dynamique collective si le cadre et les idées clés ne sont pas posés d'abord.",
+      "Attention au manque de contraste : des traits ou cadres trop proches en valeur ou en couleur nuisent à la lisibilité ; les éléments de structure (chemin, numéros, séparateurs) doivent guider l'œil sans écraser le contenu.",
+      "Respecter les consignes de support et de travail collectif : ne pas écrire sur les surfaces interdites (tableau blanc avec marqueurs non adaptés, murs/portes), éviter de copier mécaniquement sans réfléchir, et répartir réellement la contribution au sein du groupe."
+    ],
+    "actions_pratiques": [
+      "S'entraîner à la traduction rapide d'informations : pratiquer le [[Sketchnote]] à partir de textes, réunions ou présentations en appliquant systématiquement la séquence lecture → tri → grille → mots/pictos → contrastes.",
+      "Toujours commencer par le titre et l'intention : vérifier dès le départ quel sujet est traité, quelle question est posée et quelle structure visuelle sert le mieux la lecture.",
+      "Utiliser le [[Sketchnote]] comme outil de mémorisation et de facilitation : dessiner et structurer à la main aide à s'approprier un sujet, à préparer une prise de parole et à faire émerger des compromis collectifs en groupe.",
+      "Poursuivre l'exploration : approfondir les [[Métaphore visuelle|métaphores visuelles]] d'animation d'équipe (Speedboat, montagne, iceberg) et comparer la pratique du [[Sketchnote]] avec le Mind mapping lors des prochaines séances."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "titre": "Créativité & Warm-up — Divergence et co-construction",
+      "image": "assets/sketchnotes/soft-skills-com/07-creativite-et-warm-up-16-cases.webp",
+      "legende": "Penser hors du cadre et rebondir collectivement sur 16 cases.",
+      "section": "exemples_et_cas"
+    },
+    {
+      "titre": "Structures Visuelles & Sketchnote — Comparaison et 7 étapes",
+      "image": "assets/sketchnotes/soft-skills-com/07-structures-visuelles-et-sketchnote-7-etapes.webp",
+      "legende": "Comparaison des structures linéaire, radiale et chemin, et processus de création en 7 étapes.",
+      "section": "methodologie_et_outils"
+    }
+  ],
+  "flashcards": [
+    {
+      "id": "soft-07-fc-01",
+      "type": "qa",
+      "question": "Quel est le rôle principal d'un Warm-up en début de séance ou après une pause ?",
+      "reponse": "Dynamiser l'attention, l'énergie et la concentration du groupe tout en favorisant la créativité et le rebond collectif sans censure."
+    },
+    {
+      "id": "soft-07-fc-02",
+      "type": "cloze",
+      "texte": "Pour comparer des éléments, opposer des plus et des moins ou suivre une chronologie, on privilégie une ==structure linéaire==."
+    },
+    {
+      "id": "soft-07-fc-03",
+      "type": "qa",
+      "question": "Quand choisir une structure radiale plutôt qu'une structure chemin ?",
+      "reponse": "On choisit une structure radiale pour décrire un sujet autour d'un centre sans ordre strict (ex. bubble map) ou illustrer un cycle/boucle ; on choisit une structure chemin pour montrer une progression ou un parcours guidé."
+    },
+    {
+      "id": "soft-07-fc-04",
+      "type": "cloze",
+      "texte": "Le ==double codage== associe élément visuel et mot-clé court pour renforcer la mémorisation et éviter les ambiguïtés d'interprétation."
+    },
+    {
+      "id": "soft-07-fc-05",
+      "type": "qa",
+      "question": "Quelle différence existe entre la lecture en Z et la lecture en F ?",
+      "reponse": "La lecture en Z suit un trajet naturel sur une affiche ou un panneau (haut gauche → haut droit → diagonale bas gauche → bas droit), tandis que la lecture en F correspond surtout au web ou aux pages longues (balayage horizontal en haut puis descente verticale rapide)."
+    },
+    {
+      "id": "soft-07-fc-06",
+      "type": "cloze",
+      "texte": "Dans une planche sketchnote, il vaut mieux privilégier des ==mots-clés courts== ou des majuscules plutôt que de longues phrases difficiles à lire ou à tracer au marqueur."
+    },
+    {
+      "id": "soft-07-fc-07",
+      "type": "qa",
+      "question": "Quel piège éviter avec les pictogrammes utilisés seuls sans texte ?",
+      "reponse": "Des pictogrammes sans mot-clé peuvent devenir ambigus ou incompréhensibles quelques semaines plus tard ou pour une personne extérieure au groupe."
+    },
+    {
+      "id": "soft-07-fc-08",
+      "type": "cloze",
+      "texte": "Limiter la palette (noir + gris + 1 ou 2 couleurs) et donner un sens clair à chaque teinte correspond au rôle ==sémantique== des couleurs."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Avant d'animer une réunion ou un atelier, que faut-il clarifier en priorité ?",
+      "options": [
+        "L'intention de la séance (information, coordination, brainstorming, résolution de problèmes ou collaboration)",
+        "Le nombre exact de diapositives à projeter en continu",
+        "La suppression de toute prise de notes collective"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Clarifier l'intention guide le format, la posture d'animation et la structure visuelle adaptée.",
+        "Le nombre de diapositives n'est pas le critère cadrant l'intention d'animation.",
+        "La prise de notes visuelle ou collective aide au contraire à aligner et mémoriser."
+      ]
+    },
+    {
+      "question": "Quelle structure visuelle convient le mieux pour représenter un processus en étapes successives ou une montée vers un objectif ?",
+      "options": [
+        "La structure chemin / parcours",
+        "Un tableau à double entrée sans ordre",
+        "Une liste brute sans connecteurs ni flèches"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "La structure chemin guide le regard le long d'une progression ou d'un itinéraire.",
+        "Un tableau sans ordre sert davantage à croiser ou comparer des catégories.",
+        "Une liste brute manque de direction narrative pour illustrer une progression."
+      ]
+    },
+    {
+      "question": "Dans le processus de création d'une planche sketchnote en 7 étapes, que fait-on après avoir sélectionné les idées clés et réparti le travail ?",
+      "options": [
+        "On choisit la structure pertinente, on pose le titre et on trace une grille légère au crayon",
+        "On commence directement par les micro-détails décoratifs des coins",
+        "On recopie l'intégralité du texte source mot pour mot"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Structurer la grille au crayon et poser le titre cadre la planche avant d'ajouter les contenus et finitions.",
+        "S'attarder sur les micro-détails trop tôt risque de casser l'élan et de saturer l'espace.",
+        "Recopier tout le texte nuit à la synthèse visuelle et à la lisibilité."
+      ]
+    },
+    {
+      "question": "Pourquoi est-il recommandé de limiter la palette de couleurs et d'attribuer un rôle sémantique aux teintes ?",
+      "options": [
+        "Pour hiérarchiser l'information et éviter le coloriage aléatoire qui brouille la lecture",
+        "Parce qu'il est interdit d'utiliser plus d'une couleur en facilitation visuelle",
+        "Pour remplacer totalement les titres et les connecteurs"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Une palette sobre avec un sens par couleur renforce la hiérarchie visuelle et le contraste.",
+        "On peut utiliser une ou deux couleurs d'accent en plus du noir et du gris, avec intention.",
+        "Les couleurs complètent la structure sans remplacer les repères clairs."
+      ]
+    },
+    {
+      "question": "Quelle nuance est importante entre une carte à bulles (bubble map) et une mind map ?",
+      "options": [
+        "La carte à bulles regroupe des éléments descriptifs sans contrainte d'ordre stricte, tandis que la mind map suit une hiérarchie et un ordre de branches plus structurés",
+        "Les deux termes désignent exactement la même méthode sans aucune différence",
+        "La carte à bulles interdit tout mot-clé"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Le module souligne de ne pas confondre la souplesse descriptive de la carte à bulles avec la structuration plus hiérarchisée d'une mind map.",
+        "Une distinction existe dans l'organisation et la structuration des branches.",
+        "Les mots-clés courts restent utiles pour la clarté et le double codage."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Animer un atelier de cadrage et restituer visuellement sur grand format",
+    "contexte": "Vous animez un atelier d'une heure avec une équipe pluridisciplinaire pour aligner les priorités d'un projet et restituer les conclusions sur un support visible par tous. Certains participants démarrent à froid et d'autres craignent que les idées restent floues ou dispersées.",
+    "questions": [
+      "Comment démarrez-vous la séance pour mettre le groupe en mouvement et favoriser l'émergence d'idées sans censure ?",
+      "Quelle structure visuelle choisissez-vous si l'objectif est de comparer des options, de suivre un déroulé chronologique ou de montrer une progression ?",
+      "Comment organisez-vous la prise de notes visuelles pour qu'elle reste lisible par une personne absente lors de l'atelier ?"
+    ],
+    "pistes_analyse": [
+      "Proposer un Warm-up court et ciblé (par exemple un rebond collectif cadré) pour activer l'attention et poser un cadre sans jugement.",
+      "Adapter la structure à l'intention : linéaire (comparaison, colonnes, rétroplanning), radiale (cycle ou description multi-axes) ou chemin (progression / parcours).",
+      "Appliquer le double codage (pictogrammes + mots-clés courts), une hiérarchie claire (plans de lecture, contrastes, épaisseurs de traits) et éviter les phrases fleuves ou les icônes isolées sans repère."
+    ]
+  }
+}

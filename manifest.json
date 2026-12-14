@@ -305,6 +305,12 @@
           "numero": "06",
           "titre": "Avatars stylisés, typographie et grammaire de planche en facilitation visuelle",
           "file": "data/soft-skills-com/06-avatars-stylises-typographie-et-grammaire-de-planche-en-facilitation-visuelle.json"
+        },
+        {
+          "id": "soft-07",
+          "numero": "07",
+          "titre": "Créativité, structures visuelles et sketchnoting",
+          "file": "data/soft-skills-com/07-creativite-structures-visuelles-et-sketchnoting.json"
         }
       ]
     },
