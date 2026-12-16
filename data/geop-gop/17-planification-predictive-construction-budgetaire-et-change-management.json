@@ -1,0 +1,272 @@
+{
+  "id": "geop-17",
+  "numero": "17",
+  "titre": "Planification prédictive, construction budgétaire et change management",
+  "categorie": {
+    "id": "gestion-projet",
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "resume": {
+    "tldr": [
+      "Approche prédictive et engagement : Lorsqu'un projet est soumis à des contraintes précises de périmètre, de coût et de délai, un plan structuré et un suivi régulier ([[Triangulation du projet]]) sont indispensables pour tenir l'engagement promis.",
+      "Ordre inverse de finalisation : Le budget se consolide en dernier, à l'issue de l'analyse des besoins, du [[WBS]], de la constitution d'équipe, du [[Planning]], de l'[[Analyse de risque]] et du [[Change management]] — tout en notant les éléments dès le départ.",
+      "Accompagnement du changement : La résistance est naturelle face à la nouveauté et à la perte de repères ; elle se pilote par l'écoute, la formation, l'alignement de la charge de travail et le leadership (notamment du middle management), sans considérer les modèles comme des recettes rigides."
+    ],
+    "concepts": [
+      {
+        "terme": "Approche prédictive",
+        "definition": "Mode de pilotage fondé sur un plan détaillé établi en amont (point de départ, cible, jalons et contrôles réguliers), nécessaire lorsque le résultat, le coût et l'échéance sont fortement contraints."
+      },
+      {
+        "terme": "Triangulation du projet",
+        "definition": "Pilotage conjoint et régulier des tâches/avancement selon le plan et de la consommation budgétaire sur la période écoulée, afin de vérifier la trajectoire et d'activer des mesures correctives si nécessaire."
+      },
+      {
+        "terme": "WBS",
+        "definition": "Work Breakdown Structure : organigramme des tâches et livrables du projet (décomposition hiérarchique du périmètre à réaliser), indispensable pour calibrer la charge (jours-hommes) et l'équipe."
+      },
+      {
+        "terme": "Réserve pour aléas",
+        "definition": "Provision budgétaire ou temporelle destinée à couvrir les risques identifiés (risques connus) lors de l'[[Analyse de risque]] (souvent autour de 10 % à 15 % dans un projet courant, davantage si l'incertitude est forte)."
+      },
+      {
+        "terme": "Réserve de gestion",
+        "definition": "Provision destinée aux risques inconnus / impondérables non prévisibles à l'avance, distincte des risques connus et gérée au niveau de la gouvernance (Sponsor / Comité de pilotage)."
+      },
+      {
+        "terme": "Partie prenante",
+        "definition": "Tout acteur, groupe ou instance influençant ou impacté par le projet : utilisateurs, sponsors, équipe projet, fournisseurs, législateur/régulateur, publics, et instances de gouvernance comme le Comité de pilotage (copil / steering committee)."
+      },
+      {
+        "terme": "Change management",
+        "definition": "Ensemble des actions d'accompagnement (communication, écoute, formation, organisation, leadership) visant à faciliter l'adoption d'un changement et à réduire les frottements liés à la résistance."
+      },
+      {
+        "terme": "Courbe de Kübler-Ross",
+        "definition": "Modèle issu de l'analyse du deuil et de la perte, décrivant l'évolution émotionnelle et énergétique face à une perte ou transformation (déni, frustration/révolte, dépression/baisse d'énergie, puis accroche, acceptation et réinvestissement)."
+      },
+      {
+        "terme": "Analyse de risque",
+        "definition": "Démarche d'identification, d'évaluation et de traitement des risques connus (souvent structurée via une RBS / Risk Breakdown Structure) permettant de définir des plans B ou des décisions d'arrêt/repli et de dimensionner la [[Réserve pour aléas]]."
+      },
+      {
+        "terme": "Planning",
+        "definition": "Séquencement structuré des tâches issues du [[WBS]], intégrant la charge en jours-hommes, les dépendances, les jalons et les points de contrôle pour piloter l'échéancier."
+      },
+      {
+        "terme": "Kurt Lewin",
+        "definition": "Modèle de conduite du changement en trois étapes structurant les grandes phases d'une transformation : préparation (dégel / briser la glace), transition (mouvement) et ancrage (recristallisation)."
+      },
+      {
+        "terme": "ADKAR",
+        "definition": "Modèle de [[Change management]] (Prosci) centré sur les conditions individuelles d'adoption : Awareness (prise de conscience), Desire (motivation), Knowledge (savoir), Ability (aptitude) et Reinforcement (ancrage)."
+      },
+      {
+        "terme": "Kotter",
+        "definition": "Démarche de mobilisation organisationnelle en 8 étapes (urgence, coalition, vision, communication, lever les obstacles, victoires rapides, consolider, ancrer) pour entraîner l'ensemble de l'organisation."
+      }
+    ],
+    "methodologie_et_outils": [
+      "1. Prérequis et conditions de lancement : Vérifier le point de départ avant de planifier (ressources disponibles, faisabilité opérationnelle et infrastructure, adéquation aux valeurs de l'organisation, existence d'un réel marché ou besoin au-delà de l'enthousiasme de façade). Poser des objectifs clairs et un budget cohérent (« l'âme du projet », reflétant ce sur quoi l'organisation investit et accorde de la valeur).",
+      "2. Construction du budget selon l'ordre inverse de finalisation : Bien que les informations soient collectées dès le démarrage dans un carnet de bord, la consolidation remonte en 7 étapes vers le budget : (1) Analyse des besoins et des [[Partie prenante|parties prenantes]] (attentes, sponsors, Comité de pilotage, cadre légal) → (2) [[WBS]] (livrables et décomposition des tâches) → (3) Constitution de l'équipe (compétences réelles, disponibilité, congés, fiabilité individuelle — un remplaçant n'est pas automatiquement équivalent) → (4) [[Planning]] (séquencement, charge en jours-hommes, dépendances et points de contrôle) → (5) [[Analyse de risque]] (RBS, risques connus, plans B ou décisions d'arrêt/repli, dimensionnement de la [[Réserve pour aléas]] et de la [[Réserve de gestion]]) → (6) [[Change management]] (zones de résistance, investissement en communication, formation et adaptation de la charge) → (7) Budget final (consolidation des coûts ressources/activités, marges/réserves et coûts d'accompagnement).",
+      "3. Pilotage ciblé de la résistance : Adapter les leviers selon la dynamique : entretiens individuels pour comprendre les ressorts et le pouvoir d'influence ou de blocage des acteurs clés ; enquêtes préparées et accessibles (postes dédiés/isolés si nécessaire, précédées d'une information claire, sans se limiter à un simple e-mail) pour les effets de groupe.",
+      "4. Quatre dimensions clés de l'accompagnement : (a) Communication et écoute : expliquer le « pourquoi », les conditions et les conséquences, en distinguant désaccord, manque d'information et manque de moyens sans juger ; (b) Formation, pratique et charge de travail : équiper, laisser tester pour réduire l'anxiété et ajuster la charge plutôt que d'empiler le projet sur l'existant ; (c) Leadership et alignement : mobiliser le top management et surtout le middle management (les équipes observent l'attitude concrète de leur hiérarchie directe) ; (d) Trajectoire et cadre : donner de la visibilité (« la lumière au bout du tunnel ») avec une posture éthique (l'influence constructive n'est pas de la manipulation).",
+      "5. Mobiliser les modèles de changement comme repères (non comme recettes) : [[Courbe de Kübler-Ross]] (focale émotionnelle face à la perte : déni, colère, dépression, acceptation) ; [[Kurt Lewin]] (préparation/dégel, transition/mouvement, ancrage) ; [[ADKAR]] (conditions individuelles d'adoption) ; [[Kotter]] (mobilisation organisationnelle en 8 étapes)."
+    ],
+    "exemples_et_cas": [
+      "Test de marché et engagement : Lancer une « pâte à tartiner au chocolat et aux anchois » illustre la nécessité de vérifier l'existence d'un public, d'un prix acceptable et d'une chaîne de distribution — et de tester la conviction réelle des soutiens en demandant qui est prêt à mettre de l'argent sur la table.",
+      "Projet Solar Impulse : Projet à forte part d'inconnu étalé sur environ 17 ans (longue phase d'analyse et de conception, construction, puis vols), avec des aléas techniques, des arrêts et des contraintes de site (choix d'un lieu sec à faible pression atmosphérique pour le décollage, malgré l'impact sur l'image), nécessitant d'importantes réserves face à l'incertitude.",
+      "Décisions sans plan B et arbitrages stratégiques : L'exemple d'une division pharmaceutique confrontée au rejet de dossiers par la FDA illustre qu'un risque identifié sans plan B peut conduire à un arrêt net ou à un repli, tandis que des opérations de croissance externe ou de structuration montrent l'impact des contraintes réglementaires, des conflits d'intérêts et de la gouvernance.",
+      "Change management et middle management : Dans un grand groupe, une annonce générale de la direction sur la diversité et l'inclusion est restée sans effet durable tant que le management intermédiaire ne s'était pas approprié le sujet ; des ateliers d'explication et de dédramatisation ciblant le middle management ont permis de débloquer l'adoption.",
+      "Biais de gouvernance et accès à l'information : Le décalage entre la perception d'un dirigeant (qui pensait capter une part significative de l'information terrain) et la réalité filtrée par l'entourage ou l'autocensure montre l'importance d'un accès direct et lucide aux retours.",
+      "Habitudes culturelles et ancrage : Des réactions vives face au changement d'outils ou d'habitudes (ex. modification d'équipements ou d'usages dans des ateliers/usines ou administrations) illustrent l'attachement aux repères acquis.",
+      "Plan de restructuration / licenciement collectif : Face à un plan annoncé un vendredi matin avec des modalités complexes et des horizons de décision longs, les réactions ont fortement varié selon les individus (certains restant dans le déni ou l'attente prolongée, d'autres se mobilisant rapidement pour rebondir en interne, d'autres restant durablement marqués), soulignant le rôle du chef de projet pour donner de la visibilité et éviter l'enlisement."
+    ],
+    "points_de_vigilance": [
+      "Lancer un projet « foutu d'avance » par excès de confiance, improvisation ou sous-estimation des prérequis et des variables changeantes.",
+      "Croire qu'une modification mineure du périmètre n'a pas d'effet domino : ajouter un élément (ex. un aménagement supplémentaire) oblige à réévaluer le [[WBS]], l'équipe, le [[Planning]], l'[[Analyse de risque]] et le budget.",
+      "Empiler le projet sur une charge déjà saturée sans ajuster la charge de travail ni donner du temps et des moyens pour pratiquer.",
+      "Juger ou culpabiliser les personnes qui résistent : cela braque et radicalise au lieu de faire comprendre les causes réelles (peur, manque de clarté, perte de repères).",
+      "Appliquer mécaniquement un modèle de changement ([[Courbe de Kübler-Ross]], [[Kurt Lewin]], [[ADKAR]], [[Kotter]]) : chacun ne suit pas le même rythme ni le même ordre, et le modèle ne remplace pas l'écoute du terrain.",
+      "Confondre persuasion/accompagnement et manipulation : l'intention constructive et le respect d'autrui fondent l'éthique du chef de projet."
+    ],
+    "actions_pratiques": [
+      "Dès le cadrage d'un projet contraint : formaliser le point de départ, les objectifs, les critères de réussite et le cadre de [[Triangulation du projet]] (suivi régulier avancement/plan et consommation budgétaire).",
+      "Tenir un carnet de bord dès la première minute : noter au fil de l'eau besoins, contraintes, hypothèses, personnes clés et risques, puis consolider dans l'ordre inverse (périmètre/[[WBS]] → équipe → [[Planning]] → risques/réserves → [[Change management]] → budget).",
+      "Construire un plan de [[Change management]] ciblé : combiner entretiens individuels avec les acteurs clés, dispositifs d'enquête adaptés au terrain, temps de formation/pratique et mobilisation active du middle management."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "geop-17-sk-01",
+      "titre": "Planification prédictive & Budget — Processus de construction & d'arbitrage",
+      "image": "assets/images/geop-gop/17-sketchnote-01.webp",
+      "legende": "Synthèse visuelle de la triangulation du projet (périmètre, coût, délai), de l'ordre inverse de finalisation en 7 étapes (du besoin au budget) et de la distinction entre réserve pour aléas (risques connus) et réserve de gestion (risques inconnus).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Triangulation du projet",
+        "WBS",
+        "Planning",
+        "Analyse de risque",
+        "Change management",
+        "Réserve pour aléas",
+        "Réserve de gestion"
+      ]
+    },
+    {
+      "id": "geop-17-sk-02",
+      "titre": "Change Management & Résistance — Synthèse visuelle de l'accompagnement du changement",
+      "image": "assets/images/geop-gop/17-sketchnote-02.webp",
+      "legende": "Vue d'ensemble des ressorts de la résistance, de la courbe émotionnelle de Kübler-Ross, des modèles de conduite du changement (Lewin, ADKAR, Kotter) et des trois leviers d'accompagnement (écoute, formation, leadership).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Change management",
+        "Courbe de Kübler-Ross",
+        "Kurt Lewin",
+        "ADKAR",
+        "Kotter"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "geop-17-fc-01",
+      "type": "qa",
+      "question": "Qu'est-ce que la triangulation du projet en approche prédictive ?",
+      "reponse": "C'est le pilotage conjoint et régulier de l'avancement des tâches selon le plan (périmètre et délai) et de la consommation budgétaire sur la période écoulée, afin de vérifier la trajectoire et d'activer des mesures correctives."
+    },
+    {
+      "id": "geop-17-fc-02",
+      "type": "cloze",
+      "texte": "Dans la construction d'un projet prédictif, le budget se consolide en ==dernier==, à l'issue de l'analyse des besoins, du WBS, de l'équipe, du planning, de l'analyse de risque et du change management."
+    },
+    {
+      "id": "geop-17-fc-03",
+      "type": "qa",
+      "question": "Citez dans l'ordre les 7 étapes de finalisation remontant vers le budget.",
+      "reponse": "1. Analyse des besoins et des parties prenantes → 2. WBS → 3. Constitution de l'équipe → 4. Planning → 5. Analyse de risque → 6. Change management → 7. Budget final."
+    },
+    {
+      "id": "geop-17-fc-04",
+      "type": "qa",
+      "question": "Quelle est la différence entre la réserve pour aléas et la réserve de gestion ?",
+      "reponse": "La réserve pour aléas (souvent 10 à 15 % dans un projet courant) couvre les risques connus identifiés lors de l'analyse de risque (gérée par le chef de projet dans le budget de base), tandis que la réserve de gestion couvre les risques inconnus/impondérables (hors budget de base, arbitrée par le sponsor/CODIR)."
+    },
+    {
+      "id": "geop-17-fc-05",
+      "type": "cloze",
+      "texte": "Le ==WBS== (Work Breakdown Structure) est la décomposition hiérarchique des tâches et livrables du projet, indispensable pour calibrer la charge en jours-hommes et l'équipe."
+    },
+    {
+      "id": "geop-17-fc-06",
+      "type": "qa",
+      "question": "Pourquoi le middle management est-il un levier critique en change management ?",
+      "reponse": "Parce que les équipes observent l'attitude concrète de leur hiérarchie directe : sans appropriation ni exemplarité du management intermédiaire, les annonces générales de la direction restent sans effet durable."
+    },
+    {
+      "id": "geop-17-fc-07",
+      "type": "qa",
+      "question": "Quelles sont les grandes phases de la courbe de Kübler-Ross appliquée au changement ?",
+      "reponse": "Déni (choc et décalage), colère/frustration, dépression/baisse d'énergie, puis acceptation/exploration et engagement/réinvestissement."
+    },
+    {
+      "id": "geop-17-fc-08",
+      "type": "cloze",
+      "texte": "Le modèle de ==Kurt Lewin== structure un changement en trois étapes : dégeler (préparer), changer (transition/mouvement) et recristalliser (ancrer)."
+    },
+    {
+      "id": "geop-17-fc-09",
+      "type": "qa",
+      "question": "Quelle est la différence de focale entre le modèle ADKAR et le modèle de Kotter ?",
+      "reponse": "ADKAR (Prosci) est centré sur les conditions individuelles d'adoption par la personne, tandis que Kotter propose une démarche globale en 8 étapes pour mobiliser l'ensemble de l'organisation."
+    },
+    {
+      "id": "geop-17-fc-10",
+      "type": "qa",
+      "question": "Quel piège guette le chef de projet face à une demande de modification « mineure » du périmètre ?",
+      "reponse": "Sous-estimer l'effet domino : toute modification oblige à réévaluer le WBS, la constitution d'équipe, le planning, l'analyse de risque et le budget."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Lors du chiffrage d'un projet prédictif, pourquoi le budget est-il finalisé en dernière étape ?",
+      "options": [
+        "Parce qu'il dépend directement de la consolidation préalable du périmètre (WBS), de l'équipe, du planning, des réserves de risque et des actions de change management",
+        "Parce que le budget n'est jamais estimé ni évoqué avant la fin de la phase d'exécution",
+        "Parce que la réserve de gestion remplace l'analyse des besoins et des parties prenantes",
+        "Parce que le sponsor fixe seul le budget sans tenir compte de la charge en jours-hommes"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : même si l'on note des éléments financiers dès le début dans un carnet de bord, le budget consolidé est le résultat chiffré de toutes les étapes précédentes (besoins → WBS → équipe → planning → risques → change management).",
+        "Faux : on collecte des informations budgétaires dès le démarrage et le budget est consolidé avant le lancement complet de l'exécution.",
+        "Faux : la réserve de gestion couvre uniquement les risques inconnus et ne remplace en aucun cas le cadrage des besoins.",
+        "Faux : un budget cohérent (« l'âme du projet ») doit s'appuyer sur la charge réelle, les ressources et les risques identifiés."
+      ]
+    },
+    {
+      "question": "Un risque technique majeur est identifié lors de l'analyse de risque avec une probabilité estimée. Quelle provision budgétaire sert à le couvrir ?",
+      "options": [
+        "La réserve de gestion, arbitrée exclusivement après la clôture du projet",
+        "La réserve pour aléas, dimensionnée sur la base des risques connus et intégrée au budget de base",
+        "Le budget de formation du middle management uniquement",
+        "Aucune provision n'est nécessaire tant que l'équipe est disponible"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : la réserve de gestion est dédiée aux risques inconnus (impondérables non prévisibles à l'avance).",
+        "Exact : la réserve pour aléas (souvent 10 % à 15 % sur un projet courant, davantage en forte incertitude) couvre les risques connus identifiés.",
+        "Faux : le budget de formation relève de l'investissement en change management, distinct des provisions pour risques techniques.",
+        "Faux : même avec une équipe complète, les risques identifiés doivent être couverts par un plan B et/ou une réserve pour aléas."
+      ]
+    },
+    {
+      "question": "Dans un grand groupe, une nouvelle politique annoncée par e-mail général par la direction peine à être appliquée sur le terrain. Quel levier est prioritaire selon le cours ?",
+      "options": [
+        "Répéter l'envoi de l'e-mail chaque semaine en rappelant les sanctions prévues",
+        "Appliquer strictement les 8 étapes de Kotter dans un ordre chronologique rigide sans adapter au terrain",
+        "Mobiliser et outiller le middle management via des ateliers d'explication et de dédramatisation, tout en ajustant la charge",
+        "Attendre que tous les collaborateurs aient terminé leur courbe de Kübler-Ross au même rythme"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Faux : un simple e-mail descendant ne suffit pas à lever les résistances ni à créer l'appropriation.",
+        "Faux : les modèles sont des repères d'analyse et non des recettes mécaniques à appliquer sans écoute du terrain.",
+        "Exact : les équipes se calquent sur l'attitude de leur hiérarchie directe ; impliquer le middle management, écouter les freins et ajuster la charge débloque l'adoption.",
+        "Faux : chacun traverse les phases émotionnelles à son propre rythme ; le chef de projet doit agir activement pour donner de la visibilité et éviter l'enlisement."
+      ]
+    },
+    {
+      "question": "En cours de planification prédictive, le commanditaire demande d'ajouter un livrable supplémentaire présenté comme « mineur ». Quelle posture devez-vous adopter ?",
+      "options": [
+        "L'intégrer gratuitement dans le planning existant pour préserver la relation avec le sponsor",
+        "Réévaluer en chaîne l'impact sur le WBS, l'équipe, le planning, l'analyse de risque et le budget avant validation",
+        "Puiser directement dans la réserve de gestion sans en informer le comité de pilotage",
+        "Supprimer les actions de change management pour compenser le temps de réalisation"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : absorber un ajout de périmètre sans ajustement déséquilibre la triangulation du projet et mène au dérapage.",
+        "Exact : toute évolution de périmètre produit un effet domino sur le WBS, la charge de l'équipe, le planning, les risques et le budget.",
+        "Faux : la réserve de gestion couvre les risques inconnus et relève de l'arbitrage de gouvernance, pas d'un ajout de périmètre.",
+        "Faux : sacrifier le change management augmente le risque de rejet et d'échec de l'adoption du projet."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Déploiement d'un nouvel ERP industriel sous contrainte forte",
+    "contexte": "Une ETI industrielle de 350 salariés doit remplacer son logiciel de gestion de production obsolète avant l'entrée en vigueur d'une nouvelle norme réglementaire dans 9 mois. Le budget global doit être validé par le Comité de pilotage dans deux semaines. Lors des premières réunions, le directeur d'usine affirme que « tout le monde est partant », mais les chefs d'atelier expriment en coulisses la crainte de perdre leurs repères sur leurs outils historiques et signalent que leurs équipes sont déjà à 100 % de charge sur les commandes en cours. Par ailleurs, le fournisseur principal indique qu'un module de traçabilité spécifique comporte encore des incertitudes techniques.",
+    "questions": [
+      "1. Pourquoi l'approche prédictive et la triangulation du projet s'imposent-elles ici, et dans quel ordre devez-vous consolider le dossier avant le Comité de pilotage ?",
+      "2. Comment distinguer et dimensionner les provisions financières face aux incertitudes techniques du fournisseur et aux imprévus globaux ?",
+      "3. Quelles actions de change management mettre en place pour éviter le blocage des ateliers et embarquer le middle management ?"
+    ],
+    "pistes_analyse": [
+      "1. Contraintes fortes de délai (échéance réglementaire à 9 mois), de périmètre et de budget → approche prédictive avec triangulation régulière (suivi conjoint avancement/plan et consommation budgétaire). Consolidation selon l'ordre inverse : besoins/exigences réglementaires et parties prenantes → WBS complet → équipe (disponibilité réelle, congés, compétences) → planning (jours-hommes, jalons) → analyse de risque → plan de change management → budget final.",
+      "2. Le risque identifié sur le module de traçabilité du fournisseur (risque connu) doit faire l'objet d'un plan B et être couvert par la réserve pour aléas (intégrée au budget de base, calibrée au-delà des 10-15 % standards vu l'incertitude technique). Les risques inconnus / impondérables relèvent de la réserve de gestion, arbitrée au niveau du sponsor / Comité de pilotage.",
+      "3. Ne pas se fier à l'enthousiasme de façade de la direction : mener des entretiens individuels avec les chefs d'atelier (acteurs clés / middle management), organiser des ateliers de démonstration et de pratique pour réduire l'anxiété liée à la perte des repères habituels, et négocier un aménagement de la charge de travail pendant la transition plutôt que d'empiler le projet sur une production déjà saturée."
+    ]
+  }
+}

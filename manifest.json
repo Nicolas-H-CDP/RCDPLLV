@@ -107,6 +107,12 @@
           "numero": "16",
           "titre": "Outils agiles, gestion des risques et méthode PESTEL",
           "file": "data/geop-gop/16-outils-agiles-et-gestion-des-risques.json"
+        },
+        {
+          "id": "geop-17",
+          "numero": "17",
+          "titre": "Planification prédictive, construction budgétaire et change management",
+          "file": "data/geop-gop/17-planification-predictive-construction-budgetaire-et-change-management.json"
         }
       ]
     },
@@ -640,48 +646,5 @@
       "modalite": "presentiel",
       "milestone": "jury"
     }
-  ],
-  "accesReserve": {
-    "titre": "Accès réservé",
-    "badge": "Privé",
-    "description": "Section protégée regroupant les documents d'évaluation, repères de soutenance et notes d'observation.",
-    "keywords": [
-      "Grilles d'évaluation",
-      "Repères de soutenance",
-      "Notes d'observation",
-      "Accès filtré"
-    ],
-    "sections": [
-      {
-        "id": "grilles-evaluation",
-        "titre": "Grilles & Critères d'évaluation",
-        "resume": "Synthèse des attendus d'évaluation, posture attendue et points de contrôle clés.",
-        "points": [
-          "Clarté de la démarche projet, du cadrage et de la justification des choix",
-          "Capacité à argumenter la valeur métier, les arbitrages et la gestion des risques",
-          "Qualité de communication, synthèses visuelles et maîtrise du périmètre"
-        ]
-      },
-      {
-        "id": "reperes-soutenance",
-        "titre": "Repères de soutenance & Oral",
-        "resume": "Trame de préparation, questions fréquentes et points d'attention avant passage.",
-        "points": [
-          "Structurer l'introduction : contexte, problème, objectifs et livrables clés",
-          "Préparer les preuves concrètes : jalons, décisions, retours parties prenantes",
-          "Anticiper les questions sur les écarts, limites et leçons apprises"
-        ]
-      },
-      {
-        "id": "notes-observation",
-        "titre": "Notes & Observations privées",
-        "resume": "Espace réservé aux mémos personnels, relances et remarques de suivi.",
-        "points": [
-          "Vérifier la cohérence entre slides, démonstration et livrables finaux",
-          "Lister les éléments à approfondir ou clarifier en séance",
-          "Conserver un historique clair des ajustements de dernière minute"
-        ]
-      }
-    ]
-  }
+  ]
 }
