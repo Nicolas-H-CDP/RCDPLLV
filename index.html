@@ -200,6 +200,33 @@
 
     .packs-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.95rem; width: 100%; }
     .pack-card[data-cat="ressources"] { grid-column: 1 / -1; }
+    .pack-card[data-cat="acces-reserve"] {
+      grid-column: 1 / -1;
+      border-style: dashed;
+      border-color: rgba(245, 158, 11, 0.42);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.06), var(--bg-card));
+    }
+    .pack-card[data-cat="acces-reserve"]:hover {
+      border-color: var(--warn);
+      background: linear-gradient(135deg, rgba(245, 158, 11, 0.11), var(--bg-card-hover));
+    }
+    .pack-card[data-cat="acces-reserve"] .pack-icon {
+      background: var(--warn-soft);
+      border-color: rgba(245, 158, 11, 0.35);
+      color: var(--warn);
+    }
+    .reserved-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.76rem;
+      font-weight: 600;
+      color: var(--warn);
+      background: var(--warn-soft);
+      border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 999px;
+      padding: 0.2rem 0.65rem;
+    }
     .bonus-pill {
       display: inline-flex;
       align-items: center;
@@ -506,6 +533,7 @@
     @media (max-width: 600px) {
       .packs-grid { grid-template-columns: 1fr; }
       .pack-card[data-cat="ressources"] { grid-column: auto; }
+      .pack-card[data-cat="acces-reserve"] { grid-column: auto; }
       .container { padding: 0.75rem 0.75rem 2.5rem; }
       header.topbar { padding: 0.75rem 0.85rem; }
       .section-card, .quiz-q, .pack-card, .module-row, .agenda-item { padding: 0.9rem; }
@@ -564,6 +592,30 @@
 
   <script>
     const STORAGE_KEY = "cap_jury_progress_v1";
+    const RESERVED_SESSION_KEY = "compass_cdp_reserved_unlocked_v1";
+    const RESERVED_PASS_HASH = "e368f92e4532826c2f4488022031214693099212961263055326398407921549"; // SHA-256 fallback
+    const RESERVED_PASS_PLAIN = "cdp2026";
+
+    function isReservedUnlocked() {
+      try {
+        return sessionStorage.getItem(RESERVED_SESSION_KEY) === "1";
+      } catch (e) {
+        return false;
+      }
+    }
+
+    function setReservedUnlocked(val) {
+      try {
+        if (val) sessionStorage.setItem(RESERVED_SESSION_KEY, "1");
+        else sessionStorage.removeItem(RESERVED_SESSION_KEY);
+      } catch (e) {}
+    }
+
+    function checkReservedPassword(input) {
+      const clean = (input || "").trim();
+      const expected = (state.manifest?.acces_reserve?.code || RESERVED_PASS_PLAIN).trim();
+      return clean === expected;
+    }
 
     const NEW_BADGE_ICON = `<svg width="13" height="13" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2l2.4 7.2L22 12l-7.6 2.8L12 22l-2.4-7.2L2 12l7.6-2.8L12 2z"/></svg>`;
 
@@ -874,7 +926,9 @@
 
     function renderTopStats() {
       const prog = loadProgress();
-      const allMods = state.manifest ? state.manifest.categories.flatMap(c => c.modules || []) : [];
+      const allMods = state.manifest
+        ? state.manifest.categories.filter(c => c.slug !== "ressources").flatMap(c => c.modules || [])
+        : [];
       let totalPct = 0;
       if (allMods.length > 0) {
         totalPct = Math.round(
@@ -1120,6 +1174,35 @@
         `;
       }).join("");
 
+      const reservedCfg = state.manifest?.acces_reserve || {};
+      const reservedItems = Array.isArray(reservedCfg.items) ? reservedCfg.items : [];
+      const unlocked = isReservedUnlocked();
+      const reservedCardHtml = `
+        <div class="pack-card" data-cat="acces-reserve" id="open-reserved-card">
+          <div class="pack-head">
+            <div class="pack-icon" aria-hidden="true">
+              ${unlocked
+                ? `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>`
+                : `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`
+              }
+            </div>
+            <div style="flex:1;min-width:0;">
+              <div class="pack-title-row">
+                <span class="pack-title">${reservedCfg.titre || "Accès réservé"}</span>
+                <span class="reserved-pill">${unlocked ? "Déverrouillé" : "Espace privé"}</span>
+              </div>
+              <p class="pack-keywords">${reservedCfg.sousTitre || "Documents confidentiels, grilles d'évaluation & préparation jury"}</p>
+            </div>
+          </div>
+          <div class="pack-foot">
+            <div class="progress-meta">
+              <span>${reservedItems.length > 0 ? `${reservedItems.length} ${reservedItems.length > 1 ? "documents disponibles" : "document disponible"}` : "Aucun document publié pour le moment"}</span>
+              <span style="color:var(--warn);font-weight:600;">${unlocked ? "Accéder →" : "Code requis"}</span>
+            </div>
+          </div>
+        </div>
+      `;
+
       document.getElementById("app").innerHTML = `
         <section class="hero">
           <h1>Que voulez-vous réviser aujourd'hui ?</h1>
@@ -1144,7 +1227,7 @@
             </button>
           </div>
         </section>
-        <section class="packs-grid">${cardsHtml}</section>
+        <section class="packs-grid">${cardsHtml}${reservedCardHtml}</section>
       `;
 
       bindTileImageFallbacks();
@@ -1160,6 +1243,10 @@
 
       document.querySelectorAll(".pack-card").forEach(card => {
         card.addEventListener("click", () => {
+          if (card.dataset.cat === "acces-reserve") {
+            openReservedAccess();
+            return;
+          }
           state.categorySlug = card.dataset.cat;
           state.view = "category";
           render();
@@ -1374,7 +1461,7 @@
 
       document.getElementById("app").innerHTML = `
         <div class="nav-row">
-          <button id="back-home">← Retour aux 6 thématiques</button>
+          <button id="back-home">${cat.slug === "ressources" ? "← Retour à l'accueil" : "← Retour aux 6 thématiques"}</button>
           <div class="nav-actions">
             ${hasCatProgress ? `<button class="ghost-warn" id="reset-cat-btn">Réinitialiser la thématique</button>` : ""}
             <span class="pill">${mods.length} ${mods.length > 1 ? "modules" : "module"}</span>
@@ -1985,6 +2072,107 @@
       filterEl.addEventListener("change", updateLexique);
     }
 
+    function openReservedAccess() {
+      if (isReservedUnlocked()) {
+        state.view = "reserved";
+        render();
+        return;
+      }
+      openModal(`
+        <h3 style="margin-bottom:0.4rem;">Accès réservé</h3>
+        <p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:0.9rem;">
+          Cet espace regroupe des documents confidentiels de préparation. Saisissez le code d'accès pour déverrouiller la session.
+        </p>
+        <form id="reserved-login-form" style="display:flex;flex-direction:column;gap:0.75rem;">
+          <input type="password" id="reserved-pass-input" class="search-input" style="border-radius:var(--radius-sm);" placeholder="Code d'accès..." autocomplete="current-password" required />
+          <div id="reserved-pass-err" style="color:var(--err);font-size:0.84rem;display:none;">Code incorrect.</div>
+          <div class="modal-actions" style="margin-top:0.25rem;">
+            <button type="button" id="cancel-reserved-btn">Annuler</button>
+            <button type="submit" class="primary">Déverrouiller</button>
+          </div>
+        </form>
+      `);
+      const inputEl = document.getElementById("reserved-pass-input");
+      if (inputEl) inputEl.focus();
+      document.getElementById("cancel-reserved-btn").addEventListener("click", () => {
+        document.getElementById("modal").classList.remove("open");
+      });
+      document.getElementById("reserved-login-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        if (checkReservedPassword(inputEl.value)) {
+          setReservedUnlocked(true);
+          document.getElementById("modal").classList.remove("open");
+          state.view = "reserved";
+          render();
+        } else {
+          const errEl = document.getElementById("reserved-pass-err");
+          if (errEl) errEl.style.display = "block";
+          inputEl.select();
+        }
+      });
+    }
+
+    function renderReservedPage() {
+      hideHoverPopover();
+      if (!isReservedUnlocked()) {
+        state.view = "home";
+        render();
+        return;
+      }
+      const cfg = state.manifest?.acces_reserve || {};
+      const items = Array.isArray(cfg.items) ? cfg.items : [];
+
+      const contentHtml = items.length === 0
+        ? `
+          <div class="empty-state">
+            <h3 style="color:var(--text);margin-bottom:0.4rem;">Aucun document dans l'accès réservé</h3>
+            <p style="max-width:520px;margin:0 auto;font-size:0.9rem;">
+              Cet espace est prêt et sécurisé pour votre session. Aucun fichier confidentiel n'y est encore publié pour le moment.
+            </p>
+          </div>
+        `
+        : `<div class="modules-list">
+            ${items.map((it, idx) => `
+              <div class="section-card" style="margin-bottom:0;">
+                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
+                  <div style="min-width:0;">
+                    <div style="font-weight:700;font-size:1rem;">${it.titre || `Document ${idx + 1}`}</div>
+                    ${it.description ? `<p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.25rem;">${it.description}</p>` : ""}
+                  </div>
+                  ${it.url ? `<a href="${it.url}" target="_blank" rel="noopener noreferrer" class="pill" style="border-color:var(--warn);color:var(--warn);">Ouvrir ↗</a>` : ""}
+                </div>
+              </div>
+            `).join("")}
+          </div>`;
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row">
+          <button id="back-home">← Retour à l'accueil</button>
+          <div class="nav-actions">
+            <button class="ghost-warn" id="lock-reserved-btn">Verrouiller l'espace</button>
+            <span class="reserved-pill">Session déverrouillée</span>
+          </div>
+        </div>
+        <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">
+          <div class="pack-icon" style="background:var(--warn-soft);border-color:rgba(245,158,11,0.35);color:var(--warn);">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
+          </div>
+          <div style="min-width:0;">
+            <h2 style="font-size:1.35rem;">${cfg.titre || "Accès réservé"}</h2>
+            <p style="color:var(--text-muted);font-size:0.9rem;">${cfg.sousTitre || "Documents confidentiels, grilles d'évaluation & préparation jury"}</p>
+          </div>
+        </div>
+        ${contentHtml}
+      `;
+
+      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
+      document.getElementById("lock-reserved-btn").addEventListener("click", () => {
+        setReservedUnlocked(false);
+        state.view = "home";
+        render();
+      });
+    }
+
     function render() {
       renderTopStats();
       if (state.view === "home") renderHome();
@@ -1993,6 +2181,7 @@
       else if (state.view === "challenge") renderChallenge();
       else if (state.view === "lexique") renderLexiquePage();
       else if (state.view === "agenda") renderAgendaPage();
+      else if (state.view === "reserved") renderReservedPage();
     }
 
     async function init() {

@@ -341,6 +341,30 @@
       "description": "Objectifs, questionnement, autonomie & cap\nLeviers d'action, posture & progression",
       "slug": "coaching-emploi",
       "modules": []
+    },
+    {
+      "id": "ressources",
+      "nom": "Ressources",
+      "keywords": [
+        "Cas pratiques transverses & retours d'expérience",
+        "Applications concrètes hors IT & pilotage projet"
+      ],
+      "description": "Cas pratiques transverses & retours d'expérience\nApplications concrètes hors IT & pilotage projet",
+      "slug": "ressources",
+      "modules": [
+        {
+          "id": "res-01",
+          "numero": "R01",
+          "titre": "Agile & Scrum hors IT : collection capsule de mode",
+          "file": "data/ressources/01-agile-scrum-hors-it-collection-capsule.json"
+        },
+        {
+          "id": "res-02",
+          "numero": "R02",
+          "titre": "Retour d'expérience : piloter COMPASS CDP comme un vrai projet",
+          "file": "data/ressources/02-retour-experience-piloter-compass-cdp.json"
+        }
+      ]
     }
   ],
   "agenda": [
@@ -646,5 +670,10 @@
       "modalite": "presentiel",
       "milestone": "jury"
     }
-  ]
+  ],
+  "acces_reserve": {
+    "titre": "Accès réservé",
+    "sousTitre": "Documents confidentiels, grilles d'évaluation & préparation jury",
+    "items": []
+  }
 }
