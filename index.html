@@ -613,7 +613,7 @@
 
     function checkReservedPassword(input) {
       const clean = (input || "").trim();
-      const expected = (state.manifest?.acces_reserve?.code || RESERVED_PASS_PLAIN).trim();
+      const expected = (state.manifest?.accesReserve?.code || state.manifest?.acces_reserve?.code || RESERVED_PASS_PLAIN).trim();
       return clean === expected;
     }
 
@@ -635,7 +635,8 @@
       "soft-skills-com": "assets/tiles/soft-skills-communication",
       "outils-financiers": "assets/tiles/finance-budget",
       "coaching-emploi": "assets/tiles/coaching",
-	  "ressources": "assets/tiles/ressources"
+      "ressources": "assets/tiles/ressources",
+      "acces-reserve": "assets/tiles/acces-reserve"
     };
 
     const SECTION_LABELS = {
@@ -655,7 +656,7 @@
       "outils-financiers": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>`,
       "coaching-emploi": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`,
       "ressources": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M14 6v8"/></svg>`
-	};
+    };
 
     function renderCategoryIcon(slug) {
       const base = TILE_BASES[slug];
@@ -1174,29 +1175,32 @@
         `;
       }).join("");
 
-      const reservedCfg = state.manifest?.acces_reserve || {};
+      const reservedCfg = state.manifest?.accesReserve || state.manifest?.acces_reserve || {};
+      const reservedSections = Array.isArray(reservedCfg.sections) ? reservedCfg.sections : [];
       const reservedItems = Array.isArray(reservedCfg.items) ? reservedCfg.items : [];
+      const reservedCount = reservedSections.length > 0 ? reservedSections.length : reservedItems.length;
+      const reservedCountLabel = reservedSections.length > 0
+        ? (reservedCount > 0 ? `${reservedCount} ${reservedCount > 1 ? "rubriques disponibles" : "rubrique disponible"}` : "Aucune rubrique publiée")
+        : (reservedCount > 0 ? `${reservedCount} ${reservedCount > 1 ? "documents disponibles" : "document disponible"}` : "Aucun document publié pour le moment");
+      const reservedKeywords = Array.isArray(reservedCfg.keywords) && reservedCfg.keywords.length > 0
+        ? reservedCfg.keywords.join(" · ")
+        : (reservedCfg.description || reservedCfg.sousTitre || "Documents confidentiels, grilles d'évaluation & préparation jury");
       const unlocked = isReservedUnlocked();
       const reservedCardHtml = `
         <div class="pack-card" data-cat="acces-reserve" id="open-reserved-card">
           <div class="pack-head">
-            <div class="pack-icon" aria-hidden="true">
-              ${unlocked
-                ? `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>`
-                : `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>`
-              }
-            </div>
+            ${renderCategoryIcon("acces-reserve")}
             <div style="flex:1;min-width:0;">
               <div class="pack-title-row">
                 <span class="pack-title">${reservedCfg.titre || "Accès réservé"}</span>
-                <span class="reserved-pill">${unlocked ? "Déverrouillé" : "Espace privé"}</span>
+                <span class="reserved-pill">${unlocked ? "Déverrouillé" : (reservedCfg.badge || "Espace privé")}</span>
               </div>
-              <p class="pack-keywords">${reservedCfg.sousTitre || "Documents confidentiels, grilles d'évaluation & préparation jury"}</p>
+              <p class="pack-keywords">${reservedKeywords}</p>
             </div>
           </div>
           <div class="pack-foot">
             <div class="progress-meta">
-              <span>${reservedItems.length > 0 ? `${reservedItems.length} ${reservedItems.length > 1 ? "documents disponibles" : "document disponible"}` : "Aucun document publié pour le moment"}</span>
+              <span>${reservedCountLabel}</span>
               <span style="color:var(--warn);font-weight:600;">${unlocked ? "Accéder →" : "Code requis"}</span>
             </div>
           </div>
@@ -2119,31 +2123,48 @@
         render();
         return;
       }
-      const cfg = state.manifest?.acces_reserve || {};
+      const cfg = state.manifest?.accesReserve || state.manifest?.acces_reserve || {};
+      const sections = Array.isArray(cfg.sections) ? cfg.sections : [];
       const items = Array.isArray(cfg.items) ? cfg.items : [];
 
-      const contentHtml = items.length === 0
-        ? `
+      let contentHtml = "";
+      if (sections.length > 0) {
+        contentHtml = sections.map((sec, idx) => {
+          const pts = Array.isArray(sec.points) ? sec.points : [];
+          return `
+            <div class="section-card">
+              <h3>${sec.titre || `Rubrique ${idx + 1}`}</h3>
+              ${sec.resume ? `<p style="color:var(--text-muted);font-size:0.9rem;margin-bottom:0.75rem;">${sec.resume}</p>` : ""}
+              ${pts.length > 0 ? `<ul>${pts.map(pt => `<li>${pt}</li>`).join("")}</ul>` : ""}
+            </div>
+          `;
+        }).join("");
+      } else if (items.length > 0) {
+        contentHtml = `<div class="modules-list">
+          ${items.map((it, idx) => `
+            <div class="section-card" style="margin-bottom:0;">
+              <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
+                <div style="min-width:0;">
+                  <div style="font-weight:700;font-size:1rem;">${it.titre || `Document ${idx + 1}`}</div>
+                  ${it.description ? `<p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.25rem;">${it.description}</p>` : ""}
+                </div>
+                ${it.url ? `<a href="${it.url}" target="_blank" rel="noopener noreferrer" class="pill" style="border-color:var(--warn);color:var(--warn);">Ouvrir ↗</a>` : ""}
+              </div>
+            </div>
+          `).join("")}
+        </div>`;
+      } else {
+        contentHtml = `
           <div class="empty-state">
             <h3 style="color:var(--text);margin-bottom:0.4rem;">Aucun document dans l'accès réservé</h3>
             <p style="max-width:520px;margin:0 auto;font-size:0.9rem;">
               Cet espace est prêt et sécurisé pour votre session. Aucun fichier confidentiel n'y est encore publié pour le moment.
             </p>
           </div>
-        `
-        : `<div class="modules-list">
-            ${items.map((it, idx) => `
-              <div class="section-card" style="margin-bottom:0;">
-                <div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;">
-                  <div style="min-width:0;">
-                    <div style="font-weight:700;font-size:1rem;">${it.titre || `Document ${idx + 1}`}</div>
-                    ${it.description ? `<p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.25rem;">${it.description}</p>` : ""}
-                  </div>
-                  ${it.url ? `<a href="${it.url}" target="_blank" rel="noopener noreferrer" class="pill" style="border-color:var(--warn);color:var(--warn);">Ouvrir ↗</a>` : ""}
-                </div>
-              </div>
-            `).join("")}
-          </div>`;
+        `;
+      }
+
+      const subDesc = cfg.description || cfg.sousTitre || "Documents confidentiels, grilles d'évaluation & préparation jury";
 
       document.getElementById("app").innerHTML = `
         <div class="nav-row">
@@ -2154,17 +2175,16 @@
           </div>
         </div>
         <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">
-          <div class="pack-icon" style="background:var(--warn-soft);border-color:rgba(245,158,11,0.35);color:var(--warn);">
-            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 9.9-1"/></svg>
-          </div>
+          ${renderCategoryIcon("acces-reserve")}
           <div style="min-width:0;">
             <h2 style="font-size:1.35rem;">${cfg.titre || "Accès réservé"}</h2>
-            <p style="color:var(--text-muted);font-size:0.9rem;">${cfg.sousTitre || "Documents confidentiels, grilles d'évaluation & préparation jury"}</p>
+            <p style="color:var(--text-muted);font-size:0.9rem;">${subDesc}</p>
           </div>
         </div>
         ${contentHtml}
       `;
 
+      bindTileImageFallbacks();
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       document.getElementById("lock-reserved-btn").addEventListener("click", () => {
         setReservedUnlocked(false);
