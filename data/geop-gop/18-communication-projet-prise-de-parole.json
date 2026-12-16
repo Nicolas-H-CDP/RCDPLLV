@@ -1,7 +1,12 @@
 {
-  "id": "geop-gop-18",
+  "id": "geop-18",
   "numero": "18",
-  "thematique": "Gestion de Projet (GEOP-GOP)",
+  "categorie": {
+    "id": "gestion-projet",
+    "nom": "Gestion Projet",
+    "slug": "geop-gop"
+  },
+  "thematique": "Gestion Projet",
   "thematique_slug": "geop-gop",
   "titre": "Communication de projet et prise de parole impactante",
   "sous_titre": "Cycle de communication, niveaux d'appropriation et règles d'or des présentations",
