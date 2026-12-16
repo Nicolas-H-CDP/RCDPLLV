@@ -114,6 +114,17 @@
           "titre": "Planification prédictive, construction budgétaire et change management",
           "file": "data/geop-gop/17-planification-predictive-construction-budgetaire-et-change-management.json"
         }
+        {
+          "id": "geop-gop-18",
+          "numero": "18",
+          "thematique": "Gestion de Projet (GEOP-GOP)",
+          "thematique_slug": "geop-gop",
+          "titre": "Communication de projet et prise de parole impactante",
+          "sous_titre": "Cycle de communication, niveaux d'appropriation et règles d'or des présentations",
+          "fichier": "data/geop-gop/18-communication-projet-prise-de-parole.json",
+          "sketchnotes_count": 2,
+          "supports_count": 0
+        }
       ]
     },
     {
