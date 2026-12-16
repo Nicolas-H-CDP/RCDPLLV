@@ -63,73 +63,19 @@
       }
     ],
     "methodologie_et_outils": [
-      {
-        "titre": "1. Les 4 niveaux d'appropriation et la progression graduelle",
-        "contenu": [
-          "Pour obtenir un niveau d'adhésion élevé (par exemple l'appropriation par un comité de pilotage ou des managers), il faut faire franchir les étapes intermédiaires sans brûler les étapes :",
-          "1. Informer : sensibiliser en amont et annoncer l'intention sans surcharger.",
-          "2. Clarifier : expliquer le « pourquoi » et le « comment », répondre aux questions et lever les ambiguïtés.",
-          "3. Permettre la contribution : impliquer les personnes concernées, recueillir leurs retours et les faire participer à la démarche.",
-          "4. S'approprier : amener le public à prendre en charge la démarche, la décision ou l'outil de manière autonome et durable."
-        ]
-      },
-      {
-        "titre": "2. Adapter le code au destinataire",
-        "contenu": [
-          "Public tout venant : privilégier des mots simples et accessibles à tous.",
-          "Publics spécialisés : reconnaître leurs spécificités en utilisant le code attendu (par exemple, une approche structurée, factuelle et rationnelle avec des ingénieurs, sans jargon creux de consultant malvenu).",
-          "Langue et culture : tenir compte de la langue d'usage, du cadre légal éventuel et des coutumes locales (éviter de mettre les gens en difficulté ou de leur faire perdre la face).",
-          "Questionnaires et retours : éviter les choix binaires rigides (« oui / non ») qui peuvent bloquer ou gêner ; proposer des réponses nuancées offrant des issues réalistes (ex. « oui, mais pas maintenant »)."
-        ]
-      },
-      {
-        "titre": "3. Choisir le canal et structurer le Plan de communication",
-        "contenu": [
-          "Adéquation canal / enjeu : un message complexe ou exigeant une appropriation ne se règle pas par un simple e-mail ou une brochure ; il nécessite des échanges directs, des réunions, des séances d'information ou de formation.",
-          "Accessibilité et habitudes : inventorier les canaux existants (intranet, écrans, journaux internes, affichage, échanges directs), leurs avantages, leurs limites et leur accessibilité (par exemple pour du personnel non connecté).",
-          "Composantes clés du [[Plan de communication]] : destinataires et besoins d'information ; messages et intention poursuivie ; moyens et canaux utilisés ; calendrier et séquencement (anticiper plusieurs semaines pour un changement) ; responsables de la validation et de l'envoi ; dispositifs de [[Feedback]] et de vérification de la bonne réception."
-        ]
-      },
-      {
-        "titre": "4. Réussir une présentation orale et visuelle (Change management / conviction)",
-        "contenu": [
-          "Préparation et intention : distinguer un support de formation (plus détaillé) d'un support visant à convaincre ou faire décider ; cibler ce que le public doit savoir ou décider, en lien avec son vécu et ses préoccupations.",
-          "Conception des diapositives : respecter le [[Principe d'escalade]], viser une idée centrale par diapositive avec des exemples concrets, limiter le texte visible, hiérarchiser, assurer contraste et lisibilité, éviter les effets gratuits ou de ne faire passer l'information que par la couleur.",
-          "Présence et posture : ne pas lire ses diapositives ni tourner le dos au public ; utiliser un second écran ou retour visuel pour rester face à l'auditoire.",
-          "Voix et rythme : varier le volume, l'articulation, l'intonation et utiliser des pauses pour capter l'attention et marquer les points clés.",
-          "Regard, gestuelle et trac : pratiquer le [[Contact visuel]] circulaire, éviter les mouvements parasites répétitifs, gérer le trac par une posture calme en surface (« effet canard »), répéter à voix haute et réguler avec calme les interventions monopolistiques."
-        ]
-      }
+      "1. Les 4 niveaux d'appropriation et la progression graduelle : Pour obtenir un niveau d'adhésion élevé (par exemple l'appropriation par un comité de pilotage ou des managers), il faut faire franchir les étapes intermédiaires sans brûler les étapes : 1. Informer : sensibiliser en amont et annoncer l'intention sans surcharger. 2. Clarifier : expliquer le « pourquoi » et le « comment », répondre aux questions et lever les ambiguïtés. 3. Permettre la contribution : impliquer les personnes concernées, recueillir leurs retours et les faire participer à la démarche. 4. S'approprier : amener le public à prendre en charge la démarche, la décision ou l'outil de manière autonome et durable.",
+      "2. Adapter le code au destinataire : Public tout venant : privilégier des mots simples et accessibles à tous. Publics spécialisés : reconnaître leurs spécificités en utilisant le code attendu (par exemple, une approche structurée, factuelle et rationnelle avec des ingénieurs, sans jargon creux de consultant malvenu). Langue et culture : tenir compte de la langue d'usage, du cadre légal éventuel et des coutumes locales (éviter de mettre les gens en difficulté ou de leur faire perdre la face). Questionnaires et retours : éviter les choix binaires rigides (« oui / non ») qui peuvent bloquer ou gêner ; proposer des réponses nuancées offrant des issues réalistes (ex. « oui, mais pas maintenant »).",
+      "3. Choisir le canal et structurer le Plan de communication : Adéquation canal / enjeu : un message complexe ou exigeant une appropriation ne se règle pas par un simple e-mail ou une brochure ; il nécessite des échanges directs, des réunions, des séances d'information ou de formation. Accessibilité et habitudes : inventorier les canaux existants (intranet, écrans, journaux internes, affichage, échanges directs), leurs avantages, leurs limites et leur accessibilité (par exemple pour du personnel non connecté). Composantes clés du [[Plan de communication]] : destinataires et besoins d'information ; messages et intention poursuivie ; moyens et canaux utilisés ; calendrier et séquencement (anticiper plusieurs semaines pour un changement) ; responsables de la validation et de l'envoi ; dispositifs de [[Feedback]] et de vérification de la bonne réception.",
+      "4. Réussir une présentation orale et visuelle (Change management / conviction) : Préparation et intention : distinguer un support de formation (plus détaillé) d'un support visant à convaincre ou faire décider ; cibler ce que le public doit savoir ou décider, en lien avec son vécu et ses préoccupations. Conception des diapositives : respecter le [[Principe d'escalade]], viser une idée centrale par diapositive avec des exemples concrets, limiter le texte visible, hiérarchiser, assurer contraste et lisibilité, éviter les effets gratuits ou de ne faire passer l'information que par la couleur. Présence et posture : ne pas lire ses diapositives ni tourner le dos au public ; utiliser un second écran ou retour visuel pour rester face à l'auditoire. Voix et rythme : varier le volume, l'articulation, l'intonation et utiliser des pauses pour capter l'attention et marquer les points clés. Regard, gestuelle et trac : pratiquer le [[Contact visuel]] circulaire, éviter les mouvements parasites répétitifs, gérer le trac par une posture calme en surface (« effet canard »), répéter à voix haute et réguler avec calme les interventions monopolistiques."
     ],
     "exemples_et_cas": [
-      {
-        "titre": "Le SMS de lingerie (« OK »)",
-        "description": "Un message intime et suggestif envoyé par SMS reçoit une réponse ultra-courte (« OK »), mal interprétée par l'expéditrice et suivie d'un échange minimaliste (« . » / « ? ») qui compromet la soirée — illustration classique d'un [[Canal de communication]] inadapté à la nuance et à l'intention émotionnelle."
-      },
-      {
-        "titre": "Le magazine digital de Noël chez Solvay",
-        "description": "Préparer un numéro digital de fin d'année illustré avec de la neige sans penser aux collaborateurs situés dans l'hémisphère sud (où c'est l'été) montre l'importance du [[Bruit et contexte]] géographique et saisonnier."
-      },
-      {
-        "titre": "Déploiement d'une nouvelle grille d'évaluation du personnel",
-        "description": "Pour que des managers s'approprient une nouvelle grille en décembre, lancer un « teasing » en septembre, organiser une présentation explicative et interactive avec brochures en octobre, proposer des ateliers de formation et simulations en novembre, puis cadrer le lancement en décembre."
-      },
-      {
-        "titre": "Le rapport hebdomadaire du vendredi à 15 h",
-        "description": "Envoyer un long e-mail de trois pages en fin de semaine où chacun doit chercher ses consignes produit peu d'effet ; une communication efficace cible la bonne personne avec la bonne information au bon moment."
-      },
-      {
-        "titre": "Annonce de projet coûteux et fermeture de site",
-        "description": "Annoncer un investissement ou un projet coûteux juste avant ou en décalage avec la fermeture d'une usine (évoqué à propos de Couillet ou Renault Vilvoorde) crée un télescopage de messages très sensible en conduite du changement."
-      },
-      {
-        "titre": "Différences culturelles et Acculturation visuelle",
-        "description": "L'écart entre la digitalisation de la société et les freins liés à la peur de se tromper dans certaines universités lors d'une transition digitale ; l'adaptation vestimentaire face à un client ou un comité de financement ; ou encore l'anecdote d'un oral de psychologie en costume où l'interlocuteur réagit d'abord à un stéréotype avant d'accepter l'explication du rôle joué."
-      },
-      {
-        "titre": "Apprendre à se filmer",
-        "description": "Visionner l'enregistrement d'une prise de parole permet de découvrir des tics gestuels inconscients (par exemple tirer répétitivement sur un vêtement ou un objet) dont personne n'osait parler."
-      }
+      "Le SMS de lingerie (« OK ») : Un message intime et suggestif envoyé par SMS reçoit une réponse ultra-courte (« OK »), mal interprétée par l'expéditrice et suivie d'un échange minimaliste (« . » / « ? ») qui compromet la soirée — illustration classique d'un [[Canal de communication]] inadapté à la nuance et à l'intention émotionnelle.",
+      "Le magazine digital de Noël chez Solvay : Préparer un numéro digital de fin d'année illustré avec de la neige sans penser aux collaborateurs situés dans l'hémisphère sud (où c'est l'été) montre l'importance du [[Bruit et contexte]] géographique et saisonnier.",
+      "Déploiement d'une nouvelle grille d'évaluation du personnel : Pour que des managers s'approprient une nouvelle grille en décembre, lancer un « teasing » en septembre, organiser une présentation explicative et interactive avec brochures en octobre, proposer des ateliers de formation et simulations en novembre, puis cadrer le lancement en décembre.",
+      "Le rapport hebdomadaire du vendredi à 15 h : Envoyer un long e-mail de trois pages en fin de semaine où chacun doit chercher ses consignes produit peu d'effet ; une communication efficace cible la bonne personne avec la bonne information au bon moment.",
+      "Annonce de projet coûteux et fermeture de site : Annoncer un investissement ou un projet coûteux juste avant ou en décalage avec la fermeture d'une usine (évoqué à propos de Couillet ou Renault Vilvoorde) crée un télescopage de messages très sensible en conduite du changement.",
+      "Différences culturelles et Acculturation visuelle : L'écart entre la digitalisation de la société et les freins liés à la peur de se tromper dans certaines universités lors d'une transition digitale ; l'adaptation vestimentaire face à un client ou un comité de financement ; ou encore l'anecdote d'un oral de psychologie en costume où l'interlocuteur réagit d'abord à un stéréotype avant d'accepter l'explication du rôle joué.",
+      "Apprendre à se filmer : Visionner l'enregistrement d'une prise de parole permet de découvrir des tics gestuels inconscients (par exemple tirer répétitivement sur un vêtement ou un objet) dont personne n'osait parler."
     ],
     "points_de_vigilance": [
       "Croire qu'un seul message suffit pour faire comprendre ou approprier un changement complexe.",
