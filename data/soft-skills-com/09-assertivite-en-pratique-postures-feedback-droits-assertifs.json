@@ -28,7 +28,7 @@
       },
       {
         "terme": "Tu qui tue",
-        "definition": "Formulation accusatrice à la deuxième personne (« tu dois... », « tu es égoïste... ») qui place l'interlocuteur sur la défensive et déclenche soit la fuite, soit la contre-agression."
+        "definition": "[Complément oral] Formulation accusatrice à la deuxième personne (« tu dois... », « tu es égoïste... ») qui place l'interlocuteur sur la défensive et déclenche soit la fuite, soit la contre-agression."
       },
       {
         "terme": "Valorisation",
@@ -36,15 +36,23 @@
       },
       {
         "terme": "Désescalade",
-        "definition": "Technique consistant à ne pas répondre à l'agressivité par l'agressivité, mais à respirer, identifier le rapport de force et faire preuve de générosité en validant un point de l'interlocuteur (posture basse temporaire) pour faire redescendre la tension."
+        "definition": "[Complément oral] Technique consistant à ne pas répondre à l'agressivité par l'agressivité, mais à respirer, identifier le rapport de force et faire preuve de générosité en validant un point de l'interlocuteur (posture basse temporaire) pour faire redescendre la tension."
       },
       {
         "terme": "Onze droits de l'assertivité",
-        "definition": "Cadre recensant les onze droits fondamentaux permettant de s'affirmer sereinement : droit à l'erreur, droit de dire non sans culpabiliser, droit de ne pas se justifier, droit de changer d'avis, etc."
+        "definition": "Les 11 droits (ou commandements) de Manuel J. Smith : Cadre recensant les onze droits fondamentaux permettant de s'affirmer sereinement : droit à l'erreur, droit de dire non sans culpabiliser, droit de ne pas se justifier, droit de changer d'avis, etc."
       },
       {
         "terme": "Feedback assertif",
         "definition": "Retour structuré reposant sur des faits observables exprimés en « Je », une valorisation sincère, des questions ouvertes orientées avenir et un appel à l'action concret validé ensemble."
+      },
+      {
+        "terme": "Méthode JEEP (Faire une demande)",
+        "definition": "Structure en 4 temps pour formuler une demande assertive : Je m'exprime en JE, je démontre de l'Empathie, j'exprime mon Émotion, je m'exprime avec Persistance."
+      },
+      {
+        "terme": "Méthode DESC (Faire une critique)",
+        "definition": "Outil structuré pour formuler une critique constructive : Décrire les faits, Exprimer ses émotions, Suggérer ou demander des solutions, souligner les Conséquences positives et remercier."
       }
     ],
     "methodologie_et_outils": [
@@ -54,7 +62,10 @@
       "Cartographie des 4 postures relationnelles — Manipulation : fond variable ou caché, forme enrobée ou indirecte (sous-entendus « je ne sais pas si tu as remarqué... », culpabilisation, ironie, fausse bienveillance, mensonge, manque de [[Congruence]]).",
       "Structurer un [[Feedback assertif]] en 5 étapes : (1) partir de faits précis et observables ; (2) parler en « Je » et nommer son ressenti ; (3) pratiquer une [[Valorisation]] sincère pour rééquilibrer la relation hiérarchique ; (4) poser des questions ouvertes orientées avenir ; (5) formuler un appel à l'action concret et vérifier l'accord.",
       "Répondre de manière assertive à une remarque : utiliser le « Oui, et... » en cas d'accord, ou le « Non, et je propose... » en cas de désaccord ; demander du concret (critères, exemples), expliquer son mode d'emploi sans jeu caché et vérifier la convenance (« Est-ce que ça te convient ? »).",
-      "Les [[Onze droits de l'assertivité]] : (1) juger ses propres comportements, pensées et émotions ; (2) ne pas justifier son comportement ; (3) accepter ou refuser de proposer des solutions aux problèmes des autres ; (4) changer d'avis ; (5) faire des erreurs en en assumant la responsabilité ; (6) dire « Je ne sais pas » ; (7) affirmer sa vision personnelle au sein d'un collectif (réf. 12 Hommes en colère) ; (8) prendre des décisions qui paraissent illogiques aux yeux des autres ; (9) dire « Je ne comprends pas » ; (10) dire « Cela ne m'intéresse pas » (en adaptant la forme) ; (11) dire non sans se sentir coupable."
+      "Les [[Onze droits de l'assertivité]] : (1) juger ses propres comportements, pensées et émotions ; (2) ne pas justifier son comportement ; (3) accepter ou refuser de proposer des solutions aux problèmes des autres ; (4) changer d'avis ; (5) faire des erreurs en en assumant la responsabilité ; (6) dire « Je ne sais pas » ; (7) affirmer sa vision personnelle au sein d'un collectif (réf. 12 Hommes en colère) ; (8) prendre des décisions qui paraissent illogiques aux yeux des autres ; (9) dire « Je ne comprends pas » ; (10) dire « Cela ne m'intéresse pas » (en adaptant la forme) ; (11) dire non sans se sentir coupable.",
+      "Oser dire non / Refuser : soit d'emblée en 6 étapes (dire non d'emblée, rappeler les règles du jeu, montrer de l'empathie, redire non, exprimer ses émotions, dire non définitivement), soit en temporisant si c'est difficile (Reformuler la demande → Temporiser → Donner sa réponse).",
+      "Gérer et répondre à la critique : appliquer les 3 principes (distinguer actes/personnes, faits/opinions, fond/forme — « jouer le ballon, pas le joueur ») ; face à une critique, distinguer faits (« c'est exact ») vs opinions (« c'est votre opinion ») et critique justifiée vs injustifiée.",
+      "Boîte à outils du quotidien : formuler ce que l'on souhaite (Plan A vs Plan B sur post-it), privilégier les faits plutôt que les généralités, et l'explication plutôt que la justification."
     ],
     "exemples_et_cas": [
       "Contre-exemple managérial (agressivité) : « Tu dois plus te montrer en réunion, tu es trop transparente, sois plus présente » — injonction sans jauge objective ni accompagnement, qui déclenche la fuite ou la contre-agression.",
@@ -105,7 +116,9 @@
       ]
     }
   ],
-  "supports": [],
+  "supports": [
+    "261218 - Chefs de projet - La Louvière - Assertivité.pdf — Slides 16–23, 25–43"
+  ],
   "flashcards": [
     {
       "id": "fc-soft-09-01",
@@ -243,5 +256,10 @@
       "Feedback assertif en 5 étapes : (1) Faits : « Lors des trois dernières réunions, tu n'as pas donné ton avis sur les délais » ; (2) Je/Ressenti : « Je m'inquiète car j'ai besoin de ton expertise pour sécuriser le planning » ; (3) Valorisation sincère : « J'ai toujours apprécié la fiabilité de tes estimations techniques » ; (4) Question ouverte : « Qu'en penses-tu ? Y a-t-il des contraintes que nous n'avons pas vues ? » ; (5) Appel à l'action : « Serais-tu d'accord pour que nous revoyions ensemble les jalons demain à 10h ? ».",
       "Face à une réaction vive, pratiquer la désescalade : respirer, ne pas contre-attaquer, valider un point avec générosité (« Tu as raison, la pression sur les délais a peut-être réduit le temps d'échange technique ») avant de proposer un cadre concret (« Non, je ne peux pas décaler la date finale seul, et je propose qu'on liste ensemble les risques à présenter au sponsor »)."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/soft-skills-com/09-sketchnote-1.webp",
+    "titre": "09. L'assertivité en pratique : postures relationnelles, feedback et droits assertifs",
+    "legende": "Matrice des 4 postures relationnelles (fond/forme), méthode du feedback assertif en 4 étapes et principe de congruence."
   }
 }

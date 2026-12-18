@@ -16,15 +16,15 @@
     "concepts": [
       {
         "terme": "Assertivité",
-        "definition": "Capacité à s'exprimer et à défendre ses droits, besoins et opinions de manière claire et factuelle, sans empiéter sur ceux d'autrui ni entrer dans un rapport de force."
+        "definition": "Capacité à s'exprimer et à défendre ses droits, besoins et opinions de manière claire et factuelle, sans empiéter sur ceux d'autrui ni entrer dans un rapport de force. Concept formalisé par Andrew Salter (1re moitié du XXe siècle : « capacité à s'exprimer et à défendre ses droits sans empiéter sur ceux d'autrui ») et popularisé en français par Éric Schuler (1992)."
       },
       {
         "terme": "Estime de soi",
-        "definition": "Perception globale et relativement constante de sa propre valeur en tant que personne, indépendamment des réussites ou des contextes ponctuels."
+        "definition": "[Complément oral] Perception globale et relativement constante de sa propre valeur en tant que personne, indépendamment des réussites ou des contextes ponctuels."
       },
       {
         "terme": "Confiance en soi",
-        "definition": "Sentiment de capacité lié à ses compétences dans un domaine précis ; contrairement à l'[[Estime de soi]], elle varie selon le contexte et l'expérience."
+        "definition": "[Complément oral] Sentiment de capacité lié à ses compétences dans un domaine précis ; contrairement à l'[[Estime de soi]], elle varie selon le contexte et l'expérience."
       },
       {
         "terme": "Comportement passif",
@@ -40,7 +40,7 @@
       },
       {
         "terme": "Fenêtre de Johari",
-        "definition": "Outil de connaissance de soi structuré en quatre zones (Publique, Aveugle, Cachée, Inconnue) selon ce qui est connu ou inconnu de soi et des autres."
+        "definition": "[Complément oral] Outil de connaissance de soi structuré en quatre zones (Publique, Aveugle, Cachée, Inconnue) selon ce qui est connu ou inconnu de soi et des autres."
       },
       {
         "terme": "Positions de vie",
@@ -48,7 +48,11 @@
       },
       {
         "terme": "Communication non-verbale",
-        "definition": "Ensemble des signaux visuels (58 %) et vocaux (35 %) qui accompagnent les mots (7 %) en face-à-face, soit 93 % de l'impact perçu d'un message."
+        "definition": "[Complément oral] Ensemble des signaux visuels (58 %) et vocaux (35 %) qui accompagnent les mots (7 %) en face-à-face, soit 93 % de l'impact perçu d'un message."
+      },
+      {
+        "terme": "Test de Gordon",
+        "definition": "Auto-diagnostic à valeur indicative permettant d'identifier son comportement dominant (passif, agressif, manipulateur, assertif) « ici et maintenant »."
       }
     ],
     "methodologie_et_outils": [
@@ -125,7 +129,9 @@
       ]
     }
   ],
-  "supports": [],
+  "supports": [
+    "261218 - Chefs de projet - La Louvière - Assertivité.pdf — Slides 1–15, 24"
+  ],
   "flashcards": [
     {
       "id": "soft-08-fc-01",
@@ -262,5 +268,10 @@
       "Accepter en silence relève du comportement passif (risque : objectifs initiaux non atteints) ; répondre « Oui, mais... » est passif-agressif ; répondre « Non, parce que... » ouvre une brèche à la manipulation sur chaque justification.",
       "En posture Moi + / Autre + (assertif), le chef de projet s'appuie sur des faits objectifs (charge restante, jalon) et utilise « Non, et je propose... » : refuser l'ajout sur le jalon en cours tout en proposant soit de décaler la date, soit d'intégrer ces deux livrables dans le lot suivant."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/soft-skills-com/08-sketchnote-1-assertivite-fondements-facteurs.webp",
+    "titre": "08. Assertivité, postures relationnelles et communication non-verbale",
+    "legende": "Définition de l'assertivité, distinction estime de soi vs confiance en soi et 5 facteurs d'influence."
   }
 }
