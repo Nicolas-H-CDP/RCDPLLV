@@ -335,6 +335,12 @@
           "numero": "08",
           "titre": "Assertivité, postures relationnelles et communication non-verbale",
           "file": "data/soft-skills-com/08-assertivite-postures-relationnelles-et-communication-non-verbale.json"
+        },
+        {
+          "id": "soft-09",
+          "numero": "09",
+          "titre": "L'assertivité en pratique : postures relationnelles, feedback et droits assertifs",
+          "file": "data/soft-skills-com/09-assertivite-en-pratique-postures-feedback-droits-assertifs.json"
         }
       ]
     },

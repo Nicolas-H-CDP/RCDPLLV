@@ -1,0 +1,247 @@
+{
+  "id": "soft-09",
+  "numero": "09",
+  "titre": "L'assertivité en pratique : postures relationnelles, feedback et droits assertifs",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "L'[[Assertivité]] n'exclut pas la tension ni le désaccord : elle installe la clarté, supprime les jeux cachés et crée un climat de confiance basé sur une relation d'égal à égal.",
+      "Un [[Feedback assertif]] repose sur des faits objectifs exprimés en « Je », une [[Valorisation]] sincère (surtout en lien hiérarchique), des questions ouvertes tournées vers l'avenir et un appel à l'action concret (logique du « Oui, et... » ou « Non, et je propose... »).",
+      "Les quatre postures relationnelles ([[Assertivité]], agressivité, fuite/passivité, manipulation) sont toutes mobilisables selon le contexte : l'enjeu est d'en prendre conscience, d'adapter sa [[Posture relationnelle]] quand la relation coince et de s'appuyer sur les [[Onze droits de l'assertivité]]."
+    ],
+    "concepts": [
+      {
+        "terme": "Assertivité",
+        "definition": "Posture relationnelle fondée sur le respect mutuel, l'affirmation de soi, la maîtrise de soi et le sens de l'égalité (ferme sur le fond, souple sur la forme). Elle permet d'exprimer ses faits, ses ressentis et ses désaccords sans jeu caché."
+      },
+      {
+        "terme": "Congruence",
+        "definition": "Alignement parfait entre ce que l'on dit (verbal) et ce que le corps ou la voix exprime (non-verbal). Un manque de congruence révèle souvent une posture de passivité, de fuite ou de manipulation."
+      },
+      {
+        "terme": "Posture relationnelle",
+        "definition": "Positionnement adopté dans une interaction selon deux axes : le fond (fermeté sur ses idées) et la forme (souplesse ou dureté dans la relation). On distingue l'assertivité, l'agressivité, la fuite/passivité et la manipulation."
+      },
+      {
+        "terme": "Tu qui tue",
+        "definition": "Formulation accusatrice à la deuxième personne (« tu dois... », « tu es égoïste... ») qui place l'interlocuteur sur la défensive et déclenche soit la fuite, soit la contre-agression."
+      },
+      {
+        "terme": "Valorisation",
+        "definition": "Reconnaissance explicite et sincère d'un comportement, d'une compétence ou d'un travail bien fait. En management, elle permet de rééquilibrer une relation hiérarchique (N+1 / N-1) vers une posture d'égal à égal."
+      },
+      {
+        "terme": "Désescalade",
+        "definition": "Technique consistant à ne pas répondre à l'agressivité par l'agressivité, mais à respirer, identifier le rapport de force et faire preuve de générosité en validant un point de l'interlocuteur (posture basse temporaire) pour faire redescendre la tension."
+      },
+      {
+        "terme": "Onze droits de l'assertivité",
+        "definition": "Cadre recensant les onze droits fondamentaux permettant de s'affirmer sereinement : droit à l'erreur, droit de dire non sans culpabiliser, droit de ne pas se justifier, droit de changer d'avis, etc."
+      },
+      {
+        "terme": "Feedback assertif",
+        "definition": "Retour structuré reposant sur des faits observables exprimés en « Je », une valorisation sincère, des questions ouvertes orientées avenir et un appel à l'action concret validé ensemble."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Cartographie des 4 postures relationnelles — [[Assertivité]] : ferme sur le fond, souple sur la forme (faits précis, parler en « Je », questions ouvertes, [[Congruence]], recherche de solution commune).",
+      "Cartographie des 4 postures relationnelles — Agressivité : ferme sur le fond, dure sur la forme (injonctions « tu dois », [[Tu qui tue]], impératif, jugements subjectifs, coupure unilatérale de l'échange, dénigrement même sans crier).",
+      "Cartographie des 4 postures relationnelles — Fuite / Passivité : mou sur le fond, souple sur la forme (silence, soumission « comme tu veux », évitement du sujet, difficulté à poser une limite, risque de bascule en passif-agressif).",
+      "Cartographie des 4 postures relationnelles — Manipulation : fond variable ou caché, forme enrobée ou indirecte (sous-entendus « je ne sais pas si tu as remarqué... », culpabilisation, ironie, fausse bienveillance, mensonge, manque de [[Congruence]]).",
+      "Structurer un [[Feedback assertif]] en 5 étapes : (1) partir de faits précis et observables ; (2) parler en « Je » et nommer son ressenti ; (3) pratiquer une [[Valorisation]] sincère pour rééquilibrer la relation hiérarchique ; (4) poser des questions ouvertes orientées avenir ; (5) formuler un appel à l'action concret et vérifier l'accord.",
+      "Répondre de manière assertive à une remarque : utiliser le « Oui, et... » en cas d'accord, ou le « Non, et je propose... » en cas de désaccord ; demander du concret (critères, exemples), expliquer son mode d'emploi sans jeu caché et vérifier la convenance (« Est-ce que ça te convient ? »).",
+      "Les [[Onze droits de l'assertivité]] : (1) juger ses propres comportements, pensées et émotions ; (2) ne pas justifier son comportement ; (3) accepter ou refuser de proposer des solutions aux problèmes des autres ; (4) changer d'avis ; (5) faire des erreurs en en assumant la responsabilité ; (6) dire « Je ne sais pas » ; (7) affirmer sa vision personnelle au sein d'un collectif (réf. 12 Hommes en colère) ; (8) prendre des décisions qui paraissent illogiques aux yeux des autres ; (9) dire « Je ne comprends pas » ; (10) dire « Cela ne m'intéresse pas » (en adaptant la forme) ; (11) dire non sans se sentir coupable."
+    ],
+    "exemples_et_cas": [
+      "Contre-exemple managérial (agressivité) : « Tu dois plus te montrer en réunion, tu es trop transparente, sois plus présente » — injonction sans jauge objective ni accompagnement, qui déclenche la fuite ou la contre-agression.",
+      "Impact de la [[Valorisation]] au quotidien : dans un centre de formation, la seule direction appréciée par les formateurs était celle où le directeur descendait chaque jour dire bonjour à la pause-café ; à l'inverse, dans une saumonerie, un directeur ignorait qu'un ouvrier travaillait dans le froid depuis 25 ans (il pensait 5 ans).",
+      "Jeux de rôle (vie privée vs pro) — La voiture rayée : montre la difficulté de rester factuel sans glisser vers l'insinuation manipulatrice (« je ne sais pas si tu as remarqué... »). Le dernier morceau de tarte : illustre comment la [[Désescalade]] (« je vois que tu as très faim ») coupe le rapport de force.",
+      "Jeux de rôle (non-verbal) — La chemise tachée : démontre que l'agressivité peut être calme et non criée (dénigrement). La remarque dans l'ascenseur et le collègue inquiet : mettent en lumière l'empathie assertive et le manque de [[Congruence]].",
+      "Ice-breaker de cohésion (jeu des cuisses/mains) : outil rapide pour créer du lien, imposer une écoute non verbale dans l'ici et maintenant et dédramatiser l'erreur en célébrant collectivement (« Chouette, on s'est plantés ! »)."
+    ],
+    "points_de_vigilance": [
+      "Le faux compliment : une [[Valorisation]] non sincère est immédiatement perçue comme de la manipulation et produit l'effet inverse.",
+      "Le piège du « c'est normal » : ne jamais banaliser ce qui fonctionne bien (« il est payé pour ça »). Chaque fois que l'on pense « c'est normal », c'est une opportunité de valoriser.",
+      "Amoindrir les compliments reçus : par conditionnement, on tend à minimiser (« oh non, ce n'est rien ») au lieu de simplement accueillir le compliment par un « merci ».",
+      "L'intention derrière les mots : une même phrase (« Serais-tu d'accord d'aller dans ce sens ? ») peut être perçue comme assertive ou autoritaire selon l'intonation et le non-verbal (enjeu de [[Congruence]]).",
+      "Confondre cadre privé et cadre professionnel : dans la vie privée on réagit souvent en mode automatique ; en entreprise, le contrat, la hiérarchie et la structure exigent un mode réfléchi et adapté.",
+      "Se vendre en entretien d'embauche : affirmer « je suis assertif » sur un CV ne suffit pas ; il faut toujours préparer une situation concrète vécue qui le démontre."
+    ],
+    "actions_pratiques": [
+      "Pratiquer la politique des petits pas : choisir un seul des [[Onze droits de l'assertivité]] parmi ceux qui mettent le plus mal à l'aise et s'entraîner à l'appliquer concrètement.",
+      "Installer une culture de [[Valorisation]] par l'exemple : en tant que chef de projet ou manager, donner spontanément des « merci » et des retours positifs factuels au quotidien.",
+      "Changer de [[Posture relationnelle]] dès que la relation coince : prendre du recul dans les situations à enjeu et ajuster consciemment sa posture au lieu de rester bloqué en mode automatique."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-soft-09-1",
+      "titre": "L'assertivité en pratique : postures & feedback",
+      "image": "assets/images/soft-skills-com/09-sketchnote-1.webp",
+      "legende": "Matrice des 4 postures relationnelles (fond/forme), méthode du feedback assertif en 4 étapes et principe de congruence.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Assertivité",
+        "Posture relationnelle",
+        "Feedback assertif",
+        "Valorisation",
+        "Congruence"
+      ]
+    },
+    {
+      "id": "sk-soft-09-2",
+      "titre": "Les 11 droits assertifs & désescalade",
+      "image": "assets/images/soft-skills-com/09-sketchnote-2.webp",
+      "legende": "Processus de désescalade face à l'agressivité en 3 temps et synthèse visuelle des 11 droits de l'assertivité.",
+      "section": "actions_pratiques",
+      "concepts_lies": [
+        "Désescalade",
+        "Onze droits de l'assertivité",
+        "Assertivité"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "fc-soft-09-01",
+      "type": "cloze",
+      "texte": "Dans la matrice des 4 postures relationnelles, l'assertivité consiste à être ==ferme sur le fond== et ==souple sur la forme==."
+    },
+    {
+      "id": "fc-soft-09-02",
+      "type": "qa",
+      "question": "Qu'est-ce que la congruence en communication ?",
+      "reponse": "C'est l'alignement parfait entre ce que l'on dit (le verbal) et ce que le corps ou la voix exprime (le non-verbal). Son absence révèle souvent la passivité ou la manipulation."
+    },
+    {
+      "id": "fc-soft-09-03",
+      "type": "qa",
+      "question": "Qu'appelle-t-on le « Tu qui tue » et quel est son effet ?",
+      "reponse": "Une formulation accusatrice à la 2e personne (« tu dois... », « tu es... ») qui place l'interlocuteur sur la défensive et déclenche la fuite ou la contre-agression."
+    },
+    {
+      "id": "fc-soft-09-04",
+      "type": "cloze",
+      "texte": "En management, la ==valorisation sincère== permet de rééquilibrer une relation hiérarchique (N+1 / N-1) vers une posture d'égal à égal."
+    },
+    {
+      "id": "fc-soft-09-05",
+      "type": "qa",
+      "question": "Quelles sont les 5 étapes d'un feedback managérial assertif ?",
+      "reponse": "1) Faits précis et observables, 2) Parler en « Je » et nommer son ressenti, 3) Valoriser sincèrement, 4) Poser des questions ouvertes orientées avenir, 5) Formuler un appel à l'action concret et vérifier l'accord."
+    },
+    {
+      "id": "fc-soft-09-06",
+      "type": "cloze",
+      "texte": "Pour répondre de manière assertive à une remarque, on utilise ==« Oui, et... »== en cas d'accord et ==« Non, et je propose... »== en cas de désaccord."
+    },
+    {
+      "id": "fc-soft-09-07",
+      "type": "qa",
+      "question": "Comment pratiquer la désescalade face à un interlocuteur agressif ?",
+      "reponse": "Ne pas répondre à l'agressivité par l'agressivité : respirer, identifier le rapport de force et faire preuve de générosité en validant un point de l'interlocuteur (posture basse temporaire) pour faire redescendre la tension."
+    },
+    {
+      "id": "fc-soft-09-08",
+      "type": "qa",
+      "question": "Peut-on être agressif sans crier ?",
+      "reponse": "Oui. L'agressivité peut être calme : dénigrement subtil, jugement subjectif ou coupure unilatérale de l'échange (tourner les talons, raccrocher)."
+    },
+    {
+      "id": "fc-soft-09-09",
+      "type": "qa",
+      "question": "Pourquoi le « faux compliment » est-il contre-productif ?",
+      "reponse": "Une valorisation non sincère est immédiatement perçue comme de la manipulation (manque de congruence) et détruit la confiance au lieu de la renforcer."
+    },
+    {
+      "id": "fc-soft-09-10",
+      "type": "cloze",
+      "texte": "Parmi les 11 droits de l'assertivité figurent le droit de ==dire non sans se sentir coupable==, le droit de ==changer d'avis== et le droit de ==ne pas se justifier==."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Un manager dit à une collaboratrice : « Tu dois plus te montrer en réunion, tu es trop transparente ». Quelle posture adopte-t-il et pourquoi ?",
+      "options": [
+        "L'assertivité, car il est direct et clair sur ses attentes.",
+        "L'agressivité, car il utilise un « Tu qui tue », une injonction et un jugement subjectif sans faits précis.",
+        "La manipulation, car il fait semblant de s'intéresser à elle.",
+        "La passivité, car il évite de donner des exemples concrets."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : être direct ne suffit pas pour être assertif ; il faut des faits observables et de la souplesse sur la forme.",
+        "Exact ! L'injonction (« tu dois ») et le jugement subjectif (« trop transparente ») caractérisent la posture agressive.",
+        "Faux : la manipulation passe par des sous-entendus ou une fausse bienveillance, pas par une injonction frontale.",
+        "Faux : la passivité se traduit par le silence ou l'évitement, pas par une injonction directe."
+      ]
+    },
+    {
+      "question": "Dans un feedback managérial assertif, quel est le rôle principal de la valorisation sincère ?",
+      "options": [
+        "Adoucir la pilule avant de faire un reproche (méthode sandwich).",
+        "Rééquilibrer la relation hiérarchique pour revenir à une posture d'égal à égal.",
+        "Éviter d'avoir à formuler un appel à l'action concret.",
+        "Montrer que le manager garde le contrôle de la conversation."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : un compliment artificiel pour faire passer une critique est perçu comme de la manipulation.",
+        "Exact ! La valorisation sincère rééquilibre le lien N+1 / N-1 et installe un climat de confiance d'égal à égal.",
+        "Faux : l'appel à l'action concret et la vérification de l'accord restent indispensables.",
+        "Faux : l'assertivité vise la coopération, pas le contrôle unilatéral."
+      ]
+    },
+    {
+      "question": "Un collègue vous interpelle sèchement en réunion. Quelle réaction illustre le mieux la désescalade ?",
+      "options": [
+        "Lui répondre sur le même ton pour montrer que vous ne vous laissez pas faire.",
+        "Quitter la salle sans un mot pour couper court à la tension.",
+        "Respirer, reconnaître un point valide dans son propos avec générosité, puis revenir aux faits.",
+        "Sourire ironiquement en disant « Je ne sais pas si tu as remarqué ton ton... »."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Faux : l'agressivité appelle l'agressivité et alimente l'escalade.",
+        "Faux : couper unilatéralement l'échange relève de l'agressivité ou de la fuite, pas de la désescalade.",
+        "Exact ! Respirer et valider un point de l'interlocuteur (posture basse temporaire) désamorce le rapport de force.",
+        "Faux : l'ironie et le sous-entendu relèvent de la manipulation."
+      ]
+    },
+    {
+      "question": "Lequel de ces énoncés fait bien partie des 11 droits de l'assertivité ?",
+      "options": [
+        "Le droit de faire des erreurs sans jamais en assumer la responsabilité.",
+        "Le droit d'imposer sa vision personnelle au collectif.",
+        "Le droit de ne pas justifier son comportement et de dire non sans culpabiliser.",
+        "Le droit de toujours minimiser les compliments que l'on reçoit."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Faux : le droit à l'erreur s'accompagne toujours de la responsabilité de ses erreurs.",
+        "Faux : on a le droit d'affirmer sa vision personnelle au sein d'un collectif, pas de l'imposer.",
+        "Exact ! Ne pas se justifier (droit n°2) et dire non sans se sentir coupable (droit n°11) sont des piliers des 11 droits.",
+        "Faux : minimiser un compliment est un piège conditionné ; il convient simplement de l'accueillir avec un « merci »."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Recadrer un équipier silencieux sans basculer dans l'agressivité",
+    "contexte": "Vous êtes chef de projet sur un déploiement applicatif. Depuis trois réunions de suivi consécutives, Marc — votre référent technique habituellement très fiable — reste totalement silencieux et ne répond que par « comme tu veux » lorsque vous sollicitez son avis sur les délais. Hier, après la réunion, il a glissé à un collègue : « De toute façon, ce planning est irréaliste ». Vous décidez de le rencontrer en tête-à-tête.",
+    "questions": [
+      "Quelles postures relationnelles identifiez-vous chez Marc (en réunion puis après la réunion) ?",
+      "Comment structurer votre feedback en 5 étapes pour rester pleinement assertif ?",
+      "Si Marc réagit vivement en vous accusant de ne pas écouter l'équipe technique, comment appliquer la désescalade ?"
+    ],
+    "pistes_analyse": [
+      "En réunion, Marc adopte une posture de fuite/passivité (« comme tu veux »), qui bascule ensuite en passif-agressif / manipulation indirecte lorsqu'il critique le planning en coulisses (manque de congruence).",
+      "Feedback assertif en 5 étapes : (1) Faits : « Lors des trois dernières réunions, tu n'as pas donné ton avis sur les délais » ; (2) Je/Ressenti : « Je m'inquiète car j'ai besoin de ton expertise pour sécuriser le planning » ; (3) Valorisation sincère : « J'ai toujours apprécié la fiabilité de tes estimations techniques » ; (4) Question ouverte : « Qu'en penses-tu ? Y a-t-il des contraintes que nous n'avons pas vues ? » ; (5) Appel à l'action : « Serais-tu d'accord pour que nous revoyions ensemble les jalons demain à 10h ? ».",
+      "Face à une réaction vive, pratiquer la désescalade : respirer, ne pas contre-attaquer, valider un point avec générosité (« Tu as raison, la pression sur les délais a peut-être réduit le temps d'échange technique ») avant de proposer un cadre concret (« Non, je ne peux pas décaler la date finale seul, et je propose qu'on liste ensemble les risques à présenter au sponsor »)."
+    ]
+  }
+}
