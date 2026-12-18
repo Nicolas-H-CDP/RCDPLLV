@@ -325,6 +325,7 @@
     .module-left > div:last-child { min-width: 0; flex: 1; }
     .module-progress-col { min-width: 110px; text-align: right; }
     .num-badge {
+      position: relative;
       width: 44px;
       height: 44px;
       border-radius: 12px;
@@ -336,6 +337,45 @@
       letter-spacing: 0.04em;
       display: grid;
       place-items: center;
+      flex-shrink: 0;
+    }
+    .reviewed-corner {
+      position: absolute;
+      top: -6px;
+      right: -6px;
+      width: 18px;
+      height: 18px;
+      border-radius: 999px;
+      background: #0f1117;
+      border: 1.5px solid #2dd4bf;
+      color: #5eead4;
+      font-size: 0.65rem;
+      font-weight: 800;
+      letter-spacing: 0;
+      display: grid;
+      place-items: center;
+      line-height: 1;
+      box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
+    }
+    .reviewed-legend {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      margin-top: 0.35rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+    }
+    .reviewed-legend-dot {
+      display: inline-grid;
+      place-items: center;
+      width: 16px;
+      height: 16px;
+      border-radius: 999px;
+      background: #0f1117;
+      border: 1.5px solid #2dd4bf;
+      color: #5eead4;
+      font-size: 0.6rem;
+      font-weight: 800;
       flex-shrink: 0;
     }
     .module-title { font-weight: 700; font-size: 1.01rem; overflow-wrap: anywhere; }
@@ -602,7 +642,25 @@
       .fc-controls button { flex: 1 1 44%; }
       .tabs .action-btn { flex: 1 1 auto; justify-content: center; }
       .visual-grid { grid-template-columns: 1fr; }
-      .module-progress-col { width: 100%; text-align: left; }
+      .module-row { gap: 0.55rem; padding: 0.85rem 0.9rem; }
+      .module-badges .hide-mobile { display: none; }
+      .module-badges .ref-slide {
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+        max-width: 100%;
+        display: inline-block;
+      }
+      .module-progress-col {
+        width: 100%;
+        display: flex;
+        flex-direction: row-reverse;
+        align-items: center;
+        gap: 0.6rem;
+        text-align: right;
+      }
+      .module-progress-col .progress-track { flex: 1; }
+      .module-progress-col .module-pct-label { margin-bottom: 0 !important; min-width: 34px; font-size: 0.8rem !important; }
     }
   </style>
 </head>
@@ -1538,7 +1596,7 @@
       const filtersHtml = showFilters ? `
         <div class="cat-filters">
           <button class="action-btn ${activeFilter === "all" ? "active" : ""}" data-catf="all">Tous (${mods.length})</button>
-          <button class="action-btn ${activeFilter === "reviewed" ? "active" : ""}" data-catf="reviewed">✓ Vérifiés (${reviewedCount})</button>
+          <button class="action-btn ${activeFilter === "reviewed" ? "active" : ""}" data-catf="reviewed">R · Reviewed (${reviewedCount})</button>
           <button class="action-btn ${activeFilter === "todo" ? "active" : ""}" data-catf="todo">À auditer (${unreviewedCount})</button>
         </div>
       ` : "";
@@ -1554,21 +1612,23 @@
             return `
               <div class="module-row" data-id="${m.id}">
                 <div class="module-left">
-                  <div class="num-badge">${m.numero}</div>
+                  <div class="num-badge">
+                    ${m.numero}
+                    ${reviewed ? `<span class="reviewed-corner" title="Reviewed : contenu audité et aligné sur les slides">R</span>` : ""}
+                  </div>
                   <div>
                     <div class="module-title">${m.titre}</div>
                     <div class="module-badges">
                       ${isNew ? `<span class="mini-tag new" style="display:inline-flex;align-items:center;">${NEW_BADGE_ICON}</span>` : ""}
-                      ${reviewed ? `<span class="mini-tag reviewed" title="Contenu audité et aligné sur les slides">✓ Vérifié</span>` : ""}
                       ${refSlides ? `<span class="mini-tag ref-slide" title="Référence slides du cours">📄 ${refSlides}</span>` : ""}
-                      <span class="mini-tag ${mp.read ? "done" : ""}">${mp.read ? "Module lu" : "À lire"}</span>
-                      <span class="mini-tag">${mp.fcMastered.length}/${mp.fcTotal || "?"} flashcards</span>
-                      <span class="mini-tag">${mp.quizBest !== null ? `Quiz : ${mp.quizBest}/${mp.quizTotal}` : "Quiz non fait"}</span>
+                      <span class="mini-tag hide-mobile ${mp.read ? "done" : ""}">${mp.read ? "Module lu" : "À lire"}</span>
+                      <span class="mini-tag hide-mobile">${mp.fcMastered.length}/${mp.fcTotal || "?"} flashcards</span>
+                      <span class="mini-tag hide-mobile">${mp.quizBest !== null ? `Quiz : ${mp.quizBest}/${mp.quizTotal}` : "Quiz non fait"}</span>
                     </div>
                   </div>
                 </div>
                 <div class="module-progress-col">
-                  <div style="font-size:0.85rem;font-weight:700;margin-bottom:0.3rem;">${pct}%</div>
+                  <div class="module-pct-label" style="font-size:0.85rem;font-weight:700;margin-bottom:0.3rem;">${pct}%</div>
                   <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
                 </div>
               </div>
@@ -1588,6 +1648,7 @@
           <div style="min-width:0;">
             <h2 style="font-size:1.35rem;">${cat.nom}</h2>
             <p style="color:var(--text-muted);font-size:0.9rem;">${(cat.keywords || []).join(" · ")}</p>
+            ${reviewedCount > 0 ? `<div class="reviewed-legend"><span class="reviewed-legend-dot">R</span><span>= fiche relue et alignée sur les slides</span></div>` : ""}
           </div>
         </div>
         ${filtersHtml}
@@ -1908,7 +1969,7 @@
         </div>
 
         <div style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;min-width:0;">
-          <div class="num-badge">${m.numero}</div>
+          <div class="num-badge">${m.numero}${isModuleReviewed(m) ? `<span class="reviewed-corner" title="Reviewed : contenu audité et aligné sur les slides">R</span>` : ""}</div>
           <h2 style="font-size:1.3rem;line-height:1.3;min-width:0;overflow-wrap:anywhere;">${d.titre}</h2>
         </div>
         ${supportsBarHtml}
