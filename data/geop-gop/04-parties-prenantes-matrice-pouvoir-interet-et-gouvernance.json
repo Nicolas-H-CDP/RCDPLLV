@@ -6,7 +6,9 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "02_Gestion_de_projet_introduction.pdf — Slides 24–26, 28–31"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/04-global.jpg",
     "titre": "04. Parties prenantes, matrice pouvoir / intérêt et gouvernance de projet",
@@ -34,11 +36,11 @@
       },
       {
         "terme": "Business case",
-        "definition": "Analyse préalable évaluant l'opportunité, la faisabilité, les ressources et la viabilité d'un projet avant tout engagement."
+        "definition": "Dossier de justification documenté évaluant la pertinence et la viabilité d'un investissement (incluant l'option « ne rien faire »). Il peut conclure de ne pas lancer le projet, sert de référence revisitée à chaque jalon majeur, et permet de vérifier les bénéfices après clôture."
       },
       {
         "terme": "Benchmarking",
-        "definition": "Démarche de comparaison avec des pratiques ou solutions existantes afin de situer le projet et éclairer les choix."
+        "definition": "[Complément oral] Démarche de comparaison avec des pratiques ou solutions existantes afin de situer le projet et éclairer les choix."
       },
       {
         "terme": "Partie prenante",
@@ -46,7 +48,7 @@
       },
       {
         "terme": "Sponsor",
-        "definition": "Décideur qui finance le projet, porte sa justification économique et facilite les arbitrages clés avec davantage de recul opérationnel."
+        "definition": "Porte la justification du projet, le soutient et facilite les arbitrages clés. Son rôle dépasse le simple financement."
       },
       {
         "terme": "Comité de pilotage",
@@ -58,7 +60,7 @@
       },
       {
         "terme": "Matrice Pouvoir / Intérêt",
-        "definition": "Outil de cartographie croisant le pouvoir d'influence d'une partie prenante et l'intérêt que représente le projet pour elle afin d'adapter la relation et la communication."
+        "definition": "Outil de cartographie croisant pouvoir et intérêt en 4 quadrants : Gérer étroitement (fort/fort), Maintenir satisfait (fort/faible), Informer et associer (faible/fort) et Surveiller (faible/faible). À compléter par l'impact subi : un faible pouvoir ne justifie jamais d'ignorer une personne affectée."
       },
       {
         "terme": "Registre des parties prenantes",
@@ -82,9 +84,11 @@
       "Préparation des instances : aligner en amont les points clés et adapter le format de présentation facilite des décisions claires en [[Comité de pilotage]]."
     ],
     "points_de_vigilance": [
+      "Nuance clé : une réglementation est une contrainte ; l'autorité qui l'applique est une partie prenante.",
       "Ne pas invoquer un prétendu manque de clarté du client pour négliger l'exploration des usages réels ou parler un jargon incompréhensible.",
       "Surveiller les acteurs à fort pouvoir mais faible intérêt actuel, car un changement de contexte ou une surprise peut les faire passer en opposants actifs.",
-      "Ne pas confondre le rôle d'arbitrage et de gouvernance du [[Comité de pilotage]] avec le pilotage opérationnel quotidien du chef de projet."
+      "Ne pas confondre le rôle d'arbitrage et de gouvernance du [[Comité de pilotage]] avec le pilotage opérationnel quotidien du chef de projet.",
+      "Ne jamais ignorer une personne affectée sous prétexte qu'elle a un faible pouvoir (critère de l'impact subi, ex. riverains)."
     ],
     "actions_pratiques": [
       "Construire et tenir à jour un [[Registre des parties prenantes]] relié au [[Plan de communication]] et le réévaluer à chaque [[Jalon]].",
@@ -96,7 +100,7 @@
       "id": "fc-01",
       "type": "qa",
       "question": "Quels sont les quatre quadrants de la Matrice Pouvoir / Intérêt et la logique d'action associée ?",
-      "reponse": "Fort pouvoir / fort intérêt : engager étroitement ; fort pouvoir / faible intérêt : maintenir satisfait ; faible pouvoir / fort intérêt : tenir informé ; faible pouvoir / faible intérêt : effort minimal."
+      "reponse": "Fort pouvoir / fort intérêt : Gérer étroitement ; fort pouvoir / faible intérêt : Maintenir satisfait ; faible pouvoir / fort intérêt : Informer et associer ; faible pouvoir / faible intérêt : Surveiller (sans ignorer les personnes affectées)."
     },
     {
       "id": "fc-02",

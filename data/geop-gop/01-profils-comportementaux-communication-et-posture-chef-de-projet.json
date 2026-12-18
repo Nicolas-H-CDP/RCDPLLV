@@ -6,7 +6,9 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "01_gestion de projet_jour_1.pdf — Slides 5, 12–14, 20"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/01-global.jpg",
     "titre": "01. Profils comportementaux, communication en projet et posture du chef de projet",
@@ -30,19 +32,23 @@
     "concepts": [
       {
         "terme": "DISC",
-        "definition": "Outil d'analyse comportementale structuré autour de quatre tendances (Dominant, Influent, Stable, Consciencieux) selon deux axes (Extraversion/Introversion et Tâches/Relations) pour ajuster la communication."
+        "definition": "Outil d'analyse comportementale structuré autour de quatre tendances (Dominant, Influent, Stable, Conforme / Consciencieux) selon deux axes (Extraversion/Introversion et Tâches/Relations) pour ajuster la communication."
+      },
+      {
+        "terme": "Apprentissage d'une compétence (4 étapes)",
+        "definition": "Progression en quatre stades : 1. Inconsciemment incompétent → 2. Consciemment incompétent → 3. Consciemment compétent → 4. Inconsciemment compétent."
       },
       {
         "terme": "Belbin",
-        "definition": "Inventaire centré sur les rôles complémentaires au sein d'une équipe (action, réflexion, relation) afin d'équilibrer les collectifs de travail."
+        "definition": "[Complément oral] Inventaire centré sur les rôles complémentaires au sein d'une équipe (action, réflexion, relation) afin d'équilibrer les collectifs de travail."
       },
       {
         "terme": "Biais du marteau",
-        "definition": "Tendance à analyser ou traiter tous les problèmes avec le même outil, réflexe ou prisme métier habituel."
+        "definition": "[Complément oral] Tendance à analyser ou traiter tous les problèmes avec le même outil, réflexe ou prisme métier habituel."
       },
       {
         "terme": "Conditions dégradées acceptées",
-        "definition": "Approche consistant à compenser une équipe imposée ou déséquilibrée par des règles explicites et partagées (décisions, votes, jalons) plutôt que de subir les biais."
+        "definition": "[Complément oral] Approche consistant à compenser une équipe imposée ou déséquilibrée par des règles explicites et partagées (décisions, votes, jalons) plutôt que de subir les biais."
       },
       {
         "terme": "Arbre des talents",
@@ -50,19 +56,19 @@
       },
       {
         "terme": "Écoute active",
-        "definition": "Posture d'écoute attentive et non intrusive visant à comprendre le besoin réel de l'interlocuteur sans imposer ses propres hypothèses."
+        "definition": "[Complément oral] Posture d'écoute attentive et non intrusive visant à comprendre le besoin réel de l'interlocuteur sans imposer ses propres hypothèses."
       },
       {
         "terme": "Syndrome du canard",
-        "definition": "Décalage entre une apparence calme en surface et un effort ou une tension soutenue en profondeur pouvant mener à l'épuisement ou à une réaction brusque."
+        "definition": "[Complément oral] Décalage entre une apparence calme en surface et un effort ou une tension soutenue en profondeur pouvant mener à l'épuisement ou à une réaction brusque."
       },
       {
         "terme": "Distribution forcée",
-        "definition": "Mode d'évaluation répartissant les personnes selon des quotas prédéfinis plutôt que selon la réalité opérationnelle et collective du travail."
+        "definition": "[Complément oral] Mode d'évaluation répartissant les personnes selon des quotas prédéfinis plutôt que selon la réalité opérationnelle et collective du travail."
       },
       {
         "terme": "Positionnement de niche",
-        "definition": "Choix de cibler des contextes ou organisations spécifiques valorisant particulièrement une expertise ou un parcours singulier."
+        "definition": "[Complément oral] Choix de cibler des contextes ou organisations spécifiques valorisant particulièrement une expertise ou un parcours singulier."
       }
     ],
     "methodologie_et_outils": [
@@ -92,7 +98,7 @@
       "id": "fc-01",
       "type": "qa",
       "question": "Quelles sont les quatre tendances du modèle DISC et les deux axes qui les organisent ?",
-      "reponse": "Dominant, Influent, Stable et Consciencieux, répartis selon les axes Extraversion/Introversion et Tâches/Relations."
+      "reponse": "Dominant, Influent, Stable et Conforme (ou Consciencieux), répartis selon les axes Extraversion/Introversion et Tâches/Relations."
     },
     {
       "id": "fc-02",
@@ -103,7 +109,7 @@
       "id": "fc-03",
       "type": "qa",
       "question": "Que signifie l'approche des 'conditions dégradées acceptées' en gestion de projet ?",
-      "reponse": "Compensers une équipe déséquilibrée ou imposée par des règles explicites et partagées (décisions, votes, jalons) en tenant compte des biais présents."
+      "reponse": "Compenser une équipe déséquilibrée ou imposée par des règles explicites et partagées (décisions, votes, jalons) en tenant compte des biais présents."
     },
     {
       "id": "fc-04",

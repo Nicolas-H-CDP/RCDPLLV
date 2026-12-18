@@ -6,7 +6,9 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "02_Gestion_de_projet_introduction.pdf — Slides 16, 21–22, 28–29"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/03-global.jpg",
     "titre": "03. Architecture du projet prédictif (WBS), gouvernance et dynamique d'équipe",
@@ -29,12 +31,16 @@
     ],
     "concepts": [
       {
+        "terme": "Cycle de vie du projet (5 phases)",
+        "definition": "Enchaînement structurant un projet prédictif : 1. Initialisation (demande, analyse stratégique, parties prenantes) → 2. Préparation (besoin, WBS, équipe, planning, risques, changement, budget) → 3. Contractualisation (cahier des charges, charte) → 4. Réalisation → 5. Clôture."
+      },
+      {
         "terme": "WBS",
         "definition": "Décomposition hiérarchique du projet en livrables et lots de travail structurés permettant de clarifier les besoins en compétences, le planning et les coûts."
       },
       {
         "terme": "Sponsor",
-        "definition": "Commanditaire qui finance le projet, détient un rôle d'arbitrage décisionnel et soutient la légitimité du cadre projet."
+        "definition": "Porte la justification du projet, le soutient et facilite les arbitrages. Son rôle dépasse le simple financement."
       },
       {
         "terme": "Comité de pilotage",
@@ -50,18 +56,23 @@
       },
       {
         "terme": "Biais de similitude",
-        "definition": "Tendance inconsciente à privilégier des personnes qui nous ressemblent (parcours, habitudes, profil), au détriment de la diversité et de la complémentarité."
+        "definition": "[Complément oral] Tendance inconsciente à privilégier des personnes qui nous ressemblent (parcours, habitudes, profil), au détriment de la diversité et de la complémentarité."
       },
       {
         "terme": "Principe de Peter",
-        "definition": "Phénomène selon lequel une personne compétente à son poste est promue vers un niveau où ses compétences ne sont plus adaptées sans accompagnement."
+        "definition": "[Complément oral] Phénomène selon lequel une personne compétente à son poste est promue vers un niveau où ses compétences ne sont plus adaptées sans accompagnement."
       },
       {
         "terme": "Syndrome de l'imposteur",
-        "definition": "Tendance de personnes compétentes à douter de leur légitimité ou à sous-estimer leur apport réel au sein d'un collectif."
+        "definition": "[Complément oral] Tendance de personnes compétentes à douter de leur légitimité ou à sous-estimer leur apport réel au sein d'un collectif."
+      },
+      {
+        "terme": "Responsabilités du chef de projet (5 axes)",
+        "definition": "Préparer, Organiser, Piloter, Accompagner et Communiquer, dans les limites de son mandat (au-delà, il fait approuver par le sponsor ou le comité de pilotage)."
       }
     ],
     "methodologie_et_outils": [
+      "0. Poser les 6 questions du cadrage initial (alimentant la note de cadrage / charte validée par le sponsor) : Pourquoi ? (justification), Pour qui / pour quoi ? (bénéficiaires et objectifs), Jusqu'où ? (périmètre et exclusions), Qui ? (gouvernance), Avec quelles limites ? (contraintes, hypothèses, risques), Comment le saura-t-on ? (critères de succès).",
       "1. Finaliser la préparation prédictive dans l'ordre : analyser les besoins, structurer le [[WBS]], identifier l'équipe nécessaire, bâtir le planning, analyser les risques, planifier la [[Gestion du changement]] et clôturer le budget final.",
       "2. Clarifier les rôles de gouvernance : distinguer le client, l'utilisateur final, le [[Sponsor]] et le [[Comité de pilotage]], et prioriser selon la valeur métier et la difficulté.",
       "3. Poser un protocole minimal solide : formaliser les [[KPI]] par écrit avec le [[Sponsor]], mener une analyse des risques et cartographier les parties prenantes.",
@@ -109,7 +120,7 @@
       "id": "fc-05",
       "type": "qa",
       "question": "Quel est le rôle du Sponsor par rapport au client ou aux utilisateurs ?",
-      "reponse": "Le Sponsor finance le projet et assure un rôle d'arbitrage et de soutien décisionnel, distinct de l'expression du besoin client ou de l'usage quotidien par l'utilisateur final."
+      "reponse": "Le Sponsor porte la justification du projet, le soutient et facilite les arbitrages (son rôle dépasse le financement), distinct de l'expression du besoin client ou de l'usage quotidien par l'utilisateur final."
     },
     {
       "id": "fc-06",

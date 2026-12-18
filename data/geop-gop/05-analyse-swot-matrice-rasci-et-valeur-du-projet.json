@@ -6,7 +6,9 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "02_Gestion_de_projet_introduction.pdf — Slides 33–34, 42–47, 49"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/05-global.jpg",
     "titre": "05. Analyse SWOT, matrice RASCI et valeur du projet",
@@ -34,7 +36,7 @@
       },
       {
         "terme": "Matrice RASCI",
-        "definition": "Tableau de répartition des responsabilités par activité distinguant Responsible (réalise), Accountable (autorité approbatrice), Support (soutien), Consulted (consulté) et Informed (informé)."
+        "definition": "Tableau de répartition des responsabilités par activité distinguant Responsible (réalise), Accountable (répond du résultat / responsabilité finale, valide selon son mandat ; cumul A/R possible), Support (soutient), Consulted (consulté avant action, échange à double sens sans droit de validation automatique) et Informed (informé à sens unique avant, pendant ou après l'action)."
       },
       {
         "terme": "Matrice RACI",
@@ -47,9 +49,9 @@
     ],
     "methodologie_et_outils": [
       "1. Appliquer les règles de la [[Matrice Pouvoir / Intérêt]] : ne pas fusionner des groupes aux intérêts distincts, évaluer le pouvoir et l'intérêt 'ici et maintenant' selon l'impact du projet sur l'acteur, et surveiller les évolutions aux jalons.",
-      "2. Exploiter la [[Matrice SWOT]] : croiser forces/faiblesses internes et opportunités/menaces externes (en élargissant le regard au-delà des concurrents directs) pour exploiter, corriger, se protéger ou renoncer.",
+      "2. Exploiter la [[Matrice SWOT]] : toujours par rapport à un objectif précis (jamais « dans l'absolu ») et sur des faits vérifiables ; croiser forces/faiblesses internes et opportunités/menaces externes (en élargissant le regard au-delà des concurrents directs [Complément oral]) pour exploiter (S+O), améliorer (W+O), défendre (S+T) ou protéger/renoncer (W+T).",
       "3. Construire et valider la [[Matrice RASCI]] : définir un seul 'A' et au moins un 'R' par activité, limiter les 'C' et 'I' à l'utile et faire valider la grille par les acteurs concernés.",
-      "4. Garder la [[Valeur]] comme repère et encadrer l'IA : aligner les décisions sur la valeur du projet et formuler sa propre analyse avant d'utiliser une IA afin de limiter les biais de confirmation ou d'automatisme."
+      "4. Garder la [[Valeur]] comme repère et encadrer l'IA [Complément oral] : aligner les décisions sur la valeur du projet et formuler sa propre analyse avant d'utiliser une IA afin de limiter les biais de confirmation ou d'automatisme."
     ],
     "exemples_et_cas": [
       "Impacts opérationnels transverses : l'introduction d'un nouveau matériel ou procédé touche aussi la logistique, la sécurité, l'environnement ou les usages réels des clients finaux.",
@@ -60,7 +62,8 @@
     "points_de_vigilance": [
       "Ne pas traiter la [[Matrice Pouvoir / Intérêt]] comme une mesure figée ou objective à 100 % : elle sert d'abord à aligner l'équipe et à détecter les angles morts.",
       "Ne pas attribuer plusieurs 'A' sur une même ligne ni laisser une activité sans 'R' ou sans 'A'.",
-      "Veiller à la cohérence entre la [[Valeur]] affichée du projet et la manière dont l'équipe et les parties prenantes sont traitées."
+      "Veiller à la cohérence entre la [[Valeur]] affichée du projet et la manière dont l'équipe et les parties prenantes sont traitées.",
+      "Signaux d'alerte RASCI : ligne sans A (personne ne tranche), deux A (arbitrage flou), colonne chargée de R (surcharge / goulot), colonne vide (rôle inutile ou oublié), trop de C (décisions ralenties)."
     ],
     "actions_pratiques": [
       "Formaliser une [[Matrice SWOT]] et une [[Matrice RASCI]] validée sur les lots clés avant le démarrage opérationnel.",
@@ -72,7 +75,7 @@
       "id": "fc-01",
       "type": "qa",
       "question": "Quelles sont les deux règles d'or de validation d'une ligne dans une matrice RASCI ?",
-      "reponse": "Un seul A (autorité approbatrice) et au moins un R (réalisateur) par activité."
+      "reponse": "Un seul A (Accountable, répond du résultat / responsabilité finale) et au moins un R (Responsible, réalise) par activité (cumul A/R possible)."
     },
     {
       "id": "fc-02",
@@ -83,7 +86,7 @@
       "id": "fc-03",
       "type": "qa",
       "question": "Que signifie l'acronyme RASCI dans une matrice de responsabilités ?",
-      "reponse": "Responsible (réalise), Accountable (autorité approbatrice), Support (soutien), Consulted (consulté) et Informed (informé)."
+      "reponse": "Responsible (réalise), Accountable (répond du résultat / responsabilité finale), Support (soutien), Consulted (consulté, double sens) et Informed (informé, sens unique)."
     },
     {
       "id": "fc-04",

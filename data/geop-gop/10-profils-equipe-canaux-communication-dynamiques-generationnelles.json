@@ -1,12 +1,14 @@
 {
-  "id": "geop-10",
+  "id": "geop-gop-10",
   "numero": "10",
   "titre": "Profils d'Équipe, Canaux de Communication et Dynamiques Générationnelles",
   "categorie": {
-    "nom": "Gestion Projet",
+    "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "04_Gestion_de_projet_WBS_Equipe.pdf — Slide 20 (majoritairement apports oraux en classe)"
+  ],
   "visuel_global": {
     "image": "assets/images/geop-gop/10-sketchnote-1.webp",
     "titre": "10. Profils d'Équipe, Canaux de Communication et Dynamiques Générationnelles",
@@ -37,19 +39,19 @@
     "concepts": [
       {
         "terme": "Gratification instantanée",
-        "definition": "Recherche de réponses, de contenus ou de satisfactions immédiates (livraison rapide, binge-watching, réactions sur les réseaux sociaux) qui contraste avec la temporalité longue de la confiance, des relations solides et de l'épanouissement professionnel."
+        "definition": "[Complément oral] Recherche de réponses, de contenus ou de satisfactions immédiates (livraison rapide, binge-watching, réactions sur les réseaux sociaux) qui contraste avec la temporalité longue de la confiance, des relations solides et de l'épanouissement professionnel."
       },
       {
         "terme": "Dépendance à la Dopamine et aux écrans",
-        "definition": "Mécanisme de récompense rapide déclenché par les notifications, messages et réseaux sociaux qui, lorsqu'il est déséquilibré, nuit à la concentration, aux échanges en face-à-face et aux stratégies de régulation du stress."
+        "definition": "[Complément oral] Mécanisme de récompense rapide déclenché par les notifications, messages et réseaux sociaux qui, lorsqu'il est déséquilibré, nuit à la concentration, aux échanges en face-à-face et aux stratégies de régulation du stress."
       },
       {
         "terme": "Communication asynchrone",
-        "definition": "Échange différé dans le temps (e-mail, message vocal, messagerie) permettant de s'exprimer sans interruption et de répondre à son rythme, mais exposé aux malentendus, aux messages trop longs ou au manque de dialogue interactif si les règles ne sont pas partagées."
+        "definition": "[Complément oral] Échange différé dans le temps (e-mail, message vocal, messagerie) permettant de s'exprimer sans interruption et de répondre à son rythme, mais exposé aux malentendus, aux messages trop longs ou au manque de dialogue interactif si les règles ne sont pas partagées."
       },
       {
         "terme": "Contrat psychologique",
-        "definition": "Attentes implicites et réciprocité entre un collaborateur et son employeur (par exemple loyauté, stabilité et progression sur le long terme), fortement transformées par les restructurations passées et l'incertitude économique actuelle."
+        "definition": "[Complément oral] Attentes implicites et réciprocité entre un collaborateur et son employeur (par exemple loyauté, stabilité et progression sur le long terme), fortement transformées par les restructurations passées et l'incertitude économique actuelle."
       },
       {
         "terme": "Sécurité psychologique et confiance",

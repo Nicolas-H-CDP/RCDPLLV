@@ -1,12 +1,14 @@
 {
-  "id": "geop-12",
+  "id": "geop-gop-12",
   "numero": "12",
   "titre": "Dynamique d'équipe, coopération et pilotage relationnel en projet",
   "categorie": {
-    "nom": "Gestion Projet",
+    "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "04_Gestion_de_projet_WBS_Equipe.pdf — Slides 32–36"
+  ],
   "visuel_global": {
     "image": "assets/images/geop-gop/12-sketchnote-1.webp",
     "titre": "12. Dynamique d'équipe, coopération et pilotage relationnel en projet",
@@ -51,7 +53,7 @@
     "concepts": [
       {
         "terme": "Sécurité psychologique",
-        "definition": "Capacité pour chaque membre de s'exprimer, signaler une erreur ou un désaccord sans crainte d'humiliation ni de moquerie, favorisant l'apprentissage collectif et le droit à l'erreur."
+        "definition": "Concept formalisé par Amy Edmondson : capacité pour chaque membre de prendre la parole, signaler une erreur ou un désaccord sans crainte d'humiliation, levier majeur de l'apprentissage en équipe."
       },
       {
         "terme": "Rôle centré sur la tâche",
@@ -63,26 +65,26 @@
       },
       {
         "terme": "Pouvoir de nuisance",
-        "definition": "Attitude consistant à bloquer l'avancement ou à capter l'attention/les décisions pour devenir incontournable au détriment du collectif."
+        "definition": "[Complément oral] Attitude consistant à bloquer l'avancement ou à capter l'attention/les décisions pour devenir incontournable au détriment du collectif."
       },
       {
         "terme": "Rétrospective",
-        "definition": "Pratique issue de l'Agilité (applicable à tout type de projet) structurée pour ouvrir, retracer les faits, comprendre, décider et clôturer afin d'améliorer continuellement le fonctionnement de l'équipe."
+        "definition": "Pratique structurée en 5 étapes (inspirée de Derby et Larsen, 2006) — ouvrir, retracer, comprendre, décider et clôturer — en partant du principe de N. Kerth (chacun a fait de son mieux avec ce qu'il savait et ses moyens)."
       },
       {
         "terme": "Start, Stop, Keep",
-        "definition": "Format d'analyse et de feedback permettant d'identifier collectivement ce qu'il faut commencer à faire, arrêter de faire et conserver."
+        "definition": "[Complément oral] Format d'analyse et de feedback permettant d'identifier collectivement ce qu'il faut commencer à faire, arrêter de faire et conserver."
       },
       {
         "terme": "Charte de fonctionnement",
-        "definition": "Accord initial définissant les règles du jeu, les engagements comportementaux et le mode de collaboration attendus de tous les membres (charte projet relationnelle)."
+        "definition": "[Complément oral] Accord initial définissant les règles du jeu, les engagements comportementaux et le mode de collaboration attendus de tous les membres (charte projet relationnelle)."
       }
     ],
     "methodologie_et_outils": [
       "1. Conditions favorisant la coopération : réunir (1) la clarté du cap (objectif et priorités explicites), (2) la clarté des rôles et décisions (responsabilités, capacité de décision, marges d'initiative), (3) les moyens disponibles (compétences et ressources accessibles), (4) la [[Sécurité psychologique|sécurité relationnelle]] (signaler une erreur ou un désaccord sans humiliation ni sarcasme), et (5) le pilotage et la reconnaissance (retours réguliers, transparence, valorisation des contributions).",
       "2. Typologie des comportements en groupe : observer des rôles contextuels plutôt que des étiquettes figées — [[Rôle centré sur la tâche|rôles centrés sur la tâche]] (proposer, clarifier, synthétiser, chercher l'information), [[Rôle centré sur la coopération|rôles centrés sur la coopération]] (écouter, encourager, stimuler, réguler, tempérer, concilier) et comportements perturbateurs / freins (interrompre, monopoliser la parole, éviter les décisions, dévaloriser, évitement ou [[Pouvoir de nuisance]]).",
       "3. Intervention face à un comportement gênant : (1) observer et intervenir tôt avant l'accumulation des non-dits, (2) comprendre sans présumer de la mauvaise volonté (vérifier la conscience de l'impact), (3) informer factuellement et dépassionner avec un cadre clair et une échéance de réévaluation (2 semaines ou 1 mois), (4) assumer l'arbitrage et limiter l'exposition du groupe en cas de [[Pouvoir de nuisance]] non corrigé.",
-      "4. Obstacles récurrents à la coopération : inattention au résultat collectif, évitement des responsabilités, faible engagement (poser des décisions claires même sans consensus total), évitement des débats (encourager le désaccord sur les idées) et manque de confiance.",
+      "4. Obstacles récurrents à la coopération (modèle de Lencioni) : inattention au résultat collectif, évitement des responsabilités, faible engagement (décisions claires même sans consensus), évitement des débats (encourager le désaccord sur les idées) et manque de confiance.",
       "5. Déroulé de la [[Rétrospective]] : suivre cinq phases — ouvrir, retracer, comprendre, décider et clôturer — en complément de la revue de livrables/thèmes pour améliorer la manière de travailler ensemble (ex. format [[Start, Stop, Keep]])."
     ],
     "exemples_et_cas": [
@@ -110,7 +112,7 @@
     {
       "id": "fc-02",
       "type": "cloze",
-      "texte": "Les comportements [[Rôle centré sur la tâche|centrés sur la tâche]] font avancer le travail concret, tandis que les comportements [[Rôle centré sur la coopération|centrés sur la coopération]] fluidifient les relations et préviennent les blocages."
+      "texte": "Les comportements ==centrés sur la tâche== font avancer le travail concret, tandis que les comportements ==centrés sur la coopération== fluidifient les relations et préviennent les blocages."
     },
     {
       "id": "fc-03",
@@ -121,7 +123,7 @@
     {
       "id": "fc-04",
       "type": "cloze",
-      "texte": "Le format [[Start, Stop, Keep]] invite l'équipe à identifier collectivement ce qu'il faut commencer à faire, arrêter de faire et conserver."
+      "texte": "Le format ==Start, Stop, Keep== invite l'équipe à identifier collectivement ce qu'il faut commencer à faire, arrêter de faire et conserver."
     },
     {
       "id": "fc-05",
@@ -132,7 +134,7 @@
     {
       "id": "fc-06",
       "type": "cloze",
-      "texte": "La [[Rétrospective]] suit cinq grandes phases : ouvrir, retracer, comprendre, décider et clôturer."
+      "texte": "La ==Rétrospective== suit cinq grandes phases : ouvrir, retracer, comprendre, décider et clôturer."
     }
   ],
   "quiz": [

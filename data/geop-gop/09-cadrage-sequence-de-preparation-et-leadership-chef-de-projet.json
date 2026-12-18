@@ -1,12 +1,14 @@
 {
-  "id": "geop-09",
+  "id": "geop-gop-09",
   "numero": "09",
   "titre": "Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
   "categorie": {
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "04_Gestion_de_projet_WBS_Equipe.pdf — Slides 15–18, 21–24"
+  ],
   "visuel_global": {
     "image": "assets/images/geop-gop/09-sketchnote-1.webp",
     "titre": "09. Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
@@ -75,11 +77,19 @@
       },
       {
         "terme": "Leadership situationnel",
-        "definition": "Capacité à adapter son niveau d'accompagnement et de contrôle au profil de la personne (novice, autonome mais à cadrer, ou expert) ainsi qu'à la situation, plutôt que d'appliquer un style unique (autocrate, laisser-faire, charismatique, démocrate)."
+        "definition": "Capacité à adapter son niveau d'accompagnement et de contrôle au profil et à l'autonomie de chacun selon 4 postures : Diriger (débutant), Expliquer (en apprentissage), Associer (compétente, hésitante) et Déléguer (autonome et engagée)."
       },
       {
         "terme": "Négociation à valeur ajoutée",
-        "definition": "Approche gagnant-gagnant qui cherche à faire percevoir à l'autre partie un intérêt durable ou une valeur complémentaire (ex. accès à de futurs développements, relation de confiance), plutôt que de se limiter à un simple marchandage de prix ou à un compromis perdant-perdant."
+        "definition": "[Complément oral] Approche gagnant-gagnant qui cherche à faire percevoir à l'autre partie un intérêt durable ou une valeur complémentaire (ex. accès à de futurs développements, relation de confiance), plutôt que de se limiter à un simple marchandage de prix ou à un compromis perdant-perdant."
+      },
+      {
+        "terme": "Particularités d'une équipe projet",
+        "definition": "Équipe pluridisciplinaire temporaire dont les membres dépendent souvent de responsables hiérarchiques différents : le chef de projet n'a pas toujours d'autorité hiérarchique directe et s'appuie sur un mandat clair, des engagements et des arbitrages accessibles."
+      },
+      {
+        "terme": "Leadership vs Management",
+        "definition": "Deux dimensions complémentaires : le Management organise les moyens, fixe les délais, suit les écarts et prépare les arbitrages ; le Leadership partage une direction, mobilise, développe la coopération et donne du sens."
       }
     ],
     "methodologie_et_outils": [

@@ -2,8 +2,7 @@
   "numero": "16",
   "titre": "Outils agiles, gestion des risques et méthode PESTEL",
   "categorie": {
-    "id": "gestion-projet",
-    "nom": "Gestion Projet",
+    "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
   "resume": {
@@ -36,7 +35,7 @@
       },
       {
         "terme": "Stratégies de réponse aux risques",
-        "definition": "Menaces : Éviter, Atténuer, Transférer ou Accepter. Opportunités : Exploiter, Renforcer/Améliorer, Partager ou Accepter, toujours en vérifiant l'impact sur périmètre, coûts et délais."
+        "definition": "Menaces : Éviter, Atténuer, Transférer ou Accepter. Opportunités : Exploiter, Renforcer/Améliorer, Partager ou Accepter, toujours en vérifiant l'impact sur périmètre, coûts et délais. Escalader lorsque la décision dépasse l'autorité du projet. Chaque réponse associe un responsable, une échéance et le suivi du risque résiduel."
       },
       {
         "terme": "Registre des risques",
@@ -44,15 +43,19 @@
       },
       {
         "terme": "Odoo",
-        "definition": "Suite ERP intégrant la gestion de projet (vue Kanban personnalisable, feuilles de temps, facturation et alias e-mail transformant les messages en tâches), avec validation impérative du lien d'essai EDU sous 2 heures."
+        "definition": "[Complément oral] Suite ERP intégrant la gestion de projet (vue Kanban personnalisable, feuilles de temps, facturation et alias e-mail transformant les messages en tâches), avec validation impérative du lien d'essai EDU sous 2 heures."
       },
       {
         "terme": "Approche hybride",
-        "definition": "Combinaison pragmatique entre planification prédictive (ex. ProjectLibre, MS Project, échanges XML) et suivi agile (flux Kanban, colonnes de statut), en évitant les doubles tableaux non synchronisés."
+        "definition": "[Complément oral] Combinaison pragmatique entre planification prédictive (ex. ProjectLibre, MS Project, échanges XML) et suivi agile (flux Kanban, colonnes de statut), en évitant les doubles tableaux non synchronisés."
       },
       {
         "terme": "Dot voting",
-        "definition": "Technique de priorisation collective consistant à répartir un quota d'étoiles ou de points (ex. 6 étoiles par participant sur le whiteboard Zoom) pour faire émerger les risques prioritaires."
+        "definition": "[Complément oral] Technique de priorisation collective consistant à répartir un quota d'étoiles ou de points (ex. 6 étoiles par participant sur le whiteboard Zoom) pour faire émerger les risques prioritaires."
+      },
+      {
+        "terme": "Créativité en équipe (Diverger / Converger, Brainstorming inversé, Vote pondéré)",
+        "definition": "Séparer la divergence (générer sans juger) de la convergence (évaluer selon des critères). Le brainstorming inversé part d'une question négative (« Comment faire échouer le projet ? ») puis inverse les pistes. Le vote pondéré attribue 15 points par votant (5, 4, 3, 2, 1) pour prioriser collectivement."
       }
     ],
     "methodologie_et_outils": [
@@ -124,7 +127,9 @@
       ]
     }
   ],
-  "supports": [],
+  "supports": [
+    "05_Gestion_de_projet_planning_et_risques.pdf — Slides 25–48"
+  ],
   "flashcards": [
     {
       "type": "qa",
@@ -210,7 +215,8 @@
         "L'événement étant incertain et défavorable aux délais, il s'agit d'une menace externe relevant à la fois de la RBS (fournisseurs/sous-traitants) et de l'analyse PESTEL, à formuler avec sa cause, son incertitude et son impact sur le planning.",
         "Option non retenue : L'événement étant incertain et défavorable aux délais, il s'agit d'une menace externe relevant à la fois de la RBS (fournisseurs/sous-traitants) et de l'analyse PESTEL, à formuler avec sa cause, son incertitude et son impact sur le planning.",
         "Option non retenue : L'événement étant incertain et défavorable aux délais, il s'agit d'une menace externe relevant à la fois de la RBS (fournisseurs/sous-traitants) et de l'analyse PESTEL, à formuler avec sa cause, son incertitude et son impact sur le planning."
-      ]
+      ],
+      "id": "q-16-01"
     },
     {
       "question": "Dans une matrice Probabilité × Impact de 1 à 5, pourquoi une équipe projet décide-t-elle parfois de pondérer certains scores plutôt que de faire un simple produit P × I ?",
@@ -226,7 +232,8 @@
         "Un simple produit symétrique donne le même score (5) à (P=5, I=1) et (P=1, I=5). Sur des projets sensibles, des coefficients aggravants donnent plus de poids aux impacts majeurs ou critiques.",
         "Option non retenue : Un simple produit symétrique donne le même score (5) à (P=5, I=1) et (P=1, I=5). Sur des projets sensibles, des coefficients aggravants donnent plus de poids aux impacts majeurs ou critiques.",
         "Option non retenue : Un simple produit symétrique donne le même score (5) à (P=5, I=1) et (P=1, I=5). Sur des projets sensibles, des coefficients aggravants donnent plus de poids aux impacts majeurs ou critiques."
-      ]
+      ],
+      "id": "q-16-02"
     },
     {
       "question": "Lors de l'atelier sur le whiteboard Zoom consacré à la conférence, quel enseignement méthodologique le formateur a-t-il souligné au sujet du regroupement des risques ?",
@@ -242,7 +249,8 @@
         "Le découpage pertinent dans un registre des risques dépend de l'action corrective ou préventive : deux risques ayant des causes ou des réponses différentes (ex. partenariat vs décalage de date) doivent rester distincts.",
         "Option non retenue : Le découpage pertinent dans un registre des risques dépend de l'action corrective ou préventive : deux risques ayant des causes ou des réponses différentes (ex. partenariat vs décalage de date) doivent rester distincts.",
         "Option non retenue : Le découpage pertinent dans un registre des risques dépend de l'action corrective ou préventive : deux risques ayant des causes ou des réponses différentes (ex. partenariat vs décalage de date) doivent rester distincts."
-      ]
+      ],
+      "id": "q-16-03"
     },
     {
       "question": "Quelle bonne pratique permet d'articuler outils prédictifs et outils agiles sans perte d'efficacité ?",
@@ -258,7 +266,8 @@
         "Tenir deux systèmes parallèles génère des doublons et des incohérences ; il vaut mieux s'appuyer sur un outil principal ou une approche hybride adaptée.",
         "Option non retenue : Tenir deux systèmes parallèles génère des doublons et des incohérences ; il vaut mieux s'appuyer sur un outil principal ou une approche hybride adaptée.",
         "Option non retenue : Tenir deux systèmes parallèles génère des doublons et des incohérences ; il vaut mieux s'appuyer sur un outil principal ou une approche hybride adaptée."
-      ]
+      ],
+      "id": "q-16-04"
     }
   ],
   "etude_de_cas": {
@@ -274,5 +283,11 @@
       "Évaluer la criticité dans le registre des risques en combinant cotation Probabilité × Impact (1 à 5) et pondération sur les enjeux de viabilité financière et d'image publique.",
       "Définir des stratégies de réponse différenciées et assigner un pilote par risque : atténuer le risque financier par des paliers tarifaires et du sponsoring, renforcer l'attractivité face à la concurrence, prévoir un orateur de secours (plan B) et lancer une campagne presse ciblée."
     ]
+  },
+  "id": "geop-gop-16",
+  "visuel_global": {
+    "image": "assets/images/geop-gop/16-sketchnote-1.webp",
+    "titre": "16. Outils agiles, gestion des risques et méthode PESTEL",
+    "legende": "Repères essentiels : Odoo/ClickUp/Notion, cycle des risques, RBS, PESTEL, matrice P×I, stratégies de réponse et créativité."
   }
 }

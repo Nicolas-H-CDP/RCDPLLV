@@ -6,7 +6,10 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "02_Gestion_de_projet_introduction.pdf — Slides 49–51",
+    "03_Gestion_de_projet_La préparation du projet_besoin.pdf — Slides 13–27"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/06-global.jpg",
     "titre": "06. Bénéfices, gouvernance multi-projets et analyse des besoins",
@@ -28,6 +31,10 @@
       "Combiner des méthodes de recueil adaptées (entretiens, ateliers, questionnaires, [[Benchmarking]], [[Brainstorming]]) et l'[[Écoute active]] limite les malentendus en amont, là où les ajustements coûtent le moins cher."
     ],
     "concepts": [
+      {
+        "terme": "Chaîne de la valeur (Livrable → Valeur)",
+        "definition": "Progression du résultat projet : Livrable (ce que le projet produit) → Utilisation (ce que les usagers font différemment) → Bénéfice (effet positif mesurable) → Valeur (ce qui compte pour l'organisation). Anticiper aussi les effets négatifs (« désavantages »)."
+      },
       {
         "terme": "Bénéfice",
         "definition": "Résultat positif concret et mesurable apporté par le projet, suivi par un indicateur, une valeur initiale, une cible, une échéance et un responsable désigné."
@@ -51,13 +58,18 @@
       {
         "terme": "Brainstorming",
         "definition": "Technique d'idéation collective visant à produire un large éventail de pistes avant de les évaluer, en évitant la critique prématurée pendant la phase de recherche d'idées."
+      },
+      {
+        "terme": "Qualités utiles à l'écoute (5 repères)",
+        "definition": "Empathie, Ouverture, Précision, Congruence et Respect (repère Carl Rogers : empathie, congruence et considération positive)."
       }
     ],
     "methodologie_et_outils": [
       "1. Formaliser les [[Bénéfice|bénéfices]] et situer le niveau de gouvernance : associer à chaque bénéfice un [[KPI]], une valeur de départ, une cible, une échéance et un responsable, et articuler le projet avec le [[Programme]] et le [[Portefeuille de projets]].",
       "2. Remonter de la demande au besoin réel : distinguer l'observé, le souhaité et la solution imaginée, et vérifier ce qu'il faut conserver ou faire évoluer.",
       "3. Choisir la méthode de recueil selon l'objectif : utiliser entretiens individuels, ateliers/focus groups, questionnaires, [[Benchmarking]] ou [[Brainstorming]] en tenant compte de leurs forces et limites.",
-      "4. Conduire l'entretien en [[Écoute active]] : structurer les échanges autour des attentes, de l'axe temporel (passé, présent, futur) et des critères/échelles d'appréciation, en séparant faits et interprétations."
+      "4. Conduire l'entretien en [[Écoute active]] : structurer les échanges autour des attentes, de l'axe temporel (passé, présent, futur) et des critères/échelles d'appréciation, en séparant faits et interprétations.",
+      "5. Appliquer les 4 techniques de reformulation en entretien : répétition ciblée, paraphrase, synthèse et reflet ; puis actualiser l'analyse SWOT avec les faits recueillis pour alimenter décisions et registre des risques."
     ],
     "exemples_et_cas": [
       "Demande vs besoin source : demander un équipement ou une fonctionnalité précise traduit souvent une solution envisagée plutôt que le problème de fond à résoudre.",

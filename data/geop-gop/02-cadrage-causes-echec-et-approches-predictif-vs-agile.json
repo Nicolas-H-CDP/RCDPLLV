@@ -6,7 +6,9 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "02_Gestion_de_projet_introduction.pdf — Slides 2–15, 19–20"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/02-global.jpg",
     "titre": "02. Cadrage, causes d'échec et approches prédictif vs agile",
@@ -29,16 +31,20 @@
     ],
     "concepts": [
       {
+        "terme": "Projet vs Opérations",
+        "definition": "Un projet est un effort temporaire (début et fin définis) créant un produit, service ou résultat unique, avec une équipe transversale et une incertitude élevée. Les opérations sont des activités continues, répétitives et standardisées qui exploitent ensuite le résultat livré par le projet."
+      },
+      {
         "terme": "Triangle d'or",
-        "definition": "Interdépendance des trois contraintes clés d'un projet : l'objectif (périmètre), le coût et le délai."
+        "definition": "Interdépendance des contraintes clés d'un projet : l'objectif (périmètre), le coût et le délai, avec la Qualité au centre qui dépend de l'équilibre entre ces trois sommets."
       },
       {
         "terme": "Projet FOUPOUDAV",
-        "definition": "Projet lancé dès le départ avec des objectifs, délais ou budgets irréalistes faute d'analyse de faisabilité ou de cadrage rigoureux."
+        "definition": "[Complément oral] Projet lancé dès le départ avec des objectifs, délais ou budgets irréalistes faute d'analyse de faisabilité ou de cadrage rigoureux."
       },
       {
         "terme": "Objectif SMART",
-        "definition": "Critère de formulation d'un objectif permettant une vérification factuelle : Spécifique, Mesurable, Atteignable, Réaliste (ou Réalisable) et Temporellement défini."
+        "definition": "[Complément oral] Critère de formulation d'un objectif permettant une vérification factuelle : Spécifique, Mesurable, Atteignable, Réaliste (ou Réalisable) et Temporellement défini."
       },
       {
         "terme": "Scope creeping",
@@ -46,7 +52,7 @@
       },
       {
         "terme": "Environnement VUCA",
-        "definition": "Contexte marqué par la volatilité, l'incertitude, la complexité et l'ambiguïté."
+        "definition": "[Complément oral] Contexte marqué par la volatilité, l'incertitude, la complexité et l'ambiguïté."
       },
       {
         "terme": "Approche prédictive",
@@ -59,9 +65,14 @@
       {
         "terme": "Sprint backlog",
         "definition": "Ensemble des éléments sélectionnés par l'équipe pour être réalisés durant une itération donnée."
+      },
+      {
+        "terme": "Grandes méthodes de gestion de projet",
+        "definition": "Principaux cadres de référence cités en cours : approches prédictives/structurées (Waterfall, PMI, PRINCE2, TCM) et approches agiles ou d'amélioration continue (Scrum, Kanban, XP, Lean, Six Sigma)."
       }
     ],
     "methodologie_et_outils": [
+      "0. Distinguer Projet et Opérations et anticiper les 10 causes majeures d'échec : objectifs/périmètre mal définis, planification/estimation inadéquates, manque de soutien de la direction, communication défaillante, gestion des risques insuffisante, changements de périmètre non contrôlés (scope creep), compétences/ressources inadéquates, gestion des parties prenantes négligée, technologie inappropriée et facteurs externes.",
       "1. Cadrer les phases d'un projet prédictif : vérifier la faisabilité initiale, concevoir le plan, réaliser et contrôler par [[Jalon|jalons]], tester, déployer puis clôturer.",
       "2. Formuler des [[Objectif SMART|objectifs SMART]] et surveiller le [[Scope creeping]] : challenger les hypothèses de départ et encadrer les demandes d'évolution en cours de route.",
       "3. Adapter l'approche au contexte (prédictif vs [[Approche adaptative]]) : évaluer la stabilité du besoin, le niveau d'incertitude ([[Environnement VUCA]]) et la capacité de l'organisation à fonctionner en mode agile.",
@@ -87,7 +98,7 @@
       "id": "fc-01",
       "type": "qa",
       "question": "Quelles sont les trois contraintes qui composent le Triangle d'or d'un projet ?",
-      "reponse": "L'objectif (le périmètre), le coût et le délai."
+      "reponse": "L'objectif (le périmètre), le coût et le délai, avec la Qualité au centre."
     },
     {
       "id": "fc-02",

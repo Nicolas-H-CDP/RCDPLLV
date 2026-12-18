@@ -6,7 +6,9 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "04_Gestion_de_projet_WBS_Equipe.pdf — Slides 4–13"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/08-global.jpg",
     "titre": "08. Entretien de cadrage et structuration d'un projet par la WBS",
@@ -30,15 +32,15 @@
     "concepts": [
       {
         "terme": "Entretien de cadrage",
-        "definition": "Échange structuré avec un commanditaire afin de recueillir les informations clés, préciser les attentes et poser le cadre d'un projet."
+        "definition": "[Complément oral] Échange structuré avec un commanditaire afin de recueillir les informations clés, préciser les attentes et poser le cadre d'un projet."
       },
       {
         "terme": "Communication non verbale",
-        "definition": "Ensemble des signaux corporels, posturaux, visuels et vocaux exprimés durant un échange ou une simulation."
+        "definition": "[Complément oral] Ensemble des signaux corporels, posturaux, visuels et vocaux exprimés durant un échange ou une simulation."
       },
       {
         "terme": "Débriefing",
-        "definition": "Temps d'analyse collectif après une mise en situation pour observer la dynamique de groupe, les postures et l'application de la méthode."
+        "definition": "[Complément oral] Temps d'analyse collectif après une mise en situation pour observer la dynamique de groupe, les postures et l'application de la méthode."
       },
       {
         "terme": "WBS",
@@ -59,9 +61,9 @@
     ],
     "methodologie_et_outils": [
       "1. Préparer et conduire l'[[Entretien de cadrage]] : répartir les rôles d'équipe (animateur, distributeur de parole, timekeeper, scribe), définir les informations à obtenir, ordonner au moins 12 questions pertinentes et soigner la [[Communication non verbale]] avant le [[Débriefing]].",
-      "2. Décomposer le projet en [[WBS]] : structurer hiérarchiquement les travaux (souvent sur 3 à 6 niveaux) jusqu'à un niveau estimable et pilotable sans descendre dans le micro-détail inutile.",
+      "2. Décomposer le projet en [[WBS]] : structurer hiérarchiquement les travaux en formulant des résultats/livrables (pas des actions), en incluant systématiquement un lot « Gestion du projet / Pilotage » au niveau 1, sans nombre universel de niveaux imposé, jusqu'à un niveau estimable et pilotable.",
       "3. Respecter la [[Règle des 100 %]] et l'unicité hiérarchique : couvrir tout le travail du parent sans omission, donner un seul parent à chaque élément pour éviter les conflits d'autorité et articuler avec la logique [[RACI]].",
-      "4. Choisir la structure et documenter les lots : opter pour un découpage par composant, par phase ou combiné, faire évoluer la [[WBS]] de manière itérative et préciser le périmètre et les responsabilités dans un [[Dictionnaire de la WBS]]."
+      "4. Codifier, choisir la structure et documenter les lots : attribuer une codification hiérarchique (ex. 1, 1.3, 1.3.1) servant de référence commune (planning, budget, suivi), opter pour un découpage par composant, par phase ou combiné, faire évoluer la [[WBS]] par affinement progressif et préciser le périmètre et les responsabilités dans un [[Dictionnaire de la WBS]]."
     ],
     "exemples_et_cas": [
       "Simulation d'[[Entretien de cadrage]] : mener un échange avec un commanditaire autour d'un projet de conférence permet de tester l'enchaînement des questions, la répartition des rôles et l'observation de la dynamique collective.",

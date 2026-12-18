@@ -1,14 +1,16 @@
 {
-  "id": "geop-14",
+  "id": "geop-gop-14",
   "numero": "14",
   "titre": "Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
   "categorie": {
-    "nom": "Gestion Projet",
+    "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "Séance pratique ProjectLibre en classe (pas de slides PDF dédiées)"
+  ],
   "visuel_global": {
-    "image": "assets/images/geop-gop/14-sketchnote-1.webp",
+    "image": "assets/images/geop-gop/14-sketchnote-2.webp",
     "titre": "14. Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
     "legende": "Repères essentiels : groupes et liens Prédécesseur, marges libres et contraintes de date, sauvegardes saines, simulation d'impact et suivi d'avancement."
   },
@@ -16,7 +18,7 @@
     {
       "id": "sk-geop-14-1",
       "titre": "ProjectLibre : groupes, liens & contraintes",
-      "image": "assets/images/geop-gop/14-sketchnote-1.webp",
+      "image": "assets/images/geop-gop/14-sketchnote-2.webp",
       "legende": "Regroupement hiérarchique (Administration / Gros œuvre), choix du Prédécesseur (groupe vs tâche clé), ajout de marges libres et de contraintes de dates, et sauvegardes régulières.",
       "section": "methodologie_et_outils",
       "concepts_lies": [
@@ -30,7 +32,7 @@
     {
       "id": "sk-geop-14-2",
       "titre": "Pilotage & prévision dans ProjectLibre",
-      "image": "assets/images/geop-gop/14-sketchnote-2.webp",
+      "image": "assets/images/geop-gop/14-sketchnote-1.webp",
       "legende": "Passage des post-it muraux à l'outil, logique de prévision et simulation d'impact, suivi en pourcentage / Avancement conforme et points de vigilance sur les contraintes et suggestions d'IA.",
       "section": "methodologie_et_outils",
       "concepts_lies": [
@@ -49,19 +51,19 @@
     "concepts": [
       {
         "terme": "Groupe de tâches (ligne récapitulative)",
-        "definition": "Ligne en gras munie d'un contrôle de repli (-) permettant de masquer ou afficher le détail des sous-tâches pour obtenir une vue macroscopique du projet."
+        "definition": "[Complément oral] Ligne en gras munie d'un contrôle de repli (-) permettant de masquer ou afficher le détail des sous-tâches pour obtenir une vue macroscopique du projet."
       },
       {
         "terme": "Prédécesseur de groupe vs Prédécesseur de tâche",
-        "definition": "Lier un groupe entier fait dépendre l'ensemble de ses tâches de la fin du groupe précédent (et l'expose à reculer si de nouvelles tâches sont ajoutées en fin de groupe précédent), alors que lier une tâche précise (ex. Permis de bâtir ou Creuser fondation) ancre le déclenchement sur un événement ciblé ; une tâche sans prédécesseur démarre au début prévu du projet."
+        "definition": "[Complément oral] Lier un groupe entier fait dépendre l'ensemble de ses tâches de la fin du groupe précédent (et l'expose à reculer si de nouvelles tâches sont ajoutées en fin de groupe précédent), alors que lier une tâche précise (ex. Permis de bâtir ou Creuser fondation) ancre le déclenchement sur un événement ciblé ; une tâche sans prédécesseur démarre au début prévu du projet."
       },
       {
         "terme": "Contrainte de date",
-        "definition": "Règle temporelle appliquée à une tâche (par exemple doit démarrer au plus tôt le, au plus tard le, doit finir au plus tôt le, au plus tard le, ou date figée dans le plan) pour tenir compte d'impératifs externes ou de disponibilités rares, indépendamment des seuls prédécesseurs."
+        "definition": "[Complément oral] Règle temporelle appliquée à une tâche (par exemple doit démarrer au plus tôt le, au plus tard le, doit finir au plus tôt le, au plus tard le, ou date figée dans le plan) pour tenir compte d'impératifs externes ou de disponibilités rares, indépendamment des seuls prédécesseurs."
       },
       {
         "terme": "Avancement conforme",
-        "definition": "Fonction permettant, à une date donnée (ex. la date du jour), de marquer comme réalisées les tâches prévues jusqu'à cette échéance et de visualiser le pourcentage d'avancement (0 %, 25 %, 50 %, 75 %, 100 %, matérialisé par une barre de progression sur la tâche)."
+        "definition": "[Complément oral] Fonction permettant, à une date donnée (ex. la date du jour), de marquer comme réalisées les tâches prévues jusqu'à cette échéance et de visualiser le pourcentage d'avancement (0 %, 25 %, 50 %, 75 %, 100 %, matérialisé par une barre de progression sur la tâche)."
       }
     ],
     "methodologie_et_outils": [
@@ -71,8 +73,7 @@
     ],
     "exemples_et_cas": [
       "Ajout du lot Administration avant Gros œuvre & impact des tâches ajoutées : création des tâches Architecte (5 j), Banque (6 j), Terrain (7 j) et Permis de bâtir (8 j), déplacement d'Administration au-dessus de Gros œuvre par couper/coller, lien prédécesseur 1 ; si l'on ajoute des tâches après Permis de bâtir, cibler directement Permis de bâtir ou Creuser fondation évite de décaler indûment l'ancrage choisi.",
-      "Consultant SAP RH très coûteux et rare : consultant à près de 3 000 € / jour (10 jours / mois, indisponible 6 mois en cas de rendez-vous manqué) nécessitant de figer sa date dans le planning et de prévoir un battement en amont (ex. 5 jours libres avant).",
-      "Présence en distanciel et rythme de travail : capture d'écran de la classe collée dans un fichier PowerPoint pour archivage, pause de 15 minutes à 9 h 45 et seconde pause envisagée vers 11 h pour limiter la fatigue devant l'écran."
+      "Consultant SAP RH très coûteux et rare : consultant à près de 3 000 € / jour (10 jours / mois, indisponible 6 mois en cas de rendez-vous manqué) nécessitant de figer sa date dans le planning et de prévoir un battement en amont (ex. 5 jours libres avant)."
     ],
     "points_de_vigilance": [
       "Ne pas laisser le planning en flux tendu sans [[Marge libre|marge libre]] ni croire que l'outil ou l'IA empêche les incohérences et les enchaînements irréalistes physiquement.",
@@ -93,7 +94,7 @@
     {
       "id": "fc-02",
       "type": "cloze",
-      "texte": "Un [[Groupe de tâches (ligne récapitulative)|groupe de tâches]] s'affiche en gras avec un contrôle -/+ pour replier ou développer le détail des sous-tâches, et se déplace par couper-coller de la ligne récapitulative."
+      "texte": "Un ==groupe de tâches== s'affiche en gras avec un contrôle -/+ pour replier ou développer le détail des sous-tâches, et se déplace par couper-coller de la ligne récapitulative."
     },
     {
       "id": "fc-03",
@@ -104,7 +105,7 @@
     {
       "id": "fc-04",
       "type": "cloze",
-      "texte": "Une [[Contrainte de date]] impose une règle temporelle (début/fin au plus tôt, au plus tard ou date figée), mais figer une date dans le plan n'empêche pas un retard réel d'avoir lieu."
+      "texte": "Une ==Contrainte de date== impose une règle temporelle (début/fin au plus tôt, au plus tard ou date figée), mais figer une date dans le plan n'empêche pas un retard réel d'avoir lieu."
     },
     {
       "id": "fc-05",
@@ -115,7 +116,7 @@
     {
       "id": "fc-06",
       "type": "cloze",
-      "texte": "La fonction [[Avancement conforme]] permet, à une date donnée (comme la date du jour), de marquer comme réalisées les tâches prévues jusqu'à cette échéance et d'afficher le pourcentage d'avancement."
+      "texte": "La fonction ==Avancement conforme== permet, à une date donnée (comme la date du jour), de marquer comme réalisées les tâches prévues jusqu'à cette échéance et d'afficher le pourcentage d'avancement."
     }
   ],
   "quiz": [

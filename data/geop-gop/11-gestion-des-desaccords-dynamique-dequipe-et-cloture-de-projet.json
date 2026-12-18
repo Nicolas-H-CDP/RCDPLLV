@@ -1,12 +1,14 @@
 {
-  "id": "geop-11",
+  "id": "geop-gop-11",
   "numero": "11",
   "titre": "Gestion des Désaccords, Dynamique d'Équipe et Clôture de Projet",
   "categorie": {
-    "nom": "Gestion Projet",
+    "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "04_Gestion_de_projet_WBS_Equipe.pdf — Slides 26–30"
+  ],
   "visuel_global": {
     "image": "assets/images/geop-gop/11-sketchnote-1.webp",
     "titre": "11. Gestion des Désaccords, Dynamique d'Équipe et Clôture de Projet",
@@ -37,11 +39,15 @@
     "concepts": [
       {
         "terme": "Rétrospective et mini-Rétrospective",
-        "definition": "Temps d'analyse collective sur la manière de travailler pour tirer des leçons et des best practices ; la mini-Rétrospective permet d'en faire dès la fin d'une réunion longue ou d'une séquence sans attendre la fin d'un cycle entier."
+        "definition": "[Complément oral] Temps d'analyse collective sur la manière de travailler pour tirer des leçons et des best practices ; la mini-Rétrospective permet d'en faire dès la fin d'une réunion longue ou d'une séquence sans attendre la fin d'un cycle entier."
       },
       {
         "terme": "Feedback structuré",
         "definition": "Méthode de régulation constructive (variante DESC) articulée autour de l'exposé des faits observables, des conséquences sur le travail ou la coopération, de l'écoute du point de vue de l'autre et d'un accord d'action assorti d'une échéance."
+      },
+      {
+        "terme": "Modèle de Tuckman (5 phases)",
+        "definition": "Repères de développement d'une équipe (Tuckman 1965 ; Tuckman & Jensen 1977) : 1. Formation (Forming) → 2. Confrontation (Storming) → 3. Normalisation (Norming) → 4. Performance (Performing) → 5. Séparation (Adjourning). Progression non linéaire : un changement de composition peut relancer une phase."
       },
       {
         "terme": "Phase de normalisation",
@@ -58,6 +64,7 @@
     ],
     "methodologie_et_outils": [
       "1. Traiter les désaccords et gouverner collectivement : distinguer les thèmes, les intérêts et les interprétations ; faire convenir l'équipe des règles de décision (y compris hors unanimité) ; utiliser en Agile autogéré les réunions quotidiennes et multiplier les [[Rétrospective et mini-Rétrospective|Rétrospectives]] ou [[Rétrospective et mini-Rétrospective|mini-Rétrospectives]] pour diffuser les enseignements.",
+      "1bis. Traiter un conflit en 6 étapes (négociation raisonnée, Fisher et Ury) : 1. Clarifier le problème et les faits → 2. Séparer les personnes du désaccord → 3. Écouter les intérêts et contraintes de chacun → 4. Rechercher des options et critères de choix partagés → 5. Convenir d'une décision, d'un responsable et d'un suivi → 6. Escalader vers une médiation ou un arbitrage si le conflit dépasse le mandat.",
       "2. Conduire un [[Feedback structuré|Feedback]] et ancrer la crédibilité : (1) établir les faits observables sans jugement, (2) expliquer les conséquences sur le travail ou la coopération, (3) écouter le point de vue de l'autre, (4) conclure sur un accord d'action daté (ex. d'ici un mois), tout en entretenant la reconnaissance positive régulière et la réciprocité.",
       "3. Accompagner la maturité et la [[Phase de séparation et Clôture de projet|Clôture de projet]] : passer de la [[Phase de normalisation|normalisation]] à la [[Phase de performance|performance]] puis à la [[Phase de séparation et Clôture de projet|séparation]] ; organiser le transfert des livrables et connaissances, capitaliser les leçons, assurer maintenance et pérennisation, et calibrer la célébration selon le reliquat budgétaire réel."
     ],

@@ -1,10 +1,9 @@
 {
-  "id": "geop-17",
+  "id": "geop-gop-17",
   "numero": "17",
   "titre": "Planification prédictive, construction budgétaire et change management",
   "categorie": {
-    "id": "gestion-projet",
-    "nom": "Gestion Projet",
+    "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
   "resume": {
@@ -28,11 +27,11 @@
       },
       {
         "terme": "Réserve pour aléas",
-        "definition": "Provision budgétaire ou temporelle destinée à couvrir les risques identifiés (risques connus) lors de l'[[Analyse de risque]] (souvent autour de 10 % à 15 % dans un projet courant, davantage si l'incertitude est forte)."
+        "definition": "[Complément oral] Provision budgétaire ou temporelle destinée à couvrir les risques identifiés (risques connus) lors de l'[[Analyse de risque]] (souvent autour de 10 % à 15 % dans un projet courant, davantage si l'incertitude est forte)."
       },
       {
         "terme": "Réserve de gestion",
-        "definition": "Provision destinée aux risques inconnus / impondérables non prévisibles à l'avance, distincte des risques connus et gérée au niveau de la gouvernance (Sponsor / Comité de pilotage)."
+        "definition": "[Complément oral] Provision destinée aux risques inconnus / impondérables non prévisibles à l'avance, distincte des risques connus et gérée au niveau de la gouvernance (Sponsor / Comité de pilotage)."
       },
       {
         "terme": "Partie prenante",
@@ -65,6 +64,26 @@
       {
         "terme": "Kotter",
         "definition": "Démarche de mobilisation organisationnelle en 8 étapes (urgence, coalition, vision, communication, lever les obstacles, victoires rapides, consolider, ancrer) pour entraîner l'ensemble de l'organisation."
+      },
+      {
+        "terme": "Estimation, Budget, Financement et Trésorerie",
+        "definition": "Estimation (coûts probables), Budget (enveloppe approuvée), Référence de coûts (répartie dans le temps), Financement (disponibilité des fonds) et Trésorerie (encaissements/décaissements). Distinguer engagement (commande), consommation (livraison) et décaissement (paiement)."
+      },
+      {
+        "terme": "Coûts directs vs Coûts indirects & 4 méthodes d'estimation",
+        "definition": "Coûts directs (attribuables au projet : heures, matériel dédié, prestations) vs coûts indirects (locaux/fonctions support répartis par clé). Quatre méthodes d'estimation : Analogie, Paramétrique, Ascendante (analytique) et Trois points."
+      },
+      {
+        "terme": "Courbe en S et suivi budgétaire",
+        "definition": "Répartition du budget cumulé dans le temps. Le suivi compare Prévu (référence), Coût réel et Valeur du travail réalisé : une dépense inférieure au budget peut simplement révéler un retard."
+      },
+      {
+        "terme": "Grille de Knoster (1991)",
+        "definition": "Cinq conditions de mise en œuvre du changement : Vision (sinon Confusion), Compétences (sinon Anxiété), Motivation (sinon Résistance), Moyens (sinon Frustration) et Plan d'action (sinon Faux départs)."
+      },
+      {
+        "terme": "Nudge (Thaler et Sunstein)",
+        "definition": "Coup de pouce modifiant la présentation d'un choix pour faciliter un comportement sans supprimer les autres options (ex. option par défaut, rappel au bon moment, escalier musical), dans un cadre éthique et transparent."
       }
     ],
     "methodologie_et_outils": [
@@ -72,7 +91,8 @@
       "2. Construction du budget selon l'ordre inverse de finalisation : Bien que les informations soient collectées dès le démarrage dans un carnet de bord, la consolidation remonte en 7 étapes vers le budget : (1) Analyse des besoins et des [[Partie prenante|parties prenantes]] (attentes, sponsors, Comité de pilotage, cadre légal) → (2) [[WBS]] (livrables et décomposition des tâches) → (3) Constitution de l'équipe (compétences réelles, disponibilité, congés, fiabilité individuelle — un remplaçant n'est pas automatiquement équivalent) → (4) [[Planning]] (séquencement, charge en jours-hommes, dépendances et points de contrôle) → (5) [[Analyse de risque]] (RBS, risques connus, plans B ou décisions d'arrêt/repli, dimensionnement de la [[Réserve pour aléas]] et de la [[Réserve de gestion]]) → (6) [[Change management]] (zones de résistance, investissement en communication, formation et adaptation de la charge) → (7) Budget final (consolidation des coûts ressources/activités, marges/réserves et coûts d'accompagnement).",
       "3. Pilotage ciblé de la résistance : Adapter les leviers selon la dynamique : entretiens individuels pour comprendre les ressorts et le pouvoir d'influence ou de blocage des acteurs clés ; enquêtes préparées et accessibles (postes dédiés/isolés si nécessaire, précédées d'une information claire, sans se limiter à un simple e-mail) pour les effets de groupe.",
       "4. Quatre dimensions clés de l'accompagnement : (a) Communication et écoute : expliquer le « pourquoi », les conditions et les conséquences, en distinguant désaccord, manque d'information et manque de moyens sans juger ; (b) Formation, pratique et charge de travail : équiper, laisser tester pour réduire l'anxiété et ajuster la charge plutôt que d'empiler le projet sur l'existant ; (c) Leadership et alignement : mobiliser le top management et surtout le middle management (les équipes observent l'attitude concrète de leur hiérarchie directe) ; (d) Trajectoire et cadre : donner de la visibilité (« la lumière au bout du tunnel ») avec une posture éthique (l'influence constructive n'est pas de la manipulation).",
-      "5. Mobiliser les modèles de changement comme repères (non comme recettes) : [[Courbe de Kübler-Ross]] (focale émotionnelle face à la perte : déni, colère, dépression, acceptation) ; [[Kurt Lewin]] (préparation/dégel, transition/mouvement, ancrage) ; [[ADKAR]] (conditions individuelles d'adoption) ; [[Kotter]] (mobilisation organisationnelle en 8 étapes)."
+      "5. Mobiliser les modèles de changement comme repères (non comme recettes) : [[Courbe de Kübler-Ross]] (focale émotionnelle face à la perte : déni, colère, dépression, acceptation) ; [[Kurt Lewin]] (préparation/dégel, transition/mouvement, ancrage) ; [[ADKAR]] (conditions individuelles d'adoption) ; [[Kotter]] (mobilisation organisationnelle en 8 étapes).",
+      "6. Mobiliser les relais du changement et piloter le « Pendant » : accompagner surtout la phase de transition (Avant / Pendant / Après) et s'appuyer sur des relais crédibles sur le terrain (en gardant en tête que la répartition 10-80-10 n'est pas une loi)."
     ],
     "exemples_et_cas": [
       "Test de marché et engagement : Lancer une « pâte à tartiner au chocolat et aux anchois » illustre la nécessité de vérifier l'existence d'un public, d'un prix acceptable et d'une chaîne de distribution — et de tester la conviction réelle des soutiens en demandant qui est prêt à mettre de l'argent sur la table.",
@@ -129,7 +149,9 @@
       ]
     }
   ],
-  "supports": [],
+  "supports": [
+    "06-Gestion_de_projet_CHANGE-BUDGET-2.pdf — Slides 3–27, 44–51"
+  ],
   "flashcards": [
     {
       "id": "geop-17-fc-01",
@@ -204,7 +226,8 @@
         "Faux : on collecte des informations budgétaires dès le démarrage et le budget est consolidé avant le lancement complet de l'exécution.",
         "Faux : la réserve de gestion couvre uniquement les risques inconnus et ne remplace en aucun cas le cadrage des besoins.",
         "Faux : un budget cohérent (« l'âme du projet ») doit s'appuyer sur la charge réelle, les ressources et les risques identifiés."
-      ]
+      ],
+      "id": "q-17-01"
     },
     {
       "question": "Un risque technique majeur est identifié lors de l'analyse de risque avec une probabilité estimée. Quelle provision budgétaire sert à le couvrir ?",
@@ -220,7 +243,8 @@
         "Exact : la réserve pour aléas (souvent 10 % à 15 % sur un projet courant, davantage en forte incertitude) couvre les risques connus identifiés.",
         "Faux : le budget de formation relève de l'investissement en change management, distinct des provisions pour risques techniques.",
         "Faux : même avec une équipe complète, les risques identifiés doivent être couverts par un plan B et/ou une réserve pour aléas."
-      ]
+      ],
+      "id": "q-17-02"
     },
     {
       "question": "Dans un grand groupe, une nouvelle politique annoncée par e-mail général par la direction peine à être appliquée sur le terrain. Quel levier est prioritaire selon le cours ?",
@@ -236,7 +260,8 @@
         "Faux : les modèles sont des repères d'analyse et non des recettes mécaniques à appliquer sans écoute du terrain.",
         "Exact : les équipes se calquent sur l'attitude de leur hiérarchie directe ; impliquer le middle management, écouter les freins et ajuster la charge débloque l'adoption.",
         "Faux : chacun traverse les phases émotionnelles à son propre rythme ; le chef de projet doit agir activement pour donner de la visibilité et éviter l'enlisement."
-      ]
+      ],
+      "id": "q-17-03"
     },
     {
       "question": "En cours de planification prédictive, le commanditaire demande d'ajouter un livrable supplémentaire présenté comme « mineur ». Quelle posture devez-vous adopter ?",
@@ -252,7 +277,8 @@
         "Exact : toute évolution de périmètre produit un effet domino sur le WBS, la charge de l'équipe, le planning, les risques et le budget.",
         "Faux : la réserve de gestion couvre les risques inconnus et relève de l'arbitrage de gouvernance, pas d'un ajout de périmètre.",
         "Faux : sacrifier le change management augmente le risque de rejet et d'échec de l'adoption du projet."
-      ]
+      ],
+      "id": "q-17-04"
     }
   ],
   "etude_de_cas": {
@@ -268,5 +294,10 @@
       "2. Le risque identifié sur le module de traçabilité du fournisseur (risque connu) doit faire l'objet d'un plan B et être couvert par la réserve pour aléas (intégrée au budget de base, calibrée au-delà des 10-15 % standards vu l'incertitude technique). Les risques inconnus / impondérables relèvent de la réserve de gestion, arbitrée au niveau du sponsor / Comité de pilotage.",
       "3. Ne pas se fier à l'enthousiasme de façade de la direction : mener des entretiens individuels avec les chefs d'atelier (acteurs clés / middle management), organiser des ateliers de démonstration et de pratique pour réduire l'anxiété liée à la perte des repères habituels, et négocier un aménagement de la charge de travail pendant la transition plutôt que d'empiler le projet sur une production déjà saturée."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/geop-gop/17-sketchnote-01.webp",
+    "titre": "17. Planification prédictive, construction budgétaire et change management",
+    "legende": "Repères essentiels : triangulation, séquence de préparation jusqu'au budget, estimation et courbe en S, Kübler-Ross, Lewin, ADKAR, Kotter, Knoster et Nudge."
   }
 }

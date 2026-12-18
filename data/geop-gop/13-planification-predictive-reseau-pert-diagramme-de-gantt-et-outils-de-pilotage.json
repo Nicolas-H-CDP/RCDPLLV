@@ -1,12 +1,14 @@
 {
-  "id": "geop-13",
+  "id": "geop-gop-13",
   "numero": "13",
   "titre": "Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
   "categorie": {
-    "nom": "Gestion Projet",
+    "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "05_Gestion_de_projet_planning_et_risques.pdf — Slides 4–23"
+  ],
   "visuel_global": {
     "image": "assets/images/geop-gop/13-sketchnote-1.webp",
     "titre": "13. Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
@@ -65,6 +67,14 @@
         "definition": "Degré de liberté ou réserve de temps placée à des endroits stratégiques d'un planning afin d'absorber des aléas ou petits retards sans compromettre les échéances clés."
       },
       {
+        "terme": "Types de dépendances (4 liens)",
+        "definition": "Fin → Début (FD, B commence quand A finit), Début → Début (DD, B commence quand A a commencé), Fin → Fin (FF, B finit quand A finit) et Début → Fin (DF, rare : B finit quand A commence)."
+      },
+      {
+        "terme": "CPM vs PERT",
+        "definition": "CPM (Critical Path Method) calcule dates, marges et chemin critique à partir de durées fixées ; PERT traite l'incertitude des durées via 3 estimations (O, M, P). À noter : la marge d'un événement n'est pas la marge libre d'une activité."
+      },
+      {
         "terme": "Réseau PERT",
         "definition": "Représentation graphique en réseau où les flèches figurent les activités (avec leur lettre et durée) et les nœuds (cercles) marquent le début ou la fin d'événements, afin de déterminer les dates au plus tôt, au plus tard et les marges."
       },
@@ -90,15 +100,15 @@
       },
       {
         "terme": "ProjectLibre",
-        "definition": "Logiciel libre et gratuit de gestion de projet (multi-OS : Windows, Mac, Linux), adapté à la planification structurée avec dépendances de tâches et attribution des ressources."
+        "definition": "[Complément oral] Logiciel libre et gratuit de gestion de projet (multi-OS : Windows, Mac, Linux), adapté à la planification structurée avec dépendances de tâches et attribution des ressources."
       },
       {
         "terme": "Odoo",
-        "definition": "Suite ERP modulaire intégrant plusieurs domaines (CRM, site web, facturation, marketing, projet) sur une base de données commune, incluant un module de gestion de projet orienté Agile, un portail de formation et un espace de démonstration."
+        "definition": "[Complément oral] Suite ERP modulaire intégrant plusieurs domaines (CRM, site web, facturation, marketing, projet) sur une base de données commune, incluant un module de gestion de projet orienté Agile, un portail de formation et un espace de démonstration."
       }
     ],
     "methodologie_et_outils": [
-      "1. Calcul sur un [[Réseau PERT]] et identification du [[Chemin critique]] : (1) dates au plus tôt (gauche vers droite) en démarrant à 0 (précédent + durée, et valeur maximale en cas de convergence) ; (2) dates au plus tard (droite vers gauche) à partir de la date de fin (ex. 12) en soustrayant la durée (valeur minimale en cas de divergence/convergence vers l'arrière) ; (3) marges = date au plus tard - date au plus tôt, le [[Chemin critique]] correspondant aux événements à marge nulle (ex. 12 unités de temps sur A - C - F - H - I - J - K, marge de 2 pour B, marge de 1 pour D/E).",
+      "1. Calcul sur un [[Réseau PERT]] et identification du [[Chemin critique]] : (1) dates au plus tôt (gauche vers droite) en démarrant à 0 (précédent + durée, et valeur maximale en cas de convergence) ; (2) dates au plus tard (droite vers gauche) à partir de la date de fin (ex. 12) en soustrayant la durée (valeur minimale en cas de divergence/convergence vers l'arrière) ; (3) marges = date au plus tard - date au plus tôt, le [[Chemin critique]] correspondant aux événements à marge nulle (ex. 12 unités de temps sur A - C - F - H - J - K, marge de 2 pour B/D, marge de 1 pour E/G et I).",
       "2. [[Estimation PERT]] d'une durée incertaine : appliquer (O + 4M + P) / 6 (optimiste O, le plus probable M, pessimiste P) et l'écart-type approximatif (P - O) / 6 pour dimensionner les marges selon l'incertitude.",
       "3. Lecture et exploitation du [[Diagramme de Gantt]] et des [[Jalon|jalons]] : distinguer jalons externes (client/tiers : autorisation, livraison, recette) et jalons internes (équipe : conception validée, essais, revue ou Rétrospective) ; adapter le niveau de détail selon l'audience (équipe, direction/sponsor, client) ; piloter les écarts face à la [[Référence de planning]] en ajustant ressources ou périmètre (ex. Matrice MoSCoW, éléments Could).",
       "4. Outils présentés : [[ProjectLibre]] (gratuit, planification prédictive, alternative libre à MS Project) et [[Odoo]] (accès étudiant « copier en tant qu'étudiant » sans carte bancaire, valable 2 ans, module Project orienté Agile, formations/certifications et bac à sable prérempli)."
@@ -139,7 +149,7 @@
     {
       "id": "fc-04",
       "type": "cloze",
-      "texte": "La [[Référence de planning]] correspond au planning initial approuvé qui sert de base pour comparer l'avancement réel et les prévisions actualisées."
+      "texte": "La ==Référence de planning== correspond au planning initial approuvé qui sert de base pour comparer l'avancement réel et les prévisions actualisées."
     },
     {
       "id": "fc-05",

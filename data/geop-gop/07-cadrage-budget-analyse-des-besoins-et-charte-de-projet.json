@@ -6,7 +6,9 @@
     "nom": "Gestion de Projet (GEOP-GOP)",
     "slug": "geop-gop"
   },
-  "supports": [],
+  "supports": [
+    "03_Gestion_de_projet_La préparation du projet_besoin.pdf — Slides 3–9, 28–35"
+  ],
   "visuel_global": {
     "image": "assets/visuels/geop-gop/07-global.jpg",
     "titre": "07. Cadrage, budget, analyse des besoins et charte de projet",
@@ -46,7 +48,7 @@
       },
       {
         "terme": "MoSCoW",
-        "definition": "Méthode de priorisation classant les éléments en Must have (indispensables), Should have (importants), Could have (secondaires/bonus) et Won't have (exclus)."
+        "definition": "Méthode de priorisation classant les éléments en Must have (indispensables), Should have (importants, contournement possible à court terme), Could have (utiles si capacité disponible) et Won't have this time (exclus de cette livraison, sans abandon définitif obligatoire). Repère DSDM : Must ≤ 60 % de l'effort, Could ≈ 20 % comme marge de sécurité."
       },
       {
         "terme": "Empathie",
@@ -54,18 +56,23 @@
       },
       {
         "terme": "SLA",
-        "definition": "Engagement contractuel ou opérationnel sur un niveau de service (performance, disponibilité / [[Uptime]], délai, fiabilité) précisant la mesure et sa fréquence."
+        "definition": "[Complément oral] Engagement contractuel ou opérationnel sur un niveau de service (performance, disponibilité / [[Uptime]], délai, fiabilité) précisant la mesure et sa fréquence."
       },
       {
         "terme": "Uptime",
-        "definition": "Taux de disponibilité effective d'un système ou service sur une période donnée, à interpréter au regard des impacts d'indisponibilité."
+        "definition": "[Complément oral] Taux de disponibilité effective d'un système ou service sur une période donnée, à interpréter au regard des impacts d'indisponibilité."
+      },
+      {
+        "terme": "Prototypage (3 niveaux)",
+        "definition": "Rendre le besoin concret par fidélité croissante : Croquis et storyboard (quelques heures) → Maquette (quelques jours) → Prototype interactif (une à plusieurs semaines)."
       }
     ],
     "methodologie_et_outils": [
       "1. Initialiser et vérifier la pertinence : poser le point de départ, évaluer le réalisme et la rentabilité via le [[Business case]] et identifier tôt les [[Partie prenante|parties prenantes]].",
       "2. Cadrer et piloter par triangulation : construire le [[WBS]], l'équipe, le planning, la gestion des risques, le changement et le [[Budget]], puis comparer périodiquement dépenses réelles, avancement et prévision.",
       "3. Structurer et prioriser les besoins : distinguer besoin, contrainte, donnée, exigence mesurable, fonction et solution, classer selon [[MoSCoW]] et consigner le cadre dans la [[Charte de projet]].",
-      "4. Conduire l'entretien avec méthode : préparer les questions et le cadre, favoriser la confiance et l'[[Empathie]], écouter sans couper, séparer faits et interprétations et faire valider un compte rendu écrit."
+      "4. Conduire l'entretien avec méthode : préparer les questions et le cadre, favoriser la confiance et l'[[Empathie]], écouter sans couper, séparer faits et interprétations et faire valider un compte rendu écrit.",
+      "5. Rédiger une exigence vérifiable selon 5 critères : Claire (une seule interprétation), Mesurable (critère et seuil), Réalisable (techniquement et économiquement), Justifiée (reliée à un besoin) et Unique (une exigence par phrase)."
     ],
     "exemples_et_cas": [
       "Ancrage et suivi de trajectoire : partir sans point de repère clair ou sans suivi des dépenses et de l'avancement fait dévier du résultat attendu ; comparer la courbe budgétaire réelle à la prévision aide à décider d'ajuster, renégocier ou arrêter.",
@@ -87,7 +94,7 @@
       "id": "fc-01",
       "type": "qa",
       "question": "Quelles sont les quatre catégories de la priorisation MoSCoW ?",
-      "reponse": "Must have (indispensables), Should have (importants/souhaitables), Could have (secondaires/bonus) et Won't have (exclus ou non retenus)."
+      "reponse": "Must have (indispensables, ≤ 60 % DSDM), Should have (importants), Could have (secondaires, ~20 % marge de sécurité) et Won't have this time (exclus de cette livraison, pas forcément abandonnés)."
     },
     {
       "id": "fc-02",
