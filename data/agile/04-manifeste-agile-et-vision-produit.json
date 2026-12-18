@@ -6,16 +6,18 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour1-Agile.pdf — Slides 9–18"
+  ],
   "visuel_global": {
-    "image": "assets/visuels/agile/04-global.jpg",
+    "image": "assets/visuels/agile/04-global.webp",
     "titre": "04. Le Manifeste Agile et la vision produit",
     "legende": "Vue d'ensemble : valeurs et principes du Manifeste Agile, triangle agile, vision produit vs mission et piège du presque terminé."
   },
   "sketchnotes": [
     {
       "section": "tldr",
-      "image": "assets/visuels/agile/04-global.jpg",
+      "image": "assets/visuels/agile/04-global.webp",
       "titre": "Synthèse visuelle du module 04",
       "legende": "Repères essentiels reliant le Manifeste Agile, le pilotage par la valeur et la vision produit."
     }
@@ -112,7 +114,7 @@
     {
       "id": "fc-06",
       "type": "cloze",
-      "texte": "La [[Motivation intrinsèque]] repose sur le sens, l'autonomie et la progression personnelle plutôt que sur la seule pression externe."
+      "texte": "La ==Motivation intrinsèque== repose sur le sens, l'autonomie et la progression personnelle plutôt que sur la seule pression externe."
     },
     {
       "id": "fc-07",

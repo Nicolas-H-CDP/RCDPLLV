@@ -6,16 +6,18 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour1-Agile.pdf — Slides 8, 12–16, 21–22"
+  ],
   "visuel_global": {
-    "image": "assets/visuels/agile/02-global.jpg",
+    "image": "assets/visuels/agile/02-global.webp",
     "titre": "02. Aux origines de l'Agilité : du Lean au Manifeste Agile",
     "legende": "Vue d'ensemble : état d'esprit agile, cycle PDCA / roue de Deming, Lean Manufacturing et management visuel."
   },
   "sketchnotes": [
     {
       "section": "tldr",
-      "image": "assets/visuels/agile/02-global.jpg",
+      "image": "assets/visuels/agile/02-global.webp",
       "titre": "Synthèse visuelle du module 02",
       "legende": "Repères essentiels reliant l'état d'esprit agile, PDCA, le Lean et le management visuel."
     }
@@ -69,7 +71,7 @@
       },
       {
         "terme": "Post-it",
-        "definition": "Support physique adhésif couramment utilisé sur un tableau visuel pour représenter et déplacer des éléments de travail."
+        "definition": "[Complément oral] Support physique adhésif couramment utilisé sur un tableau visuel pour représenter et déplacer des éléments de travail."
       }
     ],
     "methodologie_et_outils": [

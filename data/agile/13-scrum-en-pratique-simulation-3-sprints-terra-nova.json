@@ -3,7 +3,7 @@
   "numero": "13",
   "titre": "Scrum en pratique : Simulation en 3 Sprints (Cas Terra Nova)",
   "categorie": {
-    "nom": "Methode Agile",
+    "nom": "Méthode Agile",
     "slug": "agile"
   },
   "resume": {
@@ -91,7 +91,9 @@
       ]
     }
   ],
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour4-PratiqueScrum.pdf — Slides 1–14"
+  ],
   "flashcards": [
     {
       "id": "fc-agile-13-01",
@@ -230,5 +232,10 @@
       "Rédiger une User Story précise du type « En tant que responsable de la ville, je veux disposer d'un parc d'habitations dimensionné pour 10 000 survivants afin d'héberger toute la population à l'abri », assortie de critères d'acceptation chiffrés (somme des capacités >= 10 000 places, présence de sanitaires et pièces de vie) et d'un test de calcul vérifié sur le plan.",
       "Utiliser la Sprint Review du Sprint 2 comme contrôle d'intégration inter-équipes (validation croisée du tunnel, des axes routiers et du total des lits/places) afin de verrouiller le périmètre vital avant d'allouer la capacité restante du Sprint 3 à des améliorations à valeur d'usage (à l'image de la zone pique-nique et de la gestion des déchets d'ELDIA)."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/13-sketchnote-1.webp",
+    "titre": "13. Scrum en pratique : Simulation en 3 Sprints (Cas Terra Nova)",
+    "legende": "Vue d'ensemble du processus de préparation du backlog et de la boucle itérative des 4 cérémonies Scrum (45 min par cycle)."
   }
 }

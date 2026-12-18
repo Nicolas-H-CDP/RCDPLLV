@@ -6,12 +6,14 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour2-Scrum.pdf — Slides 7–10, 23–26"
+  ],
   "sketchnotes": [
     {
       "id": "sk-agile-07-1",
       "titre": "Événements Scrum, planification et culture d'équipe",
-      "image": "assets/images/agile/07-sketchnote-1.png",
+      "image": "assets/images/agile/07-sketchnote-1.webp",
       "legende": "Synthèse visuelle : Sprint Planning (Pourquoi, Quoi, Comment), Sprint Goal, Sprint Backlog, Timebox, Daily Scrum (15 min max), Pair/Mob Programming, Règle des deux pieds et PM² Agile.",
       "section": "tldr",
       "concepts_lies": [
@@ -56,19 +58,19 @@
       },
       {
         "terme": "Pair Programming",
-        "definition": "Pratique de travail collaboratif à deux sur un même sujet ou poste pour partager les savoirs, sécuriser la qualité et résoudre plus vite."
+        "definition": "[Complément oral] Pratique de travail collaboratif à deux sur un même sujet ou poste pour partager les savoirs, sécuriser la qualité et résoudre plus vite."
       },
       {
         "terme": "Mob Programming",
-        "definition": "Pratique de travail collectif où toute l'équipe collabore simultanément sur un même sujet pour mutualiser les compétences."
+        "definition": "[Complément oral] Pratique de travail collectif où toute l'équipe collabore simultanément sur un même sujet pour mutualiser les compétences."
       },
       {
         "terme": "Règle des deux pieds",
-        "definition": "Principe selon lequel une personne qui n'apporte ni ne retire de valeur d'une réunion peut la quitter pour aller travailler utilement ailleurs."
+        "definition": "[Complément oral] Principe selon lequel une personne qui n'apporte ni ne retire de valeur d'une réunion peut la quitter pour aller travailler utilement ailleurs."
       },
       {
         "terme": "PM² Agile",
-        "definition": "Cadre de gestion de projet ouvert combinant gouvernance, modèles structurés et pratiques agiles."
+        "definition": "[Complément oral] Cadre de gestion de projet ouvert combinant gouvernance, modèles structurés et pratiques agiles."
       }
     ],
     "methodologie_et_outils": [
@@ -221,5 +223,10 @@
       "Recentrer le Daily Scrum sur 15 minutes max entre personnes qui réalisent le travail, exiger ordre du jour et compte-rendu pour les réunions classiques et appliquer la règle des deux pieds.",
       "Encourager la transparence immédiate sur les blocages, s'entraider et ajuster le plan opérationnel autour du Sprint Goal."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/07-sketchnote-1.webp",
+    "titre": "07. Événements Scrum, planification et culture d'équipe",
+    "legende": "Synthèse visuelle : Sprint Planning (Pourquoi, Quoi, Comment), Sprint Goal, Sprint Backlog, Timebox, Daily Scrum (15 min max), Pair/Mob Programming, Règle des deux pieds et PM² Agile."
   }
 }

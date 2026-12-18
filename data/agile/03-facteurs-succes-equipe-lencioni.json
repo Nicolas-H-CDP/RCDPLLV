@@ -6,16 +6,18 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour1-Agile.pdf — Slide 3 (et apports équipe / Lencioni en classe)"
+  ],
   "visuel_global": {
-    "image": "assets/visuels/agile/03-global.jpg",
+    "image": "assets/visuels/agile/03-global.webp",
     "titre": "03. Facteurs de succès d'une équipe & Modèle de Lencioni",
     "legende": "Vue d'ensemble : pyramide des 5 dysfonctionnements de Lencioni, conflits d'idées, modes de décision et dynamique d'équipe."
   },
   "sketchnotes": [
     {
       "section": "tldr",
-      "image": "assets/visuels/agile/03-global.jpg",
+      "image": "assets/visuels/agile/03-global.webp",
       "titre": "Synthèse visuelle du module 03",
       "legende": "Repères essentiels sur la cohésion d'équipe, les décisions collectives et la gestion des changements."
     }
@@ -29,7 +31,7 @@
     "concepts": [
       {
         "terme": "Modèle de Lencioni",
-        "definition": "Modèle hiérarchique en cinq niveaux décrivant les dysfonctionnements d'une équipe (absence de confiance, peur du conflit, manque d'engagement, évitement de la responsabilité, inattention aux résultats)."
+        "definition": "[Complément oral] Modèle hiérarchique en cinq niveaux décrivant les dysfonctionnements d'une équipe (absence de confiance, peur du conflit, manque d'engagement, évitement de la responsabilité, inattention aux résultats)."
       },
       {
         "terme": "Confiance",
@@ -41,15 +43,15 @@
       },
       {
         "terme": "Consensus",
-        "definition": "Mode de décision où chaque membre adhère pleinement et activement à la décision prise, souvent long à obtenir sur des sujets complexes."
+        "definition": "[Complément oral] Mode de décision où chaque membre adhère pleinement et activement à la décision prise, souvent long à obtenir sur des sujets complexes."
       },
       {
         "terme": "Compromis",
-        "definition": "Mode de décision où chacun cède une partie de sa position pour trouver un terrain d'entente acceptable, parfois au détriment de l'ambition initiale."
+        "definition": "[Complément oral] Mode de décision où chacun cède une partie de sa position pour trouver un terrain d'entente acceptable, parfois au détriment de l'ambition initiale."
       },
       {
         "terme": "Consentement",
-        "definition": "Mode de décision issu de la gouvernance partagée où une option est validée tant qu'aucun membre n'émet d'objection raisonnable et argumentée."
+        "definition": "[Complément oral] Mode de décision issu de la gouvernance partagée où une option est validée tant qu'aucun membre n'émet d'objection raisonnable et argumentée."
       },
       {
         "terme": "Résistance au changement",
@@ -57,7 +59,7 @@
       },
       {
         "terme": "Turnover",
-        "definition": "Rotation des membres d'une équipe ou d'une organisation, susceptible d'affecter la mémoire collective, la cohésion et le rythme de livraison."
+        "definition": "[Complément oral] Rotation des membres d'une équipe ou d'une organisation, susceptible d'affecter la mémoire collective, la cohésion et le rythme de livraison."
       }
     ],
     "methodologie_et_outils": [

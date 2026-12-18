@@ -6,12 +6,14 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour3-US-etCie.pdf — Slides 20–29"
+  ],
   "sketchnotes": [
     {
       "id": "sk-agile-11-1",
       "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
-      "image": "assets/images/agile/11-sketchnote-1.png",
+      "image": "assets/images/agile/11-sketchnote-1.webp",
       "legende": "Synthèse visuelle : Story points et 4 facteurs d'effort, Fibonacci, T-shirt sizing, vélocité, stabilité Scrum vs Scrum But, cône d'incertitude, flux tiré Kanban, WIP limits et classes de service.",
       "section": "tldr",
       "concepts_lies": [
@@ -69,7 +71,7 @@
       },
       {
         "terme": "Scrum But",
-        "definition": "Pratique consistant à revendiquer Scrum tout en omettant ou dénaturant des éléments essentiels de son fonctionnement."
+        "definition": "[Complément oral] Pratique consistant à revendiquer Scrum tout en omettant ou dénaturant des éléments essentiels de son fonctionnement."
       },
       {
         "terme": "Kanban",
@@ -77,11 +79,11 @@
       },
       {
         "terme": "WIP limit",
-        "definition": "Limite maximale d'éléments en cours simultanément à une étape du flux afin de prévenir l'encombrement et les goulots d'étranglement."
+        "definition": "[Complément oral] Limite maximale d'éléments en cours simultanément à une étape du flux afin de prévenir l'encombrement et les goulots d'étranglement."
       },
       {
         "terme": "Classe de service",
-        "definition": "Catégorisation des éléments selon leur nature ou criticité afin d'appliquer des règles de traitement ou des engagements de délai adaptés."
+        "definition": "[Complément oral] Catégorisation des éléments selon leur nature ou criticité afin d'appliquer des règles de traitement ou des engagements de délai adaptés."
       },
       {
         "terme": "Cône d'incertitude",
@@ -213,5 +215,10 @@
       "Utiliser le T-shirt sizing pour situer les grandeurs relatives, traduire en ordres de grandeur pour le métier puis découper en stories avant d'engager en Sprint.",
       "Poser des WIP limits par étape, travailler en flux tiré et définir des classes de service selon l'urgence ou l'impact."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/11-sketchnote-1.webp",
+    "titre": "11. Estimation agile, vélocité, T-shirt sizing et Kanban",
+    "legende": "Synthèse visuelle : Story points et 4 facteurs d'effort, Fibonacci, T-shirt sizing, vélocité, stabilité Scrum vs Scrum But, cône d'incertitude, flux tiré Kanban, WIP limits et classes de service."
   }
 }

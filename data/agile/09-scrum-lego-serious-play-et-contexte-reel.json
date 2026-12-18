@@ -6,13 +6,15 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour2-Scrum.pdf — Slides 7–26 (et atelier Lego Serious Play / contexte réel)"
+  ],
   "sketchnotes": [
     {
       "id": "sk-agile-09-1",
       "titre": "Cadre Scrum, Lego Serious Play et gestion de projet en contexte réel",
-      "image": "assets/images/agile/09-sketchnote-1.png",
-      "legende": "Synthèse visuelle : rituels et flux Scrum, atelier Lego Serious Play, indicateur ROTI, gouvernance hybride (PM2, AgileIPM) et gestion des absences ou incidents en production.",
+      "image": "assets/images/agile/09-sketchnote-1.webp",
+      "legende": "Synthèse visuelle : rituels et flux Scrum, atelier Lego Serious Play, indicateur ROTI, gouvernance hybride (PM2, AgilePM) et gestion des absences ou incidents en production.",
       "section": "tldr",
       "concepts_lies": [
         "Scrum",
@@ -24,7 +26,7 @@
         "Definition of done",
         "Lego serious play",
         "PM2",
-        "AgileIPM",
+        "AgilePM",
         "ROTI"
       ]
     }
@@ -74,26 +76,26 @@
       },
       {
         "terme": "Lego serious play",
-        "definition": "Démarche d'intelligence collective reposant sur la construction individuelle avec des briques pour extérioriser des représentations, suivie d'un échange collectif."
+        "definition": "[Complément oral] Démarche d'intelligence collective reposant sur la construction individuelle avec des briques pour extérioriser des représentations, suivie d'un échange collectif."
       },
       {
         "terme": "PM2",
-        "definition": "Méthode de gestion de projet de l'Union européenne combinant approche prédictive et agilité, fournie avec des modèles structurés."
+        "definition": "[Complément oral] Méthode de gestion de projet de l'Union européenne combinant approche prédictive et agilité, fournie avec des modèles structurés."
       },
       {
-        "terme": "AgileIPM",
-        "definition": "Cadre de gestion de projet intégrant des pratiques agiles et précisant l'articulation des rôles (chef de projet et Product owner)."
+        "terme": "AgilePM",
+        "definition": "[Complément oral] Cadre de gestion de projet intégrant des pratiques agiles et précisant l'articulation des rôles (chef de projet et Product owner)."
       },
       {
         "terme": "ROTI",
-        "definition": "Indicateur de retour sur le temps investi (Return on Time Invested) recueillant rapidement l'utilité perçue d'une réunion ou d'un atelier."
+        "definition": "[Complément oral] Indicateur de retour sur le temps investi (Return on Time Invested) recueillant rapidement l'utilité perçue d'une réunion ou d'un atelier."
       }
     ],
     "methodologie_et_outils": [
       "1. Entretenir l'affinement continu (refinement) : analyser, découper, nettoyer et estimer les éléments du [[Product backlog]] en amont pendant que le [[Product owner]] les ordonne par valeur.",
       "2. Cadencer le [[Sprint]] et le [[Daily scrum]] : sélectionner le [[Sprint backlog]] au [[Sprint planning]], synchroniser chaque jour en 15 minutes maximum et livrer un [[Incrément]] conforme à la [[Definition of done]].",
       "3. Animer [[Lego serious play]] : proposer un temps de construction silencieux sans écriture ni parole, puis un tour de narration et d'écoute pour faire émerger les perceptions.",
-      "4. Articuler [[Scrum]] et gouvernance projet : s'appuyer sur des cadres structurés (comme [[PM2]] ou [[AgileIPM]]) pour les aspects contractuels, risques, communication et documentation globale."
+      "4. Articuler [[Scrum]] et gouvernance projet : s'appuyer sur des cadres structurés (comme [[PM2]] ou [[AgilePM]]) pour les aspects contractuels, risques, communication et documentation globale."
     ],
     "exemples_et_cas": [
       "Produit en fin de vie : lorsqu'un système doit être arrêté ou remplacé, son [[Product backlog]] a vocation à se réduire, sauf si des demandes majeures ou de façade rouvrent un flux de travail.",
@@ -109,7 +111,7 @@
     ],
     "actions_pratiques": [
       "Utiliser le [[ROTI]] en fin d'atelier ou de réunion pour évaluer la valeur du temps investi.",
-      "Documenter clairement les décisions et l'organisation des travaux collectifs, et explorer [[PM2]] et [[AgileIPM]] pour les volets de gouvernance."
+      "Documenter clairement les décisions et l'organisation des travaux collectifs, et explorer [[PM2]] et [[AgilePM]] pour les volets de gouvernance."
     ]
   },
   "flashcards": [
@@ -144,7 +146,7 @@
     {
       "id": "fc-06",
       "type": "cloze",
-      "texte": "Les cadres comme ==pm2== ou ==agileipm== aident à articuler gouvernance, modèles et pratiques agiles dans un contexte projet plus large."
+      "texte": "Les cadres comme ==pm2== ou ==agilepm== aident à articuler gouvernance, modèles et pratiques agiles dans un contexte projet plus large."
     }
   ],
   "quiz": [
@@ -211,5 +213,10 @@
       "Clarifier la priorité de l'incident, renégocier le Sprint backlog avec le Product owner pour retirer ou découper certains éléments et protéger la Definition of done.",
       "Maintenir des échanges courts et transparents, préserver le sens des rituels et tenir compte de la capacité réelle de l'équipe."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/09-sketchnote-1.webp",
+    "titre": "09. Cadre Scrum, Lego Serious Play et gestion de projet en contexte réel",
+    "legende": "Synthèse visuelle : rituels et flux Scrum, atelier Lego Serious Play, indicateur ROTI, gouvernance hybride (PM2, AgilePM) et gestion des absences ou incidents en production."
   }
 }

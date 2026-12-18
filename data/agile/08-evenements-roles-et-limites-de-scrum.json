@@ -6,12 +6,14 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour2-Scrum.pdf — Slides 9–22"
+  ],
   "sketchnotes": [
     {
       "id": "sk-agile-08-1",
       "titre": "Événements, rôles et limites de Scrum",
-      "image": "assets/images/agile/08-sketchnote-1.png",
+      "image": "assets/images/agile/08-sketchnote-1.webp",
       "legende": "Synthèse visuelle : timeboxes des événements Scrum sur 30 jours, rétrospective en 5 étapes et ROTI, rôles de l'Équipe Scrum, accountability, Definition of Done, limites et approches complémentaires.",
       "section": "tldr",
       "concepts_lies": [
@@ -110,7 +112,7 @@
       },
       {
         "terme": "Sociocratie",
-        "definition": "Mode de gouvernance collective organisé par cercles et décision par consentement."
+        "definition": "[Complément oral] Mode de gouvernance collective organisé par cercles et décision par consentement."
       }
     ],
     "methodologie_et_outils": [
@@ -263,5 +265,10 @@
       "Focaliser la revue sur l'incrément et les retours des parties prenantes, et structurer la rétrospective en 5 étapes avec des actions SMART et un ROTI.",
       "Préciser le périmètre du Product Owner, des développeurs et du Scrum Master, puis anticiper l'évaluation intermédiaire, l'examen écrit et la défense de groupe du 9 février."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/08-sketchnote-1.webp",
+    "titre": "08. Événements, rôles et limites de Scrum",
+    "legende": "Synthèse visuelle : timeboxes des événements Scrum sur 30 jours, rétrospective en 5 étapes et ROTI, rôles de l'Équipe Scrum, accountability, Definition of Done, limites et approches complémentaires."
   }
 }

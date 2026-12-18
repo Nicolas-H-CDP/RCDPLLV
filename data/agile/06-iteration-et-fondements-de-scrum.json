@@ -6,12 +6,14 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour2-Scrum.pdf — Slides 3–6"
+  ],
   "sketchnotes": [
     {
       "id": "sk-agile-06-1",
       "titre": "Mise en pratique de l'itération et fondements de Scrum",
-      "image": "assets/images/agile/06-sketchnote-1.png",
+      "image": "assets/images/agile/06-sketchnote-1.webp",
       "legende": "Synthèse visuelle : atelier Ball Point Game, boucle PDCA, goulot d'étranglement, piliers de l'empirisme Scrum (Transparence, Inspection, Adaptation), Sprint, 5 valeurs et auto-organisation.",
       "section": "tldr",
       "concepts_lies": [
@@ -223,5 +225,10 @@
       "Repérer où se crée l'engorgement, tester de petits ajustements d'organisation sur un cycle court et comparer les résultats observés.",
       "Cultiver l'ouverture, le respect et le courage afin que les blocages soient partagés tôt et traités collectivement."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/06-sketchnote-1.webp",
+    "titre": "06. Mise en pratique de l'itération et fondements de Scrum",
+    "legende": "Synthèse visuelle : atelier Ball Point Game, boucle PDCA, goulot d'étranglement, piliers de l'empirisme Scrum (Transparence, Inspection, Adaptation), Sprint, 5 valeurs et auto-organisation."
   }
 }

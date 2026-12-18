@@ -6,12 +6,14 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour3-US-etCie.pdf — Slides 3–21"
+  ],
   "sketchnotes": [
     {
       "id": "sk-agile-10-1",
       "titre": "Sens du travail, structuration du backlog et estimation agile",
-      "image": "assets/images/agile/10-sketchnote-1.png",
+      "image": "assets/images/agile/10-sketchnote-1.webp",
       "legende": "Synthèse visuelle : Cercle d'or (Pourquoi), hiérarchie du backlog, format de User story, critères d'acceptation, Gherkin, repères INVEST, estimation par comparaison relative et Refinement.",
       "section": "tldr",
       "concepts_lies": [
@@ -187,5 +189,10 @@
       "Organiser les éléments en niveaux (épics, stories, sous-tâches), mener un refinement en amont et découper les éléments trop gros.",
       "Expliciter le 'pourquoi' utilisateur, distinguer les critères d'acceptation des tests et vérifier les repères INVEST."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/10-sketchnote-1.webp",
+    "titre": "10. Sens du travail, structuration du backlog et estimation agile",
+    "legende": "Synthèse visuelle : Cercle d'or (Pourquoi), hiérarchie du backlog, format de User story, critères d'acceptation, Gherkin, repères INVEST, estimation par comparaison relative et Refinement."
   }
 }

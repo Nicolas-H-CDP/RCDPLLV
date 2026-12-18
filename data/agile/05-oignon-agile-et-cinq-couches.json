@@ -6,12 +6,14 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour1-Agile.pdf — Slides 19–20"
+  ],
   "sketchnotes": [
     {
       "id": "sk-agile-05-1",
       "titre": "L'Oignon Agile et les 5 couches de l'Agilité",
-      "image": "assets/images/agile/05-sketchnote-1.png",
+      "image": "assets/images/agile/05-sketchnote-1.webp",
       "legende": "Synthèse visuelle : couches de l'Oignon Agile (état d'esprit, valeurs, principes, pratiques, outils), agilité de façade vs incarnée, motivation intrinsèque, rythme soutenable et rétrospective.",
       "section": "tldr",
       "concepts_lies": [
@@ -198,5 +200,10 @@
       "Montrer que les pratiques et outils visibles ne suffisent pas si la confiance, la transparence et l'état d'esprit ne sont pas cultivés.",
       "Instaurer des temps d'échange francs et sécurisés (comme la rétrospective) et relier chaque pratique à un besoin concret de l'équipe."
     ]
+  },
+  "visuel_global": {
+    "image": "assets/images/agile/05-sketchnote-1.webp",
+    "titre": "05. L'Oignon Agile et les 5 couches de l'Agilité",
+    "legende": "Synthèse visuelle : couches de l'Oignon Agile (état d'esprit, valeurs, principes, pratiques, outils), agilité de façade vs incarnée, motivation intrinsèque, rythme soutenable et rétrospective."
   }
 }

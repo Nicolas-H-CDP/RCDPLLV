@@ -6,16 +6,18 @@
     "nom": "Méthode Agile",
     "slug": "agile"
   },
-  "supports": [],
+  "supports": [
+    "FOREM-Agile-Jour1-Agile.pdf — Slides 1–7"
+  ],
   "visuel_global": {
-    "image": "assets/visuels/agile/01-global.jpg",
+    "image": "assets/visuels/agile/01-global.webp",
     "titre": "01. Introduction à l'Agilité, rôles clés & Personal Map",
     "legende": "Vue d'ensemble : Coach agile vs Scrum Master, ancrage pratique au-delà de la théorie et cartographie Personal Map."
   },
   "sketchnotes": [
     {
       "section": "tldr",
-      "image": "assets/visuels/agile/01-global.jpg",
+      "image": "assets/visuels/agile/01-global.webp",
       "titre": "Synthèse visuelle du module 01",
       "legende": "Repères essentiels sur les rôles agiles, l'apprentissage terrain et la Personal Map."
     }
@@ -27,6 +29,10 @@
       "Utiliser la [[Personal Map]] : cet outil visuel de [[Mind Mapping]] centré sur l'humain facilite la connaissance mutuelle, brise la glace et renforce la cohésion dès le lancement d'une équipe."
     ],
     "concepts": [
+      {
+        "terme": "Projet (définition)",
+        "definition": "Organisation temporaire créée en vue de livrer un ou plusieurs produit(s)/service(s) conformément à un cas d'affaire (business case) connu et convenu."
+      },
       {
         "terme": "Coach agile",
         "definition": "Accompagnateur qui observe le fonctionnement des équipes, établit un diagnostic, propose des axes d'amélioration, forme les collaborateurs et guide l'adoption des pratiques agiles dans l'organisation."
@@ -42,18 +48,6 @@
       {
         "terme": "Mind Mapping",
         "definition": "Technique de représentation visuelle arborescente organisant les idées autour d'un sujet central pour faciliter la mémorisation, l'échange et la structuration."
-      },
-      {
-        "terme": "Constellation familiale",
-        "definition": "Approche systémique et de thérapie brève explorant la place d'une personne dans son système relationnel afin de dénouer des blocages."
-      },
-      {
-        "terme": "Psychogénéalogie",
-        "definition": "Démarche d'analyse des transmissions familiales et historiques cherchant à éclairer certains schémas ou blocages vécus au présent."
-      },
-      {
-        "terme": "Décodage biologique",
-        "definition": "Approche psycho-émotionnelle associant les manifestations physiques à des tensions ou émotions non exprimées, résumée par l'idée que ce qui ne s'exprime pas s'imprime."
       }
     ],
     "methodologie_et_outils": [
@@ -65,8 +59,7 @@
     "exemples_et_cas": [
       "Transition agile en entreprise (2010–2016) : adoption de l'agilité lors de la fusion de logiciels rachetés sous l'impulsion d'un évangéliste technique, puis confrontation aux freins hiérarchiques dans un autre service.",
       "Syndrome d'inutilité apparente du coach agile : un développeur habitué à livrer du code peut avoir l'impression de ne rien produire lors de ses premières semaines d'observation, d'écoute et de conseil.",
-      "Personal Map en entretien : utilisation d'une carte visuelle informelle par un commercial pour cerner globalement le parcours et la personnalité d'un candidat.",
-      "Impact du mal-être professionnel : illustration d'une enseignante épuisée par un métier devenu insupportable, dont le corps a réagi brutalement par une paralysie temporaire à la sortie du train."
+      "Personal Map en entretien : utilisation d'une carte visuelle informelle par un commercial pour cerner globalement le parcours et la personnalité d'un candidat."
     ],
     "points_de_vigilance": [
       "Ne pas confondre certification théorique et compétence terrain : réussir un examen ou obtenir un label ne remplace pas l'expérience réelle d'accompagnement d'équipes.",
