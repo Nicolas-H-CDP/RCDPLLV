@@ -203,6 +203,12 @@
           "numero": "12",
           "titre": "Planning Poker, suivi de sprint, Story Mapping et MVP",
           "file": "data/agile/12-planning-poker-suivi-de-sprint-story-mapping-et-mvp.json"
+        },
+        {
+          "id": "agile-13",
+          "numero": "13",
+          "titre": "Scrum en pratique : Simulation en 3 Sprints (Cas Terra Nova)",
+          "file": "data/agile/13-scrum-en-pratique-simulation-3-sprints-terra-nova.json"
         }
       ]
     },

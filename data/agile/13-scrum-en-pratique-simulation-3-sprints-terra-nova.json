@@ -1,0 +1,234 @@
+{
+  "id": "agile-13",
+  "numero": "13",
+  "titre": "Scrum en pratique : Simulation en 3 Sprints (Cas Terra Nova)",
+  "categorie": {
+    "nom": "Methode Agile",
+    "slug": "agile"
+  },
+  "resume": {
+    "tldr": [
+      "Apprentissage par la simulation : Mise en œuvre concrète du cadre [[Scrum]] sur une journée complète, de l'expression du besoin initial jusqu'à la livraison incrémentale en 3 [[Sprint|Sprints]] courts.",
+      "Rigueur du backlog et de la validation : Chaque besoin doit être découpé en [[User Story|User Stories]] correctement formulées, systématiquement assorties de [[Critère d'acceptation|critères d'acceptation]] et de tests pour garantir la qualité du livrable.",
+      "Coordination multi-équipes et valeur ajoutée : La construction d'un système complexe (une ville fortifiée de 10 000 survivants) impose une synchronisation entre lots interdépendants, tout en permettant aux groupes autonomes (comme Eldia sur la Ferme) de livrer 100 % du périmètre et d'y intégrer des améliorations continues."
+    ],
+    "concepts": [
+      {
+        "terme": "Product Backlog",
+        "definition": "Liste globale et priorisée de l'ensemble des fonctionnalités et exigences nécessaires pour répondre au besoin initial, ensuite déclinée en backlogs par groupe de travail."
+      },
+      {
+        "terme": "User Story",
+        "definition": "Description courte et structurée d'une fonctionnalité du point de vue de l'utilisateur final, qui doit être complétée par des [[Critère d'acceptation|critères d'acceptation]] et des tests de validation."
+      },
+      {
+        "terme": "Critère d'acceptation",
+        "definition": "Condition objective et vérifiable définissant quand une [[User Story]] est considérée comme terminée et conforme au besoin exprimé."
+      },
+      {
+        "terme": "Sprint Planning",
+        "definition": "Cérémonie d'ouverture d'un [[Sprint]] (15 minutes en équipe dans la simulation) visant à sélectionner et planifier le contenu qui sera réalisé durant l'itération."
+      },
+      {
+        "terme": "Sprint Review",
+        "definition": "Temps de démonstration et d'inspection collective (15 minutes en grand groupe) permettant de présenter les incréments produits, de vérifier l'alignement global et de recueillir du feedback."
+      },
+      {
+        "terme": "Sprint Retrospective",
+        "definition": "Rituel d'amélioration continue en fin d'itération (10 minutes en équipe) pour analyser le fonctionnement interne et ajuster les pratiques avant le [[Sprint]] suivant."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Phases de préparation en amont (4 étapes séquentielles) : (1) Émission du besoin (contexte de crise et exigences macroscopiques par le formateur) ; (2) Récolte d'information (clarification des contraintes, volumes de population, capacités d'accueil et dépendances entre lots) ; (3) Préparation du [[Product Backlog]] général de la ville puis déclinaison par lot ; (4) Définition du [[Sprint]] 1 via la sélection des premières [[User Story|User Stories]] prioritaires avec leurs [[Critère d'acceptation|critères d'acceptation]] et tests associés.",
+      "Cadence d'exécution en 3 [[Sprint|Sprints]] simulés (45 minutes par cycle complet) : [[Sprint Planning]] (15 min en équipe — définir le périmètre et répartir le travail), [[Sprint]] / Exécution (5 min en équipe — produire concrètement l'incrément prévu), [[Sprint Review]] (15 min en groupe — présenter les avancées de chaque lot et synchroniser le plan global) et [[Sprint Retrospective]] (10 min en équipe — identifier les axes d'amélioration pour le cycle suivant)."
+    ],
+    "exemples_et_cas": [
+      "Scénario « Terra Nova » (Épidémie COVID-35) : Survie après une épidémie ayant décimé 99,99999875 % de l'humanité, laissant 10 000 survivants (0,00000125 % de 8 milliards) à protéger des attaques de zombies au sein d'une ville fortifiée.",
+      "Cahier des charges initial en 7 lots fonctionnels : Hôpital (300 lits, labo, urgences, accueil, bureaux, salle d'examen, zone infectés, tunnel vers la caserne), Caserne (200 lits, zone infectés, hangar véhicules, tunnel vers l'hôpital, remparts et routes), Ferme (champs, verger, prés pour animaux, réfectoire, magasin, hangar), Habitations (maisons 3-6 pers. et logements groupés 20 pers. pour 10 000 survivants), Maison communale (centre-ville, salle réception/mariage/réunion, bureaux, école de 100 élèves, plan global), Commissariat (10 cellules, sécurité interne) et Prison (100 cellules, cour sécurisée, double enceinte).",
+      "Plan d'urbanisme réalisé au tableau : Enceinte fortifiée avec tours de guet, entrées/sorties et réflexion sur des douves articulant Hôtel de ville / Centre de commandement (Drôles de dames : salle conseil/mariage 50 pl. + table de présidence, accueil 20 pl., 8 bureaux), Caserne (The Survivors : 100 lits, confinement, hangar) reliée par tunnel à l'Hôpital (Expatriés : 5 étages / 300 lits, urgences, labo, morgue, salle d'examens) et Habitations (JEPECE : 1 500 maisons, 1 150 logements 3-4 pers., 9 dortoirs 200 lits, 50 tentes 200 pers., 200 places extra, sanitaires).",
+      "Réalisation du lot La Ferme (équipe ELDIA) : Implantation complète comprenant cuisine, cantine (500 places), magasin, silo, grange, champs et enclos. 100 % du [[Product Backlog]] initial a été livré, enrichi d'options à forte valeur d'usage : une zone pique-nique et un dispositif de gestion des déchets."
+    ],
+    "points_de_vigilance": [
+      "Négliger la formulation des [[User Story|User Stories]] : Sans [[Critère d'acceptation|critères d'acceptation]] clairs et sans tests vérifiables, l'incrément livré risque d'être incomplet ou non conforme au besoin.",
+      "Travailler en silo malgré les dépendances : Des éléments critiques exigent une synchronisation inter-équipes stricte (tunnel caserne–hôpital, tracé des routes géré par la caserne, plan global coordonné par la maison communale).",
+      "Sous-estimer le timeboxing : Avec des phases d'exécution de [[Sprint]] très courtes (5 minutes), toute perte de temps lors du [[Sprint Planning]] ou tout flou sur les priorités compromet directement la livraison."
+    ],
+    "actions_pratiques": [
+      "Toujours relier chaque item du [[Product Backlog]] à des [[Critère d'acceptation|critères d'acceptation]] mesurables et à un scénario de test avant de démarrer l'exécution.",
+      "Utiliser la [[Sprint Review]] comme un véritable moment de synchronisation inter-équipes pour détecter tôt les incohérences d'interface (routes, tunnels, capacités d'accueil).",
+      "Capitaliser sur la [[Sprint Retrospective]] pour ajuster rapidement l'organisation interne et dégager de la capacité permettant d'intégrer des améliorations à valeur ajoutée une fois le cœur du backlog sécurisé."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-agile-13-1",
+      "titre": "Planche 1 — Scrum en pratique : Simulation en 3 Sprints",
+      "image": "assets/images/agile/13-sketchnote-1.webp",
+      "legende": "Vue d'ensemble du processus de préparation du backlog et de la boucle itérative des 4 cérémonies Scrum (45 min par cycle).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Scrum",
+        "Product Backlog",
+        "User Story",
+        "Critère d'acceptation",
+        "Sprint",
+        "Sprint Planning",
+        "Sprint Review",
+        "Sprint Retrospective"
+      ]
+    },
+    {
+      "id": "sk-agile-13-2",
+      "titre": "Planche 2 — Cas pratique : Ville fortifiée & Lot La Ferme (Équipe ELDIA)",
+      "image": "assets/images/agile/13-sketchnote-2.webp",
+      "legende": "Carte schématique de la ville fortifiée Terra Nova et zoom sur le backlog 100 % réalisé par l'équipe Eldia (incluant la zone pique-nique et la gestion des déchets).",
+      "section": "exemples_et_cas",
+      "concepts_lies": [
+        "Product Backlog",
+        "Scrum",
+        "Sprint",
+        "User Story"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "fc-agile-13-01",
+      "type": "qa",
+      "question": "Quelles sont les 4 étapes séquentielles de préparation avant de lancer le Sprint 1 dans la simulation Terra Nova ?",
+      "reponse": "1) Émission du besoin, 2) Récolte d'information, 3) Préparation du Product Backlog (général puis par lot), 4) Définition du Sprint 1 (sélection des User Stories prioritaires avec critères d'acceptation et tests)."
+    },
+    {
+      "id": "fc-agile-13-02",
+      "type": "cloze",
+      "texte": "Dans la simulation accélérée, un cycle complet dure ==45 minutes== : ==15 min== de Sprint Planning, ==5 min== d'exécution du Sprint, ==15 min== de Sprint Review et ==10 min== de Sprint Retrospective."
+    },
+    {
+      "id": "fc-agile-13-03",
+      "type": "qa",
+      "question": "Quels éléments doivent impérativement accompagner chaque User Story pour garantir la qualité du livrable ?",
+      "reponse": "Des critères d'acceptation objectifs et vérifiables ainsi que des tests de validation associés."
+    },
+    {
+      "id": "fc-agile-13-04",
+      "type": "qa",
+      "question": "Quel est le rôle principal de la Sprint Review dans un projet multi-équipes comme Terra Nova ?",
+      "reponse": "Présenter les incréments produits par chaque lot, vérifier l'alignement global, synchroniser les dépendances (routes, tunnels, capacités) et recueillir du feedback collectif."
+    },
+    {
+      "id": "fc-agile-13-05",
+      "type": "cloze",
+      "texte": "La ==Sprint Retrospective== dure 10 minutes en équipe et sert à analyser le fonctionnement interne pour ajuster les pratiques avant le Sprint suivant."
+    },
+    {
+      "id": "fc-agile-13-06",
+      "type": "qa",
+      "question": "Quelle est la définition d'un critère d'acceptation ?",
+      "reponse": "Une condition objective et vérifiable définissant précisément quand une User Story est considérée comme terminée et conforme au besoin exprimé."
+    },
+    {
+      "id": "fc-agile-13-07",
+      "type": "qa",
+      "question": "Quels sont les 7 lots fonctionnels du cahier des charges initial de la ville fortifiée Terra Nova ?",
+      "reponse": "L'Hôpital, la Caserne, la Ferme, les Habitations, la Maison communale, le Commissariat et la Prison."
+    },
+    {
+      "id": "fc-agile-13-08",
+      "type": "cloze",
+      "texte": "Dans le scénario Terra Nova, le lot ==La Ferme== (équipe ELDIA) a livré 100 % du backlog initial et y a ajouté deux améliorations à valeur d'usage : une ==zone pique-nique== et un dispositif de ==gestion des déchets==."
+    },
+    {
+      "id": "fc-agile-13-09",
+      "type": "qa",
+      "question": "Pourquoi le travail en silo constitue-t-il un piège majeur dans la simulation Terra Nova ?",
+      "reponse": "Parce que plusieurs infrastructures sont interdépendantes entre lots : le tunnel reliant la caserne et l'hôpital, le tracé des routes géré par la caserne et le plan d'urbanisme global coordonné par la maison communale."
+    },
+    {
+      "id": "fc-agile-13-10",
+      "type": "qa",
+      "question": "Quel risque direct entraîne une mauvaise gestion du temps lors du Sprint Planning lorsque l'exécution ne dure que 5 minutes ?",
+      "reponse": "Tout flou sur les priorités ou perte de temps en planification compromet immédiatement la production de l'incrément pendant le créneau très court de 5 minutes."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Avant de démarrer le premier Sprint de la simulation Terra Nova, dans quel ordre se déroule la préparation en amont ?",
+      "options": [
+        "Émission du besoin → Récolte d'information → Préparation du backlog → Définition du Sprint 1",
+        "Préparation du backlog → Émission du besoin → Sprint Review → Définition du Sprint 1",
+        "Récolte d'information → Sprint Retrospective → Émission du besoin → Préparation du backlog",
+        "Définition du Sprint 1 → Émission du besoin → Récolte d'information → Préparation du backlog"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : on part du besoin macroscopique, on clarifie les contraintes et dépendances, on structure le backlog global puis par lot, et enfin on sélectionne les User Stories du Sprint 1.",
+        "Incorrect : on ne peut pas préparer un backlog pertinent avant l'émission du besoin, ni faire de Sprint Review avant d'avoir exécuté un Sprint.",
+        "Incorrect : la Sprint Retrospective intervient en fin d'itération, pas avant l'émission du besoin.",
+        "Incorrect : le Sprint 1 est défini en dernier parmi les étapes de préparation, une fois le backlog constitué."
+      ]
+    },
+    {
+      "question": "Dans la simulation en format accéléré (45 min par cycle), quelle cérémonie se déroule en grand groupe pour synchroniser tous les lots sur le plan global ?",
+      "options": [
+        "Le Sprint Planning (15 min)",
+        "L'exécution du Sprint (5 min)",
+        "La Sprint Review (15 min)",
+        "La Sprint Retrospective (10 min)"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Incorrect : le Sprint Planning se déroule en équipe (15 min) pour planifier le travail propre au lot.",
+        "Incorrect : l'exécution du Sprint (5 min) se fait en équipe pour produire l'incrément.",
+        "Exact : la Sprint Review (15 min en grand groupe) sert à démontrer les incréments de chaque lot, synchroniser le plan global et recueillir du feedback.",
+        "Incorrect : la Sprint Retrospective (10 min) se tient en équipe afin d'améliorer le fonctionnement interne."
+      ]
+    },
+    {
+      "question": "Une équipe rédige une User Story pour le lot Habitations mais omet les critères d'acceptation et les tests. Quel est le risque principal identifié lors de l'exercice ?",
+      "options": [
+        "Rallonger artificiellement la durée de la Sprint Retrospective",
+        "Livrer un incrément incomplet, ambigu ou non conforme au besoin exprimé",
+        "Supprimer automatiquement les dépendances avec la Caserne",
+        "Empêcher la tenue du Sprint Planning suivant"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Incorrect : la durée des cérémonies est encadrée par le timeboxing (10 min pour la rétrospective).",
+        "Exact : sans critères d'acceptation objectifs ni tests vérifiables, impossible de valider objectivement que la User Story est terminée et conforme.",
+        "Incorrect : omettre des critères d'acceptation ne supprime aucune dépendance technique ou organisationnelle.",
+        "Incorrect : le Sprint Planning suivant aura lieu, mais l'équipe risque d'accumuler des défauts et des reprises."
+      ]
+    },
+    {
+      "question": "Dans un contexte multi-équipes comme Terra Nova, comment l'équipe ELDIA (La Ferme) illustre-t-elle la démarche d'amélioration continue en Scrum ?",
+      "options": [
+        "En ignorant le backlog initial pour concevoir librement des équipements de loisirs",
+        "En doublant la durée de son Sprint d'exécution de 5 à 10 minutes",
+        "En livrant 100 % du backlog initial puis en intégrant des fonctionnalités additionnelles à forte valeur d'usage (zone pique-nique et gestion des déchets)",
+        "En transférant ses dépendances de sécurité au lot Habitations"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Incorrect : en Scrum, on sécurise d'abord le cœur prioritaire du Product Backlog avant d'ajouter des options.",
+        "Incorrect : le timeboxing est une règle fixe de Scrum ; on ne modifie pas arbitrairement la durée d'un Sprint en cours.",
+        "Exact : en maîtrisant son organisation au fil des Sprints, l'équipe a sécurisé 100 % du périmètre attendu et dégagé de la capacité pour ajouter de la valeur d'usage.",
+        "Incorrect : les responsabilités de sécurité et de surveillance relèvent des lots dédiés (Caserne, Commissariat), pas d'un transfert unilatéral."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Synchroniser les dépendances critiques sur Terra Nova lors du Sprint 2",
+    "contexte": "À l'issue du Sprint 1 sur la simulation Terra Nova, chaque équipe a bien avancé sur son lot. Cependant, lors de la Sprint Review, on constate deux anomalies majeures : le tunnel prévu entre l'Hôpital et la Caserne ne débouche pas au même endroit sur les deux plans, et le lot Habitations n'a pas encore vérifié si la capacité cumulée de ses maisons, logements, dortoirs et tentes couvre réellement les 10 000 survivants. Il reste deux Sprints de 45 minutes (dont 5 minutes d'exécution chacun).",
+    "questions": [
+      "Quels ajustements concrets doivent être décidés dès la Sprint Retrospective et intégrés au Sprint Planning du Sprint 2 pour corriger le désalignement du tunnel ?",
+      "Comment reformuler la User Story de capacité d'accueil du lot Habitations avec des critères d'acceptation et un test vérifiable ?",
+      "Comment utiliser la Sprint Review du Sprint 2 pour sécuriser la cohérence globale de la ville avant d'envisager des options à valeur ajoutée au Sprint 3 ?"
+    ],
+    "pistes_analyse": [
+      "En Sprint Retrospective, identifier le travail en silo comme point d'amélioration et instaurer un point de synchronisation rapide de 2 minutes en début de Sprint Planning entre la Caserne, l'Hôpital et la Maison communale (garante du plan global) pour fixer les coordonnées exactes du tunnel et des routes.",
+      "Rédiger une User Story précise du type « En tant que responsable de la ville, je veux disposer d'un parc d'habitations dimensionné pour 10 000 survivants afin d'héberger toute la population à l'abri », assortie de critères d'acceptation chiffrés (somme des capacités >= 10 000 places, présence de sanitaires et pièces de vie) et d'un test de calcul vérifié sur le plan.",
+      "Utiliser la Sprint Review du Sprint 2 comme contrôle d'intégration inter-équipes (validation croisée du tunnel, des axes routiers et du total des lits/places) afin de verrouiller le périmètre vital avant d'allouer la capacité restante du Sprint 3 à des améliorations à valeur d'usage (à l'image de la zone pique-nique et de la gestion des déchets d'ELDIA)."
+    ]
+  }
+}
