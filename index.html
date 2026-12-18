@@ -527,6 +527,67 @@
     .disclaimer-body { margin-top: 0.75rem; padding-top: 0.75rem; border-top: 1px solid var(--border); line-height: 1.55; display: flex; flex-direction: column; gap: 0.55rem; }
     .disclaimer-body strong { color: var(--text); font-weight: 600; }
 
+
+    .badge-oral {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.3rem;
+      font-size: 0.74rem;
+      font-weight: 600;
+      padding: 0.1rem 0.55rem;
+      margin-right: 0.38rem;
+      border-radius: 999px;
+      background: var(--warn-soft);
+      color: #fbbf24;
+      border: 1px solid rgba(245, 158, 11, 0.38);
+      vertical-align: middle;
+      white-space: nowrap;
+    }
+    .mini-tag.reviewed {
+      background: rgba(45, 212, 191, 0.12);
+      border-color: rgba(45, 212, 191, 0.42);
+      color: #5eead4;
+      font-weight: 600;
+    }
+    .mini-tag.ref-slide {
+      background: rgba(56, 189, 248, 0.08);
+      border-color: rgba(56, 189, 248, 0.25);
+      color: var(--text-muted);
+    }
+    .ref-slides-bar {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      gap: 0.45rem;
+      margin: -0.65rem 0 1.15rem;
+    }
+    .ref-slide-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      font-size: 0.78rem;
+      color: var(--text-muted);
+      background: var(--bg-elev);
+      border: 1px solid var(--border);
+      border-radius: 999px;
+      padding: 0.22rem 0.7rem;
+      max-width: 100%;
+      overflow-wrap: anywhere;
+    }
+    .exam-mode li:has(.badge-oral) {
+      opacity: 0.32;
+      transition: opacity 0.2s ease;
+    }
+    .exam-mode li:has(.badge-oral):hover {
+      opacity: 0.9;
+    }
+    .cat-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.45rem;
+      margin-bottom: 1rem;
+    }
+
     @media (max-width: 900px) {
       .packs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
     }
@@ -746,7 +807,9 @@
       searchQuery: "",
       lexiqueQuery: "",
       lexiqueCat: "all",
-      agendaFilter: "all"
+      agendaFilter: "all",
+      catFilter: "all",
+      examMode: false
     };
 
     function parseDdMmYy(dateStr) {
@@ -1018,9 +1081,17 @@
       return null;
     }
 
+    function formatOralBadge(text) {
+      if (!text) return "";
+      return text.replace(
+        /\[Complément oral\]/gi,
+        '<span class="badge-oral" title="Apport oral du formateur hors slides">🎙️ Complément oral</span>'
+      );
+    }
+
     function formatConcepts(text, conceptsList) {
       if (!text) return "";
-      return text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
+      const withConcepts = text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
         const [target, alias] = raw.split("|");
         const label = alias || target;
         const found = resolveConcept(target, conceptsList);
@@ -1030,14 +1101,16 @@
         const safeSrc = encodeURIComponent(found.sourceLabel || "");
         return `<span class="concept-hover" tabindex="0" data-term="${safeTerm}" data-def="${safeDef}" data-src="${safeSrc}">${label}</span>`;
       });
+      return formatOralBadge(withConcepts);
     }
 
     function formatPlainConceptBrackets(text) {
       if (!text) return "";
-      return text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
+      const withConcepts = text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
         const [target, alias] = raw.split("|");
         return `<strong>${alias || target}</strong>`;
       });
+      return formatOralBadge(withConcepts);
     }
 
     function attachCourseHoverHandlers() {
@@ -1425,6 +1498,22 @@
       }
     }
 
+    function isModuleReviewed(m) {
+      if (m.reviewed) return true;
+      const cached = state.cache[m.file];
+      return Boolean(cached && Array.isArray(cached.supports) && cached.supports.length > 0);
+    }
+
+    function getModuleRefSlides(m) {
+      if (m.ref_slides) return m.ref_slides;
+      const cached = state.cache[m.file];
+      if (cached && Array.isArray(cached.supports) && cached.supports.length > 0) {
+        const first = cached.supports[0];
+        return typeof first === "string" ? first : (first.titre || "");
+      }
+      return "";
+    }
+
     function renderCategory() {
       hideHoverPopover();
       const cat = state.manifest.categories.find(c => c.slug === state.categorySlug);
@@ -1435,12 +1524,33 @@
         return mp.read || mp.fcMastered.length > 0 || mp.quizBest !== null;
       });
 
-      const listHtml = mods.length === 0
+      const reviewedCount = mods.filter(isModuleReviewed).length;
+      const unreviewedCount = mods.length - reviewedCount;
+      const showFilters = reviewedCount > 0 && unreviewedCount > 0;
+      const activeFilter = showFilters ? (state.catFilter || "all") : "all";
+
+      const visibleMods = mods.filter(m => {
+        if (activeFilter === "reviewed") return isModuleReviewed(m);
+        if (activeFilter === "todo") return !isModuleReviewed(m);
+        return true;
+      });
+
+      const filtersHtml = showFilters ? `
+        <div class="cat-filters">
+          <button class="action-btn ${activeFilter === "all" ? "active" : ""}" data-catf="all">Tous (${mods.length})</button>
+          <button class="action-btn ${activeFilter === "reviewed" ? "active" : ""}" data-catf="reviewed">✓ Vérifiés (${reviewedCount})</button>
+          <button class="action-btn ${activeFilter === "todo" ? "active" : ""}" data-catf="todo">À auditer (${unreviewedCount})</button>
+        </div>
+      ` : "";
+
+      const listHtml = visibleMods.length === 0
         ? `<div class="empty-state">Aucun module publié dans cette thématique pour le moment.</div>`
-        : mods.map(m => {
+        : visibleMods.map(m => {
             const mp = getModuleProgress(prog, m.id);
             const pct = calcModulePercent(mp);
             const isNew = !prog.seenModules.includes(m.id);
+            const reviewed = isModuleReviewed(m);
+            const refSlides = getModuleRefSlides(m);
             return `
               <div class="module-row" data-id="${m.id}">
                 <div class="module-left">
@@ -1449,6 +1559,8 @@
                     <div class="module-title">${m.titre}</div>
                     <div class="module-badges">
                       ${isNew ? `<span class="mini-tag new" style="display:inline-flex;align-items:center;">${NEW_BADGE_ICON}</span>` : ""}
+                      ${reviewed ? `<span class="mini-tag reviewed" title="Contenu audité et aligné sur les slides">✓ Vérifié</span>` : ""}
+                      ${refSlides ? `<span class="mini-tag ref-slide" title="Référence slides du cours">📄 ${refSlides}</span>` : ""}
                       <span class="mini-tag ${mp.read ? "done" : ""}">${mp.read ? "Module lu" : "À lire"}</span>
                       <span class="mini-tag">${mp.fcMastered.length}/${mp.fcTotal || "?"} flashcards</span>
                       <span class="mini-tag">${mp.quizBest !== null ? `Quiz : ${mp.quizBest}/${mp.quizTotal}` : "Quiz non fait"}</span>
@@ -1471,18 +1583,22 @@
             <span class="pill">${mods.length} ${mods.length > 1 ? "modules" : "module"}</span>
           </div>
         </div>
-        <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">
+        <div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.1rem;">
           ${renderCategoryIcon(cat.slug)}
           <div style="min-width:0;">
             <h2 style="font-size:1.35rem;">${cat.nom}</h2>
             <p style="color:var(--text-muted);font-size:0.9rem;">${(cat.keywords || []).join(" · ")}</p>
           </div>
         </div>
+        ${filtersHtml}
         <div class="modules-list">${listHtml}</div>
       `;
 
       bindTileImageFallbacks();
-      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
+      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; state.catFilter = "all"; render(); });
+      document.querySelectorAll("[data-catf]").forEach(btn => {
+        btn.addEventListener("click", () => { state.catFilter = btn.dataset.catf; render(); });
+      });
       const resetCatBtn = document.getElementById("reset-cat-btn");
       if (resetCatBtn) resetCatBtn.addEventListener("click", () => confirmResetCategory(cat));
       document.querySelectorAll(".module-row").forEach(row => {
@@ -1765,10 +1881,27 @@
       else if (state.tab === "quiz") tabContent = renderQuizTab();
       else if (state.tab === "cas") tabContent = renderCasTab();
 
+      const supportsList = Array.isArray(d.supports) && d.supports.length > 0
+        ? d.supports
+        : (m.ref_slides ? [m.ref_slides] : []);
+      const supportsBarHtml = supportsList.length > 0 ? `
+        <div class="ref-slides-bar" aria-label="Supports de cours associés">
+          ${supportsList.map(s => {
+            if (typeof s === "string") return `<span class="ref-slide-pill">📄 ${s}</span>`;
+            const lbl = s.titre || s.fichier || "Support";
+            return s.url
+              ? `<a class="ref-slide-pill" href="${s.url}" target="_blank" rel="noopener noreferrer">📄 ${lbl} ↗</a>`
+              : `<span class="ref-slide-pill">📄 ${lbl}</span>`;
+          }).join("")}
+        </div>
+      ` : "";
+      const hasOralContent = JSON.stringify(d.resume || {}).toLowerCase().includes("[complément oral]");
+
       document.getElementById("app").innerHTML = `
         <div class="nav-row">
           <button id="back-cat">← Retour à ${d.categorie.nom}</button>
           <div class="nav-actions">
+            ${state.tab === "cours" && hasOralContent ? `<button class="action-btn ${state.examMode ? "active" : ""}" id="toggle-exam-mode-btn" title="Atténuer les compléments oraux pour réviser strictement le socle slides">🎯 Mode Examen</button>` : ""}
             ${hasModProgress ? `<button class="ghost-warn" id="reset-mod-btn">Recommencer ce module</button>` : ""}
             <span class="pill">Thématique : <strong>${d.categorie.nom}</strong></span>
           </div>
@@ -1778,6 +1911,7 @@
           <div class="num-badge">${m.numero}</div>
           <h2 style="font-size:1.3rem;line-height:1.3;min-width:0;overflow-wrap:anywhere;">${d.titre}</h2>
         </div>
+        ${supportsBarHtml}
 
         <div class="tabs">
           <button class="action-btn ${state.tab === "cours" ? "active" : ""}" data-tab="cours">
@@ -1804,7 +1938,7 @@
           </button>
         </div>
 
-        <div>${tabContent}</div>
+        <div class="${state.examMode ? "exam-mode" : ""}">${tabContent}</div>
       `;
 
       document.getElementById("back-cat").addEventListener("click", () => {
@@ -1812,6 +1946,9 @@
         state.view = "category";
         render();
       });
+
+      const examBtn = document.getElementById("toggle-exam-mode-btn");
+      if (examBtn) examBtn.addEventListener("click", () => { state.examMode = !state.examMode; render(); });
 
       const resetModBtn = document.getElementById("reset-mod-btn");
       if (resetModBtn) resetModBtn.addEventListener("click", () => confirmResetModule(m));

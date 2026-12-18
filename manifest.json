@@ -16,109 +16,145 @@
           "id": "geop-01",
           "numero": "01",
           "titre": "Profils comportementaux, communication et posture du chef de projet",
-          "file": "data/geop-gop/01-profils-comportementaux-communication-et-posture-chef-de-projet.json"
+          "file": "data/geop-gop/01-profils-comportementaux-communication-et-posture-chef-de-projet.json",
+          "reviewed": true,
+          "ref_slides": "PDF 01 · p. 5, 12–14, 20"
         },
         {
           "id": "geop-02",
           "numero": "02",
           "titre": "Cadrage, causes d'échec et approches prédictif vs agile",
-          "file": "data/geop-gop/02-cadrage-causes-echec-et-approches-predictif-vs-agile.json"
+          "file": "data/geop-gop/02-cadrage-causes-echec-et-approches-predictif-vs-agile.json",
+          "reviewed": true,
+          "ref_slides": "PDF 02 · p. 2–15, 19–20"
         },
         {
           "id": "geop-03",
           "numero": "03",
           "titre": "Architecture du projet prédictif, WBS et gouvernance",
-          "file": "data/geop-gop/03-architecture-du-projet-predictif-wbs-et-gouvernance.json"
+          "file": "data/geop-gop/03-architecture-du-projet-predictif-wbs-et-gouvernance.json",
+          "reviewed": true,
+          "ref_slides": "PDF 02 · p. 16, 21–22, 28–29"
         },
         {
           "id": "geop-04",
           "numero": "04",
           "titre": "Parties prenantes, matrice pouvoir-intérêt et gouvernance",
-          "file": "data/geop-gop/04-parties-prenantes-matrice-pouvoir-interet-et-gouvernance.json"
+          "file": "data/geop-gop/04-parties-prenantes-matrice-pouvoir-interet-et-gouvernance.json",
+          "reviewed": true,
+          "ref_slides": "PDF 02 · p. 24–26, 28–31"
         },
         {
           "id": "geop-05",
           "numero": "05",
           "titre": "Analyse SWOT, matrice RASCI et valeur du projet",
-          "file": "data/geop-gop/05-analyse-swot-matrice-rasci-et-valeur-du-projet.json"
+          "file": "data/geop-gop/05-analyse-swot-matrice-rasci-et-valeur-du-projet.json",
+          "reviewed": true,
+          "ref_slides": "PDF 02 · p. 33–34, 42–47, 49"
         },
         {
           "id": "geop-06",
           "numero": "06",
           "titre": "Bénéfices, gouvernance multi-projets et analyse des besoins",
-          "file": "data/geop-gop/06-benefices-gouvernance-multi-projets-et-analyse-des-besoins.json"
+          "file": "data/geop-gop/06-benefices-gouvernance-multi-projets-et-analyse-des-besoins.json",
+          "reviewed": true,
+          "ref_slides": "PDF 02 p. 49–51 · PDF 03 p. 13–27"
         },
         {
           "id": "geop-07",
           "numero": "07",
           "titre": "Cadrage budget, analyse des besoins et charte de projet",
-          "file": "data/geop-gop/07-cadrage-budget-analyse-des-besoins-et-charte-de-projet.json"
+          "file": "data/geop-gop/07-cadrage-budget-analyse-des-besoins-et-charte-de-projet.json",
+          "reviewed": true,
+          "ref_slides": "PDF 03 · p. 3–9, 28–35"
         },
         {
           "id": "geop-08",
           "numero": "08",
           "titre": "Entretien de cadrage et structuration par WBS",
-          "file": "data/geop-gop/08-entretien-de-cadrage-et-structuration-par-wbs.json"
+          "file": "data/geop-gop/08-entretien-de-cadrage-et-structuration-par-wbs.json",
+          "reviewed": true,
+          "ref_slides": "PDF 04 · p. 4–13"
         },
         {
           "id": "geop-09",
           "numero": "09",
           "titre": "Cadrage, Séquence de Préparation et Leadership du Chef de Projet",
-          "file": "data/geop-gop/09-cadrage-sequence-de-preparation-et-leadership-chef-de-projet.json"
+          "file": "data/geop-gop/09-cadrage-sequence-de-preparation-et-leadership-chef-de-projet.json",
+          "reviewed": true,
+          "ref_slides": "PDF 04 · p. 15–18, 21–24"
         },
         {
           "id": "geop-10",
           "numero": "10",
           "titre": "Profils d'Équipe, Canaux de Communication et Dynamiques Générationnelles",
-          "file": "data/geop-gop/10-profils-equipe-canaux-communication-dynamiques-generationnelles.json"
+          "file": "data/geop-gop/10-profils-equipe-canaux-communication-dynamiques-generationnelles.json",
+          "reviewed": true,
+          "ref_slides": "PDF 04 · p. 20 (oral)"
         },
         {
           "id": "geop-11",
           "numero": "11",
           "titre": "Gestion des Désaccords, Dynamique d'Équipe et Clôture de Projet",
-          "file": "data/geop-gop/11-gestion-des-desaccords-dynamique-dequipe-et-cloture-de-projet.json"
+          "file": "data/geop-gop/11-gestion-des-desaccords-dynamique-dequipe-et-cloture-de-projet.json",
+          "reviewed": true,
+          "ref_slides": "PDF 04 · p. 26–30"
         },
         {
           "id": "geop-12",
           "numero": "12",
           "titre": "Dynamique d'équipe, coopération et pilotage relationnel en projet",
-          "file": "data/geop-gop/12-dynamique-dequipe-cooperation-et-pilotage-relationnel-en-projet.json"
+          "file": "data/geop-gop/12-dynamique-dequipe-cooperation-et-pilotage-relationnel-en-projet.json",
+          "reviewed": true,
+          "ref_slides": "PDF 04 · p. 32–36"
         },
         {
           "id": "geop-13",
           "numero": "13",
           "titre": "Planification prédictive, réseau PERT, diagramme de Gantt et outils de pilotage",
-          "file": "data/geop-gop/13-planification-predictive-reseau-pert-diagramme-de-gantt-et-outils-de-pilotage.json"
+          "file": "data/geop-gop/13-planification-predictive-reseau-pert-diagramme-de-gantt-et-outils-de-pilotage.json",
+          "reviewed": true,
+          "ref_slides": "PDF 05 · p. 4–23"
         },
         {
           "id": "geop-14",
           "numero": "14",
           "titre": "Prise en main de ProjectLibre, dépendances, contraintes et pilotage de l'avancement",
-          "file": "data/geop-gop/14-prise-en-main-projectlibre-dependances-contraintes-et-pilotage.json"
+          "file": "data/geop-gop/14-prise-en-main-projectlibre-dependances-contraintes-et-pilotage.json",
+          "reviewed": true,
+          "ref_slides": "Pratique ProjectLibre"
         },
         {
           "id": "geop-15",
           "numero": "15",
           "titre": "Planification avancée sous ProjectLibre et export XML",
-          "file": "data/geop-gop/15-projectlibre-planification-xml.json"
+          "file": "data/geop-gop/15-projectlibre-planification-xml.json",
+          "reviewed": true,
+          "ref_slides": "PDF 05 · p. 4–5 + XML"
         },
         {
           "id": "geop-16",
           "numero": "16",
           "titre": "Outils agiles, gestion des risques et méthode PESTEL",
-          "file": "data/geop-gop/16-outils-agiles-et-gestion-des-risques.json"
+          "file": "data/geop-gop/16-outils-agiles-et-gestion-des-risques.json",
+          "reviewed": true,
+          "ref_slides": "PDF 05 · p. 25–48"
         },
         {
           "id": "geop-17",
           "numero": "17",
           "titre": "Planification prédictive, construction budgétaire et change management",
-          "file": "data/geop-gop/17-planification-predictive-construction-budgetaire-et-change-management.json"
+          "file": "data/geop-gop/17-planification-predictive-construction-budgetaire-et-change-management.json",
+          "reviewed": true,
+          "ref_slides": "PDF 06 · p. 3–27, 44–51"
         },
         {
           "id": "geop-18",
           "numero": "18",
           "titre": "Communication de projet et prise de parole impactante",
-          "file": "data/geop-gop/18-communication-projet-prise-de-parole.json"
+          "file": "data/geop-gop/18-communication-projet-prise-de-parole.json",
+          "reviewed": true,
+          "ref_slides": "PDF 06 · p. 29–42"
         }
       ]
     },
@@ -136,79 +172,105 @@
           "id": "agile-01",
           "numero": "01",
           "titre": "Introduction à l'Agilité, rôles et Personal Map",
-          "file": "data/agile/01-introduction-agilite-roles-personal-map.json"
+          "file": "data/agile/01-introduction-agilite-roles-personal-map.json",
+          "reviewed": true,
+          "ref_slides": "Agile J1 · p. 1–7"
         },
         {
           "id": "agile-02",
           "numero": "02",
           "titre": "Origines de l'Agilité, Lean et manifeste",
-          "file": "data/agile/02-origines-agilite-lean-manifeste.json"
+          "file": "data/agile/02-origines-agilite-lean-manifeste.json",
+          "reviewed": true,
+          "ref_slides": "Agile J1 · p. 8, 12–16, 21–22"
         },
         {
           "id": "agile-03",
           "numero": "03",
           "titre": "Facteurs de succès d'équipe et modèle de Lencioni",
-          "file": "data/agile/03-facteurs-succes-equipe-lencioni.json"
+          "file": "data/agile/03-facteurs-succes-equipe-lencioni.json",
+          "reviewed": true,
+          "ref_slides": "Agile J1 · p. 3 + Lencioni"
         },
         {
           "id": "agile-04",
           "numero": "04",
           "titre": "Manifeste Agile et vision produit",
-          "file": "data/agile/04-manifeste-agile-et-vision-produit.json"
+          "file": "data/agile/04-manifeste-agile-et-vision-produit.json",
+          "reviewed": true,
+          "ref_slides": "Agile J1 · p. 9–18"
         },
         {
           "id": "agile-05",
           "numero": "05",
           "titre": "Oignon agile et cinq couches",
-          "file": "data/agile/05-oignon-agile-et-cinq-couches.json"
+          "file": "data/agile/05-oignon-agile-et-cinq-couches.json",
+          "reviewed": true,
+          "ref_slides": "Agile J1 · p. 19–20"
         },
         {
           "id": "agile-06",
           "numero": "06",
           "titre": "Itération et fondements de Scrum",
-          "file": "data/agile/06-iteration-et-fondements-de-scrum.json"
+          "file": "data/agile/06-iteration-et-fondements-de-scrum.json",
+          "reviewed": true,
+          "ref_slides": "Agile J2 · p. 3–6"
         },
         {
           "id": "agile-07",
           "numero": "07",
           "titre": "Événements Scrum et culture d'équipe",
-          "file": "data/agile/07-evenements-scrum-et-culture-equipe.json"
+          "file": "data/agile/07-evenements-scrum-et-culture-equipe.json",
+          "reviewed": true,
+          "ref_slides": "Agile J2 · p. 7–10, 23–26"
         },
         {
           "id": "agile-08",
           "numero": "08",
           "titre": "Événements, rôles et limites de Scrum",
-          "file": "data/agile/08-evenements-roles-et-limites-de-scrum.json"
+          "file": "data/agile/08-evenements-roles-et-limites-de-scrum.json",
+          "reviewed": true,
+          "ref_slides": "Agile J2 · p. 9–22"
         },
         {
           "id": "agile-09",
           "numero": "09",
           "titre": "Scrum, LEGO Serious Play et contexte réel",
-          "file": "data/agile/09-scrum-lego-serious-play-et-contexte-reel.json"
+          "file": "data/agile/09-scrum-lego-serious-play-et-contexte-reel.json",
+          "reviewed": true,
+          "ref_slides": "Agile J2 · p. 7–26 + LSP"
         },
         {
           "id": "agile-10",
           "numero": "10",
           "titre": "Sens du travail, backlog et estimation agile",
-          "file": "data/agile/10-sens-du-travail-backlog-et-estimation-agile.json"
+          "file": "data/agile/10-sens-du-travail-backlog-et-estimation-agile.json",
+          "reviewed": true,
+          "ref_slides": "Agile J3 · p. 3–21"
         },
         {
           "id": "agile-11",
           "numero": "11",
           "titre": "Estimation agile, vélocité, T-shirt sizing et Kanban",
-          "file": "data/agile/11-estimation-agile-velocite-t-shirt-sizing-et-kanban.json"
+          "file": "data/agile/11-estimation-agile-velocite-t-shirt-sizing-et-kanban.json",
+          "reviewed": true,
+          "ref_slides": "Agile J3 · p. 20–29"
         },
         {
           "id": "agile-12",
           "numero": "12",
           "titre": "Planning Poker, suivi de sprint, Story Mapping et MVP",
-          "file": "data/agile/12-planning-poker-suivi-de-sprint-story-mapping-et-mvp.json"
+          "file": "data/agile/12-planning-poker-suivi-de-sprint-story-mapping-et-mvp.json",
+          "reviewed": true,
+          "ref_slides": "Agile J3 · p. 25, 30–34"
         },
         {
           "id": "agile-13",
           "numero": "13",
           "titre": "Scrum en pratique : Simulation en 3 Sprints (Cas Terra Nova)",
-          "file": "data/agile/13-scrum-en-pratique-simulation-3-sprints-terra-nova.json"
+          "file": "data/agile/13-scrum-en-pratique-simulation-3-sprints-terra-nova.json",
+          "reviewed": true,
+          "ref_slides": "Agile J4 · p. 1–14"
         }
       ]
     },
@@ -334,13 +396,17 @@
           "id": "soft-08",
           "numero": "08",
           "titre": "Assertivité, postures relationnelles et communication non-verbale",
-          "file": "data/soft-skills-com/08-assertivite-postures-relationnelles-et-communication-non-verbale.json"
+          "file": "data/soft-skills-com/08-assertivite-postures-relationnelles-et-communication-non-verbale.json",
+          "reviewed": true,
+          "ref_slides": "Assertivité · p. 1–15, 24"
         },
         {
           "id": "soft-09",
           "numero": "09",
           "titre": "L'assertivité en pratique : postures relationnelles, feedback et droits assertifs",
-          "file": "data/soft-skills-com/09-assertivite-en-pratique-postures-feedback-droits-assertifs.json"
+          "file": "data/soft-skills-com/09-assertivite-en-pratique-postures-feedback-droits-assertifs.json",
+          "reviewed": true,
+          "ref_slides": "Assertivité · p. 16–23, 25–43"
         }
       ]
     },
