@@ -323,6 +323,12 @@
           "numero": "07",
           "titre": "Créativité, structures visuelles et sketchnoting",
           "file": "data/soft-skills-com/07-creativite-structures-visuelles-et-sketchnoting.json"
+        },
+        {
+          "id": "soft-08",
+          "numero": "08",
+          "titre": "Assertivité, postures relationnelles et communication non-verbale",
+          "file": "data/soft-skills-com/08-assertivite-postures-relationnelles-et-communication-non-verbale.json"
         }
       ]
     },

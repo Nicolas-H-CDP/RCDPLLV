@@ -1,0 +1,266 @@
+{
+  "id": "soft-08",
+  "numero": "08",
+  "titre": "Assertivité, postures relationnelles et communication non-verbale",
+  "categorie": {
+    "id": "soft-skills-communication",
+    "nom": "Soft-Skills & Communication",
+    "slug": "soft-skills-com"
+  },
+  "resume": {
+    "tldr": [
+      "L'[[Assertivité]] consiste à s'exprimer et défendre ses droits sans empiéter sur ceux d'autrui, en dehors de tout rapport de force.",
+      "On distingue quatre comportements relationnels ([[Passif]], [[Agressif]], [[Manipulateur]], [[Assertif]]) qui sont tous acceptables s'ils sont choisis consciemment selon le contexte, ainsi que les quatre [[Positions de vie]] et la [[Fenêtre de Johari]] pour mieux se connaître.",
+      "La [[Communication non-verbale]] représente 93 % de l'impact en face-à-face (58 % visuel, 35 % vocal, 7 % verbal), d'où l'importance d'adopter des réponses assertives du type « Non, et je propose... »."
+    ],
+    "concepts": [
+      {
+        "terme": "Assertivité",
+        "definition": "Capacité à s'exprimer et à défendre ses droits, besoins et opinions de manière claire et factuelle, sans empiéter sur ceux d'autrui ni entrer dans un rapport de force."
+      },
+      {
+        "terme": "Estime de soi",
+        "definition": "Perception globale et relativement constante de sa propre valeur en tant que personne, indépendamment des réussites ou des contextes ponctuels."
+      },
+      {
+        "terme": "Confiance en soi",
+        "definition": "Sentiment de capacité lié à ses compétences dans un domaine précis ; contrairement à l'[[Estime de soi]], elle varie selon le contexte et l'expérience."
+      },
+      {
+        "terme": "Comportement passif",
+        "definition": "Posture de soumission et d'évitement du conflit dans laquelle la personne n'exprime pas ses besoins, avec pour risque principal de ne pas atteindre ses objectifs."
+      },
+      {
+        "terme": "Comportement agressif",
+        "definition": "Posture de lutte de pouvoir où la personne exprime ses besoins sans respecter ceux de l'autre, avec pour risque principal l'isolement."
+      },
+      {
+        "terme": "Comportement manipulateur",
+        "definition": "Posture autocentrée utilisant des moyens détournés, la culpabilisation ou le chantage affectif pour obtenir ce que l'on souhaite."
+      },
+      {
+        "terme": "Fenêtre de Johari",
+        "definition": "Outil de connaissance de soi structuré en quatre zones (Publique, Aveugle, Cachée, Inconnue) selon ce qui est connu ou inconnu de soi et des autres."
+      },
+      {
+        "terme": "Positions de vie",
+        "definition": "Grille issue de l'analyse transactionnelle croisant la valeur accordée à soi et à l'autre : Moi + / Autre + (Assertif), Moi + / Autre - (Agressif), Moi - / Autre + (Passif / Manipulateur) et Moi - / Autre - (Fuite)."
+      },
+      {
+        "terme": "Communication non-verbale",
+        "definition": "Ensemble des signaux visuels (58 %) et vocaux (35 %) qui accompagnent les mots (7 %) en face-à-face, soit 93 % de l'impact perçu d'un message."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Distinguer les facteurs qui influencent l'[[Assertivité]] : le contexte, l'éducation et le rapport à l'autorité, le genre et les biais culturels, les peurs et croyances, ainsi que l'influence du groupe.",
+      "Utiliser la [[Fenêtre de Johari]] pour croiser les regards (feedback) et réduire progressivement sa zone aveugle (inconnu de soi / connu des autres).",
+      "Repérer sa position sur la matrice des [[Positions de vie]] pour viser la posture gagnant-gagnant (Moi + / Autre + = consensus et respect mutuel).",
+      "Adapter son canal de communication en connaissant ses limites : en face-à-face (58 % visuel, 35 % vocal, 7 % verbal), au téléphone (60 % vocal / 40 % verbal) et à l'écrit (100 % verbal, fort risque d'interprétation).",
+      "Structurer ses réponses selon les 4 dynamiques : privilégier « Non, et je propose... » (assertif, clair et constructif) plutôt que « Oui, mais... » (passif-agressif), « Oui, et... » (co-construction mais risque de passivité) ou « Non, parce que... » (analytique, brèche à la manipulation)."
+    ],
+    "exemples_et_cas": [
+      "Refuser une demande hors périmètre en utilisant « Non, et je propose... » : poser une limite claire sur le délai tout en proposant une alternative constructive (repriorisation ou lot suivant).",
+      "Éviter un malentendu par e-mail : l'écrit étant à 100 % verbal, un message sec peut être interprété comme agressif ; basculer vers un appel (60 % vocal) ou un échange en face-à-face réduit fortement ce biais.",
+      "Demander un retour factuel à un collègue de confiance après une réunion tendue afin d'éclairer sa zone aveugle dans la [[Fenêtre de Johari]]."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre [[Estime de soi]] (sa valeur constante) et [[Confiance en soi]] (ses compétences, qui dépendent du contexte).",
+      "Ne pas diaboliser les trois postures non assertives : les 4 comportements sont acceptables s'ils sont choisis consciemment selon le contexte (ex. urgence, sécurité, diplomatie).",
+      "Se méfier du « Oui, mais... » qui agit comme un non déguisé (passif-agressif) et du « Non, parce que... » qui ouvre une brèche à la contre-argumentation et à la manipulation.",
+      "Ne pas surestimer la clarté d'un message écrit : sans ton de voix ni langage corporel, le risque d'interprétation est maximal."
+    ],
+    "actions_pratiques": [
+      "Avant une discussion délicate, identifier ses faits objectifs et formuler son besoin en posture Moi + / Autre + (gagnant-gagnant).",
+      "Remplacer systématiquement les « Oui, mais... » par un « Non, et je propose... » clair et orienté solution.",
+      "Solliciter régulièrement du feedback ciblé auprès de ses pairs pour réduire sa zone aveugle dans la [[Fenêtre de Johari]].",
+      "Privilégier le face-à-face ou la visioconférence pour les arbitrages sensibles afin de bénéficier des 93 % de signaux visuels et vocaux."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "soft-08-sk-1",
+      "titre": "L'assertivité : fondements & facteurs",
+      "image": "assets/images/soft-skills-com/08-sketchnote-1-assertivite-fondements-facteurs.webp",
+      "legende": "Définition de l'assertivité, distinction estime de soi vs confiance en soi et 5 facteurs d'influence.",
+      "section": "tldr",
+      "concepts_lies": [
+        "Assertivité",
+        "Estime de soi",
+        "Confiance en soi"
+      ]
+    },
+    {
+      "id": "soft-08-sk-2",
+      "titre": "Les 4 comportements de l'assertivité",
+      "image": "assets/images/soft-skills-com/08-sketchnote-2-4-comportements-assertivite.webp",
+      "legende": "Panorama des postures Passif, Agressif, Manipulateur et Assertif, leurs risques et le choix conscient selon le contexte.",
+      "section": "concepts",
+      "concepts_lies": [
+        "Comportement passif",
+        "Comportement agressif",
+        "Comportement manipulateur",
+        "Assertivité"
+      ]
+    },
+    {
+      "id": "soft-08-sk-3",
+      "titre": "Se connaître & se positionner : Johari & Positions de vie",
+      "image": "assets/images/soft-skills-com/08-sketchnote-3-johari-positions-de-vie.webp",
+      "legende": "Les 4 zones de la fenêtre de Johari et la matrice des 4 positions de vie (Moi +/-, Autre +/-).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Fenêtre de Johari",
+        "Positions de vie"
+      ]
+    },
+    {
+      "id": "soft-08-sk-4",
+      "titre": "Communication non-verbale & 4 dynamiques de réponse",
+      "image": "assets/images/soft-skills-com/08-sketchnote-4-communication-non-verbale-4-dynamiques.webp",
+      "legende": "Répartition des 3 canaux (58 % visuel, 35 % vocal, 7 % verbal), impact téléphone/écrit et les 4 formulations de réponse.",
+      "section": "actions_pratiques",
+      "concepts_lies": [
+        "Communication non-verbale",
+        "Assertivité"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "soft-08-fc-01",
+      "type": "qa",
+      "question": "Comment définit-on l'assertivité ?",
+      "reponse": "S'exprimer et défendre ses droits sans empiéter sur ceux d'autrui, sans entrer dans un rapport de force."
+    },
+    {
+      "id": "soft-08-fc-02",
+      "type": "cloze",
+      "texte": "L'estime de soi correspond à ==ma valeur (constante)==, tandis que la confiance en soi correspond à ==mes compétences (dépend du contexte)==."
+    },
+    {
+      "id": "soft-08-fc-03",
+      "type": "qa",
+      "question": "Quels sont les 5 facteurs d'influence de l'assertivité ?",
+      "reponse": "Le contexte, l'éducation & l'autorité, le genre & les biais culturels, les peurs & croyances, et l'influence du groupe."
+    },
+    {
+      "id": "soft-08-fc-04",
+      "type": "qa",
+      "question": "Quel est le risque principal du comportement passif et celui du comportement agressif ?",
+      "reponse": "Passif : objectifs non atteints. Agressif : isolement."
+    },
+    {
+      "id": "soft-08-fc-05",
+      "type": "cloze",
+      "texte": "Dans la fenêtre de Johari, ce qui est inconnu de soi mais connu des autres s'appelle la ==Zone Aveugle==."
+    },
+    {
+      "id": "soft-08-fc-06",
+      "type": "qa",
+      "question": "Comment réduire sa zone aveugle dans la fenêtre de Johari ?",
+      "reponse": "En croisant les regards (en sollicitant et en accueillant le feedback des autres)."
+    },
+    {
+      "id": "soft-08-fc-07",
+      "type": "cloze",
+      "texte": "Dans les 4 positions de vie, la posture assertif/consensus correspond à ==Moi + / Autre +==, et la fuite/abandon correspond à ==Moi - / Autre -==."
+    },
+    {
+      "id": "soft-08-fc-08",
+      "type": "qa",
+      "question": "Quelle est la répartition des 3 canaux de communication en face-à-face ?",
+      "reponse": "58 % visuel, 35 % vocal et 7 % verbal (soit 93 % de non-verbal)."
+    },
+    {
+      "id": "soft-08-fc-09",
+      "type": "qa",
+      "question": "Pourquoi la communication écrite présente-t-elle un fort risque d'interprétation ?",
+      "reponse": "Parce qu'elle est à 100 % verbale, sans les repères visuels ni vocaux."
+    },
+    {
+      "id": "soft-08-fc-10",
+      "type": "cloze",
+      "texte": "Parmi les 4 dynamiques de réponse, « Oui, mais... » est ==passif-agressif==, tandis que « Non, et je propose... » est ==assertif (clair et constructif)==."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle affirmation distingue correctement l'estime de soi de la confiance en soi ?",
+      "options": [
+        "L'estime de soi renvoie à sa valeur personnelle (constante), alors que la confiance en soi renvoie à ses compétences et dépend du contexte.",
+        "L'estime de soi dépend uniquement du contexte professionnel, alors que la confiance en soi est immuable.",
+        "Les deux notions sont strictement synonymes et mesurent le niveau d'autorité d'un chef de projet.",
+        "La confiance en soi empêche l'assertivité, contrairement à l'estime de soi."
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : l'estime de soi est liée à sa valeur intrinsèque (constante), tandis que la confiance en soi dépend de ses compétences dans un contexte donné.",
+        "Faux : c'est l'inverse, c'est la confiance en soi qui varie selon le contexte.",
+        "Faux : elles sont complémentaires mais bien distinctes.",
+        "Faux : la confiance en soi soutient l'assertivité dans les situations maîtrisées."
+      ]
+    },
+    {
+      "question": "Dans la matrice des 4 positions de vie, à quelle posture correspond « Moi + / Autre - » ?",
+      "options": [
+        "Assertif (consensus)",
+        "Agressif (domination)",
+        "Passif / Manipulateur (posture basse)",
+        "Fuite (abandon)"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : la posture assertive correspond à Moi + / Autre +.",
+        "Exact : Moi + / Autre - traduit une posture de domination (agressive).",
+        "Faux : Passif / Manipulateur correspond à Moi - / Autre +.",
+        "Faux : la fuite correspond à Moi - / Autre -."
+      ]
+    },
+    {
+      "question": "En face-à-face, quelle part de la communication est considérée comme non-verbale (visuel + vocal) ?",
+      "options": [
+        "40 %",
+        "60 %",
+        "75 %",
+        "93 %"
+      ],
+      "bonne_reponse": 3,
+      "explications": [
+        "Faux : 40 % correspond à la part verbale au téléphone.",
+        "Faux : 60 % correspond à la part vocale au téléphone.",
+        "Faux : la somme du visuel (58 %) et du vocal (35 %) est plus élevée.",
+        "Exact : 58 % de visuel + 35 % de vocal = 93 % de non-verbal, contre 7 % de verbal."
+      ]
+    },
+    {
+      "question": "Quelle dynamique de réponse est recommandée pour poser une limite de manière assertive ?",
+      "options": [
+        "« Oui, mais... »",
+        "« Non, parce que... »",
+        "« Non, et je propose... »",
+        "« Oui, et... »"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Faux : « Oui, mais... » est une formulation passif-agressive (un non déguisé).",
+        "Faux : « Non, parce que... » est analytique mais ouvre une brèche à la manipulation en donnant des justifications attaquables.",
+        "Exact : « Non, et je propose... » est à la fois clair sur la limite et constructif sur la solution.",
+        "Faux : « Oui, et... » favorise la co-construction mais comporte un piège de passivité si l'on n'ose pas dire non."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Arbitrage de dernière minute par e-mail avec un sponsor pressant",
+    "contexte": "À trois jours d'un jalon majeur, un sponsor envoie un e-mail sec exigeant l'ajout immédiat de deux livrables non prévus au périmètre initial. Le chef de projet ressent une forte pression : il hésite entre répondre « Oui, mais on n'aura jamais le temps », tout accepter en silence pour éviter le conflit, ou envoyer un e-mail détaillant cinq justifications pour refuser.",
+    "questions": [
+      "Quels risques comportent respectivement le canal écrit et les réponses « Oui, mais... » ou « Non, parce que... » dans cette situation ?",
+      "Comment le chef de projet peut-il se positionner en posture Moi + / Autre + et formuler une réponse assertive constructive ?"
+    ],
+    "pistes_analyse": [
+      "L'écrit est à 100 % verbal et maximise le risque d'interprétation : un appel téléphonique (60 % vocal) ou un échange en face-à-face (93 % non-verbal) est nettement préférable pour désamorcer la tension.",
+      "Accepter en silence relève du comportement passif (risque : objectifs initiaux non atteints) ; répondre « Oui, mais... » est passif-agressif ; répondre « Non, parce que... » ouvre une brèche à la manipulation sur chaque justification.",
+      "En posture Moi + / Autre + (assertif), le chef de projet s'appuie sur des faits objectifs (charge restante, jalon) et utilise « Non, et je propose... » : refuser l'ajout sur le jalon en cours tout en proposant soit de décaler la date, soit d'intégrer ces deux livrables dans le lot suivant."
+    ]
+  }
+}
