@@ -84,6 +84,14 @@
       word-wrap: break-word;
     }
 
+    @keyframes viewFadeIn {
+      from { opacity: 0; transform: translateY(6px); }
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .view-enter {
+      animation: viewFadeIn 0.18s ease-out;
+    }
+
     img, svg { max-width: 100%; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
@@ -198,6 +206,7 @@
     .label-mobile { display: none; }
     .module-header-mobile { display: none; }
     .module-chevron { display: none; }
+    .sticky-mod-num { display: none; }
 
     .hero { text-align: center; padding: 1rem 0.25rem 1.6rem; }
     .hero h1 { font-size: clamp(1.45rem, 3vw, 2.1rem); font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.45rem; }
@@ -416,9 +425,7 @@
       margin-bottom: 1.4rem;
       width: 100%;
     }
-    .agenda-past-details[open] {
-      border-color: #3b4760;
-    }
+    .agenda-past-details[open] { border-color: #3b4760; }
     .agenda-past-summary {
       cursor: pointer;
       list-style: none;
@@ -450,14 +457,8 @@
       border: 1px solid var(--border);
       transition: transform 0.2s ease;
     }
-    .agenda-past-details[open] .agenda-past-chevron {
-      transform: rotate(180deg);
-    }
-    .agenda-past-body {
-      margin-top: 0.85rem;
-      padding-top: 0.85rem;
-      border-top: 1px solid var(--past-border);
-    }
+    .agenda-past-details[open] .agenda-past-chevron { transform: rotate(180deg); }
+    .agenda-past-body { margin-top: 0.85rem; padding-top: 0.85rem; border-top: 1px solid var(--past-border); }
     .agenda-section-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem; }
     .agenda-list { display: flex; flex-direction: column; gap: 0.55rem; width: 100%; }
     .agenda-item {
@@ -654,24 +655,9 @@
       vertical-align: middle;
       white-space: nowrap;
     }
-    .mini-tag.reviewed {
-      background: rgba(45, 212, 191, 0.12);
-      border-color: rgba(45, 212, 191, 0.42);
-      color: #5eead4;
-      font-weight: 600;
-    }
-    .mini-tag.ref-slide {
-      background: rgba(56, 189, 248, 0.08);
-      border-color: rgba(56, 189, 248, 0.25);
-      color: var(--text-muted);
-    }
-    .ref-slides-bar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      gap: 0.45rem;
-      margin: -0.65rem 0 1.15rem;
-    }
+    .mini-tag.reviewed { background: rgba(45, 212, 191, 0.12); border-color: rgba(45, 212, 191, 0.42); color: #5eead4; font-weight: 600; }
+    .mini-tag.ref-slide { background: rgba(56, 189, 248, 0.08); border-color: rgba(56, 189, 248, 0.25); color: var(--text-muted); }
+    .ref-slides-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: -0.65rem 0 1.15rem; }
     .ref-slide-pill {
       display: inline-flex;
       align-items: center;
@@ -685,19 +671,9 @@
       max-width: 100%;
       overflow-wrap: anywhere;
     }
-    .exam-mode li:has(.badge-oral) {
-      opacity: 0.32;
-      transition: opacity 0.2s ease;
-    }
-    .exam-mode li:has(.badge-oral):hover {
-      opacity: 0.9;
-    }
-    .cat-filters {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 0.45rem;
-      margin-bottom: 1rem;
-    }
+    .exam-mode li:has(.badge-oral) { opacity: 0.32; transition: opacity 0.2s ease; }
+    .exam-mode li:has(.badge-oral):hover { opacity: 0.9; }
+    .cat-filters { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1rem; }
 
     @media (max-width: 900px) {
       .packs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
@@ -713,48 +689,14 @@
         gap: 0.6rem;
         margin-bottom: 0.75rem;
       }
-      header.topbar .brand {
-        width: 100%;
-        gap: 0.6rem;
-      }
-      header.topbar .brand > div {
-        min-width: 0;
-        flex: 1;
-      }
-      header.topbar .pack-icon-img,
-      header.topbar .brand-logo {
-        width: 40px;
-        height: 40px;
-        border-radius: 10px;
-      }
-      header.topbar .brand-title {
-        font-size: 0.98rem;
-        line-height: 1.2;
-        padding-right: 4.1rem;
-      }
-      header.topbar .brand-sub {
-        font-size: 0.72rem;
-        line-height: 1.25;
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-      }
-      header.topbar .stats-bar {
-        width: 100%;
-        justify-content: space-between;
-        gap: 0.5rem;
-        padding-top: 0.55rem;
-        border-top: 1px solid var(--border);
-        font-size: 0.8rem;
-      }
+      header.topbar .brand { width: 100%; gap: 0.6rem; }
+      header.topbar .brand > div { min-width: 0; flex: 1; }
+      header.topbar .pack-icon-img, header.topbar .brand-logo { width: 40px; height: 40px; border-radius: 10px; }
+      header.topbar .brand-title { font-size: 0.98rem; line-height: 1.2; padding-right: 4.1rem; }
+      header.topbar .brand-sub { font-size: 0.72rem; line-height: 1.25; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+      header.topbar .stats-bar { width: 100%; justify-content: space-between; gap: 0.5rem; padding-top: 0.55rem; border-top: 1px solid var(--border); font-size: 0.8rem; }
       header.topbar .status-sep { display: none; }
-      header.topbar .pill.new-badge {
-        position: absolute;
-        top: 0.68rem;
-        right: 0.75rem;
-        padding: 0.18rem 0.52rem;
-        font-size: 0.73rem;
-      }
+      header.topbar .pill.new-badge { position: absolute; top: 0.68rem; right: 0.75rem; padding: 0.18rem 0.52rem; font-size: 0.73rem; }
       .hide-mobile { display: none !important; }
       .label-desktop { display: none !important; }
       .label-mobile { display: inline !important; }
@@ -783,22 +725,31 @@
         background: #0f1117;
         border-bottom: 1px solid var(--border);
         margin: 0 -0.75rem 0.75rem;
-        padding: 0.55rem 0.75rem;
-        min-height: 48px;
+        padding: 0 0.75rem;
+        height: 48px;
         flex-wrap: nowrap;
         gap: 0.5rem;
       }
       body.view-category .nav-row > button,
       body.view-module .nav-row > button {
         border: none;
-        padding: 0.3rem 0.2rem;
+        padding: 0.3rem 0.15rem;
         font-size: 0.88rem;
         font-weight: 600;
         color: var(--accent);
         white-space: nowrap;
         overflow: hidden;
         text-overflow: ellipsis;
-        max-width: 65%;
+        max-width: 68%;
+      }
+      body.view-module .nav-row {
+        margin-bottom: 0.2rem;
+      }
+      body.view-module.is-scrolled .sticky-mod-num {
+        display: inline;
+        color: var(--text-muted);
+        font-weight: 600;
+        font-size: 0.82rem;
       }
       body.view-category .nav-row .pill {
         font-size: 0.76rem;
@@ -810,46 +761,32 @@
         display: none;
       }
       body.view-module #toggle-exam-mode-btn {
-        font-size: 0.78rem;
-        padding: 0.3rem 0.65rem;
+        font-size: 0.76rem;
+        padding: 0.26rem 0.6rem;
         white-space: nowrap;
       }
 
-      /* Liste des modules compactée */
-      .cat-header-block {
-        margin-bottom: 0.75rem !important;
-        gap: 0.65rem !important;
-      }
-      .cat-header-block .pack-icon-img,
-      .cat-header-block .pack-icon {
-        width: 40px;
-        height: 40px;
-        border-radius: 10px;
-      }
-      .cat-header-block h2 {
-        font-size: 1.15rem !important;
-        line-height: 1.2;
-      }
-      .cat-header-block p {
-        display: none;
-      }
-      .reviewed-legend {
-        margin-top: 0.2rem;
-        font-size: 0.72rem;
-      }
+      /* Liste des modules compactée + pilules de progression */
+      .cat-header-block { margin-bottom: 0.65rem !important; gap: 0.65rem !important; }
+      .cat-header-block .pack-icon-img, .cat-header-block .pack-icon { width: 40px; height: 40px; border-radius: 10px; }
+      .cat-header-block h2 { font-size: 1.15rem !important; line-height: 1.2; }
+      .cat-header-block p { display: none; }
+      .reviewed-legend { margin-top: 0.2rem; font-size: 0.72rem; }
       .cat-filters {
         flex-wrap: nowrap;
         overflow-x: auto;
         scrollbar-width: none;
         -webkit-overflow-scrolling: touch;
-        padding-bottom: 0.2rem;
+        padding-bottom: 0.25rem;
         margin-bottom: 0.65rem;
+        gap: 0.38rem;
       }
       .cat-filters::-webkit-scrollbar { display: none; }
       .cat-filters .action-btn {
         white-space: nowrap;
-        font-size: 0.78rem;
-        padding: 0.32rem 0.68rem;
+        font-size: 0.76rem;
+        padding: 0.28rem 0.66rem;
+        border-radius: 999px;
         flex-shrink: 0;
       }
       .modules-list { gap: 0.55rem; }
@@ -860,32 +797,11 @@
         gap: 0.45rem !important;
         border-radius: 12px;
       }
-      .module-left {
-        gap: 0.7rem;
-        align-items: flex-start;
-      }
-      .module-row .num-badge {
-        width: 34px;
-        height: 34px;
-        border-radius: 9px;
-        font-size: 0.82rem;
-      }
-      .module-row .reviewed-corner {
-        width: 15px;
-        height: 15px;
-        font-size: 0.55rem;
-        top: -5px;
-        right: -5px;
-      }
-      .module-title {
-        font-size: 0.92rem;
-        line-height: 1.28;
-        font-weight: 600;
-      }
-      .module-badges {
-        margin-top: 0.25rem;
-        gap: 0.3rem;
-      }
+      .module-left { gap: 0.7rem; align-items: flex-start; }
+      .module-row .num-badge { width: 34px; height: 34px; border-radius: 9px; font-size: 0.82rem; }
+      .module-row .reviewed-corner { width: 15px; height: 15px; font-size: 0.55rem; top: -5px; right: -5px; }
+      .module-title { font-size: 0.92rem; line-height: 1.28; font-weight: 600; }
+      .module-badges { margin-top: 0.25rem; gap: 0.3rem; }
       .module-badges .ref-slide {
         border: none;
         background: transparent;
@@ -898,20 +814,8 @@
         max-width: 100%;
         display: inline-block;
       }
-      .module-progress-col {
-        position: static;
-        min-width: 0;
-        width: auto;
-        display: flex;
-        align-items: center;
-        gap: 0.3rem;
-      }
-      .module-progress-col .module-pct-label {
-        font-size: 0.7rem !important;
-        color: var(--text-muted);
-        margin-bottom: 0 !important;
-        min-width: auto;
-      }
+      .module-progress-col { position: static; min-width: 0; width: auto; display: flex; align-items: center; gap: 0.3rem; }
+      .module-progress-col .module-pct-label { font-size: 0.7rem !important; color: var(--text-muted); margin-bottom: 0 !important; min-width: auto; }
       .module-progress-col .progress-track {
         position: absolute;
         left: 0;
@@ -922,28 +826,16 @@
         border-radius: 0;
         background: rgba(255, 255, 255, 0.05);
       }
-      .module-chevron {
-        display: inline-flex;
-        color: var(--text-muted);
-        opacity: 0.7;
-        font-size: 1.15rem;
-        line-height: 1;
-      }
+      .module-chevron { display: inline-flex; color: var(--text-muted); opacity: 0.7; font-size: 1.15rem; line-height: 1; }
 
-      /* Détail d'un module : badge au-dessus + titre plein format + onglets scrollables */
+      /* Détail d'un module : badge au-dessus + titre plein format + onglets sticky SANS compteurs */
       .module-header-desktop { display: none !important; }
       .module-header-mobile {
         display: block;
-        padding-top: 0.35rem;
-        margin-bottom: 0.85rem;
+        padding-top: 0.65rem;
+        padding-bottom: 0.55rem;
       }
-      .module-meta-line {
-        display: flex;
-        align-items: center;
-        gap: 0.5rem;
-        margin-bottom: 0.45rem;
-        min-width: 0;
-      }
+      .module-meta-line { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.45rem; min-width: 0; }
       .module-num-pill {
         display: inline-flex;
         align-items: center;
@@ -957,9 +849,7 @@
         color: var(--accent);
         flex-shrink: 0;
       }
-      .module-num-pill .r-dot {
-        color: #5eead4;
-      }
+      .module-num-pill .r-dot { color: #5eead4; }
       .module-ref-inline {
         font-size: 0.74rem;
         color: var(--text-muted);
@@ -977,35 +867,38 @@
         text-wrap: wrap;
         width: 100%;
       }
-      body.view-module .ref-slides-bar {
-        display: none;
-      }
+      body.view-module .ref-slides-bar { display: none; }
       body.view-module .tabs {
+        position: sticky;
+        top: 48px;
+        z-index: 55;
+        background: #0f1117;
         display: flex;
         flex-wrap: nowrap;
+        justify-content: space-between;
         overflow-x: auto;
         scrollbar-width: none;
         -webkit-overflow-scrolling: touch;
-        gap: 0.35rem;
-        margin: 0 -0.75rem 0.95rem;
-        padding: 0 0.75rem 0.55rem;
+        gap: 0.15rem;
+        margin: 0 -0.75rem 0.9rem;
+        padding: 0.25rem 0.5rem 0;
         border-bottom: 1px solid var(--border);
       }
       body.view-module .tabs::-webkit-scrollbar { display: none; }
       body.view-module .tabs .action-btn {
-        flex: 0 0 auto;
+        flex: 1 1 auto;
+        justify-content: center;
         white-space: nowrap;
         border: none;
         border-bottom: 2px solid transparent;
         border-radius: 0;
-        padding: 0.45rem 0.65rem;
-        font-size: 0.84rem;
+        padding: 0.55rem 0.45rem;
+        font-size: 0.81rem;
         color: var(--text-muted);
         background: transparent;
       }
-      body.view-module .tabs .action-btn svg {
-        display: none;
-      }
+      body.view-module .tabs .action-btn svg { display: none; }
+      body.view-module .tabs .tab-count { display: none; }
       body.view-module .tabs .action-btn.active {
         background: transparent;
         color: var(--accent);
@@ -1046,10 +939,7 @@
       }
       .mbn-btn:hover { background: transparent; border-color: transparent; }
       .mbn-btn.active { color: var(--accent); font-weight: 700; }
-      .mbn-btn.mbn-primary {
-        color: var(--accent);
-        font-weight: 700;
-      }
+      .mbn-btn.mbn-primary { color: var(--accent); font-weight: 700; }
       .mbn-primary-circle {
         width: 34px;
         height: 34px;
@@ -1183,78 +1073,39 @@
       const exts = [".jpg", ".jpeg", ".png"];
       document.querySelectorAll(".js-tile-img").forEach(img => {
         img.addEventListener("error", () => {
-          const slug = img.dataset.slug;
-          const base = TILE_BASES[slug];
-          const step = Number(img.dataset.step || "0");
-          if (base && step + 1 < exts.length) {
-            img.dataset.step = String(step + 1);
-            img.src = base + exts[step + 1];
-          } else {
-            const div = document.createElement("div");
-            div.className = "pack-icon";
-            div.innerHTML = ICONS[slug] || "";
-            img.replaceWith(div);
-          }
+          const slug = img.dataset.slug, base = TILE_BASES[slug], step = Number(img.dataset.step || "0");
+          if (base && step + 1 < exts.length) { img.dataset.step = String(step + 1); img.src = base + exts[step + 1]; }
+          else { const div = document.createElement("div"); div.className = "pack-icon"; div.innerHTML = ICONS[slug] || ""; img.replaceWith(div); }
         });
       });
     }
 
     function seededRandom(seedStr) {
       let h = 2166136261 >>> 0;
-      for (let i = 0; i < seedStr.length; i++) {
-        h ^= seedStr.charCodeAt(i);
-        h = Math.imul(h, 16777619);
-      }
+      for (let i = 0; i < seedStr.length; i++) { h ^= seedStr.charCodeAt(i); h = Math.imul(h, 16777619); }
       return function() {
-        h += 0x6D2B79F5;
-        let t = Math.imul(h ^ (h >>> 15), 1 | h);
+        h += 0x6D2B79F5; let t = Math.imul(h ^ (h >>> 15), 1 | h);
         t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
         return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
       };
     }
-
     function getShuffledQuizQuestion(q, seedKey) {
       const len = (q.options || []).length;
       if (len <= 1) return q;
-      const indices = Array.from({ length: len }, (_, i) => i);
-      const rand = seededRandom(seedKey);
+      const indices = Array.from({ length: len }, (_, i) => i), rand = seededRandom(seedKey);
       for (let i = indices.length - 1; i > 0; i--) {
-        const j = Math.floor(rand() * (i + 1));
-        const tmp = indices[i];
-        indices[i] = indices[j];
-        indices[j] = tmp;
+        const j = Math.floor(rand() * (i + 1)), tmp = indices[i];
+        indices[i] = indices[j]; indices[j] = tmp;
       }
-      return {
-        ...q,
-        options: indices.map(oldIdx => q.options[oldIdx]),
-        explications: Array.isArray(q.explications) ? indices.map(oldIdx => q.explications[oldIdx]) : [],
-        bonne_reponse: indices.indexOf(q.bonne_reponse)
-      };
+      return { ...q, options: indices.map(oldIdx => q.options[oldIdx]), explications: Array.isArray(q.explications) ? indices.map(oldIdx => q.explications[oldIdx]) : [], bonne_reponse: indices.indexOf(q.bonne_reponse) };
     }
 
     const state = {
-      manifest: null,
-      cache: {},
-      globalConcepts: {},
-      allLoaded: false,
-      view: "home",
-      categorySlug: null,
-      moduleMeta: null,
-      moduleData: null,
-      tab: "cours",
-      fcIndex: 0,
-      fcRevealed: false,
-      quizAnswers: {},
-      quizAttemptSalt: 0,
-      challengePool: [],
-      challengeAnswers: {},
-      challengeSeed: 0,
-      searchQuery: "",
-      lexiqueQuery: "",
-      lexiqueCat: "all",
-      agendaFilter: "all",
-      catFilter: "all",
-      examMode: false
+      manifest: null, cache: {}, globalConcepts: {}, allLoaded: false,
+      view: "home", categorySlug: null, moduleMeta: null, moduleData: null,
+      tab: "cours", fcIndex: 0, fcRevealed: false, quizAnswers: {}, quizAttemptSalt: 0,
+      challengePool: [], challengeAnswers: {}, challengeSeed: 0,
+      searchQuery: "", lexiqueQuery: "", lexiqueCat: "all", agendaFilter: "all", catFilter: "all", examMode: false
     };
 
     function parseDdMmYy(dateStr) {
@@ -1265,43 +1116,37 @@
       if (!day || !month || Number.isNaN(yearTwo)) return null;
       return new Date(yearTwo >= 70 ? 1900 + yearTwo : 2000 + yearTwo, month - 1, day, 0, 0, 0, 0);
     }
-    function getTodayMidnight() {
-      const now = new Date();
-      return new Date(now.getFullYear(), now.getMonth(), now.getDate(), 0, 0, 0, 0);
-    }
+    function getTodayMidnight() { const now = new Date(); return new Date(now.getFullYear(), now.getMonth(), now.getDate(), 0, 0, 0, 0); }
     function getEnrichedAgenda() {
-      const raw = Array.isArray(state.manifest?.agenda) ? state.manifest.agenda : [];
-      const todayMs = getTodayMidnight().getTime();
+      const raw = Array.isArray(state.manifest?.agenda) ? state.manifest.agenda : [], todayMs = getTodayMidnight().getTime();
       const items = raw.map((entry, idx) => {
-        const dt = parseDdMmYy(entry.date);
-        const ms = dt ? dt.getTime() : Number.MAX_SAFE_INTEGER;
-        let timeStatus = "upcoming";
-        if (ms < todayMs) timeStatus = "past";
-        else if (ms === todayMs) timeStatus = "today";
+        const dt = parseDdMmYy(entry.date), ms = dt ? dt.getTime() : Number.MAX_SAFE_INTEGER;
+        let timeStatus = ms < todayMs ? "past" : ms === todayMs ? "today" : "upcoming";
         return { ...entry, _idx: idx, _dateObj: dt, _ms: ms, _timeStatus: timeStatus, isNextOrCurrent: false };
       }).sort((a, b) => (a._ms - b._ms) || (a._idx - b._idx));
-      const currentOrNext = items.find(it => it._timeStatus === "today" || it._timeStatus === "upcoming");
-      if (currentOrNext) currentOrNext.isNextOrCurrent = true;
+      const cur = items.find(it => it._timeStatus === "today" || it._timeStatus === "upcoming");
+      if (cur) cur.isNextOrCurrent = true;
       return items;
     }
 
-    function hideHoverPopover() {
-      const pop = document.getElementById("concept-popover");
-      if (pop) pop.classList.remove("visible");
-    }
+    function hideHoverPopover() { const pop = document.getElementById("concept-popover"); if (pop) pop.classList.remove("visible"); }
     function positionHoverPopover(el) {
-      const pop = document.getElementById("concept-popover");
-      if (!pop || !el) return;
-      const rect = el.getBoundingClientRect();
-      const popWidth = Math.min(340, window.innerWidth - 24);
+      const pop = document.getElementById("concept-popover"); if (!pop || !el) return;
+      const rect = el.getBoundingClientRect(), popWidth = Math.min(340, window.innerWidth - 24);
       pop.style.maxWidth = `${popWidth}px`;
       let left = Math.max(12, Math.min(rect.left + rect.width / 2 - popWidth / 2, window.innerWidth - popWidth - 12));
-      let top = rect.bottom + 8;
-      if (top + 120 > window.innerHeight && rect.top > 130) top = rect.top - 110;
-      pop.style.left = `${left}px`;
-      pop.style.top = `${Math.max(12, top)}px`;
+      let top = rect.bottom + 8; if (top + 120 > window.innerHeight && rect.top > 130) top = rect.top - 110;
+      pop.style.left = `${left}px`; pop.style.top = `${Math.max(12, top)}px`;
     }
-    window.addEventListener("scroll", hideHoverPopover, { passive: true });
+
+    window.addEventListener("scroll", () => {
+      hideHoverPopover();
+      if (state.view === "module") {
+        document.body.classList.toggle("is-scrolled", window.scrollY > 56);
+      } else {
+        document.body.classList.remove("is-scrolled");
+      }
+    }, { passive: true });
     document.addEventListener("touchstart", (e) => { if (!e.target.closest(".concept-hover")) hideHoverPopover(); }, { passive: true });
 
     function loadProgress() {
@@ -1309,12 +1154,7 @@
         const raw = localStorage.getItem(STORAGE_KEY);
         if (raw) {
           const parsed = JSON.parse(raw);
-          return {
-            modules: parsed.modules || {},
-            activeDays: parsed.activeDays || [],
-            lastModule: parsed.lastModule || null,
-            seenModules: parsed.seenModules || []
-          };
+          return { modules: parsed.modules || {}, activeDays: parsed.activeDays || [], lastModule: parsed.lastModule || null, seenModules: parsed.seenModules || [] };
         }
       } catch (e) {}
       return { modules: {}, activeDays: [], lastModule: null, seenModules: [] };
@@ -1325,42 +1165,27 @@
       localStorage.setItem(STORAGE_KEY, JSON.stringify(prog));
       renderTopStats();
     }
-    function getModuleProgress(prog, modId) {
-      return prog.modules[modId] || { read: false, fcMastered: [], quizBest: null, quizTotal: 0 };
-    }
+    function getModuleProgress(prog, modId) { return prog.modules[modId] || { read: false, fcMastered: [], quizBest: null, quizTotal: 0 }; }
     function resetModuleProgress(modId) {
-      const prog = loadProgress();
-      delete prog.modules[modId];
+      const prog = loadProgress(); delete prog.modules[modId];
       if (prog.lastModule && prog.lastModule.id === modId) prog.lastModule = null;
       saveProgress(prog);
-      if (state.view === "module" && state.moduleMeta && state.moduleMeta.id === modId) {
-        state.fcIndex = 0; state.fcRevealed = false; state.quizAnswers = {}; state.quizAttemptSalt += 1;
-      }
+      if (state.view === "module" && state.moduleMeta && state.moduleMeta.id === modId) { state.fcIndex = 0; state.fcRevealed = false; state.quizAnswers = {}; state.quizAttemptSalt += 1; }
       render();
     }
     function resetCategoryProgress(cat) {
-      const prog = loadProgress();
-      const modIds = (cat.modules || []).map(m => m.id);
+      const prog = loadProgress(), modIds = (cat.modules || []).map(m => m.id);
       modIds.forEach(id => { delete prog.modules[id]; });
       if (prog.lastModule && modIds.includes(prog.lastModule.id)) prog.lastModule = null;
-      saveProgress(prog);
-      render();
+      saveProgress(prog); render();
     }
     function confirmResetModule(modMeta) {
-      openModal(`
-        <h3 style="margin-bottom:0.5rem;">Recommencer ce module ?</h3>
-        <p style="color:var(--text-muted);font-size:0.92rem;">La progression de <strong>${modMeta.numero} — ${modMeta.titre}</strong> sera remise à zéro.</p>
-        <div class="modal-actions"><button id="cancel-reset">Annuler</button><button class="warn-btn" id="confirm-reset-mod">Réinitialiser ce module</button></div>
-      `);
+      openModal(`<h3 style="margin-bottom:0.5rem;">Recommencer ce module ?</h3><p style="color:var(--text-muted);font-size:0.92rem;">La progression de <strong>${modMeta.numero} — ${modMeta.titre}</strong> sera remise à zéro.</p><div class="modal-actions"><button id="cancel-reset">Annuler</button><button class="warn-btn" id="confirm-reset-mod">Réinitialiser ce module</button></div>`);
       document.getElementById("cancel-reset").addEventListener("click", () => document.getElementById("modal").classList.remove("open"));
       document.getElementById("confirm-reset-mod").addEventListener("click", () => { document.getElementById("modal").classList.remove("open"); resetModuleProgress(modMeta.id); });
     }
     function confirmResetCategory(cat) {
-      openModal(`
-        <h3 style="margin-bottom:0.5rem;">Réinitialiser toute la thématique ?</h3>
-        <p style="color:var(--text-muted);font-size:0.92rem;">Toute la progression des modules appartenant à <strong>${cat.nom}</strong> sera remise à zéro.</p>
-        <div class="modal-actions"><button id="cancel-reset-cat">Annuler</button><button class="warn-btn" id="confirm-reset-cat">Réinitialiser la thématique</button></div>
-      `);
+      openModal(`<h3 style="margin-bottom:0.5rem;">Réinitialiser toute la thématique ?</h3><p style="color:var(--text-muted);font-size:0.92rem;">Toute la progression des modules appartenant à <strong>${cat.nom}</strong> sera remise à zéro.</p><div class="modal-actions"><button id="cancel-reset-cat">Annuler</button><button class="warn-btn" id="confirm-reset-cat">Réinitialiser la thématique</button></div>`);
       document.getElementById("cancel-reset-cat").addEventListener("click", () => document.getElementById("modal").classList.remove("open"));
       document.getElementById("confirm-reset-cat").addEventListener("click", () => { document.getElementById("modal").classList.remove("open"); resetCategoryProgress(cat); });
     }
@@ -1371,19 +1196,14 @@
       if (mp.quizBest !== null && mp.quizTotal > 0) score += Math.round((mp.quizBest / mp.quizTotal) * 40);
       return Math.min(100, score);
     }
-    function getRank(globalPct) {
-      if (globalPct >= 85) return "Prêt pour l'examen";
-      if (globalPct >= 55) return "Pilote de projet";
-      if (globalPct >= 25) return "Facilitateur";
-      return "Explorateur";
+    function getRank(p) { return p >= 85 ? "Prêt pour l'examen" : p >= 55 ? "Pilote de projet" : p >= 25 ? "Facilitateur" : "Explorateur"; }
+    function getRankIcon(p) {
+      if (p >= 85) return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>`;
+      if (p >= 55) return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>`;
+      if (p >= 25) return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`;
+      return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>`;
     }
-    function getRankIcon(globalPct) {
-      if (globalPct >= 85) return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>`;
-      if (globalPct >= 55) return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>`;
-      if (globalPct >= 25) return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`;
-      return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>`;
-    }
-    const MASTERY_ICON = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`;
+    const MASTERY_ICON = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`;
 
     function renderTopStats() {
       const prog = loadProgress();
@@ -1398,11 +1218,7 @@
       `;
     }
 
-    function openModal(html) {
-      hideHoverPopover();
-      document.getElementById("modal-content").innerHTML = html;
-      document.getElementById("modal").classList.add("open");
-    }
+    function openModal(html) { hideHoverPopover(); document.getElementById("modal-content").innerHTML = html; document.getElementById("modal").classList.add("open"); }
     document.getElementById("modal").addEventListener("click", (e) => { if (e.target.id === "modal") e.target.classList.remove("open"); });
     document.getElementById("home-btn").addEventListener("click", () => { hideHoverPopover(); state.view = "home"; render(); });
 
@@ -1415,46 +1231,31 @@
       });
     }
     async function fetchModule(modMeta, catNom = "") {
-      if (state.cache[modMeta.file]) {
-        const d = state.cache[modMeta.file];
-        indexModuleConcepts(d, modMeta, catNom || d.categorie?.nom || "");
-        return d;
-      }
+      if (state.cache[modMeta.file]) { const d = state.cache[modMeta.file]; indexModuleConcepts(d, modMeta, catNom || d.categorie?.nom || ""); return d; }
       const res = await fetch(modMeta.file);
       if (!res.ok) throw new Error(`Impossible de charger ${modMeta.file} (${res.status})`);
       const data = await res.json();
-      state.cache[modMeta.file] = data;
-      indexModuleConcepts(data, modMeta, catNom || data.categorie?.nom || "");
-      return data;
+      state.cache[modMeta.file] = data; indexModuleConcepts(data, modMeta, catNom || data.categorie?.nom || ""); return data;
     }
     async function preloadAllModules() {
       if (!state.manifest || state.allLoaded) return;
       const tasks = [];
       state.manifest.categories.forEach(cat => (cat.modules || []).forEach(m => tasks.push(fetchModule(m, cat.nom).catch(() => {}))));
-      await Promise.all(tasks);
-      state.allLoaded = true;
+      await Promise.all(tasks); state.allLoaded = true;
     }
     function resolveConcept(rawTerm, localConceptsList) {
       const cleaned = rawTerm.trim().toLowerCase();
       const localMatch = (localConceptsList || []).find(c => c.terme && c.terme.trim().toLowerCase() === cleaned);
-      if (localMatch) {
-        return { terme: localMatch.terme.trim(), definition: localMatch.definition || "", sourceLabel: state.moduleData ? `${state.moduleData.categorie.nom} • ${state.moduleMeta.numero}` : "" };
-      }
+      if (localMatch) return { terme: localMatch.terme.trim(), definition: localMatch.definition || "", sourceLabel: state.moduleData ? `${state.moduleData.categorie.nom} • ${state.moduleMeta.numero}` : "" };
       return state.globalConcepts[cleaned] || null;
     }
-    function formatOralBadge(text) {
-      return text ? text.replace(/\[Complément oral\]/gi, '<span class="badge-oral" title="Apport oral du formateur hors slides">🎙️ Complément oral</span>') : "";
-    }
+    function formatOralBadge(text) { return text ? text.replace(/\[Complément oral\]/gi, '<span class="badge-oral" title="Apport oral du formateur hors slides">🎙️ Complément oral</span>') : ""; }
     function formatConcepts(text, conceptsList) {
       if (!text) return "";
-      const withConcepts = text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
-        const [target, alias] = raw.split("|");
-        const label = alias || target;
-        const found = resolveConcept(target, conceptsList);
-        if (!found) return `<strong>${label}</strong>`;
-        return `<span class="concept-hover" tabindex="0" data-term="${encodeURIComponent(found.terme)}" data-def="${encodeURIComponent(found.definition)}" data-src="${encodeURIComponent(found.sourceLabel || "")}">${label}</span>`;
-      });
-      return formatOralBadge(withConcepts);
+      return formatOralBadge(text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
+        const [target, alias] = raw.split("|"), label = alias || target, found = resolveConcept(target, conceptsList);
+        return found ? `<span class="concept-hover" tabindex="0" data-term="${encodeURIComponent(found.terme)}" data-def="${encodeURIComponent(found.definition)}" data-src="${encodeURIComponent(found.sourceLabel || "")}">${label}</span>` : `<strong>${label}</strong>`;
+      }));
     }
     function formatPlainConceptBrackets(text) {
       if (!text) return "";
@@ -1465,16 +1266,14 @@
       document.querySelectorAll(".concept-hover").forEach(el => {
         const show = () => {
           pop.innerHTML = `<div class="hover-popover-title">${decodeURIComponent(el.dataset.term || "")}</div><div class="hover-popover-def">${decodeURIComponent(el.dataset.def || "")}</div>${el.dataset.src ? `<div class="hover-popover-src">${decodeURIComponent(el.dataset.src)}</div>` : ""}`;
-          pop.classList.add("visible");
-          positionHoverPopover(el);
+          pop.classList.add("visible"); positionHoverPopover(el);
         };
         el.addEventListener("mouseenter", show); el.addEventListener("focus", show);
         el.addEventListener("mouseleave", hideHoverPopover); el.addEventListener("blur", hideHoverPopover);
       });
     }
     function getSearchMatches(query) {
-      const q = query.trim().toLowerCase();
-      if (!q) return [];
+      const q = query.trim().toLowerCase(); if (!q) return [];
       const results = [];
       state.manifest.categories.forEach(cat => (cat.modules || []).forEach(m => {
         const cached = state.cache[m.file];
@@ -1488,38 +1287,34 @@
       if (!query.trim()) return "";
       const matches = getSearchMatches(query);
       if (matches.length === 0) return `<div class="empty-state" style="padding:1rem;">Aucun module ou concept trouvé pour « ${query} ».</div>`;
-      return matches.map(item => `
-        <div class="module-row search-hit" data-cat="${item.cat.slug}" data-id="${item.mod.id}" style="padding:0.8rem 1rem;">
-          <div class="module-left">
-            <div class="num-badge" style="width:38px;height:38px;font-size:0.88rem;">${item.mod.numero}</div>
-            <div><div class="module-title" style="font-size:0.95rem;">${item.mod.titre}</div><div style="font-size:0.78rem;color:var(--text-muted);">${item.cat.nom} • Correspondance : ${item.matchType}</div></div>
-          </div>
-        </div>
-      `).join("");
+      return matches.map(item => `<div class="module-row search-hit" data-cat="${item.cat.slug}" data-id="${item.mod.id}" style="padding:0.8rem 1rem;"><div class="module-left"><div class="num-badge" style="width:38px;height:38px;font-size:0.88rem;">${item.mod.numero}</div><div><div class="module-title" style="font-size:0.95rem;">${item.mod.titre}</div><div style="font-size:0.78rem;color:var(--text-muted);">${item.cat.nom} • Correspondance : ${item.matchType}</div></div></div></div>`).join("");
     }
     function bindSearchHitListeners() {
       const cats = state.manifest.categories;
       document.querySelectorAll(".search-hit").forEach(hit => hit.addEventListener("click", () => {
-        const cat = cats.find(c => c.slug === hit.dataset.cat);
-        const meta = cat && (cat.modules || []).find(m => m.id === hit.dataset.id);
+        const cat = cats.find(c => c.slug === hit.dataset.cat), meta = cat && (cat.modules || []).find(m => m.id === hit.dataset.id);
         if (meta) openModuleByMeta(meta, cat.nom);
       }));
+    }
+
+    function triggerViewEnter() {
+      const app = document.getElementById("app");
+      if (!app) return;
+      app.classList.remove("view-enter");
+      void app.offsetWidth;
+      app.classList.add("view-enter");
     }
 
     async function renderHome() {
       hideHoverPopover();
       await preloadAllModules();
-      const prog = loadProgress();
-      const cats = state.manifest.categories;
-      const lastMod = prog.lastModule;
+      const prog = loadProgress(), cats = state.manifest.categories, lastMod = prog.lastModule;
       const firstAvailable = cats.flatMap(c => (c.modules || []).map(m => ({ m, catNom: c.nom })))[0];
       const targetResumeMeta = lastMod || (firstAvailable ? firstAvailable.m : null);
       const resumeBtn = targetResumeMeta ? `<button class="primary action-btn" id="resume-last-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Continuer</span></button>` : "";
 
       const cardsHtml = cats.map(cat => {
-        const mods = cat.modules || [];
-        const count = mods.length;
-        const isBonus = cat.slug === "ressources";
+        const mods = cat.modules || [], count = mods.length, isBonus = cat.slug === "ressources";
         const pct = count === 0 ? 0 : Math.round(mods.reduce((acc, m) => acc + calcModulePercent(getModuleProgress(prog, m.id)), 0) / count);
         const unseenInCat = isBonus ? 0 : mods.filter(m => !prog.seenModules.includes(m.id)).length;
         const kwText = Array.isArray(cat.keywords) && cat.keywords.length > 0 ? cat.keywords.join(" · ") : (cat.description || "").replace(/\n+/g, " · ");
@@ -1530,8 +1325,7 @@
       }).join("");
 
       const reservedCfg = state.manifest?.accesReserve || state.manifest?.acces_reserve || {};
-      const reservedSections = Array.isArray(reservedCfg.sections) ? reservedCfg.sections : [];
-      const reservedItems = Array.isArray(reservedCfg.items) ? reservedCfg.items : [];
+      const reservedSections = Array.isArray(reservedCfg.sections) ? reservedCfg.sections : [], reservedItems = Array.isArray(reservedCfg.items) ? reservedCfg.items : [];
       const reservedCount = reservedSections.length > 0 ? reservedSections.length : reservedItems.length;
       const reservedCountLabel = reservedSections.length > 0 ? (reservedCount > 0 ? `${reservedCount} ${reservedCount > 1 ? "rubriques disponibles" : "rubrique disponible"}` : "Aucune rubrique publiée") : (reservedCount > 0 ? `${reservedCount} ${reservedCount > 1 ? "documents disponibles" : "document disponible"}` : "Aucun document publié pour le moment");
       const reservedKeywords = Array.isArray(reservedCfg.keywords) && reservedCfg.keywords.length > 0 ? reservedCfg.keywords.join(" · ") : (reservedCfg.description || reservedCfg.sousTitre || "Documents confidentiels, grilles d'évaluation & préparation jury");
@@ -1553,26 +1347,11 @@
         </section>
         <section class="packs-grid">${cardsHtml}${reservedCardHtml}</section>
       `;
-
-      bindTileImageFallbacks(); bindSearchHitListeners();
-      document.getElementById("global-search").addEventListener("input", (e) => {
-        state.searchQuery = e.target.value;
-        document.getElementById("search-results").innerHTML = buildSearchResultsHtml(state.searchQuery);
-        bindSearchHitListeners();
-      });
-      document.querySelectorAll(".pack-card").forEach(card => card.addEventListener("click", () => {
-        if (card.dataset.cat === "acces-reserve") { openReservedAccess(); return; }
-        state.categorySlug = card.dataset.cat; state.view = "category"; render();
-      }));
+      triggerViewEnter(); bindTileImageFallbacks(); bindSearchHitListeners();
+      document.getElementById("global-search").addEventListener("input", (e) => { state.searchQuery = e.target.value; document.getElementById("search-results").innerHTML = buildSearchResultsHtml(state.searchQuery); bindSearchHitListeners(); });
+      document.querySelectorAll(".pack-card").forEach(card => card.addEventListener("click", () => { if (card.dataset.cat === "acces-reserve") { openReservedAccess(); return; } state.categorySlug = card.dataset.cat; state.view = "category"; render(); }));
       const resumeBtnEl = document.getElementById("resume-last-btn");
-      if (resumeBtnEl && targetResumeMeta) resumeBtnEl.addEventListener("click", async () => {
-        if (lastMod) await openModuleByMeta(lastMod);
-        else {
-          const fallbackCat = cats.find(c => (c.modules || []).some(m => m.id === targetResumeMeta.id));
-          const fallbackMod = fallbackCat ? fallbackCat.modules.find(m => m.id === targetResumeMeta.id) : null;
-          await openModuleByMeta(fallbackMod || targetResumeMeta, fallbackCat ? fallbackCat.nom : "");
-        }
-      });
+      if (resumeBtnEl && targetResumeMeta) resumeBtnEl.addEventListener("click", async () => { if (lastMod) await openModuleByMeta(lastMod); else { const fc = cats.find(c => (c.modules || []).some(m => m.id === targetResumeMeta.id)); await openModuleByMeta((fc ? fc.modules.find(m => m.id === targetResumeMeta.id) : null) || targetResumeMeta, fc ? fc.nom : ""); } });
       document.getElementById("open-challenge-btn").addEventListener("click", startChallenge);
       document.getElementById("open-lexique-btn").addEventListener("click", () => { state.view = "lexique"; render(); });
       document.getElementById("open-agenda-btn").addEventListener("click", () => { state.view = "agenda"; render(); });
@@ -1580,68 +1359,31 @@
 
     function formatProfName(profStr) {
       if (!profStr || typeof profStr !== "string") return "";
-      return profStr.split("·").map(part => {
-        const tokens = part.trim().split(/\s+/).filter(Boolean);
-        return tokens.length <= 1 ? (tokens[0] || "") : `${tokens[0]} ${tokens[1].charAt(0).toUpperCase()}.`;
-      }).filter(Boolean).join(" · ");
+      return profStr.split("·").map(part => { const t = part.trim().split(/\s+/).filter(Boolean); return t.length <= 1 ? (t[0] || "") : `${t[0]} ${t[1].charAt(0).toUpperCase()}.`; }).filter(Boolean).join(" · ");
     }
-
     function renderAgendaItemHtml(item) {
       const typeNorm = (item.type || "").trim().toLowerCase(), modNorm = (item.modalite || "").trim().toLowerCase();
       const isConge = modNorm === "conge" || typeNorm.includes("cong"), isAutonomie = typeNorm.includes("autonomie");
       const hasMilestone = Boolean(item.milestone), isNext = Boolean(item.isNextOrCurrent), isPast = item._timeStatus === "past";
       const hasModif = Boolean(item.modif || item.modifLabel), isAnnule = item.modif === "annule";
       let rowClass = "agenda-item";
-      if (isConge) rowClass += " kind-conge";
-      else if (isAutonomie) rowClass += " kind-autonomie";
-      else if (isNext) rowClass += " is-next";
-      else if (hasMilestone) rowClass += " is-milestone";
-      else if (isPast) rowClass += " is-past";
+      if (isConge) rowClass += " kind-conge"; else if (isAutonomie) rowClass += " kind-autonomie"; else if (isNext) rowClass += " is-next"; else if (hasMilestone) rowClass += " is-milestone"; else if (isPast) rowClass += " is-past";
       if (hasModif) rowClass += " has-modif";
       const modKey = (item.modalite || "").toLowerCase();
-      return `
-        <div class="${rowClass}">
-          <div class="agenda-main"><span class="agenda-date">${item.date}</span><div style="min-width:0;"><div class="agenda-type">${item.type || ""}</div>${item.professeur ? `<div class="agenda-prof">${formatProfName(item.professeur)}</div>` : ""}</div></div>
-          <div class="agenda-meta">
-            ${hasModif ? `<span class="agenda-badge modif-tag ${isAnnule ? "is-annule" : ""}">⚠ ${item.modifLabel || "Attention modif"}</span>` : ""}
-            ${isConge ? `<span class="agenda-badge kind-tag-conge">Congé</span>` : (isAutonomie ? `<span class="agenda-badge kind-tag-autonomie">Autonomie</span>` : "")}
-            ${isNext ? `<span class="agenda-badge status-next">${item._timeStatus === "today" ? "En cours" : "Next one"}</span>` : ""}
-            ${hasMilestone ? `<span class="agenda-badge milestone-tag">★ ${MILESTONE_LABELS[item.milestone] || item.milestone}</span>` : ""}
-            ${MODALITE_LABELS[modKey] || item.modalite ? `<span class="agenda-badge mod-${modKey}">${MODALITE_ICONS[modKey] || ""}<span>${MODALITE_LABELS[modKey] || item.modalite}</span></span>` : ""}
-          </div>
-        </div>
-      `;
+      return `<div class="${rowClass}"><div class="agenda-main"><span class="agenda-date">${item.date}</span><div style="min-width:0;"><div class="agenda-type">${item.type || ""}</div>${item.professeur ? `<div class="agenda-prof">${formatProfName(item.professeur)}</div>` : ""}</div></div><div class="agenda-meta">${hasModif ? `<span class="agenda-badge modif-tag ${isAnnule ? "is-annule" : ""}">⚠ ${item.modifLabel || "Attention modif"}</span>` : ""}${isConge ? `<span class="agenda-badge kind-tag-conge">Congé</span>` : (isAutonomie ? `<span class="agenda-badge kind-tag-autonomie">Autonomie</span>` : "")}${isNext ? `<span class="agenda-badge status-next">${item._timeStatus === "today" ? "En cours" : "Next one"}</span>` : ""}${hasMilestone ? `<span class="agenda-badge milestone-tag">★ ${MILESTONE_LABELS[item.milestone] || item.milestone}</span>` : ""}${MODALITE_LABELS[modKey] || item.modalite ? `<span class="agenda-badge mod-${modKey}">${MODALITE_ICONS[modKey] || ""}<span>${MODALITE_LABELS[modKey] || item.modalite}</span></span>` : ""}</div></div>`;
     }
-
     function renderAgendaPage() {
       hideHoverPopover();
       const allItems = getEnrichedAgenda(), filter = state.agendaFilter || "all";
       const filtered = allItems.filter(it => filter === "upcoming" ? it._timeStatus !== "past" : filter === "past" ? it._timeStatus === "past" : filter === "milestones" ? Boolean(it.milestone) : filter === "modifs" ? Boolean(it.modif || it.modifLabel) : true);
-      const upcomingItems = filtered.filter(it => it._timeStatus !== "past");
-      const pastItems = filtered.filter(it => it._timeStatus === "past").reverse();
-      let sectionsHtml = "";
-      if (filter === "milestones") sectionsHtml = filtered.length === 0 ? `<div class="empty-state">Aucun jalon (milestone) trouvé.</div>` : `<div class="agenda-section"><div class="agenda-section-title">Jalons (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`;
-      else if (filter === "modifs") sectionsHtml = filtered.length === 0 ? `<div class="empty-state">Aucune modification d'agenda signalée.</div>` : `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--warn);">Modifications récentes (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`;
-      else {
-        const upBlock = (filter === "all" || filter === "upcoming") ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--ok);">À venir / En cours (${upcomingItems.length})</div>${upcomingItems.length === 0 ? `<div class="empty-state">Aucune séance à venir.</div>` : `<div class="agenda-list">${upcomingItems.map(renderAgendaItemHtml).join("")}</div>`}</div>` : "";
-        const pastBlock = (filter === "all" || filter === "past") ? `<details class="agenda-past-details" ${filter === "past" ? "open" : ""}><summary class="agenda-past-summary"><span>Séances passées (${pastItems.length})</span><span class="agenda-past-summary-right"><span>Afficher / masquer</span><span class="agenda-past-chevron">▾</span></span></summary><div class="agenda-past-body">${pastItems.length === 0 ? `<div class="empty-state">Aucune séance passée.</div>` : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`}</div></details>` : "";
-        sectionsHtml = `${upBlock}${pastBlock}`;
-      }
-      document.getElementById("app").innerHTML = `
-        <div class="nav-row"><button id="back-home">← Retour à l'accueil</button><span class="pill">Agenda • <strong>${allItems.length}</strong> entrées</span></div>
-        <div class="section-card" style="margin-bottom:1rem;">
-          <h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Agenda de formation</h2>
-          <p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.85rem;">Repères permanents : <span style="color:var(--warn);">ambre</span> = modif · <span style="color:var(--conge-text);">rose</span> = congé · <span style="color:var(--autonomie-text);">turquoise</span> = autonomie · <span style="color:var(--milestone-text);">jaune</span> = milestone · <span style="color:var(--ok);">vert</span> = en cours / next one · <span style="color:#9ab0cf;">bleuté grisé</span> = passé.</p>
-          <div class="agenda-filters">
-            <button class="action-btn ${filter === "all" ? "active" : ""}" data-agf="all">Tout (${allItems.length})</button>
-            <button class="action-btn ${filter === "modifs" ? "active" : ""}" data-agf="modifs">Modifications (${allItems.filter(i => Boolean(i.modif || i.modifLabel)).length})</button>
-            <button class="action-btn ${filter === "upcoming" ? "active" : ""}" data-agf="upcoming">À venir (${allItems.filter(i => i._timeStatus !== "past").length})</button>
-            <button class="action-btn ${filter === "past" ? "active" : ""}" data-agf="past">Passés (${allItems.filter(i => i._timeStatus === "past").length})</button>
-            <button class="action-btn ${filter === "milestones" ? "active" : ""}" data-agf="milestones">Milestones (${allItems.filter(i => Boolean(i.milestone)).length})</button>
-          </div>
-        </div>
-        ${sectionsHtml}
-      `;
+      const upcomingItems = filtered.filter(it => it._timeStatus !== "past"), pastItems = filtered.filter(it => it._timeStatus === "past").reverse();
+      let sectionsHtml = filter === "milestones"
+        ? (filtered.length === 0 ? `<div class="empty-state">Aucun jalon (milestone) trouvé.</div>` : `<div class="agenda-section"><div class="agenda-section-title">Jalons (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`)
+        : filter === "modifs"
+          ? (filtered.length === 0 ? `<div class="empty-state">Aucune modification d'agenda signalée.</div>` : `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--warn);">Modifications récentes (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`)
+          : `${(filter === "all" || filter === "upcoming") ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--ok);">À venir / En cours (${upcomingItems.length})</div>${upcomingItems.length === 0 ? `<div class="empty-state">Aucune séance à venir.</div>` : `<div class="agenda-list">${upcomingItems.map(renderAgendaItemHtml).join("")}</div>`}</div>` : ""}${(filter === "all" || filter === "past") ? `<details class="agenda-past-details" ${filter === "past" ? "open" : ""}><summary class="agenda-past-summary"><span>Séances passées (${pastItems.length})</span><span class="agenda-past-summary-right"><span>Afficher / masquer</span><span class="agenda-past-chevron">▾</span></span></summary><div class="agenda-past-body">${pastItems.length === 0 ? `<div class="empty-state">Aucune séance passée.</div>` : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`}</div></details>` : ""}`;
+      document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button><span class="pill">Agenda • <strong>${allItems.length}</strong> entrées</span></div><div class="section-card" style="margin-bottom:1rem;"><h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Agenda de formation</h2><p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.85rem;">Repères permanents : <span style="color:var(--warn);">ambre</span> = modif · <span style="color:var(--conge-text);">rose</span> = congé · <span style="color:var(--autonomie-text);">turquoise</span> = autonomie · <span style="color:var(--milestone-text);">jaune</span> = milestone · <span style="color:var(--ok);">vert</span> = en cours / next one · <span style="color:#9ab0cf;">bleuté grisé</span> = passé.</p><div class="agenda-filters"><button class="action-btn ${filter === "all" ? "active" : ""}" data-agf="all">Tout (${allItems.length})</button><button class="action-btn ${filter === "modifs" ? "active" : ""}" data-agf="modifs">Modifications (${allItems.filter(i => Boolean(i.modif || i.modifLabel)).length})</button><button class="action-btn ${filter === "upcoming" ? "active" : ""}" data-agf="upcoming">À venir (${allItems.filter(i => i._timeStatus !== "past").length})</button><button class="action-btn ${filter === "past" ? "active" : ""}" data-agf="past">Passés (${allItems.filter(i => i._timeStatus === "past").length})</button><button class="action-btn ${filter === "milestones" ? "active" : ""}" data-agf="milestones">Milestones (${allItems.filter(i => Boolean(i.milestone)).length})</button></div></div>${sectionsHtml}`;
+      triggerViewEnter();
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       document.querySelectorAll("[data-agf]").forEach(btn => btn.addEventListener("click", () => { state.agendaFilter = btn.dataset.agf; render(); }));
     }
@@ -1658,9 +1400,7 @@
         prog.modules[modMeta.id] = mp; prog.lastModule = modMeta;
         if (!prog.seenModules.includes(modMeta.id)) prog.seenModules.push(modMeta.id);
         saveProgress(prog); render(); window.scrollTo({ top: 0, behavior: "instant" });
-      } catch (err) {
-        openModal(`<h3>Erreur de chargement</h3><p style="margin-top:0.5rem;">${err.message}</p>`);
-      }
+      } catch (err) { openModal(`<h3>Erreur de chargement</h3><p style="margin-top:0.5rem;">${err.message}</p>`); }
     }
 
     function isModuleReviewed(m) {
@@ -1672,8 +1412,7 @@
       if (m.ref_slides) return m.ref_slides;
       const cached = state.cache[m.file];
       if (cached && Array.isArray(cached.supports) && cached.supports.length > 0) {
-        const first = cached.supports[0];
-        return typeof first === "string" ? first : (first.titre || "");
+        const first = cached.supports[0]; return typeof first === "string" ? first : (first.titre || "");
       }
       return "";
     }
@@ -1681,24 +1420,36 @@
     function renderCategory() {
       hideHoverPopover();
       const cat = state.manifest.categories.find(c => c.slug === state.categorySlug);
-      const mods = cat.modules || [];
-      const prog = loadProgress();
+      const mods = cat.modules || [], prog = loadProgress();
       const hasCatProgress = mods.some(m => { const mp = getModuleProgress(prog, m.id); return mp.read || mp.fcMastered.length > 0 || mp.quizBest !== null; });
-      const reviewedCount = mods.filter(isModuleReviewed).length;
-      const showFilters = reviewedCount > 0 && mods.length - reviewedCount > 0;
-      const activeFilter = showFilters ? (state.catFilter || "all") : "all";
-      const visibleMods = mods.filter(m => activeFilter === "reviewed" ? isModuleReviewed(m) : activeFilter === "todo" ? !isModuleReviewed(m) : true);
 
-      const filtersHtml = showFilters ? `
+      const reviewedCount = mods.filter(isModuleReviewed).length;
+      const todoCount = mods.filter(m => calcModulePercent(getModuleProgress(prog, m.id)) === 0).length;
+      const inProgressCount = mods.filter(m => { const p = calcModulePercent(getModuleProgress(prog, m.id)); return p > 0 && p < 100; }).length;
+      const masteredCount = mods.filter(m => calcModulePercent(getModuleProgress(prog, m.id)) === 100).length;
+      const activeFilter = state.catFilter || "all";
+
+      const visibleMods = mods.filter(m => {
+        const p = calcModulePercent(getModuleProgress(prog, m.id));
+        if (activeFilter === "todo") return p === 0;
+        if (activeFilter === "inprogress") return p > 0 && p < 100;
+        if (activeFilter === "mastered") return p === 100;
+        if (activeFilter === "reviewed") return isModuleReviewed(m);
+        return true;
+      });
+
+      const filtersHtml = mods.length > 0 ? `
         <div class="cat-filters">
           <button class="action-btn ${activeFilter === "all" ? "active" : ""}" data-catf="all">Tous (${mods.length})</button>
-          <button class="action-btn ${activeFilter === "reviewed" ? "active" : ""}" data-catf="reviewed">R · Relus (${reviewedCount})</button>
-          <button class="action-btn ${activeFilter === "todo" ? "active" : ""}" data-catf="todo">À auditer (${mods.length - reviewedCount})</button>
+          <button class="action-btn ${activeFilter === "todo" ? "active" : ""}" data-catf="todo">À faire (${todoCount})</button>
+          <button class="action-btn ${activeFilter === "inprogress" ? "active" : ""}" data-catf="inprogress">En cours (${inProgressCount})</button>
+          <button class="action-btn ${activeFilter === "mastered" ? "active" : ""}" data-catf="mastered">Maîtrisés (${masteredCount})</button>
+          ${reviewedCount > 0 && reviewedCount < mods.length ? `<button class="action-btn ${activeFilter === "reviewed" ? "active" : ""}" data-catf="reviewed">R · Relus (${reviewedCount})</button>` : ""}
         </div>
       ` : "";
 
       const listHtml = visibleMods.length === 0
-        ? `<div class="empty-state">Aucun module publié dans cette thématique pour le moment.</div>`
+        ? `<div class="empty-state">Aucun module ne correspond à ce filtre.</div>`
         : visibleMods.map(m => {
             const mp = getModuleProgress(prog, m.id), pct = calcModulePercent(mp);
             const isNew = !prog.seenModules.includes(m.id), reviewed = isModuleReviewed(m), refSlides = getModuleRefSlides(m);
@@ -1727,7 +1478,7 @@
           }).join("");
 
       document.getElementById("app").innerHTML = `
-        <div class="nav-row">
+        <div class="nav-row" id="cat-sticky-bar">
           <button id="back-home"><span class="label-desktop">${cat.slug === "ressources" ? "← Retour à l'accueil" : "← Retour aux 6 thématiques"}</span><span class="label-mobile">← Thématiques</span></button>
           <div class="nav-actions">
             ${hasCatProgress ? `<button class="ghost-warn hide-mobile" id="reset-cat-btn">Réinitialiser la thématique</button>` : ""}
@@ -1746,8 +1497,9 @@
         <div class="modules-list">${listHtml}</div>
       `;
 
-      bindTileImageFallbacks();
-      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; state.catFilter = "all"; render(); });
+      triggerViewEnter(); bindTileImageFallbacks();
+      document.getElementById("back-home").addEventListener("click", (e) => { e.stopPropagation(); state.view = "home"; state.catFilter = "all"; render(); });
+      document.getElementById("cat-sticky-bar").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
       document.querySelectorAll("[data-catf]").forEach(btn => btn.addEventListener("click", () => { state.catFilter = btn.dataset.catf; render(); }));
       const resetCatBtn = document.getElementById("reset-cat-btn");
       if (resetCatBtn) resetCatBtn.addEventListener("click", () => confirmResetCategory(cat));
@@ -1763,29 +1515,22 @@
       return src ? { image: src, titre: item.titre || item.title || "Support visuel", legende: item.legende || item.description || item.alt || "", section: item.section || fallbackSection } : null;
     }
     function getModuleVisuals(data) {
-      const d = data || {};
-      const globalVisual = normalizeVisualItem(d.visuel_global || d.visual_global || null, "global");
-      const sectionItems = [];
+      const d = data || {}, globalVisual = normalizeVisualItem(d.visuel_global || d.visual_global || null, "global"), sectionItems = [];
       const pushIfValid = (v, secKey) => { const norm = normalizeVisualItem(v, secKey); if (norm) sectionItems.push(norm); };
       (d.sketchnotes || []).forEach(s => pushIfValid(s, s.section || ""));
       ["tldr", "concepts", "methodologie_et_outils", "exemples_et_cas", "points_de_vigilance", "actions_pratiques"].forEach(key => {
-        const sv = d[`visuel_${key}`] || d.resume?.[`visuel_${key}`];
-        if (sv) pushIfValid(sv, key);
-        const svs = d[`visuels_${key}`] || d.resume?.[`visuels_${key}`];
-        if (Array.isArray(svs)) svs.forEach(v => pushIfValid(v, key));
+        const sv = d[`visuel_${key}`] || d.resume?.[`visuel_${key}`]; if (sv) pushIfValid(sv, key);
+        const svs = d[`visuels_${key}`] || d.resume?.[`visuels_${key}`]; if (Array.isArray(svs)) svs.forEach(v => pushIfValid(v, key));
       });
       (d.visuels || []).forEach(v => pushIfValid(v, v.section || ""));
-      const seen = new Set();
-      const deduped = sectionItems.filter(item => { if (seen.has(item.image)) return false; seen.add(item.image); return true; });
+      const seen = new Set(), deduped = sectionItems.filter(item => { if (seen.has(item.image)) return false; seen.add(item.image); return true; });
       return { globalVisual, sectionVisuals: deduped, totalCount: (globalVisual ? 1 : 0) + deduped.length };
     }
     function renderVisualBoxHtml(vis) {
       const safeTitle = (vis.titre || "Support visuel").replace(/"/g, "&quot;");
       return `<div class="sketchnote-box"><div class="sketchnote-head"><div style="font-weight:600;font-size:0.9rem;">${vis.titre}</div><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div><img class="js-lightbox-img" src="${vis.image}" alt="${safeTitle}" data-title="${safeTitle}" loading="lazy" />${vis.legende ? `<div class="sketchnote-caption">${vis.legende}</div>` : ""}</div>`;
     }
-    function renderVisualsForSection(sectionName) {
-      return getModuleVisuals(state.moduleData).sectionVisuals.filter(s => s.section === sectionName).map(renderVisualBoxHtml).join("");
-    }
+    function renderVisualsForSection(sectionName) { return getModuleVisuals(state.moduleData).sectionVisuals.filter(s => s.section === sectionName).map(renderVisualBoxHtml).join(""); }
     function openLightbox(src, title) {
       openModal(`<div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;"><strong style="min-width:0;overflow-wrap:anywhere;">${title}</strong><button id="close-lightbox-btn" style="flex-shrink:0;">Fermer</button></div><img src="${src}" alt="${title}" />`);
       document.getElementById("close-lightbox-btn").addEventListener("click", () => document.getElementById("modal").classList.remove("open"));
@@ -1812,8 +1557,7 @@
       return `${globalHtml}${gridHtml}`;
     }
     function renderFlashcardsTab() {
-      const cards = state.moduleData.flashcards || [];
-      if (cards.length === 0) return `<div class="empty-state">Aucune flashcard disponible pour ce module.</div>`;
+      const cards = state.moduleData.flashcards || []; if (cards.length === 0) return `<div class="empty-state">Aucune flashcard disponible pour ce module.</div>`;
       const mp = getModuleProgress(loadProgress(), state.moduleMeta.id);
       const ordered = [...cards.filter(c => !mp.fcMastered.includes(c.id)), ...cards.filter(c => mp.fcMastered.includes(c.id))];
       if (state.fcIndex >= ordered.length) state.fcIndex = 0;
@@ -1823,19 +1567,14 @@
         : `<div class="fc-type">Question / Réponse • Carte ${state.fcIndex + 1}/${ordered.length} ${isMastered ? "• Acquis" : "• À revoir"}</div><div class="fc-text">${card.question}</div>${state.fcRevealed ? `<div class="fc-answer">${card.reponse}</div>` : ""}`;
       return `<div class="fc-wrap"><div style="display:flex;justify-content:space-between;font-size:0.85rem;color:var(--text-muted);"><span>Acquises : <strong>${mp.fcMastered.length}/${cards.length}</strong></span><span>Touchez la carte pour retourner</span></div><div class="fc-card" id="fc-card-box">${bodyHtml}</div><div class="fc-controls"><button id="fc-prev">← Précédente</button><button id="fc-toggle">${state.fcRevealed ? "Masquer" : "Réponse"}</button><button class="warn-btn" id="fc-review">À revoir</button><button class="ok-btn" id="fc-master">Acquis ✓</button></div></div>`;
     }
-    function getCurrentModuleShuffledQuiz() {
-      const salt = state.quizAttemptSalt || 0;
-      return (state.moduleData.quiz || []).map((q, qi) => getShuffledQuizQuestion(q, `${state.moduleMeta.id}::${qi}::${salt}`));
-    }
+    function getCurrentModuleShuffledQuiz() { const salt = state.quizAttemptSalt || 0; return (state.moduleData.quiz || []).map((q, qi) => getShuffledQuizQuestion(q, `${state.moduleMeta.id}::${qi}::${salt}`)); }
     function renderQuizTab() {
-      const questions = getCurrentModuleShuffledQuiz();
-      if (questions.length === 0) return `<div class="empty-state">Aucun quiz disponible pour ce module.</div>`;
+      const questions = getCurrentModuleShuffledQuiz(); if (questions.length === 0) return `<div class="empty-state">Aucun quiz disponible pour ce module.</div>`;
       const mp = getModuleProgress(loadProgress(), state.moduleMeta.id);
       const qHtml = questions.map((q, qi) => {
         const chosen = state.quizAnswers[qi], answered = chosen !== undefined;
         return `<div class="quiz-q"><div style="font-weight:700;">${qi + 1}. ${q.question}</div><div class="quiz-options">${q.options.map((opt, oi) => {
-          let cls = "opt-btn";
-          if (answered) { if (oi === q.bonne_reponse) cls += " correct"; else if (oi === chosen) cls += " wrong"; }
+          let cls = "opt-btn"; if (answered) { if (oi === q.bonne_reponse) cls += " correct"; else if (oi === chosen) cls += " wrong"; }
           return `<button class="${cls}" data-qi="${qi}" data-oi="${oi}" ${answered ? "disabled" : ""}>${opt}</button>${answered && (oi === q.bonne_reponse || oi === chosen) ? `<div class="opt-exp">${q.explications[oi] || ""}</div>` : ""}`;
         }).join("")}</div></div>`;
       }).join("");
@@ -1844,8 +1583,7 @@
       return `<div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;margin-bottom:1rem;"><span class="pill">Meilleur score : <strong>${mp.quizBest !== null ? `${mp.quizBest}/${questions.length}` : "—"}</strong></span><button id="quiz-reset">Recommencer</button></div>${qHtml}${allAnswered ? `<div class="section-card" style="text-align:center;border-color:var(--accent);"><h3>Résultat : ${score} / ${questions.length}</h3><p style="color:var(--text-muted);margin-top:0.35rem;">Votre meilleur score est enregistré localement.</p></div>` : ""}`;
     }
     function renderCasTab() {
-      const cas = state.moduleData.etude_de_cas;
-      if (!cas) return `<div class="empty-state">Aucune étude de cas disponible pour ce module.</div>`;
+      const cas = state.moduleData.etude_de_cas; if (!cas) return `<div class="empty-state">Aucune étude de cas disponible pour ce module.</div>`;
       return `<div class="section-card"><h3>Étude de cas : ${cas.titre}</h3><p style="margin-bottom:0.9rem;">${cas.contexte}</p><strong style="display:block;margin-bottom:0.4rem;">Questions de réflexion :</strong><ul style="margin-bottom:1rem;">${(cas.questions || []).map(q => `<li>${q}</li>`).join("")}</ul><details><summary style="cursor:pointer;color:var(--accent);font-weight:600;">Afficher les pistes d'analyse</summary><ul style="margin-top:0.65rem;">${(cas.pistes_analyse || []).map(p => `<li>${p}</li>`).join("")}</ul></details></div>`;
     }
 
@@ -1863,8 +1601,11 @@
       const reviewed = isModuleReviewed(m);
 
       document.getElementById("app").innerHTML = `
-        <div class="nav-row">
-          <button id="back-cat"><span class="label-desktop">← Retour à ${d.categorie.nom}</span><span class="label-mobile">← ${d.categorie.nom.split(" (")[0]}</span></button>
+        <div class="nav-row" id="mod-sticky-bar">
+          <button id="back-cat">
+            <span class="label-desktop">← Retour à ${d.categorie.nom}</span>
+            <span class="label-mobile">← ${d.categorie.nom.split(" (")[0]} <span class="sticky-mod-num">· ${m.numero}</span></span>
+          </button>
           <div class="nav-actions">
             ${state.tab === "cours" && hasOralContent ? `<button class="action-btn ${state.examMode ? "active" : ""}" id="toggle-exam-mode-btn" title="Atténuer les compléments oraux"><span class="label-desktop">🎯 Mode Examen</span><span class="label-mobile">🎯 Examen</span></button>` : ""}
             ${hasModProgress ? `<button class="ghost-warn" id="reset-mod-btn">Recommencer ce module</button>` : ""}
@@ -1895,16 +1636,16 @@
             <button class="action-btn ${state.tab === "visuels" ? "active" : ""}" data-tab="visuels">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
               <span class="label-desktop">Le module en image (${visualsInfo.totalCount})</span>
-              <span class="label-mobile">Images (${visualsInfo.totalCount})</span>
+              <span class="label-mobile">Images</span>
             </button>
           ` : ""}
           <button class="action-btn ${state.tab === "flashcards" ? "active" : ""}" data-tab="flashcards">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>
-            <span>Flashcards (${(d.flashcards || []).length})</span>
+            <span>Flashcards<span class="tab-count"> (${(d.flashcards || []).length})</span></span>
           </button>
           <button class="action-btn ${state.tab === "quiz" ? "active" : ""}" data-tab="quiz">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>Quiz (${(d.quiz || []).length})</span>
+            <span>Quiz<span class="tab-count"> (${(d.quiz || []).length})</span></span>
           </button>
           <button class="action-btn ${state.tab === "cas" ? "active" : ""}" data-tab="cas">
             <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>
@@ -1916,11 +1657,12 @@
         <div class="${state.examMode ? "exam-mode" : ""}">${tabContent}</div>
       `;
 
-      document.getElementById("back-cat").addEventListener("click", () => { state.categorySlug = state.categorySlug || d.categorie.slug; state.view = "category"; render(); });
+      document.getElementById("back-cat").addEventListener("click", (e) => { e.stopPropagation(); state.categorySlug = state.categorySlug || d.categorie.slug; state.view = "category"; render(); });
+      document.getElementById("mod-sticky-bar").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
       const examBtn = document.getElementById("toggle-exam-mode-btn");
-      if (examBtn) examBtn.addEventListener("click", () => { state.examMode = !state.examMode; render(); });
+      if (examBtn) examBtn.addEventListener("click", (e) => { e.stopPropagation(); state.examMode = !state.examMode; render(); });
       const resetModBtn = document.getElementById("reset-mod-btn");
-      if (resetModBtn) resetModBtn.addEventListener("click", () => confirmResetModule(m));
+      if (resetModBtn) resetModBtn.addEventListener("click", (e) => { e.stopPropagation(); confirmResetModule(m); });
       document.querySelectorAll(".tabs .action-btn").forEach(btn => btn.addEventListener("click", () => { state.tab = btn.dataset.tab; render(); }));
 
       if (state.tab === "cours" || state.tab === "visuels") {
@@ -1967,18 +1709,12 @@
     }
 
     async function startChallenge() {
-      hideHoverPopover();
-      await preloadAllModules();
-      const pool = [];
-      state.manifest.categories.flatMap(c => c.modules || []).forEach(m => {
-        const data = state.cache[m.file];
-        if (data) (data.quiz || []).forEach(q => pool.push({ ...q, moduleTitre: `${m.numero} — ${m.titre}` }));
-      });
+      hideHoverPopover(); await preloadAllModules(); const pool = [];
+      state.manifest.categories.flatMap(c => c.modules || []).forEach(m => { const data = state.cache[m.file]; if (data) (data.quiz || []).forEach(q => pool.push({ ...q, moduleTitre: `${m.numero} — ${m.titre}` })); });
       state.challengeSeed = (state.challengeSeed || 0) + 1;
       state.challengePool = pool.sort(() => Math.random() - 0.5).slice(0, 10).map((q, qi) => getShuffledQuizQuestion(q, `challenge::${state.challengeSeed}::${qi}`));
       state.challengeAnswers = {}; state.view = "challenge"; render();
     }
-
     function renderChallenge() {
       hideHoverPopover();
       const pool = state.challengePool, allAnswered = pool.length > 0 && Object.keys(state.challengeAnswers).length === pool.length;
@@ -1991,6 +1727,7 @@
         }).join("")}</div></div>`;
       }).join("");
       document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button><button id="reroll-challenge">Nouveau tirage</button></div><h2 style="margin-bottom:1rem;">Défi Quiz transverse</h2>${qHtml}${allAnswered ? `<div class="section-card" style="text-align:center;border-color:var(--accent);"><h3>Résultat du défi : ${score} / ${pool.length}</h3></div>` : ""}`;
+      triggerViewEnter();
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       document.getElementById("reroll-challenge").addEventListener("click", startChallenge);
       document.querySelectorAll(".opt-btn").forEach(btn => btn.addEventListener("click", () => { state.challengeAnswers[Number(btn.dataset.qi)] = Number(btn.dataset.oi); render(); }));
@@ -2007,10 +1744,8 @@
       }));
       return Array.from(seen.values()).sort((a, b) => a.terme.localeCompare(b.terme, "fr", { sensitivity: "base" }));
     }
-
     async function renderLexiquePage() {
-      hideHoverPopover();
-      await preloadAllModules();
+      hideHoverPopover(); await preloadAllModules();
       const entries = buildAggregatedLexique(), cats = state.manifest?.categories || [];
       const renderLexiqueList = (queryText, catFilter) => {
         const q = (queryText || "").trim().toLowerCase();
@@ -2019,6 +1754,7 @@
         return filtered.map(item => `<div class="section-card" style="margin-bottom:0.65rem;padding:0.9rem 1rem;"><div class="lex-card-head"><strong class="lex-card-term">${item.terme}</strong><span class="mini-tag lex-loc-badge">${item.categorieNom} • ${item.moduleSource}</span></div><p style="font-size:0.9rem;color:var(--text);">${formatPlainConceptBrackets(item.definition)}</p></div>`).join("");
       };
       document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button><span class="pill">Lexique • <strong>${entries.length}</strong> concepts</span></div><div class="section-card" style="margin-bottom:1rem;"><h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Lexique complet</h2><div style="display:flex;flex-wrap:wrap;gap:0.6rem;"><input type="search" id="lexique-search" class="search-input" style="flex:1 1 220px;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme..." value="${state.lexiqueQuery.replace(/"/g, "&quot;")}" /><select id="lexique-cat-filter" style="flex:1 1 180px;background:var(--bg-elev);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;"><option value="all" ${state.lexiqueCat === "all" ? "selected" : ""}>Toutes les thématiques</option>${cats.map(c => `<option value="${c.slug}" ${state.lexiqueCat === c.slug ? "selected" : ""}>${c.nom}</option>`).join("")}</select></div></div><div id="lexique-results">${renderLexiqueList(state.lexiqueQuery, state.lexiqueCat)}</div>`;
+      triggerViewEnter();
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       const searchEl = document.getElementById("lexique-search"), filterEl = document.getElementById("lexique-cat-filter"), resultsEl = document.getElementById("lexique-results");
       const updateLexique = () => { state.lexiqueQuery = searchEl.value; state.lexiqueCat = filterEl.value; resultsEl.innerHTML = renderLexiqueList(state.lexiqueQuery, state.lexiqueCat); };
@@ -2036,10 +1772,8 @@
         else { document.getElementById("reserved-pass-err").style.display = "block"; inputEl.select(); }
       });
     }
-
     function renderReservedPage() {
-      hideHoverPopover();
-      if (!isReservedUnlocked()) { state.view = "home"; render(); return; }
+      hideHoverPopover(); if (!isReservedUnlocked()) { state.view = "home"; render(); return; }
       const cfg = state.manifest?.accesReserve || state.manifest?.acces_reserve || {};
       const sections = Array.isArray(cfg.sections) ? cfg.sections : [], items = Array.isArray(cfg.items) ? cfg.items : [];
       const contentHtml = sections.length > 0
@@ -2048,7 +1782,7 @@
           ? `<div class="modules-list">${items.map((it, idx) => `<div class="section-card" style="margin-bottom:0;"><div style="display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:0.75rem;"><div style="min-width:0;"><div style="font-weight:700;font-size:1rem;">${it.titre || `Document ${idx + 1}`}</div>${it.description ? `<p style="font-size:0.86rem;color:var(--text-muted);margin-top:0.25rem;">${it.description}</p>` : ""}</div>${it.url ? `<a href="${it.url}" target="_blank" rel="noopener noreferrer" class="pill" style="border-color:var(--warn);color:var(--warn);">Ouvrir ↗</a>` : ""}</div></div>`).join("")}</div>`
           : `<div class="empty-state"><h3>Aucun document dans l'accès réservé</h3></div>`;
       document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button><div class="nav-actions"><button class="ghost-warn" id="lock-reserved-btn">Verrouiller l'espace</button><span class="reserved-pill">Session déverrouillée</span></div></div><div style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.25rem;">${renderCategoryIcon("acces-reserve")}<div><h2 style="font-size:1.35rem;">${cfg.titre || "Accès réservé"}</h2><p style="color:var(--text-muted);font-size:0.9rem;">${cfg.description || cfg.sousTitre || ""}</p></div></div>${contentHtml}`;
-      bindTileImageFallbacks();
+      triggerViewEnter(); bindTileImageFallbacks();
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       document.getElementById("lock-reserved-btn").addEventListener("click", () => { setReservedUnlocked(false); state.view = "home"; render(); });
     }
@@ -2061,8 +1795,7 @@
     }
 
     function renderMobileBottomNav() {
-      const nav = document.getElementById("mobile-bottom-nav");
-      if (!nav || !state.manifest) return;
+      const nav = document.getElementById("mobile-bottom-nav"); if (!nav || !state.manifest) return;
       const isHome = ["home", "category", "module", "reserved"].includes(state.view);
       const hasAnyMod = (state.manifest.categories || []).some(c => (c.modules || []).length > 0);
       nav.innerHTML = `
@@ -2081,8 +1814,7 @@
 
     function render() {
       document.body.className = `view-${state.view}`;
-      renderTopStats();
-      renderMobileBottomNav();
+      renderTopStats(); renderMobileBottomNav();
       if (state.view === "home") renderHome();
       else if (state.view === "category") renderCategory();
       else if (state.view === "module") renderModule();
@@ -2101,8 +1833,7 @@
         document.title = `${appTitle} — ${appSubTitle}`;
         if (document.getElementById("brand-title")) document.getElementById("brand-title").textContent = appTitle;
         if (document.getElementById("brand-sub")) document.getElementById("brand-sub").textContent = appSubTitle;
-        await preloadAllModules();
-        render();
+        await preloadAllModules(); render();
       } catch (err) {
         document.getElementById("app").innerHTML = `<div class="empty-state"><h3>Erreur d'initialisation</h3><p style="margin-top:0.5rem;">${err.message}</p></div>`;
       }
