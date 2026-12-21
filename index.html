@@ -161,7 +161,24 @@
     .brand-title { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
     .brand-sub { font-size: 0.78rem; color: var(--text-muted); }
 
-    .stats-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.55rem; font-size: 0.8rem; min-width: 0; }
+    .stats-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; font-size: 0.84rem; min-width: 0; }
+    .status-item {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.38rem;
+      color: var(--text-muted);
+      white-space: nowrap;
+    }
+    .status-item svg { flex-shrink: 0; opacity: 0.9; }
+    .status-item strong { color: var(--text); font-weight: 600; }
+    .status-item.rank { color: var(--accent); font-weight: 600; }
+    .status-item.rank strong { color: var(--accent); }
+    .status-sep {
+      width: 1px;
+      height: 14px;
+      background: var(--border);
+      flex-shrink: 0;
+    }
     .pill {
       background: var(--bg-card);
       border: 1px solid var(--border);
@@ -175,7 +192,9 @@
     }
     .pill strong { color: var(--text); font-weight: 600; }
     .pill.rank { border-color: rgba(56, 189, 248, 0.4); color: var(--accent); background: var(--accent-soft); }
-    .pill.new-badge { border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); background: var(--new-icon-soft); font-weight: 600; }
+    .pill.new-badge { border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); background: var(--new-icon-soft); font-weight: 600; font-size: 0.8rem; }
+
+    .mobile-bottom-nav { display: none; }
 
     .hero { text-align: center; padding: 1rem 0.25rem 1.6rem; }
     .hero h1 { font-size: clamp(1.45rem, 3vw, 2.1rem); font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.45rem; }
@@ -685,17 +704,20 @@
       .packs-grid { grid-template-columns: 1fr; }
       .pack-card[data-cat="ressources"] { grid-column: auto; }
       .pack-card[data-cat="acces-reserve"] { grid-column: auto; }
-      .container { padding: 0.65rem 0.75rem 2.5rem; }
+      .container { padding: 0.65rem 0.75rem calc(5.4rem + env(safe-area-inset-bottom, 0px)); }
       header.topbar {
         position: relative;
-        padding: 0.7rem 0.85rem;
-        gap: 0.55rem;
-        margin-bottom: 0.9rem;
+        padding: 0.72rem 0.85rem 0.65rem;
+        gap: 0.6rem;
+        margin-bottom: 0.75rem;
       }
       header.topbar .brand {
         width: 100%;
-        padding-right: 4.4rem;
         gap: 0.6rem;
+      }
+      header.topbar .brand > div {
+        min-width: 0;
+        flex: 1;
       }
       header.topbar .pack-icon-img,
       header.topbar .brand-logo {
@@ -703,30 +725,91 @@
         height: 40px;
         border-radius: 10px;
       }
-      header.topbar .brand-title { font-size: 0.98rem; line-height: 1.2; }
-      header.topbar .brand-sub { font-size: 0.74rem; line-height: 1.25; }
+      header.topbar .brand-title {
+        font-size: 0.98rem;
+        line-height: 1.2;
+        padding-right: 4.1rem;
+      }
+      header.topbar .brand-sub {
+        font-size: 0.72rem;
+        line-height: 1.25;
+        white-space: nowrap;
+        overflow: hidden;
+        text-overflow: ellipsis;
+      }
       header.topbar .stats-bar {
         width: 100%;
-        gap: 0.4rem;
-        font-size: 0.75rem;
+        justify-content: space-between;
+        gap: 0.5rem;
+        padding-top: 0.55rem;
+        border-top: 1px solid var(--border);
+        font-size: 0.8rem;
       }
-      header.topbar .pill {
-        padding: 0.22rem 0.6rem;
-        gap: 0.3rem;
-        white-space: nowrap;
-      }
+      header.topbar .status-sep { display: none; }
       header.topbar .pill.new-badge {
         position: absolute;
-        top: 0.7rem;
+        top: 0.68rem;
         right: 0.75rem;
-        padding: 0.2rem 0.55rem;
-        font-size: 0.74rem;
+        padding: 0.18rem 0.52rem;
+        font-size: 0.73rem;
       }
       .hide-mobile { display: none; }
-      .hero { padding: 0.45rem 0.2rem 1.15rem; }
-      .hero h1 { margin-bottom: 0.35rem; }
-      .hero p { margin-bottom: 0.85rem; font-size: 0.88rem; }
-      .search-box { margin-bottom: 0.85rem; }
+      .hero { padding: 0.25rem 0.15rem 0.85rem; }
+      .hero h1 { font-size: 1.25rem; margin-bottom: 0.55rem; }
+      .hero p { display: none; }
+      .search-box { margin-bottom: 0.2rem; }
+      .search-input { padding: 0.58rem 1rem; font-size: 0.88rem; }
+      .hero-actions { display: none; }
+
+      .mobile-bottom-nav {
+        position: fixed;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        z-index: 90;
+        display: grid;
+        grid-template-columns: repeat(5, minmax(0, 1fr));
+        align-items: center;
+        background: rgba(23, 26, 35, 0.96);
+        backdrop-filter: blur(12px);
+        -webkit-backdrop-filter: blur(12px);
+        border-top: 1px solid var(--border);
+        padding: 0.42rem 0.25rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
+        gap: 0.15rem;
+      }
+      .mbn-btn {
+        border: none;
+        background: none;
+        border-radius: 10px;
+        padding: 0.3rem 0.15rem;
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        gap: 0.2rem;
+        font-size: 0.68rem;
+        font-weight: 500;
+        color: var(--text-muted);
+        line-height: 1.1;
+      }
+      .mbn-btn:hover { background: transparent; border-color: transparent; }
+      .mbn-btn.active { color: var(--accent); font-weight: 700; }
+      .mbn-btn.mbn-primary {
+        color: var(--accent);
+        font-weight: 700;
+      }
+      .mbn-primary-circle {
+        width: 34px;
+        height: 34px;
+        border-radius: 999px;
+        background: var(--accent);
+        color: #09111a;
+        display: grid;
+        place-items: center;
+        margin-top: -0.35rem;
+        box-shadow: 0 4px 12px rgba(56, 189, 248, 0.35);
+      }
+      .mbn-btn:disabled { opacity: 0.45; }
       .section-card, .quiz-q, .pack-card, .module-row, .agenda-item { padding: 0.9rem; }
       .fc-card { padding: 1.5rem 1rem; }
       .fc-controls button { flex: 1 1 44%; }
@@ -792,6 +875,8 @@
       </details>
     </footer>
   </div>
+
+  <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Navigation mobile"></nav>
 
   <div class="modal-backdrop" id="modal">
     <div class="modal-box" id="modal-content"></div>
@@ -1136,6 +1221,21 @@
       return "Explorateur";
     }
 
+    function getRankIcon(globalPct) {
+      if (globalPct >= 85) {
+        return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="8" r="6"/><path d="M15.477 12.89L17 22l-5-3-5 3 1.523-9.11"/></svg>`;
+      }
+      if (globalPct >= 55) {
+        return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 15s1-1 4-1 5 2 8 2 4-1 4-1V3s-1 1-4 1-5-2-8-2-4 1-4 1z"/><line x1="4" y1="22" x2="4" y2="15"/></svg>`;
+      }
+      if (globalPct >= 25) {
+        return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>`;
+      }
+      return `<svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>`;
+    }
+
+    const MASTERY_ICON = `<svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>`;
+
     function renderTopStats() {
       const prog = loadProgress();
       const allMods = state.manifest
@@ -1150,9 +1250,10 @@
       const unseenCount = allMods.filter(m => !prog.seenModules.includes(m.id)).length;
       const rank = getRank(totalPct);
       document.getElementById("stats-bar").innerHTML = `
-        <span class="pill rank"><span class="hide-mobile">Posture : </span><strong>${rank}</strong></span>
-        <span class="pill">Maîtrise : <strong>${totalPct}%</strong></span>
-        ${unseenCount > 0 ? `<span class="pill new-badge">${NEW_BADGE_ICON}<strong>+${unseenCount}</strong></span>` : ""}
+        <span class="status-item rank" title="Posture actuelle">${getRankIcon(totalPct)}<strong>${rank}</strong></span>
+        <span class="status-sep" aria-hidden="true"></span>
+        <span class="status-item">${MASTERY_ICON}<span>Maîtrise : <strong>${totalPct}%</strong></span></span>
+        ${unseenCount > 0 ? `<span class="pill new-badge" title="${unseenCount} nouveaux modules">${NEW_BADGE_ICON}<strong>+${unseenCount}</strong></span>` : ""}
       `;
     }
 
@@ -1430,10 +1531,10 @@
 
       document.getElementById("app").innerHTML = `
         <section class="hero">
-          <h1>Que voulez-vous réviser aujourd'hui ?</h1>
+          <h1>Que voulez-vous réviser<span class="hide-mobile"> aujourd'hui</span> ?</h1>
           <p>${state.manifest?.descriptionAccueil || "Choisissez l'une des 6 thématiques ou recherchez un concept clé."}</p>
           <div class="search-box">
-            <input type="search" id="global-search" class="search-input" placeholder="Rechercher un module ou un concept (ex. WBS, Scrum, Divergence...)" value="${state.searchQuery.replace(/"/g, "&quot;")}" />
+            <input type="search" id="global-search" class="search-input" placeholder="Rechercher un module, un concept..." value="${state.searchQuery.replace(/"/g, "&quot;")}" />
           </div>
           <div class="search-results" id="search-results">${buildSearchResultsHtml(state.searchQuery)}</div>
           <div class="hero-actions">
@@ -2506,8 +2607,63 @@
       });
     }
 
+    async function resumeLastOrFirst() {
+      const prog = loadProgress();
+      const cats = state.manifest?.categories || [];
+      if (prog.lastModule) {
+        await openModuleByMeta(prog.lastModule);
+        return;
+      }
+      const firstAvailable = cats.flatMap(c => (c.modules || []).map(m => ({ m, catNom: c.nom })))[0];
+      if (firstAvailable) {
+        await openModuleByMeta(firstAvailable.m, firstAvailable.catNom);
+      }
+    }
+
+    function renderMobileBottomNav() {
+      const nav = document.getElementById("mobile-bottom-nav");
+      if (!nav || !state.manifest) return;
+      const isHome = state.view === "home" || state.view === "category" || state.view === "module" || state.view === "reserved";
+      const isQuiz = state.view === "challenge";
+      const isLexique = state.view === "lexique";
+      const isAgenda = state.view === "agenda";
+      const hasAnyMod = (state.manifest.categories || []).some(c => (c.modules || []).length > 0);
+
+      nav.innerHTML = `
+        <button class="mbn-btn ${isHome ? "active" : ""}" id="mbn-home" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"/><polyline points="9 22 9 12 15 12 15 22"/></svg>
+          <span>Accueil</span>
+        </button>
+        <button class="mbn-btn ${isQuiz ? "active" : ""}" id="mbn-quiz" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
+          <span>Quiz</span>
+        </button>
+        <button class="mbn-btn mbn-primary" id="mbn-resume" type="button" ${hasAnyMod ? "" : "disabled"}>
+          <span class="mbn-primary-circle" aria-hidden="true">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><polygon points="7 4 20 12 7 20 7 4"/></svg>
+          </span>
+          <span>Continuer</span>
+        </button>
+        <button class="mbn-btn ${isLexique ? "active" : ""}" id="mbn-lexique" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/></svg>
+          <span>Lexique</span>
+        </button>
+        <button class="mbn-btn ${isAgenda ? "active" : ""}" id="mbn-agenda" type="button">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          <span>Agenda</span>
+        </button>
+      `;
+
+      document.getElementById("mbn-home").addEventListener("click", () => { state.view = "home"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      document.getElementById("mbn-quiz").addEventListener("click", () => { startChallenge(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      document.getElementById("mbn-resume").addEventListener("click", () => { resumeLastOrFirst(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      document.getElementById("mbn-lexique").addEventListener("click", () => { state.view = "lexique"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      document.getElementById("mbn-agenda").addEventListener("click", () => { state.view = "agenda"; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+    }
+
     function render() {
       renderTopStats();
+      renderMobileBottomNav();
       if (state.view === "home") renderHome();
       else if (state.view === "category") renderCategory();
       else if (state.view === "module") renderModule();
