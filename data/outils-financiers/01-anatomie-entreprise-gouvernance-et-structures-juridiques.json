@@ -1,0 +1,289 @@
+{
+  "id": "fin-01",
+  "numero": "01",
+  "titre": "Anatomie de l'entreprise, gouvernance et structures juridiques",
+  "categorie": {
+    "id": "finance-budget",
+    "nom": "Finance & Budget",
+    "slug": "outils-financiers"
+  },
+  "resume": {
+    "tldr": [
+      "La finance est indissociable de la gestion de projet : tout projet de transformation (ERP, agrandissement, nouvelle ligne de production) doit être financé et intégré dans les comptes ; la lecture du [[Bilan]] et du [[Compte de résultat]] permet d'identifier les dérives invisibles (l'effet « fuite de robinet ») avant qu'elles ne deviennent critiques.",
+      "Gouvernance et séparation des rôles : l'[[Actionnaire]] apporte le financement, assume le risque et valide les orientations stratégiques (comme un copropriétaire), tandis que la [[Direction générale]] reçoit un mandat pour piloter l'opérationnel, définir la stratégie et représenter la structure (comme un syndic), en assumant le rôle de premier fusible.",
+      "Le choix de la structure juridique reflète la finalité et le niveau de risque : qu'il s'agisse d'une [[Société anonyme (SA)]], d'une [[Société à responsabilité limitée (SRL)]], d'une [[Société coopérative]], d'une [[ASBL (Association sans but lucratif)|ASBL]], d'un [[Indépendant en personne physique]] ou d'un [[Holding]], chaque forme implique des règles distinctes de capital, de responsabilité patrimoniale, de TVA et de gouvernance."
+    ],
+    "concepts": [
+      {
+        "terme": "Bilan",
+        "definition": "Document comptable photographiant le patrimoine de la structure à un instant T, indispensable pour évaluer sa santé financière et sa solvabilité."
+      },
+      {
+        "terme": "Compte de résultat",
+        "definition": "Document comptable synthétisant les produits et les charges sur une période donnée afin de mesurer la rentabilité et détecter les petites dérives cumulatives."
+      },
+      {
+        "terme": "Business plan",
+        "definition": "Document prévisionnel (plan financier) déposé notamment chez le notaire lors de la création d'une société, engageant la responsabilité des fondateurs durant les trois premières années."
+      },
+      {
+        "terme": "Actionnaire",
+        "definition": "Propriétaire d'une ou plusieurs parts sociales (unique ou multiple). Il finance l'activité en continu, analyse son fonctionnement et assume une prise de risque rémunérée par des [[Dividende|dividendes]]."
+      },
+      {
+        "terme": "Dividende",
+        "definition": "Rémunération perçue par l'[[Actionnaire]] en contrepartie de son apport financier et de sa prise de risque."
+      },
+      {
+        "terme": "Flux de trésorerie",
+        "definition": "Mouvements d'argent entrant et sortant permettant de financer le fonctionnement quotidien (stocks, salaires, factures) et la croissance, au-delà des seuls investissements matériels."
+      },
+      {
+        "terme": "Direction générale",
+        "definition": "Organe exécutif mandaté par les propriétaires pour définir et mettre en œuvre la stratégie, gérer les ressources humaines, représenter l'organisation (réseautage) et porter la responsabilité légale."
+      },
+      {
+        "terme": "Âme technique",
+        "definition": "Vision métier, expertise produit et impulsion culturelle incarnées par un fondateur ou un dirigeant charismatique, difficilement remplaçables par un gestionnaire purement financier."
+      },
+      {
+        "terme": "Société anonyme (SA)",
+        "definition": "Forme juridique à but lucratif exigeant un capital minimum d'environ 62 000 € (sans obligation d'être cotée en bourse), permettant l'anonymat des petits actionnaires sous un certain seuil."
+      },
+      {
+        "terme": "Société à responsabilité limitée (SRL)",
+        "definition": "Forme juridique à but lucratif sans capital minimum légal depuis la réforme du Code des sociétés (ex-SPRL à 18 500 €), mais soumise à un [[Business plan|plan financier]] solide et à la séparation des patrimoines."
+      },
+      {
+        "terme": "Société coopérative",
+        "definition": "Structure à but lucratif dont les propriétaires sont des coopérateurs impliqués activement dans l'activité ou l'intérêt collectif de l'organisation."
+      },
+      {
+        "terme": "ASBL (Association sans but lucratif)",
+        "definition": "Structure dotée d'une personnalité juridique dédiée à un projet sociétal, sportif, culturel ou de soin, sans distribution de bénéfices aux membres (les excédents sont réinvestis dans le projet)."
+      },
+      {
+        "terme": "Indépendant en personne physique",
+        "definition": "Entrepreneur exerçant en son nom propre, sans séparation juridique entre son patrimoine privé et son patrimoine professionnel."
+      },
+      {
+        "terme": "Holding",
+        "definition": "Société mère détenant des participations dans d'autres sociétés (filiales), utilisée pour la transmission d'entreprise, la séparation d'actifs (immobilier, machines, commercial) ou le rachat de concurrents."
+      },
+      {
+        "terme": "Entreprise à finalité sociale / participative",
+        "definition": "Modèle hybride combinant impératif de rentabilité et mission sociale (ex. réinsertion), où la gouvernance peut reposer sur le principe « un travailleur = une voix » en assemblée générale."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Les fonctions vitales de l'entreprise : quelle que soit sa taille (du plombier indépendant au groupe international), toute organisation repose sur des fonctions vitales comparables à l'anatomie dans le monde animal.",
+      "L'actionnariat (financement et contrôle) : l'argent est un outil de production au même titre qu'un camion ou une machine. L'[[Actionnaire]] finance le démarrage et la croissance (parts sociales, crédits, [[Flux de trésorerie]]) et contrôle les comptes en assemblée générale. Tout salarié disposant d'une épargne-pension investie en actions est d'ailleurs un petit actionnaire.",
+      "La [[Direction générale]] (pilotage et représentation) — analogie de la copropriété : les actionnaires sont les copropriétaires et le dirigeant est le syndic. Il gère le quotidien (ex. dépannage de chaudière) sans consulter l'assemblée, mais soumet les choix structurels/stratégiques (ex. réfection de toiture, rachat d'un concurrent) au vote. Il définit la stratégie, vérifie sa mise en œuvre, incarne l'exemplarité (qualité, sécurité), prend du recul (« payé pour penser, pas uniquement pour faire ») et assure le réseautage (Chambres de commerce, Cercle de Wallonie, Cercle de Lorraine, Rotary, Lions, Kiwanis). Responsable devant la loi et les actionnaires, il est le « premier fusible » en cas de divergence.",
+      "Comparatif — [[Société anonyme (SA)]] : finalité lucrative, capital de départ minimum ~62 000 €, patrimoine séparé (personne morale), petits actionnaires anonymes sous un certain seuil, sans obligation d'être cotée en bourse.",
+      "Comparatif — [[Société à responsabilité limitée (SRL)]] : finalité lucrative, aucun capital minimum légal, patrimoine séparé mais responsabilité des fondateurs engagée pendant 3 ans sur le [[Business plan|plan financier]]. Adaptée aux activités de services (« jus de cerveau ») comme aux métiers techniques si la mise de départ est suffisante.",
+      "Comparatif — [[Société coopérative]] : finalité lucrative et collective, capital variable selon les parts, patrimoine séparé. Les actionnaires sont des coopérateurs qui mettent les mains dans le cambouis ou partagent un intérêt commun.",
+      "Comparatif — [[ASBL (Association sans but lucratif)|ASBL]] : finalité non lucrative (projet sociétal), aucun capital de départ, personnalité juridique (assurances, contrats). Peut recourir légalement au bénévolat et aux subsides, est généralement considérée comme client final pour la TVA (paie la TVA sans la récupérer) et réinvestit obligatoirement ses excédents.",
+      "Comparatif — [[Indépendant en personne physique]] : finalité lucrative, aucun capital de départ, mais confusion entre patrimoine privé et professionnel (risque direct sur les biens personnels). Peut engager du personnel (mêmes obligations sociales), dispose de moins d'outils d'optimisation fiscale et sa transmission est plus complexe.",
+      "Comparatif — [[Holding]] : finalité lucrative et patrimoniale, capital variable. Société mère détenant des filiales, permettant de scinder immobilier, machines et activité commerciale pour une transmission douce ou des rachats stratégiques.",
+      "Évolution de la structure dans le temps : un projet peut évoluer au fil de sa maturité (ex. démarrer en indépendant complémentaire ou en [[ASBL (Association sans but lucratif)|ASBL]] pour tester et équilibrer les comptes, puis muter vers une [[Société à responsabilité limitée (SRL)|SRL]]). Le chemin inverse est plus complexe, et lors du passage d'une ASBL vers une société commerciale, les bénéfices accumulés ne peuvent pas être récupérés à titre privé (ils restent affectés au projet ou réinvestis en matériel)."
+    ],
+    "exemples_et_cas": [
+      "L'effet « fuite de robinet » : dans la gestion d'un commerce, une petite dérive quotidienne semble anodine, mais cumulée sur un an dans le [[Compte de résultat]], elle révèle un impact financier majeur.",
+      "L'[[Âme technique]] vs la gestion professionnelle : les fondateurs d'Apple et de Microsoft ont su confier la direction opérationnelle (« rôle du syndic ») à des gestionnaires professionnels tout en conservant la présidence pour préserver la vision. De même, Elon Musk (industrialisation réduisant de 30 % le nombre de pièces chez Tesla), Fabien Pinckaers (choix de l'endettement personnel pour développer Odoo tout en gardant le contrôle) ou la famille Ozawa (équilibre délicat entre vision produit du fondateur et exigences financières d'un fonds de pension).",
+      "Le parachute doré nuancé : l'exemple de Carlos Tavares (ex-Stellantis) illustre qu'un parachute doré n'est pas systématiquement activé en cas de forte divergence de vue avec les [[Actionnaire|actionnaires]].",
+      "Coopératives concrètes : coopératives agricoles (achat mutualisé d'une moissonneuse-batteuse avec semis décalés, moulin collectif), Crelan (banque coopérative où le client peut devenir coopérateur et siéger en AG), Intermarché (alignement d'intérêts entre producteurs, base logistique de Villers-le-Bouillet et magasins) et coopératives viticoles wallonnes.",
+      "Cas d'usage d'une [[ASBL (Association sans but lucratif)|ASBL]] : création d'une école de devoirs dans un quartier difficile (protection juridique, assurance, recrutement légal de bénévoles, récupération d'ordinateurs déclassés, demande de subsides communaux), clubs sportifs (foot, basket) et hôpitaux (structurellement déficitaires car tenus de soigner toutes les pathologies, contrairement à une clinique privée de chirurgie esthétique en [[Société anonyme (SA)|SA]]).",
+      "[[Holding]] et diversification : D'Ieteren en Belgique, passé de l'usine automobile de Forest et de l'importation à un holding investissant dans des activités variées (Carglass, Yamaha, startups) pour se désengager progressivement de la distribution automobile ; référence également à la bande dessinée Largo Winch.",
+      "[[Entreprise à finalité sociale / participative]] : le Groupe Terre (réinsertion sociale), où chaque travailleur reçoit une formation à la gestion participative et dispose d'une voix en assemblée générale."
+    ],
+    "points_de_vigilance": [
+      "Le piège du « capital à 0 € » en [[Société à responsabilité limitée (SRL)|SRL]] : l'absence de capital minimum légal ne signifie pas qu'une entreprise peut démarrer sans argent. Si le [[Business plan|plan financier]] déposé chez le notaire s'avère insuffisant pour financer l'activité, les fondateurs restent solidairement responsables pendant 3 ans.",
+      "Le bénévolat en société commerciale : faire travailler des bénévoles dans une entreprise commerciale ([[Société anonyme (SA)|SA]], [[Société à responsabilité limitée (SRL)|SRL]]) est illégal et requalifié en travail au noir par le fisc ; seul le statut d'[[ASBL (Association sans but lucratif)|ASBL]] permet d'encadrer légalement des bénévoles.",
+      "Le coût caché de la TVA en [[ASBL (Association sans but lucratif)|ASBL]] : étant généralement considérée comme client final, une ASBL achète un ordinateur 1 210 € TTC là où une société commerciale qui récupère la TVA ne supporte que 1 000 € HTVA.",
+      "Les dérives associatives et entre associés : le choix des associés est critique (un associé minoritaire peut bloquer ou nuire au fonctionnement, et la charge de travail est rarement répartie à 50/50). Côté ASBL, attention aux structures détournées de leur objet initial pour capter des subsides.",
+      "Confondre posture d'employé et posture de cadre : un cadre ou chef de projet n'a jamais tous les moyens d'office ; son rôle n'est pas de se plaindre du manque de ressources, mais de construire l'argumentaire financier pour trouver les moyens de faire aboutir son projet."
+    ],
+    "actions_pratiques": [
+      "Dépasser le « Yakafaucon » : avant de proposer une démarche qualité, un nouvel outil ou une transformation, chiffrer son coût et vérifier sa capacité d'intégration dans les comptes de l'organisation.",
+      "Adapter son approche au type de structure : lors d'une recherche d'emploi ou d'une mission de gestion de projet, identifier le statut juridique ([[Société anonyme (SA)|SA]], [[Société à responsabilité limitée (SRL)|SRL]], [[Société coopérative|coopérative]], [[ASBL (Association sans but lucratif)|ASBL]], [[Holding|holding]]) pour comprendre la culture de décision, les contraintes de financement et les attentes de la direction.",
+      "Préparer la suite du module : maîtriser ces bases de gouvernance et de structures afin d'aborder sereinement la lecture détaillée du [[Bilan]], du [[Compte de résultat]] et l'ébauche d'un [[Business plan]] / tableau de bord financier."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sketchnote-01-1",
+      "titre": "Gouvernance & Anatomie de l'entreprise",
+      "image": "assets/images/outils-financiers/01-sketchnote-1.webp",
+      "legende": "Rôles comparés de l'actionnariat et de la direction générale, illustrés par l'analogie de la copropriété et du syndic.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Actionnaire",
+        "Dividende",
+        "Direction générale",
+        "Âme technique",
+        "Flux de trésorerie"
+      ]
+    },
+    {
+      "id": "sketchnote-01-2",
+      "titre": "Les structures juridiques en Belgique",
+      "image": "assets/images/outils-financiers/01-sketchnote-2.webp",
+      "legende": "Panorama comparatif des 6 principales formes d'entreprises (SA, SRL, Coopérative, ASBL, Personne physique, Holding).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Société anonyme (SA)",
+        "Société à responsabilité limitée (SRL)",
+        "Société coopérative",
+        "ASBL (Association sans but lucratif)",
+        "Indépendant en personne physique",
+        "Holding",
+        "Business plan"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "fc-fin-01-01",
+      "type": "qa",
+      "question": "Quelle est la différence fondamentale entre un bilan et un compte de résultat ?",
+      "reponse": "Le bilan est une photographie du patrimoine de l'entreprise à un instant T (santé financière et solvabilité), tandis que le compte de résultat synthétise les produits et charges sur une période donnée pour mesurer la rentabilité et repérer les dérives cumulatives."
+    },
+    {
+      "id": "fc-fin-01-02",
+      "type": "cloze",
+      "texte": "Dans l'analogie de la copropriété, les actionnaires jouent le rôle des ==copropriétaires== et la direction générale joue le rôle du ==syndic==."
+    },
+    {
+      "id": "fc-fin-01-03",
+      "type": "qa",
+      "question": "Pourquoi qualifie-t-on la direction générale de « premier fusible » ?",
+      "reponse": "Parce qu'elle est mandatée par les actionnaires pour piloter l'opérationnel et porte la responsabilité légale : en cas de forte divergence stratégique ou d'échec majeur, c'est elle qui est remerciée en premier."
+    },
+    {
+      "id": "fc-fin-01-04",
+      "type": "cloze",
+      "texte": "En Belgique, une Société anonyme (SA) exige un capital de départ minimum d'environ ==62 000 €==, mais n'a pas l'obligation d'être cotée en bourse."
+    },
+    {
+      "id": "fc-fin-01-05",
+      "type": "qa",
+      "question": "Quel est le piège du « capital à 0 € » lors de la création d'une SRL en Belgique ?",
+      "reponse": "Même sans capital minimum légal, les fondateurs doivent déposer un plan financier solide chez le notaire : s'il s'avère insuffisant pour financer l'activité, ils restent solidairement responsables pendant 3 ans."
+    },
+    {
+      "id": "fc-fin-01-06",
+      "type": "qa",
+      "question": "Quel est le risque patrimonial majeur du statut d'indépendant en personne physique ?",
+      "reponse": "Il n'y a aucune séparation juridique entre le patrimoine privé et le patrimoine professionnel : en cas de difficultés financières, les biens personnels de l'entrepreneur sont directement exposés."
+    },
+    {
+      "id": "fc-fin-01-07",
+      "type": "cloze",
+      "texte": "Une ASBL est généralement considérée comme ==client final== pour la TVA : elle achète un ordinateur 1 210 € TTC là où une société commerciale qui récupère la TVA ne supporte que ==1 000 € HTVA==."
+    },
+    {
+      "id": "fc-fin-01-08",
+      "type": "qa",
+      "question": "Pourquoi une société commerciale (SA ou SRL) ne peut-elle pas recourir à des bénévoles ?",
+      "reponse": "Faire travailler des bénévoles dans une entreprise à but lucratif est illégal et requalifié en travail au noir par le fisc ; seul le statut d'ASBL permet d'encadrer légalement du bénévolat."
+    },
+    {
+      "id": "fc-fin-01-09",
+      "type": "qa",
+      "question": "Quelles sont les trois grandes utilisations d'un holding ?",
+      "reponse": "La transmission douce d'entreprise, la séparation d'actifs (immobilier, machines, activité commerciale) dans différentes filiales, et le rachat stratégique ou la diversification (ex. D'Ieteren)."
+    },
+    {
+      "id": "fc-fin-01-10",
+      "type": "cloze",
+      "texte": "L'==âme technique== désigne la vision métier, l'expertise produit et l'impulsion culturelle incarnées par un fondateur, difficilement remplaçables par un gestionnaire purement financier."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-fin-01-01",
+      "question": "Dans l'analogie de la copropriété utilisée pour expliquer la gouvernance d'entreprise, quelle décision relève du vote des actionnaires plutôt que de la seule direction générale ?",
+      "options": [
+        "Le rachat d'un concurrent ou un investissement structurel majeur",
+        "Le dépannage urgent d'une panne opérationnelle quotidienne",
+        "L'organisation du planning hebdomadaire des équipes",
+        "La représentation de l'entreprise lors d'un événement de réseautage"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : comme les copropriétaires votent le remplacement de la toiture, les actionnaires valident les décisions structurelles et stratégiques majeures.",
+        "Incorrect : la gestion des urgences quotidiennes (comme dépanner une chaudière) relève du mandat opérationnel de la direction générale (le syndic).",
+        "Incorrect : le pilotage opérationnel et la gestion courante des ressources humaines relèvent de la direction générale.",
+        "Incorrect : le réseautage (Chambres de commerce, cercles, clubs) fait partie des missions de représentation de la direction générale."
+      ]
+    },
+    {
+      "id": "q-fin-01-02",
+      "question": "Trois associés lancent une SRL en Belgique avec un capital symbolique très faible et un plan financier bâclé. La société fait faillite 18 mois plus tard par manque de trésorerie. Quelle est la conséquence juridique ?",
+      "options": [
+        "Les fondateurs ne risquent rien car la SRL sépare toujours totalement les patrimoines",
+        "Les fondateurs voient leur responsabilité solidaire engagée car le plan financier était insuffisant durant les 3 premières années",
+        "La société est automatiquement convertie en ASBL pour éponger les dettes",
+        "Seul le notaire est responsable de la viabilité financière du projet"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Incorrect : la séparation des patrimoines ne protège pas les fondateurs si le plan financier initial est manifestement insuffisant.",
+        "Exact : l'absence de capital minimum légal en SRL est contrebalancée par la responsabilité solidaire des fondateurs pendant 3 ans sur le plan financier déposé chez le notaire.",
+        "Incorrect : une société commerciale en faillite ne peut pas être convertie en ASBL pour effacer ses dettes.",
+        "Incorrect : le notaire conserve l'acte et le plan financier, mais la responsabilité du contenu et du financement incombe aux fondateurs."
+      ]
+    },
+    {
+      "id": "q-fin-01-03",
+      "question": "Vous créez un club sportif local qui s'appuiera sur des bénévoles, sollicitera des subsides communaux et réinvestira tous ses excédents dans l'achat d'équipements. Quelle structure juridique est la plus adaptée ?",
+      "options": [
+        "Une Société anonyme (SA)",
+        "Un indépendant en personne physique",
+        "Une ASBL (Association sans but lucratif)",
+        "Un Holding"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Incorrect : une SA est une société commerciale à but lucratif (capital ~62 000 €) dans laquelle le bénévolat est illégal.",
+        "Incorrect : ce statut vise une activité lucrative en nom propre, sans séparation de patrimoine ni cadre légal pour des bénévoles.",
+        "Exact : l'ASBL offre une personnalité juridique (assurances, contrats), autorise légalement le bénévolat et les subsides, et réinvestit obligatoirement ses excédents dans le projet.",
+        "Incorrect : un holding est une société mère destinée à détenir des participations dans des filiales commerciales ou patrimoniales."
+      ]
+    },
+    {
+      "id": "q-fin-01-04",
+      "question": "Lors d'une mission de gestion de projet, vous constatez qu'il manque des moyens pour déployer un nouvel outil qualité. Quelle est la posture attendue d'un chef de projet ?",
+      "options": [
+        "Se limiter à signaler le manque de budget et attendre que la direction trouve une solution",
+        "Recruter des amis en tant que bénévoles dans la SRL pour réduire les coûts",
+        "Chiffrer le coût du projet, vérifier son intégration dans les comptes et construire un argumentaire financier solide",
+        "Déployer l'outil sans en informer la comptabilité pour éviter les blocages"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Incorrect : se plaindre du manque de moyens relève d'une posture passive (« Yakafaucon »), pas d'une posture de cadre ou de chef de projet.",
+        "Incorrect : le bénévolat en société commerciale (SRL) est illégal et requalifié en travail au noir.",
+        "Exact : un chef de projet dépasse le « Yakafaucon » en chiffrant sa proposition et en démontrant sa faisabilité et son impact dans les comptes.",
+        "Incorrect : tout projet de transformation doit être financé et intégré dans les comptes afin d'éviter les dérives invisibles."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Transition juridique et gouvernance d'un atelier de mobilité douce",
+    "contexte": "Deux amis ont lancé il y a deux ans une petite ASBL de réparation et de reconditionnement de vélos dans un quartier populaire, avec l'aide de 4 bénévoles et un petit subside communal. L'activité rencontre un fort succès : ils accumulent 18 000 € d'excédents, souhaitent désormais vendre des vélos électriques neufs, acheter un parc matériel de 25 000 € et se rémunérer en développant une activité commerciale. Ils hésitent entre rester en ASBL, passer en indépendant en personne physique ou créer une SRL, tout en se demandant s'ils peuvent garder leurs 4 bénévoles et récupérer les 18 000 € d'excédents comme apport personnel.",
+    "questions": [
+      "Quels sont les trois obstacles juridiques et financiers majeurs dans le scénario envisagé par les deux fondateurs ?",
+      "Quelle structure juridique (ou combinaison de structures) leur recommanderiez-vous pour accompagner leur croissance commerciale tout en protégeant leur patrimoine privé ?",
+      "Quel sera l'impact concret du passage en société commerciale sur le coût d'achat de leur matériel (25 000 €) en matière de TVA, et quelle précaution devront-ils prendre devant le notaire ?"
+    ],
+    "pistes_analyse": [
+      "Obstacle 1 — Récupération des excédents : les 18 000 € accumulés par l'ASBL ne peuvent pas être distribués ni récupérés à titre privé par les membres ; ils doivent rester affectés au projet associatif ou être réinvestis dans l'objet social.",
+      "Obstacle 2 — Bénévolat : dès qu'ils basculent en société commerciale (SRL ou personne physique), ils ne peuvent plus faire travailler les 4 bénévoles sous peine de requalification en travail au noir.",
+      "Obstacle 3 — Choix des associés et patrimoine : le statut d'indépendant en personne physique exposerait leurs biens personnels en cas d'échec, et ils doivent clarifier la répartition de la charge de travail et des parts entre associés pour éviter les blocages.",
+      "Recommandation de structure : créer une SRL pour l'activité commerciale de vente et d'atelier (patrimoine séparé, souplesse de capital, optimisation fiscale) et, s'ils souhaitent conserver un volet social/bénévole distinct, maintenir l'ASBL avec un périmètre strictement séparé.",
+      "Impact TVA et plan financier : en société commerciale assujettie, ils récupèrent la TVA sur les 25 000 € HTVA de matériel (alors que l'ASBL payait en tant que client final TTC). Devant le notaire, ils devront déposer un plan financier (business plan) réaliste couvrant les stocks et la trésorerie, car leur responsabilité solidaire reste engagée pendant 3 ans."
+    ]
+  }
+}

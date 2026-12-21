@@ -419,7 +419,14 @@
       ],
       "description": "Budget prévisionnel, coûts, marges & trésorerie\nSuivi des écarts, rentabilité & arbitrages",
       "slug": "outils-financiers",
-      "modules": []
+      "modules": [
+        {
+          "id": "fin-01",
+          "numero": "01",
+          "titre": "Anatomie de l'entreprise, gouvernance et structures juridiques",
+          "file": "data/outils-financiers/01-anatomie-entreprise-gouvernance-et-structures-juridiques.json"
+        }
+      ]
     },
     {
       "id": "coaching",
