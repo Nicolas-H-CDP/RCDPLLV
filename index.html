@@ -264,7 +264,6 @@
     .agenda-item.is-milestone { background: var(--milestone-bg); border-color: var(--milestone-border); border-left-color: #facc15; }
     .agenda-item.kind-autonomie { background: var(--autonomie-bg); border-color: var(--autonomie-border); border-left-color: var(--autonomie-accent); }
     .agenda-item.kind-conge { background: var(--conge-bg); border-color: var(--conge-border); border-left-color: var(--conge-accent); }
-    .agenda-item.has-modif { border-color: rgba(245, 158, 11, 0.55); }
     .agenda-badge.kind-tag-autonomie { border-color: rgba(45, 212, 191, 0.55); color: var(--autonomie-text); background: rgba(45, 212, 191, 0.14); }
     .agenda-badge.kind-tag-conge { border-color: rgba(244, 114, 182, 0.55); color: var(--conge-text); background: rgba(244, 114, 182, 0.15); }
     .agenda-badge.modif-tag { border-color: rgba(245, 158, 11, 0.7); color: #fbbf24; background: rgba(245, 158, 11, 0.16); }
@@ -968,23 +967,22 @@
       const typeNorm = (item.type || "").trim().toLowerCase(), modNorm = (item.modalite || "").trim().toLowerCase();
       const isConge = modNorm === "conge" || typeNorm.includes("cong"), isAutonomie = typeNorm.includes("autonomie");
       const hasMilestone = Boolean(item.milestone), isNext = Boolean(item.isNextOrCurrent), isPast = item._timeStatus === "past";
-      const hasModif = Boolean(item.modif || item.modifLabel), isAnnule = item.modif === "annule";
       let rowClass = "agenda-item";
       if (isConge) rowClass += " kind-conge"; else if (isAutonomie) rowClass += " kind-autonomie"; else if (isNext) rowClass += " is-next"; else if (hasMilestone) rowClass += " is-milestone"; else if (isPast) rowClass += " is-past";
-      if (hasModif) rowClass += " has-modif";
       const modKey = (item.modalite || "").toLowerCase();
       const profTxt = item.professeur ? formatProfName(item.professeur) : "";
+      let displayType = (item.type || "").replace(/\s*[—–-]\s*nouvelle\s+date\s*/gi, "").trim();
+      if ((item.date || "").trim() === "18-01-27") displayType = "Design Thinking Jour 4";
       return `
         <div class="${rowClass}">
           <div class="agenda-main">
             <span class="agenda-date"><span class="label-desktop">${item.date}</span><span class="label-mobile">${formatCompactDate(item.date)}</span></span>
             <div style="min-width:0;flex:1;">
-              <div class="agenda-type">${item.type || ""}</div>
+              <div class="agenda-type">${displayType}</div>
               ${profTxt ? `<div class="agenda-prof">${profTxt}</div>` : ""}
             </div>
           </div>
           <div class="agenda-meta">
-            ${hasModif ? `<span class="agenda-badge modif-tag ${isAnnule ? "is-annule" : ""}">⚠ ${item.modifLabel || "Modif"}</span>` : ""}
             ${isConge ? `<span class="agenda-badge kind-tag-conge">Congé</span>` : (isAutonomie ? `<span class="agenda-badge kind-tag-autonomie">Autonomie</span>` : "")}
             ${isNext ? `<span class="agenda-badge status-next">${item._timeStatus === "today" ? "En cours" : "Next"}</span>` : ""}
             ${hasMilestone ? `<span class="agenda-badge milestone-tag">★ ${MILESTONE_LABELS[item.milestone] || item.milestone}</span>` : ""}
@@ -1000,7 +998,6 @@
       const upcomingItems = filtered.filter(it => it._timeStatus !== "past"), pastItems = filtered.filter(it => it._timeStatus === "past").reverse();
       const legendHtml = `
         <div class="agenda-legend-bar" aria-label="Légende des couleurs">
-          <span class="legend-dot-item"><span class="legend-dot" style="background:var(--warn);"></span>Modif</span>
           <span class="legend-dot-item"><span class="legend-dot" style="background:var(--conge-accent);"></span>Congé</span>
           <span class="legend-dot-item"><span class="legend-dot" style="background:var(--autonomie-accent);"></span>Autonomie</span>
           <span class="legend-dot-item"><span class="legend-dot" style="background:#facc15;"></span>Jalon</span>
@@ -1021,7 +1018,6 @@
           <div class="agenda-filters" style="margin-bottom:0;">
             <button class="action-btn ${filter === "all" ? "active" : ""}" data-agf="all">Tout (${allItems.length})</button>
             <button class="action-btn ${filter === "upcoming" ? "active" : ""}" data-agf="upcoming">À venir (${allItems.filter(i => i._timeStatus !== "past").length})</button>
-            <button class="action-btn ${filter === "modifs" ? "active" : ""}" data-agf="modifs">Modifs (${allItems.filter(i => Boolean(i.modif || i.modifLabel)).length})</button>
             <button class="action-btn ${filter === "milestones" ? "active" : ""}" data-agf="milestones">Jalons (${allItems.filter(i => Boolean(i.milestone)).length})</button>
             <button class="action-btn ${filter === "past" ? "active" : ""}" data-agf="past">Passés (${allItems.filter(i => i._timeStatus === "past").length})</button>
           </div>
