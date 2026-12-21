@@ -437,6 +437,12 @@
           "numero": "03",
           "titre": "Lecture du bilan, du compte de résultats et analyse pratique d'entreprise",
           "file": "data/outils-financiers/03-lecture-du-bilan-compte-de-resultats-et-analyse-pratique-entreprise.json"
+        },
+        {
+          "id": "fin-04",
+          "numero": "04",
+          "titre": "Diagnostic financier, pilotage de la trésorerie et suivi client",
+          "file": "data/outils-financiers/04-diagnostic-financier-pilotage-tresorerie-et-suivi-client.json"
         }
       ]
     },

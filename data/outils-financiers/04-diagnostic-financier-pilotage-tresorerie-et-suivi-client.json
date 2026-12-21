@@ -1,0 +1,246 @@
+{
+  "id": "fin-04",
+  "numero": "04",
+  "titre": "Diagnostic financier, pilotage de la trésorerie et suivi client",
+  "categorie": {
+    "id": "finance-budget",
+    "nom": "Finance & Budget",
+    "slug": "outils-financiers"
+  },
+  "supports": [],
+  "sketchnotes": [
+    {
+      "id": "fin-04-sk-1",
+      "titre": "Analyse des comptes & Signaux d'alerte",
+      "image": "assets/images/outils-financiers/04-sketchnote-1.webp",
+      "legende": "Repérer une dégradation financière à travers les comptes annuels, le rapport de gestion et l'avis du réviseur d'entreprises.",
+      "section": "exemples_et_cas",
+      "concepts_lies": [
+        "Perte reportée",
+        "Rapport de gestion",
+        "Réviseur d'entreprises",
+        "Bilan"
+      ]
+    },
+    {
+      "id": "fin-04-sk-2",
+      "titre": "Pilotage de la trésorerie & Suivi client",
+      "image": "assets/images/outils-financiers/04-sketchnote-2.webp",
+      "legende": "Les 4 outils opérationnels pour sécuriser sa trésorerie, amortir ses actifs et suivre ses créances clients.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Besoin en fonds de roulement",
+        "Calendrier de trésorerie",
+        "Amortissement",
+        "Balance âgée"
+      ]
+    }
+  ],
+  "resume": {
+    "tldr": [
+      "Lire entre les lignes des comptes publics : au-delà des chiffres (chute du chiffre d'affaires, [[Perte reportée]]), les annexes — notamment le [[Rapport de gestion]] et l'avis du [[Réviseur d'entreprises]] — révèlent immédiatement la santé réelle et la continuité d'une société.",
+      "Maîtriser le décalage de trésorerie : le [[Besoin en fonds de roulement]] (BFR) et le [[Calendrier de trésorerie]] permettent d'anticiper les tensions financières liées aux délais de paiement et de négocier sereinement avec les banques.",
+      "Piloter le risque et la qualité par la comptabilité : la [[Balance âgée]] indique qui doit combien et depuis combien de temps ; c'est à la fois un outil de recouvrement prioritaire et un thermomètre fiable de la satisfaction client."
+    ],
+    "concepts": [
+      {
+        "terme": "Perte reportée",
+        "definition": "Cumul des pertes des exercices précédents qui viennent grever les capitaux propres de la société d'année en année."
+      },
+      {
+        "terme": "Rapport de gestion",
+        "definition": "Document intégré aux annexes des comptes annuels dans lequel les dirigeants expliquent l'évolution de l'activité, les mesures prises (économies, restructurations) et les risques identifiés."
+      },
+      {
+        "terme": "Réviseur d'entreprises",
+        "definition": "Auditeur externe chargé de contrôler la sincérité des comptes annuels. Une abstention d'opinion signifie qu'il n'a pas reçu d'éléments probants suffisants pour valider les comptes ni confirmer la continuité de l'activité."
+      },
+      {
+        "terme": "Besoin en fonds de roulement",
+        "definition": "Somme nécessaire en trésorerie pour financer le décalage entre le moment où l'on paie ses fournisseurs, sous-traitants et salaires, et le moment où l'on encaisse les paiements des clients."
+      },
+      {
+        "terme": "Calendrier de trésorerie",
+        "definition": "Outil prévisionnel issu du logiciel comptable qui croise les dates d'échéance des factures à payer et à encaisser avec le solde bancaire afin d'identifier à l'avance les dates de tension de trésorerie."
+      },
+      {
+        "terme": "Amortissement",
+        "definition": "Constatation comptable de la perte de valeur progressive d'un bien (machine, véhicule, matériel professionnel) sur sa durée de vie prévue, en fonction de son usage réel et des règles fiscales."
+      },
+      {
+        "terme": "Balance âgée",
+        "definition": "Tableau comptable récapitulant les créances clients (ou dettes fournisseurs) classées par tranches d'ancienneté (0 à 30 jours, 31 à 60 jours, 61 à 90 jours, plus de 90 jours)."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Analyser la santé d'une société via ses comptes publiés en 3 étapes : 1) examiner l'évolution du compte de résultats et du [[Bilan]] (explosion de la [[Perte reportée]], baisse du chiffre d'affaires face aux charges fixes rigides et frais de restructuration) ; 2) décrypter le [[Rapport de gestion]] (cohérence des mesures d'économie et lucidité sur les risques) ; 3) lire le rapport du [[Réviseur d'entreprises]] (une abstention d'opinion signale un doute majeur sur la continuité).",
+      "Dimensionner son [[Besoin en fonds de roulement]] selon la durée du cycle de production et les délais d'encaissement : plus le cycle est long (industrie, construction), plus il faut prévoir de trésorerie d'avance ou facturer par tranches d'avancement (métrés mensuels ou à la quinzaine).",
+      "Piloter avec un [[Calendrier de trésorerie]] dès le lancement d'activité ou lors de changements majeurs (clientèle, tarifs) : pouvoir annoncer à son banquier la date précise d'un futur creux de trésorerie prouve la maîtrise de la gestion et facilite l'obtention d'une ligne de crédit à taux raisonnable.",
+      "Décider d'un [[Amortissement]] selon trois critères : l'usage (privé vs professionnel intensif), la durée de vie prévue et le prix du bien, ainsi que l'appréciation fiscale. Une machine amortie à valeur comptable nulle continue souvent de produire efficacement.",
+      "Exploiter la [[Balance âgée]] par tranches d'ancienneté : 0–30 jours (normal), 31–60 jours (vigilance modérée), 61–90 jours (alerte : contacter le client), > 90 jours (critique : risque élevé d'impayé ou d'insolvabilité). Le même tableau existe côté fournisseurs pour éviter les oublis de paiement."
+    ],
+    "exemples_et_cas": [
+      "Call center en chute libre : perte reportée passant de -1,8 M€ à -5,4 M€, chiffre d'affaires chutant de 50 M€ à 40 M€ face à 48 M€ de coûts d'approvisionnement et des salaires quasi inchangés (perte de l'exercice d'environ 3,775 M€). Malgré les mesures d'économie (arrêt de la plateforme IT propriétaire, chômage économique, gel des indemnités de télétravail), les dirigeants nient les risques majeurs (IA, délocalisation) et le [[Réviseur d'entreprises]] conclut par une abstention d'opinion.",
+      "Échelle des marges industrielles (usine agroalimentaire) : rénover un atelier coûte 25 M€ (75 M€ pour 3 ateliers en 3 ans), pour un produit vendu 3,50 € à 4,70 € en supermarché (TVA 6 % et marges de toute la chaîne incluses). Chaque acteur ne gagne que des poussières de centimes par unité, compensées par des volumes massifs (25 tonnes/heure).",
+      "BFR d'un organisme de formation face au Forem : la facturation intervient en fin de mois et le paiement public arrive après 45 à 50 jours. Disposer d'environ 3 mois de trésorerie d'avance permet de payer les formateurs sous-traitants à temps sans dégrader la relation.",
+      "Amortissement d'un smartphone : un téléphone basique confié à un adolescent (risque de casse/perte immédiate) est une perte sèche non amortie, alors qu'un smartphone professionnel utilisé pour les états des lieux, rapports photo et démarches bancaires sera amorti.",
+      "Lecture d'une balance âgée de 12 000 € : un client devant 5 500 € en factures récentes (< 30 jours) est moins dangereux qu'un client devant 500 € depuis plus de 90 jours et 200 € depuis 61–90 jours."
+    ],
+    "points_de_vigilance": [
+      "Le biais de l'intérieur (manque de recul) : des dirigeants trop attachés à l'histoire de leur société peuvent perdre toute objectivité face aux mutations du marché (ex. : ignorer l'impact de l'IA dans un call center).",
+      "Confondre montant élevé et risque élevé : dans une [[Balance âgée]], ce n'est pas la somme due qui crée le danger, mais l'ancienneté de la créance.",
+      "Appliquer la même relance à tous les mauvais payeurs : il faut distinguer le client simplement désorganisé (qui paiera après une relance ferme) du client en faillite imminente.",
+      "Limites légales sur les particuliers : on peut vérifier les comptes publics d'une société avant d'envoyer une offre, mais il est impossible — et illégal — de consulter le patrimoine privé d'un particulier ou de tenir un registre noir discriminatoire."
+    ],
+    "actions_pratiques": [
+      "Avant de remettre une offre B2B, consulter systématiquement les comptes annuels publiés du prospect (résultat, [[Perte reportée]], [[Rapport de gestion]] et avis du [[Réviseur d'entreprises]]) pour éviter de travailler à perte.",
+      "Relier finance et qualité en utilisant la [[Balance âgée]] comme indicateur concret de satisfaction client, souvent plus révélateur que les enquêtes de satisfaction classiques.",
+      "Mettre à jour un [[Calendrier de trésorerie]] dès que l'activité évolue (nouveaux clients, nouveaux tarifs) pour négocier une ligne de crédit en position de force face au banquier."
+    ]
+  },
+  "flashcards": [
+    {
+      "id": "fin-04-fc-01",
+      "type": "qa",
+      "question": "Que signifie une « abstention d'opinion » dans le rapport d'un réviseur d'entreprises ?",
+      "reponse": "Le réviseur n'a pas reçu d'éléments probants suffisants pour valider les comptes annuels ni confirmer la continuité de l'activité : c'est un signal d'alerte majeur."
+    },
+    {
+      "id": "fin-04-fc-02",
+      "type": "cloze",
+      "texte": "Le ==Besoin en fonds de roulement (BFR)== représente la trésorerie nécessaire pour financer le décalage entre le paiement des fournisseurs/salaires et l'encaissement des clients."
+    },
+    {
+      "id": "fin-04-fc-03",
+      "type": "qa",
+      "question": "Pourquoi le secteur de la construction facture-t-il l'avancement des travaux au mois ou à la quinzaine (métrés) ?",
+      "reponse": "Pour réduire le besoin en fonds de roulement : sans facturation intermédiaire sur un chantier d'un an, l'entreprise devrait financer un an et demi de salaires et matériaux avant d'encaisser."
+    },
+    {
+      "id": "fin-04-fc-04",
+      "type": "qa",
+      "question": "Quel est le principal avantage du calendrier de trésorerie face à un banquier ?",
+      "reponse": "Pouvoir annoncer la date précise d'un futur creux de trésorerie prouve la maîtrise de la gestion et facilite l'obtention d'une ligne de crédit à taux raisonnable."
+    },
+    {
+      "id": "fin-04-fc-05",
+      "type": "cloze",
+      "texte": "Une machine achetée 100 000 € et amortie sur 4 ans aura une valeur comptable ==nulle (0 €)== au bout de 4 ans, même si elle continue à produire efficacement."
+    },
+    {
+      "id": "fin-04-fc-06",
+      "type": "qa",
+      "question": "Quels sont les trois critères qui déterminent si un bien (ex. smartphone ou véhicule) doit être amorti ?",
+      "reponse": "Son usage (privé vs professionnel), sa durée de vie prévue et son prix, ainsi que l'appréciation fiscale (contrôleur des impôts)."
+    },
+    {
+      "id": "fin-04-fc-07",
+      "type": "qa",
+      "question": "Dans une balance âgée, qu'est-ce qui est le plus dangereux : un montant élevé ou une créance ancienne ?",
+      "reponse": "L'ancienneté de la créance. Une facture récente de 5 500 € (< 30 jours) est bien moins risquée qu'une petite facture de 500 € impayée depuis plus de 90 jours."
+    },
+    {
+      "id": "fin-04-fc-08",
+      "type": "cloze",
+      "texte": "Au-delà du recouvrement, la ==balance âgée== constitue un indicateur comptable fiable de la satisfaction client et de la qualité de la relation commerciale."
+    },
+    {
+      "id": "fin-04-fc-09",
+      "type": "qa",
+      "question": "Qu'est-ce que le « biais de l'intérieur » observé dans certains rapports de gestion ?",
+      "reponse": "Le manque de recul de dirigeants trop attachés à leur entreprise, qui les conduit à nier des risques majeurs pourtant évidents de l'extérieur (ex. IA ou délocalisation)."
+    },
+    {
+      "id": "fin-04-fc-10",
+      "type": "qa",
+      "question": "Peut-on consulter les comptes publics d'un client particulier ou tenir une liste noire des mauvais payeurs privés ?",
+      "reponse": "Non. Les comptes annuels ne sont publics que pour les sociétés ; consulter le patrimoine privé d'un particulier ou tenir un registre noir discriminatoire est interdit."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "fin-04-q-01",
+      "question": "En analysant les comptes publics d'un prospect B2B avant de remettre une offre, vous lisez que le réviseur d'entreprises émet une « abstention d'opinion ». Comment interpréter ce signal ?",
+      "options": [
+        "C'est une mention standard indiquant que l'entreprise est trop petite pour être auditée.",
+        "Le réviseur n'a pas pu recueillir d'éléments probants suffisants pour valider les comptes ni confirmer la continuité : le risque d'impayé est très élevé.",
+        "Les comptes sont parfaitement sains mais l'assemblée générale n'a pas encore voté les dividendes.",
+        "L'entreprise a changé de logiciel comptable en cours d'année, sans impact sur sa solvabilité."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux. Si une entreprise n'est pas soumise à l'audit, il n'y a simplement pas de rapport de réviseur ; une abstention d'opinion résulte d'un audit qui n'a pas pu aboutir faute de preuves.",
+        "Exact. L'abstention d'opinion indique que les dirigeants n'ont pas fourni d'éléments probants suffisants pour étayer les comptes et les perspectives de continuité.",
+        "Faux. Une situation saine aboutit à une attestation sans réserve, jamais à une abstention d'opinion.",
+        "Faux. Un changement d'outil ne justifie pas l'absence d'éléments probants sur la continuité de l'entreprise."
+      ]
+    },
+    {
+      "id": "fin-04-q-02",
+      "question": "Un organisme de formation paie ses formateurs indépendants à 15 jours, mais est payé par son client public à 45–50 jours après la fin du mois. Quel concept financier décrit ce décalage à financer ?",
+      "options": [
+        "L'amortissement linéaire",
+        "La perte reportée",
+        "Le besoin en fonds de roulement (BFR)",
+        "La marge brute unitaire"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Faux. L'amortissement concerne la perte de valeur comptable d'un investissement (machine, véhicule) sur sa durée de vie.",
+        "Faux. La perte reportée correspond au cumul des pertes des exercices précédents.",
+        "Exact. Le BFR mesure la trésorerie nécessaire pour absorber le décalage entre les décaissements (fournisseurs, équipe) et les encaissements clients.",
+        "Faux. La marge brute mesure la rentabilité d'une vente, pas le décalage temporel de trésorerie."
+      ]
+    },
+    {
+      "id": "fin-04-q-03",
+      "question": "Dans votre balance âgée clients, quel dossier devez-vous traiter en priorité absolue ?",
+      "options": [
+        "Le client A qui doit 5 500 € sur une facture émise il y a 18 jours.",
+        "Le client B qui doit 2 000 € sur une facture émise il y a 25 jours.",
+        "Le client C qui doit 500 € depuis plus de 90 jours et 200 € depuis 75 jours.",
+        "Le client D qui a déjà payé toutes ses factures mais demande un nouveau devis."
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Faux. Même si le montant est élevé, la facture est récente (0–30 jours) et reste dans le délai normal de paiement.",
+        "Faux. Une créance de moins de 30 jours est considérée comme normale.",
+        "Exact. Dans une balance âgée, l'ancienneté prime sur le montant : un retard supérieur à 90 jours signale un litige sérieux, une désorganisation ou un risque de faillite.",
+        "Faux. Ce client ne présente aucune créance en retard dans la balance âgée."
+      ]
+    },
+    {
+      "id": "fin-04-q-04",
+      "question": "Pourquoi est-il recommandé de présenter un calendrier de trésorerie précis à son banquier lorsqu'on anticipe un creux de trésorerie dans 3 mois ?",
+      "options": [
+        "Pour éviter de devoir payer la TVA pendant le trimestre concerné.",
+        "Pour démontrer sa maîtrise de la gestion et obtenir une ligne de crédit à un taux d'intérêt raisonnable.",
+        "Parce que le calendrier de trésorerie remplace légalement le bilan annuel.",
+        "Pour prouver que tous les clients paient comptant sans délai."
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux. Le calendrier de trésorerie est un outil de pilotage interne, il ne dispense pas des obligations fiscales.",
+        "Exact. Anticiper la date exacte d'un besoin de trésorerie rassure le banquier sur le sérieux du pilotage et améliore les conditions de financement.",
+        "Faux. Le bilan reste une obligation comptable distincte qui reflète le patrimoine à une date donnée.",
+        "Faux. Il sert justement à gérer les décalages liés aux délais de paiement clients et fournisseurs."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Audit express d'un nouveau client et sécurisation de la trésorerie",
+    "contexte": "Vous dirigez une PME de services B2B (15 collaborateurs). Un grand acteur historique du secteur des centres d'appels vous sollicite pour une mission de conseil de 60 000 € étalée sur 6 mois, avec un paiement prévu à 60 jours fin de mois. Avant de signer, vous consultez ses comptes annuels publiés : son chiffre d'affaires a reculé de 20 % en un an, sa perte reportée a triplé, son rapport de gestion indique « aucun risque majeur identifié » malgré la montée de l'IA, et le réviseur d'entreprises a émis une abstention d'opinion. Parallèlement, votre propre balance âgée montre deux clients récurrents en retard de plus de 90 jours pour de petits montants.",
+    "questions": [
+      "Quels sont les trois signaux d'alerte critiques dans les comptes du prospect et que signifient-ils pour votre offre ?",
+      "Quel impact aurait ce contrat sur votre besoin en fonds de roulement (BFR) si vous acceptiez les conditions proposées ?",
+      "Comment devez-vous traiter vos deux clients en retard de plus de 90 jours dans votre balance âgée ?",
+      "Quelles mesures concrètes proposer (facturation, trésorerie, relation bancaire) avant de vous engager ?"
+    ],
+    "pistes_analyse": [
+      "Signaux d'alerte : 1) dégradation rapide des résultats et triplement de la perte reportée ; 2) déni stratégique dans le rapport de gestion (biais de l'intérieur face à l'IA) ; 3) abstention d'opinion du réviseur, qui met en doute la fiabilité des comptes et la continuité d'activité.",
+      "Impact BFR : financer 6 mois de salaires et charges avant d'encaisser à 60 jours fin de mois (soit près de 8 mois de décalage) crée un BFR considérable et un risque majeur d'impayé total en cas de faillite du prospect.",
+      "Balance âgée : contacter immédiatement les deux clients en retard > 90 jours (l'ancienneté prime sur le montant) pour diagnostiquer s'il s'agit d'une insatisfaction/désorganisation (relance ferme) ou d'une insolvabilité (procédure de recouvrement et arrêt des prestations).",
+      "Mesures de sécurisation : exiger un acompte important à la commande et une facturation mensuelle à l'avancement (comme les métrés dans la construction), mettre à jour le calendrier de trésorerie pour anticiper tout creux, et négocier en amont une ligne de crédit bancaire si nécessaire — voire refuser le contrat si le risque de continuité n'est pas couvert."
+    ]
+  }
+}
