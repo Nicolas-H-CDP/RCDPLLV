@@ -62,18 +62,8 @@
       --radius-sm: 9px;
     }
 
-    *, *::before, *::after {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-    }
-
-    html, body {
-      width: 100%;
-      max-width: 100%;
-      overflow-x: clip;
-    }
-
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 100%; max-width: 100%; overflow-x: clip; }
     body {
       font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, sans-serif;
       background: var(--bg);
@@ -88,141 +78,72 @@
       from { opacity: 0; transform: translateY(6px); }
       to { opacity: 1; transform: translateY(0); }
     }
-    .view-enter {
-      animation: viewFadeIn 0.18s ease-out;
-    }
+    .view-enter { animation: viewFadeIn 0.18s ease-out; }
 
     img, svg { max-width: 100%; }
     a { color: var(--accent); text-decoration: none; }
     a:hover { text-decoration: underline; }
     button {
-      font: inherit;
-      color: inherit;
-      background: none;
-      border: 1px solid var(--border);
-      border-radius: var(--radius-sm);
-      padding: 0.55rem 0.95rem;
-      cursor: pointer;
-      max-width: 100%;
+      font: inherit; color: inherit; background: none;
+      border: 1px solid var(--border); border-radius: var(--radius-sm);
+      padding: 0.55rem 0.95rem; cursor: pointer; max-width: 100%;
       transition: background 0.15s, border-color 0.15s, transform 0.1s;
     }
     button:hover { background: var(--bg-card-hover); border-color: #3f4760; }
     button:active { transform: translateY(1px); }
-    button.primary {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #09111a;
-      font-weight: 700;
-    }
+    button.primary { background: var(--accent); border-color: var(--accent); color: #09111a; font-weight: 700; }
     button.primary:hover { filter: brightness(1.08); }
     button.ok-btn { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); font-weight: 600; }
     button.warn-btn { background: var(--warn-soft); border-color: var(--warn); color: var(--warn); font-weight: 600; }
     button.ghost-warn { border-color: rgba(248, 113, 113, 0.35); color: #fca5a5; font-size: 0.84rem; padding: 0.42rem 0.78rem; }
     button.ghost-warn:hover { background: var(--err-soft); border-color: var(--err); color: var(--err); }
 
-    .action-btn {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.42rem;
-      min-width: 0;
-    }
+    .action-btn { display: inline-flex; align-items: center; gap: 0.42rem; min-width: 0; }
     .action-btn svg { flex-shrink: 0; opacity: 0.92; }
-    .action-btn.active {
-      background: var(--accent);
-      border-color: var(--accent);
-      color: #09111a;
-      font-weight: 700;
-    }
+    .action-btn.active { background: var(--accent); border-color: var(--accent); color: #09111a; font-weight: 700; }
 
-    .container {
-      width: 100%;
-      max-width: 1060px;
-      margin: 0 auto;
-      padding: 1.1rem 1.1rem 3rem;
-    }
+    .container { width: 100%; max-width: 1060px; margin: 0 auto; padding: 1.1rem 1.1rem 3rem; }
 
     header.topbar {
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.85rem;
-      padding: 0.85rem 1.1rem;
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      margin-bottom: 1.5rem;
-      width: 100%;
+      display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between;
+      gap: 0.85rem; padding: 0.85rem 1.1rem; background: var(--bg-elev);
+      border: 1px solid var(--border); border-radius: var(--radius); margin-bottom: 1.5rem; width: 100%;
     }
     .brand { display: flex; align-items: center; gap: 0.75rem; cursor: pointer; min-width: 0; }
     .brand-logo {
-      width: 38px;
-      height: 38px;
-      border-radius: 10px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.35);
-      display: grid;
-      place-items: center;
-      color: var(--accent);
-      flex-shrink: 0;
+      width: 38px; height: 38px; border-radius: 10px; background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.35); display: grid; place-items: center;
+      color: var(--accent); flex-shrink: 0;
     }
     .brand-title { font-weight: 700; font-size: 1.05rem; letter-spacing: -0.01em; }
     .brand-sub { font-size: 0.78rem; color: var(--text-muted); }
 
     .stats-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; font-size: 0.84rem; min-width: 0; }
-    .status-item {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.38rem;
-      color: var(--text-muted);
-      white-space: nowrap;
-    }
+    .status-item { display: inline-flex; align-items: center; gap: 0.38rem; color: var(--text-muted); white-space: nowrap; }
     .status-item svg { flex-shrink: 0; opacity: 0.9; }
     .status-item strong { color: var(--text); font-weight: 600; }
     .status-item.rank { color: var(--accent); font-weight: 600; }
     .status-item.rank strong { color: var(--accent); }
-    .status-sep {
-      width: 1px;
-      height: 14px;
-      background: var(--border);
-      flex-shrink: 0;
-    }
+    .status-sep { width: 1px; height: 14px; background: var(--border); flex-shrink: 0; }
     .pill {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.28rem 0.72rem;
-      display: inline-flex;
-      align-items: center;
-      gap: 0.38rem;
-      color: var(--text-muted);
-      max-width: 100%;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: 999px;
+      padding: 0.28rem 0.72rem; display: inline-flex; align-items: center; gap: 0.38rem;
+      color: var(--text-muted); max-width: 100%;
     }
     .pill strong { color: var(--text); font-weight: 600; }
     .pill.rank { border-color: rgba(56, 189, 248, 0.4); color: var(--accent); background: var(--accent-soft); }
     .pill.new-badge { border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); background: var(--new-icon-soft); font-weight: 600; font-size: 0.8rem; }
 
-    .mobile-bottom-nav { display: none; }
-    .label-mobile { display: none; }
-    .module-header-mobile { display: none; }
-    .module-chevron { display: none; }
-    .sticky-mod-num { display: none; }
+    .mobile-bottom-nav, .label-mobile, .module-header-mobile, .module-chevron, .sticky-mod-num { display: none; }
 
     .hero { text-align: center; padding: 1rem 0.25rem 1.6rem; }
     .hero h1 { font-size: clamp(1.45rem, 3vw, 2.1rem); font-weight: 750; letter-spacing: -0.02em; margin-bottom: 0.45rem; }
     .hero p { color: var(--text-muted); max-width: 620px; margin: 0 auto 1.1rem; font-size: 0.94rem; }
     .search-box { width: 100%; max-width: 540px; margin: 0 auto 1.1rem; position: relative; }
     .search-input {
-      width: 100%;
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.65rem 1.15rem;
-      color: var(--text);
-      font: inherit;
-      font-size: 0.93rem;
-      outline: none;
-      transition: border-color 0.15s;
+      width: 100%; background: var(--bg-elev); border: 1px solid var(--border);
+      border-radius: 999px; padding: 0.65rem 1.15rem; color: var(--text);
+      font: inherit; font-size: 0.93rem; outline: none; transition: border-color 0.15s;
     }
     .search-input:focus { border-color: var(--accent); }
     .search-results { width: 100%; max-width: 680px; margin: 0 auto 1.4rem; text-align: left; display: flex; flex-direction: column; gap: 0.5rem; }
@@ -232,100 +153,42 @@
     .packs-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.95rem; width: 100%; }
     .pack-card[data-cat="ressources"] { grid-column: 1 / -1; }
     .pack-card[data-cat="acces-reserve"] {
-      grid-column: 1 / -1;
-      border-style: dashed;
-      border-color: rgba(245, 158, 11, 0.42);
+      grid-column: 1 / -1; border-style: dashed; border-color: rgba(245, 158, 11, 0.42);
       background: linear-gradient(135deg, rgba(245, 158, 11, 0.06), var(--bg-card));
     }
-    .pack-card[data-cat="acces-reserve"]:hover {
-      border-color: var(--warn);
-      background: linear-gradient(135deg, rgba(245, 158, 11, 0.11), var(--bg-card-hover));
-    }
-    .pack-card[data-cat="acces-reserve"] .pack-icon {
-      background: var(--warn-soft);
-      border-color: rgba(245, 158, 11, 0.35);
-      color: var(--warn);
-    }
+    .pack-card[data-cat="acces-reserve"]:hover { border-color: var(--warn); background: linear-gradient(135deg, rgba(245, 158, 11, 0.11), var(--bg-card-hover)); }
+    .pack-card[data-cat="acces-reserve"] .pack-icon { background: var(--warn-soft); border-color: rgba(245, 158, 11, 0.35); color: var(--warn); }
     .reserved-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--warn);
-      background: var(--warn-soft);
-      border: 1px solid rgba(245, 158, 11, 0.35);
-      border-radius: 999px;
-      padding: 0.2rem 0.65rem;
+      display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.76rem; font-weight: 600;
+      color: var(--warn); background: var(--warn-soft); border: 1px solid rgba(245, 158, 11, 0.35);
+      border-radius: 999px; padding: 0.2rem 0.65rem;
     }
     .bonus-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-size: 0.76rem;
-      font-weight: 600;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.28);
-      border-radius: 999px;
-      padding: 0.2rem 0.65rem;
+      display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.76rem; font-weight: 600;
+      color: var(--accent); background: var(--accent-soft); border: 1px solid rgba(56, 189, 248, 0.28);
+      border-radius: 999px; padding: 0.2rem 0.65rem;
     }
     .pack-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.2rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.85rem;
-      cursor: pointer;
-      min-width: 0;
-      transition: border-color 0.15s, background 0.15s, transform 0.12s;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.2rem; display: flex; flex-direction: column; gap: 0.85rem;
+      cursor: pointer; min-width: 0; transition: border-color 0.15s, background 0.15s, transform 0.12s;
     }
     .pack-card:hover { background: var(--bg-card-hover); border-color: var(--accent); transform: translateY(-2px); }
     .pack-head { display: flex; align-items: flex-start; gap: 0.85rem; min-width: 0; }
     .pack-icon {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      color: var(--accent);
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
+      width: 52px; height: 52px; border-radius: 12px; background: var(--accent-soft);
+      border: 1px solid rgba(56, 189, 248, 0.3); color: var(--accent); display: grid; place-items: center; flex-shrink: 0;
     }
-    .pack-icon-img {
-      width: 52px;
-      height: 52px;
-      border-radius: 12px;
-      object-fit: cover;
-      border: 1px solid var(--border);
-      flex-shrink: 0;
-      background: #12161F;
-    }
+    .pack-icon-img { width: 52px; height: 52px; border-radius: 12px; object-fit: cover; border: 1px solid var(--border); flex-shrink: 0; background: #12161F; }
     .pack-title-row { display: flex; justify-content: space-between; align-items: flex-start; gap: 0.5rem; min-width: 0; }
     .pack-title { font-weight: 700; font-size: 1.05rem; line-height: 1.3; min-width: 0; }
     .new-icon-badge {
-      width: 24px;
-      height: 24px;
-      border-radius: 999px;
-      background: var(--new-icon-soft);
-      border: 1px solid rgba(251, 113, 133, 0.45);
-      color: var(--new-icon);
-      display: inline-grid;
-      place-items: center;
-      flex-shrink: 0;
+      width: 24px; height: 24px; border-radius: 999px; background: var(--new-icon-soft);
+      border: 1px solid rgba(251, 113, 133, 0.45); color: var(--new-icon); display: inline-grid; place-items: center; flex-shrink: 0;
     }
     .pack-keywords {
-      font-size: 0.83rem;
-      color: var(--text-muted);
-      margin-top: 0.35rem;
-      line-height: 1.4;
-      display: -webkit-box;
-      -webkit-line-clamp: 2;
-      -webkit-box-orient: vertical;
-      overflow: hidden;
+      font-size: 0.83rem; color: var(--text-muted); margin-top: 0.35rem; line-height: 1.4;
+      display: -webkit-box; -webkit-line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden;
     }
     .pack-foot { margin-top: auto; display: flex; flex-direction: column; gap: 0.45rem; }
     .progress-meta { display: flex; justify-content: space-between; font-size: 0.8rem; color: var(--text-muted); }
@@ -337,18 +200,9 @@
 
     .modules-list { display: flex; flex-direction: column; gap: 0.8rem; width: 100%; }
     .module-row {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 1.05rem 1.2rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.9rem;
-      cursor: pointer;
-      width: 100%;
-      min-width: 0;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 1.05rem 1.2rem; display: flex; flex-wrap: wrap; align-items: center;
+      justify-content: space-between; gap: 0.9rem; cursor: pointer; width: 100%; min-width: 0;
       transition: border-color 0.15s, background 0.15s;
     }
     .module-row:hover { background: var(--bg-card-hover); border-color: var(--accent); }
@@ -356,58 +210,20 @@
     .module-left > div:last-child { min-width: 0; flex: 1; }
     .module-progress-col { min-width: 110px; text-align: right; }
     .num-badge {
-      position: relative;
-      width: 44px;
-      height: 44px;
-      border-radius: 12px;
-      background: var(--bg-elev);
-      border: 1.5px solid var(--accent);
-      color: var(--accent);
-      font-weight: 800;
-      font-size: 0.98rem;
-      letter-spacing: 0.04em;
-      display: grid;
-      place-items: center;
-      flex-shrink: 0;
+      position: relative; width: 44px; height: 44px; border-radius: 12px;
+      background: var(--bg-elev); border: 1.5px solid var(--accent); color: var(--accent);
+      font-weight: 800; font-size: 0.98rem; letter-spacing: 0.04em; display: grid; place-items: center; flex-shrink: 0;
     }
     .reviewed-corner {
-      position: absolute;
-      top: -6px;
-      right: -6px;
-      width: 18px;
-      height: 18px;
-      border-radius: 999px;
-      background: #0f1117;
-      border: 1.5px solid #2dd4bf;
-      color: #5eead4;
-      font-size: 0.65rem;
-      font-weight: 800;
-      letter-spacing: 0;
-      display: grid;
-      place-items: center;
-      line-height: 1;
+      position: absolute; top: -6px; right: -6px; width: 18px; height: 18px; border-radius: 999px;
+      background: #0f1117; border: 1.5px solid #2dd4bf; color: #5eead4; font-size: 0.65rem;
+      font-weight: 800; letter-spacing: 0; display: grid; place-items: center; line-height: 1;
       box-shadow: 0 2px 6px rgba(0, 0, 0, 0.45);
     }
-    .reviewed-legend {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.4rem;
-      margin-top: 0.35rem;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-    }
+    .reviewed-legend { display: inline-flex; align-items: center; gap: 0.4rem; margin-top: 0.35rem; font-size: 0.78rem; color: var(--text-muted); }
     .reviewed-legend-dot {
-      display: inline-grid;
-      place-items: center;
-      width: 16px;
-      height: 16px;
-      border-radius: 999px;
-      background: #0f1117;
-      border: 1.5px solid #2dd4bf;
-      color: #5eead4;
-      font-size: 0.6rem;
-      font-weight: 800;
-      flex-shrink: 0;
+      display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 999px;
+      background: #0f1117; border: 1.5px solid #2dd4bf; color: #5eead4; font-size: 0.6rem; font-weight: 800; flex-shrink: 0;
     }
     .module-title { font-weight: 700; font-size: 1.01rem; overflow-wrap: anywhere; }
     .module-badges { display: flex; flex-wrap: wrap; gap: 0.4rem; margin-top: 0.35rem; font-size: 0.76rem; }
@@ -415,64 +231,32 @@
     .mini-tag.done { background: var(--ok-soft); border-color: rgba(52, 211, 153, 0.4); color: var(--ok); }
     .mini-tag.new { background: var(--new-icon-soft); border-color: rgba(251, 113, 133, 0.45); color: var(--new-icon); font-weight: 600; }
 
+    /* === AGENDA === */
     .agenda-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem; width: 100%; }
     .agenda-section { margin-bottom: 1.4rem; width: 100%; }
     .agenda-past-details {
-      background: var(--bg-elev);
-      border: 1px solid var(--past-border);
-      border-radius: var(--radius);
-      padding: 0.9rem 1.05rem;
-      margin-bottom: 1.4rem;
-      width: 100%;
+      background: var(--bg-elev); border: 1px solid var(--past-border); border-radius: var(--radius);
+      padding: 0.9rem 1.05rem; margin-bottom: 1.4rem; width: 100%;
     }
     .agenda-past-details[open] { border-color: #3b4760; }
     .agenda-past-summary {
-      cursor: pointer;
-      list-style: none;
-      display: flex;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      font-size: 1.02rem;
-      font-weight: 700;
-      color: var(--past-text);
-      user-select: none;
+      cursor: pointer; list-style: none; display: flex; align-items: center; justify-content: space-between;
+      gap: 0.75rem; font-size: 1.02rem; font-weight: 700; color: var(--past-text); user-select: none;
     }
     .agenda-past-summary::-webkit-details-marker { display: none; }
-    .agenda-past-summary-right {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.5rem;
-      font-size: 0.8rem;
-      font-weight: 600;
-      color: var(--text-muted);
-    }
+    .agenda-past-summary-right { display: inline-flex; align-items: center; gap: 0.5rem; font-size: 0.8rem; font-weight: 600; color: var(--text-muted); }
     .agenda-past-chevron {
-      display: inline-grid;
-      place-items: center;
-      width: 24px;
-      height: 24px;
-      border-radius: 999px;
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      transition: transform 0.2s ease;
+      display: inline-grid; place-items: center; width: 24px; height: 24px; border-radius: 999px;
+      background: var(--bg-card); border: 1px solid var(--border); transition: transform 0.2s ease;
     }
     .agenda-past-details[open] .agenda-past-chevron { transform: rotate(180deg); }
     .agenda-past-body { margin-top: 0.85rem; padding-top: 0.85rem; border-top: 1px solid var(--past-border); }
     .agenda-section-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem; }
     .agenda-list { display: flex; flex-direction: column; gap: 0.55rem; width: 100%; }
     .agenda-item {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-left-width: 4px;
-      border-radius: var(--radius-sm);
-      padding: 0.85rem 1rem;
-      display: flex;
-      flex-wrap: wrap;
-      align-items: center;
-      justify-content: space-between;
-      gap: 0.75rem;
-      min-width: 0;
+      background: var(--bg-card); border: 1px solid var(--border); border-left-width: 4px;
+      border-radius: var(--radius-sm); padding: 0.85rem 1rem; display: flex; flex-wrap: wrap;
+      align-items: center; justify-content: space-between; gap: 0.75rem; min-width: 0;
     }
     .agenda-item.is-past { background: var(--past-bg); border-color: var(--past-border); border-left-color: #64748b; color: var(--past-text); }
     .agenda-item.is-past .agenda-type { color: #a9b8cf; }
@@ -487,31 +271,18 @@
     .agenda-badge.modif-tag.is-annule { border-color: rgba(248, 113, 113, 0.72); color: #fca5a5; background: rgba(248, 113, 113, 0.17); }
     .agenda-main { display: flex; flex-wrap: wrap; align-items: center; gap: 0.75rem; min-width: 0; flex: 1 1 260px; }
     .agenda-date {
-      font-variant-numeric: tabular-nums;
-      font-weight: 700;
-      font-size: 0.9rem;
-      padding: 0.2rem 0.55rem;
-      border-radius: 7px;
-      background: rgba(15, 17, 23, 0.55);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      white-space: nowrap;
+      font-variant-numeric: tabular-nums; font-weight: 700; font-size: 0.9rem;
+      padding: 0.2rem 0.55rem; border-radius: 7px; background: rgba(15, 17, 23, 0.55);
+      border: 1px solid rgba(255, 255, 255, 0.08); white-space: nowrap;
     }
     .agenda-type { font-weight: 700; font-size: 0.98rem; overflow-wrap: anywhere; }
     .agenda-prof { font-size: 0.85rem; color: var(--text-muted); overflow-wrap: anywhere; }
     .agenda-item.is-past .agenda-prof { color: #7c8da8; }
     .agenda-meta { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; min-width: 0; }
     .agenda-badge {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-size: 0.76rem;
-      font-weight: 600;
-      padding: 0.2rem 0.6rem;
-      border-radius: 999px;
-      border: 1px solid var(--border);
-      background: var(--bg-elev);
-      color: var(--text);
-      white-space: nowrap;
+      display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.76rem; font-weight: 600;
+      padding: 0.2rem 0.6rem; border-radius: 999px; border: 1px solid var(--border);
+      background: var(--bg-elev); color: var(--text); white-space: nowrap;
     }
     .agenda-badge.mod-presentiel { border-color: rgba(56, 189, 248, 0.4); color: #7dd3fc; background: rgba(56, 189, 248, 0.12); }
     .agenda-badge.mod-distanciel { border-color: rgba(167, 139, 250, 0.45); color: #c4b5fd; background: rgba(167, 139, 250, 0.12); }
@@ -519,9 +290,24 @@
     .agenda-badge.status-next { border-color: var(--ok); color: var(--ok); background: var(--ok-soft); }
     .agenda-badge.milestone-tag { border-color: rgba(250, 204, 21, 0.65); color: var(--milestone-text); background: rgba(250, 204, 21, 0.16); }
 
+    .agenda-legend-bar {
+      display: flex; flex-wrap: wrap; gap: 0.5rem 0.9rem; align-items: center;
+      padding: 0.65rem 0.85rem; margin: 0.25rem 0 1rem;
+      background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-sm);
+      font-size: 0.78rem; color: var(--text-muted);
+    }
+    .legend-dot-item { display: inline-flex; align-items: center; gap: 0.35rem; white-space: nowrap; }
+    .legend-dot { width: 8px; height: 8px; border-radius: 999px; flex-shrink: 0; }
+
+    /* === LEXIQUE === */
     .lex-card-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: baseline; gap: 0.4rem; margin-bottom: 0.35rem; min-width: 0; }
     .lex-card-term { color: var(--accent); font-size: 1rem; min-width: 0; overflow-wrap: anywhere; }
     .lex-loc-badge { border-radius: 6px; padding: 0.16rem 0.52rem; font-size: 0.74rem; display: inline-block; max-width: 100%; overflow-wrap: anywhere; }
+    .inline-code {
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace; font-size: 0.85em;
+      background: var(--bg-elev); border: 1px solid var(--border); padding: 0.05rem 0.3rem;
+      border-radius: 4px; color: #7dd3fc;
+    }
 
     .tabs { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-bottom: 1.3rem; border-bottom: 1px solid var(--border); padding-bottom: 0.85rem; width: 100%; }
 
@@ -530,28 +316,14 @@
     .section-card ul { padding-left: 1.2rem; display: flex; flex-direction: column; gap: 0.52rem; }
     .section-card li, .section-card p { overflow-wrap: anywhere; }
     .concept-hover {
-      position: relative;
-      display: inline;
-      background: var(--accent-soft);
-      color: #7dd3fc;
-      border-bottom: 1px dashed var(--accent);
-      padding: 0.04rem 0.35rem;
-      border-radius: 5px;
-      font-weight: 600;
-      cursor: help;
+      position: relative; display: inline; background: var(--accent-soft); color: #7dd3fc;
+      border-bottom: 1px dashed var(--accent); padding: 0.04rem 0.35rem; border-radius: 5px; font-weight: 600; cursor: help;
     }
     .concept-hover:hover { background: rgba(56, 189, 248, 0.24); }
     .hover-popover {
-      position: fixed;
-      z-index: 150;
-      max-width: min(340px, calc(100vw - 24px));
-      background: var(--bg-elev);
-      border: 1px solid var(--accent);
-      border-radius: var(--radius-sm);
-      padding: 0.75rem 0.9rem;
-      box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55);
-      pointer-events: none;
-      display: none;
+      position: fixed; z-index: 150; max-width: min(340px, calc(100vw - 24px));
+      background: var(--bg-elev); border: 1px solid var(--accent); border-radius: var(--radius-sm);
+      padding: 0.75rem 0.9rem; box-shadow: 0 12px 28px rgba(0, 0, 0, 0.55); pointer-events: none; display: none;
     }
     .hover-popover.visible { display: block; }
     .hover-popover-title { font-weight: 700; font-size: 0.92rem; color: var(--accent); margin-bottom: 0.25rem; }
@@ -560,15 +332,7 @@
 
     .sketchnote-box { margin-top: 1rem; background: var(--bg-elev); border: 1px solid var(--border); border-radius: var(--radius-sm); padding: 0.85rem; width: 100%; min-width: 0; }
     .sketchnote-head { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 0.5rem; margin-bottom: 0.35rem; }
-    .zoom-hint {
-      font-size: 0.74rem;
-      color: var(--accent);
-      background: var(--accent-soft);
-      border: 1px solid rgba(56, 189, 248, 0.3);
-      padding: 0.14rem 0.5rem;
-      border-radius: 999px;
-      white-space: nowrap;
-    }
+    .zoom-hint { font-size: 0.74rem; color: var(--accent); background: var(--accent-soft); border: 1px solid rgba(56, 189, 248, 0.3); padding: 0.14rem 0.5rem; border-radius: 999px; white-space: nowrap; }
     .sketchnote-box img { max-width: 100%; max-height: 220px; width: 100%; object-fit: contain; display: block; margin: 0.45rem auto 0; border-radius: 8px; cursor: zoom-in; background: #fff; padding: 0.35rem; }
     .sketchnote-caption { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.55rem; }
 
@@ -576,15 +340,8 @@
     .visual-hero-card img { width: 100%; max-height: 420px; object-fit: contain; background: #fff; border-radius: 10px; padding: 0.45rem; margin: 0.65rem 0; cursor: zoom-in; display: block; }
     .visual-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 270px), 1fr)); gap: 0.9rem; width: 100%; }
     .visual-thumb-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 0.85rem;
-      display: flex;
-      flex-direction: column;
-      gap: 0.55rem;
-      cursor: pointer;
-      min-width: 0;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 0.85rem; display: flex; flex-direction: column; gap: 0.55rem; cursor: pointer; min-width: 0;
       transition: border-color 0.15s, transform 0.12s, background 0.15s;
     }
     .visual-thumb-card:hover { background: var(--bg-card-hover); border-color: var(--accent); transform: translateY(-2px); }
@@ -595,19 +352,9 @@
 
     .fc-wrap { width: 100%; max-width: 640px; margin: 0 auto; display: flex; flex-direction: column; gap: 1rem; }
     .fc-card {
-      background: var(--bg-card);
-      border: 1px solid var(--border);
-      border-radius: var(--radius);
-      padding: 2rem 1.4rem;
-      min-height: 220px;
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-      align-items: center;
-      text-align: center;
-      cursor: pointer;
-      user-select: none;
-      width: 100%;
+      background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius);
+      padding: 2rem 1.4rem; min-height: 220px; display: flex; flex-direction: column;
+      justify-content: center; align-items: center; text-align: center; cursor: pointer; user-select: none; width: 100%;
     }
     .fc-type { font-size: 0.75rem; text-transform: uppercase; letter-spacing: 0.06em; color: var(--text-muted); margin-bottom: 0.75rem; }
     .fc-text { font-size: 1.1rem; font-weight: 600; overflow-wrap: anywhere; }
@@ -616,12 +363,48 @@
     .cloze-revealed { background: var(--ok-soft); border: 1px solid var(--ok); color: var(--ok); padding: 0.1rem 0.55rem; border-radius: 6px; font-weight: 700; }
     .fc-controls { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; }
 
+    /* === QUIZ & DÉFI QUIZ === */
     .quiz-q { background: var(--bg-card); border: 1px solid var(--border); border-radius: var(--radius); padding: 1.2rem; margin-bottom: 0.95rem; width: 100%; min-width: 0; }
     .quiz-options { display: flex; flex-direction: column; gap: 0.55rem; margin-top: 0.8rem; }
     .opt-btn { text-align: left; background: var(--bg-elev); padding: 0.75rem 1rem; width: 100%; white-space: normal; overflow-wrap: anywhere; }
     .opt-btn.correct { background: var(--ok-soft); border-color: var(--ok); color: var(--ok); }
     .opt-btn.wrong { background: var(--err-soft); border-color: var(--err); color: var(--err); }
     .opt-exp { font-size: 0.84rem; color: var(--text-muted); margin-top: 0.3rem; padding-left: 0.4rem; overflow-wrap: anywhere; }
+
+    .challenge-shell { max-width: 680px; margin: 0 auto; width: 100%; }
+    .challenge-header { display: flex; align-items: center; justify-content: space-between; gap: 0.75rem; margin-bottom: 0.85rem; }
+    .challenge-header h2 { font-size: 1.25rem; line-height: 1.2; }
+    .challenge-reroll-btn {
+      display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.82rem; font-weight: 600;
+      padding: 0.36rem 0.72rem; border-radius: 999px; color: var(--text-muted); background: var(--bg-elev);
+    }
+    .challenge-reroll-btn:hover { color: var(--accent); border-color: var(--accent); }
+    .challenge-progress-meta { display: flex; justify-content: space-between; align-items: center; font-size: 0.8rem; color: var(--text-muted); margin-bottom: 0.4rem; }
+    .challenge-progress-bar { height: 6px; background: var(--bg-elev); border: 1px solid var(--border); border-radius: 999px; overflow: hidden; margin-bottom: 1rem; }
+    .challenge-progress-fill { height: 100%; background: linear-gradient(90deg, var(--accent), var(--ok)); border-radius: 999px; transition: width 0.25s ease; }
+    .challenge-next-row { display: flex; justify-content: flex-end; margin-top: 1rem; }
+
+    .podium-card {
+      background: var(--bg-card); border: 1px solid var(--accent); border-radius: var(--radius);
+      padding: 1.8rem 1.3rem; text-align: center; display: flex; flex-direction: column; align-items: center; gap: 0.75rem;
+    }
+    .podium-emoji { font-size: 3rem; line-height: 1; }
+    .podium-tier {
+      font-size: 0.76rem; font-weight: 800; text-transform: uppercase; letter-spacing: 0.08em;
+      padding: 0.2rem 0.75rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); border: 1px solid rgba(56, 189, 248, 0.35);
+    }
+    .podium-tier.gold { background: rgba(250, 204, 21, 0.16); color: #fde047; border-color: rgba(250, 204, 21, 0.55); }
+    .podium-tier.silver { background: rgba(226, 232, 240, 0.14); color: #e2e8f0; border-color: rgba(226, 232, 240, 0.45); }
+    .podium-tier.bronze { background: rgba(251, 146, 60, 0.16); color: #fdba74; border-color: rgba(251, 146, 60, 0.45); }
+    .podium-score { font-size: 2.3rem; font-weight: 800; color: #fff; line-height: 1.1; }
+    .podium-msg { color: var(--text-muted); font-size: 0.92rem; max-width: 460px; }
+    .podium-review-box {
+      width: 100%; text-align: left; background: var(--bg-elev); border: 1px solid var(--border);
+      border-radius: var(--radius-sm); padding: 0.85rem 1rem; margin-top: 0.25rem;
+    }
+    .podium-review-box strong { display: block; font-size: 0.82rem; color: var(--warn); margin-bottom: 0.4rem; }
+    .podium-review-box ul { padding-left: 1.1rem; font-size: 0.84rem; color: var(--text-muted); display: flex; flex-direction: column; gap: 0.25rem; }
+    .podium-actions { display: flex; flex-wrap: wrap; justify-content: center; gap: 0.65rem; width: 100%; margin-top: 0.5rem; }
 
     .modal-backdrop { position: fixed; inset: 0; background: rgba(8, 10, 15, 0.84); display: none; place-items: center; padding: 0.85rem; z-index: 100; }
     .modal-backdrop.open { display: grid; }
@@ -641,54 +424,28 @@
     .disclaimer-body strong { color: var(--text); font-weight: 600; }
 
     .badge-oral {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.3rem;
-      font-size: 0.74rem;
-      font-weight: 600;
-      padding: 0.1rem 0.55rem;
-      margin-right: 0.38rem;
-      border-radius: 999px;
-      background: var(--warn-soft);
-      color: #fbbf24;
-      border: 1px solid rgba(245, 158, 11, 0.38);
-      vertical-align: middle;
-      white-space: nowrap;
+      display: inline-flex; align-items: center; gap: 0.3rem; font-size: 0.74rem; font-weight: 600;
+      padding: 0.1rem 0.55rem; margin-right: 0.38rem; border-radius: 999px; background: var(--warn-soft);
+      color: #fbbf24; border: 1px solid rgba(245, 158, 11, 0.38); vertical-align: middle; white-space: nowrap;
     }
     .mini-tag.reviewed { background: rgba(45, 212, 191, 0.12); border-color: rgba(45, 212, 191, 0.42); color: #5eead4; font-weight: 600; }
     .mini-tag.ref-slide { background: rgba(56, 189, 248, 0.08); border-color: rgba(56, 189, 248, 0.25); color: var(--text-muted); }
     .ref-slides-bar { display: flex; flex-wrap: wrap; align-items: center; gap: 0.45rem; margin: -0.65rem 0 1.15rem; }
     .ref-slide-pill {
-      display: inline-flex;
-      align-items: center;
-      gap: 0.35rem;
-      font-size: 0.78rem;
-      color: var(--text-muted);
-      background: var(--bg-elev);
-      border: 1px solid var(--border);
-      border-radius: 999px;
-      padding: 0.22rem 0.7rem;
-      max-width: 100%;
-      overflow-wrap: anywhere;
+      display: inline-flex; align-items: center; gap: 0.35rem; font-size: 0.78rem; color: var(--text-muted);
+      background: var(--bg-elev); border: 1px solid var(--border); border-radius: 999px;
+      padding: 0.22rem 0.7rem; max-width: 100%; overflow-wrap: anywhere;
     }
     .exam-mode li:has(.badge-oral) { opacity: 0.32; transition: opacity 0.2s ease; }
     .exam-mode li:has(.badge-oral):hover { opacity: 0.9; }
     .cat-filters { display: flex; flex-wrap: wrap; gap: 0.45rem; margin-bottom: 1rem; }
 
-    @media (max-width: 900px) {
-      .packs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
-    }
+    @media (max-width: 900px) { .packs-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
     @media (max-width: 600px) {
       .packs-grid { grid-template-columns: 1fr; }
-      .pack-card[data-cat="ressources"] { grid-column: auto; }
-      .pack-card[data-cat="acces-reserve"] { grid-column: auto; }
+      .pack-card[data-cat="ressources"], .pack-card[data-cat="acces-reserve"] { grid-column: auto; }
       .container { padding: 0.65rem 0.75rem calc(5.4rem + env(safe-area-inset-bottom, 0px)); }
-      header.topbar {
-        position: relative;
-        padding: 0.72rem 0.85rem 0.65rem;
-        gap: 0.6rem;
-        margin-bottom: 0.75rem;
-      }
+      header.topbar { position: relative; padding: 0.72rem 0.85rem 0.65rem; gap: 0.6rem; margin-bottom: 0.75rem; }
       header.topbar .brand { width: 100%; gap: 0.6rem; }
       header.topbar .brand > div { min-width: 0; flex: 1; }
       header.topbar .pack-icon-img, header.topbar .brand-logo { width: 40px; height: 40px; border-radius: 10px; }
@@ -697,262 +454,160 @@
       header.topbar .stats-bar { width: 100%; justify-content: space-between; gap: 0.5rem; padding-top: 0.55rem; border-top: 1px solid var(--border); font-size: 0.8rem; }
       header.topbar .status-sep { display: none; }
       header.topbar .pill.new-badge { position: absolute; top: 0.68rem; right: 0.75rem; padding: 0.18rem 0.52rem; font-size: 0.73rem; }
-      .hide-mobile { display: none !important; }
-      .label-desktop { display: none !important; }
+      .hide-mobile, .label-desktop { display: none !important; }
       .label-mobile { display: inline !important; }
       .hero { padding: 0.25rem 0.15rem 0.85rem; }
       .hero h1 { font-size: 1.25rem; margin-bottom: 0.55rem; }
-      .hero p { display: none; }
+      .hero p, .hero-actions { display: none; }
       .search-box { margin-bottom: 0.2rem; }
       .search-input { padding: 0.58rem 1rem; font-size: 0.88rem; }
-      .hero-actions { display: none; }
 
-      /* === FLUIDIFICATION MOBILE : VUES CATÉGORIE & MODULE === */
+      /* === MASQUER TOPBAR GLOBAL SUR TOUTES LES VUES INTERNES MOBILE === */
       body.view-category header.topbar,
-      body.view-module header.topbar {
+      body.view-module header.topbar,
+      body.view-challenge header.topbar,
+      body.view-lexique header.topbar,
+      body.view-agenda header.topbar {
         display: none;
+      }
+      body.view-category .container,
+      body.view-module .container,
+      body.view-challenge .container,
+      body.view-lexique .container,
+      body.view-agenda .container {
+        padding-top: 0.65rem;
       }
       body.view-category .container,
       body.view-module .container {
         padding-top: 0;
       }
 
+      /* Masquer boutons retour redondants sur Challenge, Lexique & Agenda */
+      body.view-challenge .nav-row,
+      body.view-lexique .nav-row,
+      body.view-agenda .nav-row {
+        display: none;
+      }
+
+      /* === STICKY BAR 48px : CATÉGORIE & MODULE === */
       body.view-category .nav-row,
       body.view-module .nav-row {
-        position: sticky;
-        top: 0;
-        z-index: 60;
-        background: #0f1117;
-        border-bottom: 1px solid var(--border);
-        margin: 0 -0.75rem 0.75rem;
-        padding: 0 0.75rem;
-        height: 48px;
-        flex-wrap: nowrap;
-        gap: 0.5rem;
+        position: sticky; top: 0; z-index: 60; background: #0f1117;
+        border-bottom: 1px solid var(--border); margin: 0 -0.75rem 0.75rem;
+        padding: 0 0.75rem; height: 48px; flex-wrap: nowrap; gap: 0.5rem;
       }
       body.view-category .nav-row > button,
       body.view-module .nav-row > button {
-        border: none;
-        padding: 0.3rem 0.15rem;
-        font-size: 0.88rem;
-        font-weight: 600;
-        color: var(--accent);
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 68%;
+        border: none; padding: 0.3rem 0.15rem; font-size: 0.88rem; font-weight: 600;
+        color: var(--accent); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 68%;
       }
-      body.view-module .nav-row {
-        margin-bottom: 0.2rem;
-      }
-      body.view-module.is-scrolled .sticky-mod-num {
-        display: inline;
-        color: var(--text-muted);
-        font-weight: 600;
-        font-size: 0.82rem;
-      }
-      body.view-category .nav-row .pill {
-        font-size: 0.76rem;
-        padding: 0.18rem 0.55rem;
-        white-space: nowrap;
-      }
-      body.view-module .nav-actions .pill,
-      body.view-module .nav-actions .ghost-warn {
-        display: none;
-      }
-      body.view-module #toggle-exam-mode-btn {
-        font-size: 0.76rem;
-        padding: 0.26rem 0.6rem;
-        white-space: nowrap;
-      }
+      body.view-module .nav-row { margin-bottom: 0.2rem; }
+      body.view-module.is-scrolled .sticky-mod-num { display: inline; color: var(--text-muted); font-weight: 600; font-size: 0.82rem; }
+      body.view-category .nav-row .pill { font-size: 0.76rem; padding: 0.18rem 0.55rem; white-space: nowrap; }
+      body.view-module .nav-actions .pill, body.view-module .nav-actions .ghost-warn { display: none; }
+      body.view-module #toggle-exam-mode-btn { font-size: 0.76rem; padding: 0.26rem 0.6rem; white-space: nowrap; }
 
-      /* Liste des modules compactée + pilules de progression */
+      /* Liste des modules compactée */
       .cat-header-block { margin-bottom: 0.65rem !important; gap: 0.65rem !important; }
       .cat-header-block .pack-icon-img, .cat-header-block .pack-icon { width: 40px; height: 40px; border-radius: 10px; }
       .cat-header-block h2 { font-size: 1.15rem !important; line-height: 1.2; }
       .cat-header-block p { display: none; }
       .reviewed-legend { margin-top: 0.2rem; font-size: 0.72rem; }
-      .cat-filters {
-        flex-wrap: nowrap;
-        overflow-x: auto;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-        padding-bottom: 0.25rem;
-        margin-bottom: 0.65rem;
-        gap: 0.38rem;
+      .cat-filters, .agenda-filters {
+        flex-wrap: nowrap; overflow-x: auto; scrollbar-width: none; -webkit-overflow-scrolling: touch;
+        padding-bottom: 0.25rem; margin-bottom: 0.65rem; gap: 0.38rem;
       }
-      .cat-filters::-webkit-scrollbar { display: none; }
-      .cat-filters .action-btn {
-        white-space: nowrap;
-        font-size: 0.76rem;
-        padding: 0.28rem 0.66rem;
-        border-radius: 999px;
-        flex-shrink: 0;
+      .cat-filters::-webkit-scrollbar, .agenda-filters::-webkit-scrollbar { display: none; }
+      .cat-filters .action-btn, .agenda-filters .action-btn {
+        white-space: nowrap; font-size: 0.76rem; padding: 0.28rem 0.66rem; border-radius: 999px; flex-shrink: 0;
       }
       .modules-list { gap: 0.55rem; }
-      .module-row {
-        position: relative;
-        overflow: hidden;
-        padding: 0.72rem 0.85rem 0.85rem !important;
-        gap: 0.45rem !important;
-        border-radius: 12px;
-      }
+      .module-row { position: relative; overflow: hidden; padding: 0.72rem 0.85rem 0.85rem !important; gap: 0.45rem !important; border-radius: 12px; }
       .module-left { gap: 0.7rem; align-items: flex-start; }
       .module-row .num-badge { width: 34px; height: 34px; border-radius: 9px; font-size: 0.82rem; }
       .module-row .reviewed-corner { width: 15px; height: 15px; font-size: 0.55rem; top: -5px; right: -5px; }
       .module-title { font-size: 0.92rem; line-height: 1.28; font-weight: 600; }
       .module-badges { margin-top: 0.25rem; gap: 0.3rem; }
       .module-badges .ref-slide {
-        border: none;
-        background: transparent;
-        padding: 0;
-        font-size: 0.72rem;
-        color: var(--text-muted);
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        max-width: 100%;
-        display: inline-block;
+        border: none; background: transparent; padding: 0; font-size: 0.72rem; color: var(--text-muted);
+        white-space: nowrap; overflow: hidden; text-overflow: ellipsis; max-width: 100%; display: inline-block;
       }
       .module-progress-col { position: static; min-width: 0; width: auto; display: flex; align-items: center; gap: 0.3rem; }
       .module-progress-col .module-pct-label { font-size: 0.7rem !important; color: var(--text-muted); margin-bottom: 0 !important; min-width: auto; }
-      .module-progress-col .progress-track {
-        position: absolute;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        height: 3px;
-        border: none;
-        border-radius: 0;
-        background: rgba(255, 255, 255, 0.05);
-      }
+      .module-progress-col .progress-track { position: absolute; left: 0; right: 0; bottom: 0; height: 3px; border: none; border-radius: 0; background: rgba(255, 255, 255, 0.05); }
       .module-chevron { display: inline-flex; color: var(--text-muted); opacity: 0.7; font-size: 1.15rem; line-height: 1; }
 
-      /* Détail d'un module : badge au-dessus + titre plein format + onglets sticky SANS compteurs */
-      .module-header-desktop { display: none !important; }
-      .module-header-mobile {
-        display: block;
-        padding-top: 0.65rem;
-        padding-bottom: 0.55rem;
-      }
+      /* Détail d'un module */
+      .module-header-desktop, body.view-module .ref-slides-bar { display: none !important; }
+      .module-header-mobile { display: block; padding-top: 0.65rem; padding-bottom: 0.55rem; }
       .module-meta-line { display: flex; align-items: center; gap: 0.5rem; margin-bottom: 0.45rem; min-width: 0; }
       .module-num-pill {
-        display: inline-flex;
-        align-items: center;
-        gap: 0.28rem;
-        font-size: 0.72rem;
-        font-weight: 800;
-        padding: 0.14rem 0.48rem;
-        border-radius: 6px;
-        background: var(--accent-soft);
-        border: 1px solid rgba(56, 189, 248, 0.4);
-        color: var(--accent);
-        flex-shrink: 0;
+        display: inline-flex; align-items: center; gap: 0.28rem; font-size: 0.72rem; font-weight: 800;
+        padding: 0.14rem 0.48rem; border-radius: 6px; background: var(--accent-soft);
+        border: 1px solid rgba(56, 189, 248, 0.4); color: var(--accent); flex-shrink: 0;
       }
       .module-num-pill .r-dot { color: #5eead4; }
-      .module-ref-inline {
-        font-size: 0.74rem;
-        color: var(--text-muted);
-        white-space: nowrap;
-        overflow: hidden;
-        text-overflow: ellipsis;
-        min-width: 0;
-        flex: 1;
-      }
-      .module-title-full {
-        font-size: 15.5px;
-        font-weight: 600;
-        line-height: 1.28;
-        color: #fff;
-        text-wrap: wrap;
-        width: 100%;
-      }
-      body.view-module .ref-slides-bar { display: none; }
+      .module-ref-inline { font-size: 0.74rem; color: var(--text-muted); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; min-width: 0; flex: 1; }
+      .module-title-full { font-size: 15.5px; font-weight: 600; line-height: 1.28; color: #fff; text-wrap: wrap; width: 100%; }
       body.view-module .tabs {
-        position: sticky;
-        top: 48px;
-        z-index: 55;
-        background: #0f1117;
-        display: flex;
-        flex-wrap: nowrap;
-        justify-content: space-between;
-        overflow-x: auto;
-        scrollbar-width: none;
-        -webkit-overflow-scrolling: touch;
-        gap: 0.15rem;
-        margin: 0 -0.75rem 0.9rem;
-        padding: 0.25rem 0.5rem 0;
-        border-bottom: 1px solid var(--border);
+        position: sticky; top: 48px; z-index: 55; background: #0f1117;
+        display: flex; flex-wrap: nowrap; justify-content: space-between; overflow-x: auto;
+        scrollbar-width: none; -webkit-overflow-scrolling: touch; gap: 0.15rem;
+        margin: 0 -0.75rem 0.9rem; padding: 0.25rem 0.5rem 0; border-bottom: 1px solid var(--border);
       }
       body.view-module .tabs::-webkit-scrollbar { display: none; }
       body.view-module .tabs .action-btn {
-        flex: 1 1 auto;
-        justify-content: center;
-        white-space: nowrap;
-        border: none;
-        border-bottom: 2px solid transparent;
-        border-radius: 0;
-        padding: 0.55rem 0.45rem;
-        font-size: 0.81rem;
-        color: var(--text-muted);
-        background: transparent;
+        flex: 1 1 auto; justify-content: center; white-space: nowrap; border: none;
+        border-bottom: 2px solid transparent; border-radius: 0; padding: 0.55rem 0.45rem;
+        font-size: 0.81rem; color: var(--text-muted); background: transparent;
       }
-      body.view-module .tabs .action-btn svg { display: none; }
-      body.view-module .tabs .tab-count { display: none; }
-      body.view-module .tabs .action-btn.active {
-        background: transparent;
-        color: var(--accent);
-        border-bottom-color: var(--accent);
-        font-weight: 700;
+      body.view-module .tabs .action-btn svg, body.view-module .tabs .tab-count { display: none; }
+      body.view-module .tabs .action-btn.active { background: transparent; color: var(--accent); border-bottom-color: var(--accent); font-weight: 700; }
+
+      /* Agenda compact sur mobile : 2 lignes max par tuile */
+      .agenda-header-card { background: transparent !important; border: none !important; padding: 0 !important; margin-bottom: 0.65rem !important; }
+      .agenda-header-card h2 { font-size: 1.2rem !important; margin-bottom: 0.55rem !important; }
+      .agenda-section-title { font-size: 0.95rem; margin-bottom: 0.5rem; }
+      .agenda-item {
+        padding: 0.65rem 0.8rem !important; gap: 0.45rem !important;
+        flex-wrap: nowrap !important; align-items: center !important;
       }
+      .agenda-main { flex-wrap: nowrap !important; gap: 0.6rem !important; flex: 1 1 auto; }
+      .agenda-date { font-size: 0.78rem; padding: 0.18rem 0.42rem; min-width: 52px; text-align: center; }
+      .agenda-type { font-size: 0.88rem; line-height: 1.25; }
+      .agenda-prof { font-size: 0.74rem; line-height: 1.2; margin-top: 0.1rem; }
+      .agenda-meta { flex-direction: column; align-items: flex-end; gap: 0.25rem; flex-shrink: 0; }
+      .agenda-badge { font-size: 0.68rem; padding: 0.14rem 0.45rem; }
+      .agenda-badge.kind-tag-conge { display: none; }
+      .agenda-badge.mod-presentiel span, .agenda-badge.mod-distanciel span, .agenda-badge.mod-conge span { display: none; }
+
+      /* Défi Quiz compact */
+      .challenge-next-row button { width: 100%; }
+      .podium-actions button { flex: 1 1 100%; }
+
+      /* Lexique compact */
+      .lex-header-card { padding: 0.8rem !important; margin-bottom: 0.75rem !important; }
+      .lex-header-card h2 { font-size: 1.15rem !important; margin-bottom: 0.5rem !important; }
 
       .mobile-bottom-nav {
-        position: fixed;
-        left: 0;
-        right: 0;
-        bottom: 0;
-        z-index: 90;
-        display: grid;
-        grid-template-columns: repeat(5, minmax(0, 1fr));
-        align-items: center;
-        background: rgba(23, 26, 35, 0.96);
-        backdrop-filter: blur(12px);
-        -webkit-backdrop-filter: blur(12px);
-        border-top: 1px solid var(--border);
-        padding: 0.42rem 0.25rem calc(0.45rem + env(safe-area-inset-bottom, 0px));
-        gap: 0.15rem;
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 90;
+        display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); align-items: center;
+        background: rgba(23, 26, 35, 0.96); backdrop-filter: blur(12px); -webkit-backdrop-filter: blur(12px);
+        border-top: 1px solid var(--border); padding: 0.42rem 0.25rem calc(0.45rem + env(safe-area-inset-bottom, 0px)); gap: 0.15rem;
       }
       .mbn-btn {
-        border: none;
-        background: none;
-        border-radius: 10px;
-        padding: 0.3rem 0.15rem;
-        display: flex;
-        flex-direction: column;
-        align-items: center;
-        justify-content: center;
-        gap: 0.2rem;
-        font-size: 0.68rem;
-        font-weight: 500;
-        color: var(--text-muted);
-        line-height: 1.1;
+        border: none; background: none; border-radius: 10px; padding: 0.3rem 0.15rem;
+        display: flex; flex-direction: column; align-items: center; justify-content: center;
+        gap: 0.2rem; font-size: 0.68rem; font-weight: 500; color: var(--text-muted); line-height: 1.1;
       }
       .mbn-btn:hover { background: transparent; border-color: transparent; }
-      .mbn-btn.active { color: var(--accent); font-weight: 700; }
-      .mbn-btn.mbn-primary { color: var(--accent); font-weight: 700; }
+      .mbn-btn.active, .mbn-btn.mbn-primary { color: var(--accent); font-weight: 700; }
       .mbn-primary-circle {
-        width: 34px;
-        height: 34px;
-        border-radius: 999px;
-        background: var(--accent);
-        color: #09111a;
-        display: grid;
-        place-items: center;
-        margin-top: -0.35rem;
-        box-shadow: 0 4px 12px rgba(56, 189, 248, 0.35);
+        width: 34px; height: 34px; border-radius: 999px; background: var(--accent); color: #09111a;
+        display: grid; place-items: center; margin-top: -0.35rem; box-shadow: 0 4px 12px rgba(56, 189, 248, 0.35);
       }
       .mbn-btn:disabled { opacity: 0.45; }
-      .section-card, .quiz-q, .pack-card, .agenda-item { padding: 0.9rem; }
+      .section-card, .quiz-q, .pack-card { padding: 0.9rem; }
       .fc-card { padding: 1.5rem 1rem; }
       .fc-controls button { flex: 1 1 44%; }
       .visual-grid { grid-template-columns: 1fr; }
@@ -976,51 +631,26 @@
 
     <footer class="site-disclaimer" aria-label="Mentions et limites d'utilisation">
       <details>
-        <summary>
-          <span>Notes &amp; limites d’usage du site COMPASS CDP</span>
-        </summary>
+        <summary><span>Notes &amp; limites d’usage du site COMPASS CDP</span></summary>
         <div class="disclaimer-body">
-          <p>
-            <strong>COMPASS CDP</strong> est un espace de révision élaboré à partir de notes de cours personnelles,
-            synthétisées et structurées avec l’assistance d’une IA. Il représente <strong>une approche parmi d’autres</strong>
-            pour aborder le programme et organiser ses révisions, et ne remplace ni les supports officiels ni le cadre
-            pédagogique de la formation.
-          </p>
-          <p>
-            Des imprécisions, simplifications ou écarts avec les attendus d’évaluation restent possibles. Ce site est
-            proposé à titre informatif et d’entraide, <strong>sans garantie d’exhaustivité ni d’exactitude</strong>, et
-            n’engage pas la responsabilité de son auteur ni des formateurs ou organismes liés au parcours.
-            <strong>En cas de doute, les supports de référence, consignes d’évaluation, échanges en séance — ainsi que
-            vos propres notes — font foi.</strong>
-          </p>
+          <p><strong>COMPASS CDP</strong> est un espace de révision élaboré à partir de notes de cours personnelles, synthétisées et structurées avec l’assistance d’une IA. Il représente <strong>une approche parmi d’autres</strong> pour aborder le programme et organiser ses révisions, et ne remplace ni les supports officiels ni le cadre pédagogique de la formation.</p>
+          <p>Des imprécisions, simplifications ou écarts avec les attendus d’évaluation restent possibles. Ce site est proposé à titre informatif et d’entraide, <strong>sans garantie d’exhaustivité ni d’exactitude</strong>, et n’engage pas la responsabilité de son auteur ni des formateurs ou organismes liés au parcours. <strong>En cas de doute, les supports de référence, consignes d’évaluation, échanges en séance — ainsi que vos propres notes — font foi.</strong></p>
         </div>
       </details>
     </footer>
   </div>
 
   <nav class="mobile-bottom-nav" id="mobile-bottom-nav" aria-label="Navigation mobile"></nav>
-
-  <div class="modal-backdrop" id="modal">
-    <div class="modal-box" id="modal-content"></div>
-  </div>
-
+  <div class="modal-backdrop" id="modal"><div class="modal-box" id="modal-content"></div></div>
   <div class="hover-popover" id="concept-popover" role="tooltip"></div>
 
   <script>
     const STORAGE_KEY = "cap_jury_progress_v1";
     const RESERVED_SESSION_KEY = "compass_cdp_reserved_unlocked_v1";
-    const RESERVED_PASS_HASH = "e368f92e4532826c2f4488022031214693099212961263055326398407921549";
     const RESERVED_PASS_PLAIN = "cdp2026";
 
-    function isReservedUnlocked() {
-      try { return sessionStorage.getItem(RESERVED_SESSION_KEY) === "1"; } catch (e) { return false; }
-    }
-    function setReservedUnlocked(val) {
-      try {
-        if (val) sessionStorage.setItem(RESERVED_SESSION_KEY, "1");
-        else sessionStorage.removeItem(RESERVED_SESSION_KEY);
-      } catch (e) {}
-    }
+    function isReservedUnlocked() { try { return sessionStorage.getItem(RESERVED_SESSION_KEY) === "1"; } catch (e) { return false; } }
+    function setReservedUnlocked(val) { try { if (val) sessionStorage.setItem(RESERVED_SESSION_KEY, "1"); else sessionStorage.removeItem(RESERVED_SESSION_KEY); } catch (e) {} }
     function checkReservedPassword(input) {
       const clean = (input || "").trim();
       const expected = (state.manifest?.accesReserve?.code || state.manifest?.acces_reserve?.code || RESERVED_PASS_PLAIN).trim();
@@ -1036,67 +666,47 @@
     const MODALITE_LABELS = { presentiel: "Présentiel", distanciel: "Distanciel", conge: "Congé" };
     const MILESTONE_LABELS = { start: "Start", finish: "Finish", evaluation: "Évaluation", jury: "Jury" };
     const TILE_BASES = {
-      "geop-gop": "assets/tiles/gestion-projet",
-      "agile": "assets/tiles/methode-agile",
-      "dt-creativite-ia": "assets/tiles/design-thinking-cps",
-      "soft-skills-com": "assets/tiles/soft-skills-communication",
-      "outils-financiers": "assets/tiles/finance-budget",
-      "coaching-emploi": "assets/tiles/coaching",
-      "ressources": "assets/tiles/ressources",
-      "acces-reserve": "assets/tiles/acces-reserve"
+      "geop-gop": "assets/tiles/gestion-projet", "agile": "assets/tiles/methode-agile",
+      "dt-creativite-ia": "assets/tiles/design-thinking-cps", "soft-skills-com": "assets/tiles/soft-skills-communication",
+      "outils-financiers": "assets/tiles/finance-budget", "coaching-emploi": "assets/tiles/coaching",
+      "ressources": "assets/tiles/ressources", "acces-reserve": "assets/tiles/acces-reserve"
     };
     const SECTION_LABELS = {
-      tldr: "L'essentiel",
-      concepts: "Concepts clés",
-      methodologie_et_outils: "Méthodologie & Outils",
-      exemples_et_cas: "Exemples & Cas",
-      points_de_vigilance: "Points de vigilance",
-      actions_pratiques: "Actions pratiques"
+      tldr: "L'essentiel", concepts: "Concepts clés", methodologie_et_outils: "Méthodologie & Outils",
+      exemples_et_cas: "Exemples & Cas", points_de_vigilance: "Points de vigilance", actions_pratiques: "Actions pratiques"
     };
     const ICONS = {
-      "geop-gop": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="8" y1="9" x2="15" y2="9"/><line x1="10" y1="13" x2="18" y2="13"/><line x1="7" y1="17" x2="13" y2="17"/></svg>`,
-      "agile": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><polyline points="21 3 21 8 16 8"/></svg>`,
-      "dt-creativite-ia": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>`,
-      "soft-skills-com": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>`,
-      "outils-financiers": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>`,
-      "coaching-emploi": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`,
-      "ressources": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M14 6v8"/></svg>`
+      "geop-gop": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="4" width="18" height="16" rx="2"/><line x1="8" y1="9" x2="15" y2="9"/><line x1="10" y1="13" x2="18" y2="13"/><line x1="7" y1="17" x2="13" y2="17"/></svg>`,
+      "agile": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 12a9 9 0 1 1-3-6.7L21 8"/><polyline points="21 3 21 8 16 8"/></svg>`,
+      "dt-creativite-ia": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 18h6"/><path d="M10 22h4"/><path d="M12 2a7 7 0 0 0-4 12.7c.6.5 1 1.2 1 2h6c0-.8.4-1.5 1-2A7 7 0 0 0 12 2z"/></svg>`,
+      "soft-skills-com": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>`,
+      "outils-financiers": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="12" y1="20" x2="12" y2="10"/><line x1="18" y1="20" x2="18" y2="4"/><line x1="6" y1="20" x2="6" y2="16"/></svg>`,
+      "coaching-emploi": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="3"/><line x1="12" y1="3" x2="12" y2="6"/><line x1="12" y1="18" x2="12" y2="21"/></svg>`,
+      "ressources": `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M4 19.5A2.5 2.5 0 0 1 6.5 17H20"/><path d="M6.5 2H20v20H6.5A2.5 2.5 0 0 1 4 19.5v-15A2.5 2.5 0 0 1 6.5 2z"/><path d="M14 6v8"/></svg>`
     };
 
     function renderCategoryIcon(slug) {
       const base = TILE_BASES[slug];
-      if (!base) return `<div class="pack-icon">${ICONS[slug] || ""}</div>`;
-      return `<img class="pack-icon-img js-tile-img" src="${base}.jpg" data-slug="${slug}" data-step="0" alt="" />`;
+      return base ? `<img class="pack-icon-img js-tile-img" src="${base}.jpg" data-slug="${slug}" data-step="0" alt="" />` : `<div class="pack-icon">${ICONS[slug] || ""}</div>`;
     }
-
     function bindTileImageFallbacks() {
       const exts = [".jpg", ".jpeg", ".png"];
-      document.querySelectorAll(".js-tile-img").forEach(img => {
-        img.addEventListener("error", () => {
-          const slug = img.dataset.slug, base = TILE_BASES[slug], step = Number(img.dataset.step || "0");
-          if (base && step + 1 < exts.length) { img.dataset.step = String(step + 1); img.src = base + exts[step + 1]; }
-          else { const div = document.createElement("div"); div.className = "pack-icon"; div.innerHTML = ICONS[slug] || ""; img.replaceWith(div); }
-        });
-      });
+      document.querySelectorAll(".js-tile-img").forEach(img => img.addEventListener("error", () => {
+        const slug = img.dataset.slug, base = TILE_BASES[slug], step = Number(img.dataset.step || "0");
+        if (base && step + 1 < exts.length) { img.dataset.step = String(step + 1); img.src = base + exts[step + 1]; }
+        else { const div = document.createElement("div"); div.className = "pack-icon"; div.innerHTML = ICONS[slug] || ""; img.replaceWith(div); }
+      }));
     }
 
     function seededRandom(seedStr) {
       let h = 2166136261 >>> 0;
       for (let i = 0; i < seedStr.length; i++) { h ^= seedStr.charCodeAt(i); h = Math.imul(h, 16777619); }
-      return function() {
-        h += 0x6D2B79F5; let t = Math.imul(h ^ (h >>> 15), 1 | h);
-        t ^= t + Math.imul(t ^ (t >>> 7), 61 | t);
-        return ((t ^ (t >>> 14)) >>> 0) / 4294967296;
-      };
+      return function() { h += 0x6D2B79F5; let t = Math.imul(h ^ (h >>> 15), 1 | h); t ^= t + Math.imul(t ^ (t >>> 7), 61 | t); return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
     }
     function getShuffledQuizQuestion(q, seedKey) {
-      const len = (q.options || []).length;
-      if (len <= 1) return q;
+      const len = (q.options || []).length; if (len <= 1) return q;
       const indices = Array.from({ length: len }, (_, i) => i), rand = seededRandom(seedKey);
-      for (let i = indices.length - 1; i > 0; i--) {
-        const j = Math.floor(rand() * (i + 1)), tmp = indices[i];
-        indices[i] = indices[j]; indices[j] = tmp;
-      }
+      for (let i = indices.length - 1; i > 0; i--) { const j = Math.floor(rand() * (i + 1)), tmp = indices[i]; indices[i] = indices[j]; indices[j] = tmp; }
       return { ...q, options: indices.map(oldIdx => q.options[oldIdx]), explications: Array.isArray(q.explications) ? indices.map(oldIdx => q.explications[oldIdx]) : [], bonne_reponse: indices.indexOf(q.bonne_reponse) };
     }
 
@@ -1104,14 +714,19 @@
       manifest: null, cache: {}, globalConcepts: {}, allLoaded: false,
       view: "home", categorySlug: null, moduleMeta: null, moduleData: null,
       tab: "cours", fcIndex: 0, fcRevealed: false, quizAnswers: {}, quizAttemptSalt: 0,
-      challengePool: [], challengeAnswers: {}, challengeSeed: 0,
+      challengePool: [], challengeAnswers: {}, challengeIndex: 0, challengeShowSummary: false, challengeReviewMode: false, challengeSeed: 0,
       searchQuery: "", lexiqueQuery: "", lexiqueCat: "all", agendaFilter: "all", catFilter: "all", examMode: false
     };
 
+    const SHORT_MONTHS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
+    function formatCompactDate(dateStr) {
+      const dt = parseDdMmYy(dateStr);
+      if (!dt) return dateStr || "";
+      return `${String(dt.getDate()).padStart(2, "0")} ${SHORT_MONTHS[dt.getMonth()]}`;
+    }
     function parseDdMmYy(dateStr) {
       if (!dateStr || typeof dateStr !== "string") return null;
-      const parts = dateStr.trim().split("-");
-      if (parts.length !== 3) return null;
+      const parts = dateStr.trim().split("-"); if (parts.length !== 3) return null;
       const day = Number(parts[0]), month = Number(parts[1]), yearTwo = Number(parts[2]);
       if (!day || !month || Number.isNaN(yearTwo)) return null;
       return new Date(yearTwo >= 70 ? 1900 + yearTwo : 2000 + yearTwo, month - 1, day, 0, 0, 0, 0);
@@ -1138,24 +753,17 @@
       let top = rect.bottom + 8; if (top + 120 > window.innerHeight && rect.top > 130) top = rect.top - 110;
       pop.style.left = `${left}px`; pop.style.top = `${Math.max(12, top)}px`;
     }
-
     window.addEventListener("scroll", () => {
       hideHoverPopover();
-      if (state.view === "module") {
-        document.body.classList.toggle("is-scrolled", window.scrollY > 56);
-      } else {
-        document.body.classList.remove("is-scrolled");
-      }
+      if (state.view === "module") document.body.classList.toggle("is-scrolled", window.scrollY > 56);
+      else document.body.classList.remove("is-scrolled");
     }, { passive: true });
     document.addEventListener("touchstart", (e) => { if (!e.target.closest(".concept-hover")) hideHoverPopover(); }, { passive: true });
 
     function loadProgress() {
       try {
         const raw = localStorage.getItem(STORAGE_KEY);
-        if (raw) {
-          const parsed = JSON.parse(raw);
-          return { modules: parsed.modules || {}, activeDays: parsed.activeDays || [], lastModule: parsed.lastModule || null, seenModules: parsed.seenModules || [] };
-        }
+        if (raw) { const p = JSON.parse(raw); return { modules: p.modules || {}, activeDays: p.activeDays || [], lastModule: p.lastModule || null, seenModules: p.seenModules || [] }; }
       } catch (e) {}
       return { modules: {}, activeDays: [], lastModule: null, seenModules: [] };
     }
@@ -1232,10 +840,8 @@
     }
     async function fetchModule(modMeta, catNom = "") {
       if (state.cache[modMeta.file]) { const d = state.cache[modMeta.file]; indexModuleConcepts(d, modMeta, catNom || d.categorie?.nom || ""); return d; }
-      const res = await fetch(modMeta.file);
-      if (!res.ok) throw new Error(`Impossible de charger ${modMeta.file} (${res.status})`);
-      const data = await res.json();
-      state.cache[modMeta.file] = data; indexModuleConcepts(data, modMeta, catNom || data.categorie?.nom || ""); return data;
+      const res = await fetch(modMeta.file); if (!res.ok) throw new Error(`Impossible de charger ${modMeta.file} (${res.status})`);
+      const data = await res.json(); state.cache[modMeta.file] = data; indexModuleConcepts(data, modMeta, catNom || data.categorie?.nom || ""); return data;
     }
     async function preloadAllModules() {
       if (!state.manifest || state.allLoaded) return;
@@ -1249,23 +855,27 @@
       if (localMatch) return { terme: localMatch.terme.trim(), definition: localMatch.definition || "", sourceLabel: state.moduleData ? `${state.moduleData.categorie.nom} • ${state.moduleMeta.numero}` : "" };
       return state.globalConcepts[cleaned] || null;
     }
+    function formatInlineMarkdown(text) {
+      if (!text) return "";
+      return text.replace(/`([^`]+)`/g, '<code class="inline-code">$1</code>');
+    }
     function formatOralBadge(text) { return text ? text.replace(/\[Complément oral\]/gi, '<span class="badge-oral" title="Apport oral du formateur hors slides">🎙️ Complément oral</span>') : ""; }
     function formatConcepts(text, conceptsList) {
       if (!text) return "";
-      return formatOralBadge(text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
+      return formatInlineMarkdown(formatOralBadge(text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => {
         const [target, alias] = raw.split("|"), label = alias || target, found = resolveConcept(target, conceptsList);
         return found ? `<span class="concept-hover" tabindex="0" data-term="${encodeURIComponent(found.terme)}" data-def="${encodeURIComponent(found.definition)}" data-src="${encodeURIComponent(found.sourceLabel || "")}">${label}</span>` : `<strong>${label}</strong>`;
-      }));
+      })));
     }
     function formatPlainConceptBrackets(text) {
       if (!text) return "";
-      return formatOralBadge(text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => { const [target, alias] = raw.split("|"); return `<strong>${alias || target}</strong>`; }));
+      return formatInlineMarkdown(formatOralBadge(text.replace(/\[\[([^\]]+)\]\]/g, (_, raw) => { const [target, alias] = raw.split("|"); return `<strong>${alias || target}</strong>`; })));
     }
     function attachCourseHoverHandlers() {
       const pop = document.getElementById("concept-popover");
       document.querySelectorAll(".concept-hover").forEach(el => {
         const show = () => {
-          pop.innerHTML = `<div class="hover-popover-title">${decodeURIComponent(el.dataset.term || "")}</div><div class="hover-popover-def">${decodeURIComponent(el.dataset.def || "")}</div>${el.dataset.src ? `<div class="hover-popover-src">${decodeURIComponent(el.dataset.src)}</div>` : ""}`;
+          pop.innerHTML = `<div class="hover-popover-title">${decodeURIComponent(el.dataset.term || "")}</div><div class="hover-popover-def">${formatInlineMarkdown(decodeURIComponent(el.dataset.def || ""))}</div>${el.dataset.src ? `<div class="hover-popover-src">${decodeURIComponent(el.dataset.src)}</div>` : ""}`;
           pop.classList.add("visible"); positionHoverPopover(el);
         };
         el.addEventListener("mouseenter", show); el.addEventListener("focus", show);
@@ -1296,23 +906,17 @@
         if (meta) openModuleByMeta(meta, cat.nom);
       }));
     }
-
     function triggerViewEnter() {
-      const app = document.getElementById("app");
-      if (!app) return;
-      app.classList.remove("view-enter");
-      void app.offsetWidth;
-      app.classList.add("view-enter");
+      const app = document.getElementById("app"); if (!app) return;
+      app.classList.remove("view-enter"); void app.offsetWidth; app.classList.add("view-enter");
     }
 
     async function renderHome() {
-      hideHoverPopover();
-      await preloadAllModules();
+      hideHoverPopover(); await preloadAllModules();
       const prog = loadProgress(), cats = state.manifest.categories, lastMod = prog.lastModule;
       const firstAvailable = cats.flatMap(c => (c.modules || []).map(m => ({ m, catNom: c.nom })))[0];
       const targetResumeMeta = lastMod || (firstAvailable ? firstAvailable.m : null);
       const resumeBtn = targetResumeMeta ? `<button class="primary action-btn" id="resume-last-btn"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polygon points="6 4 20 12 6 20 6 4"/></svg><span>Continuer</span></button>` : "";
-
       const cardsHtml = cats.map(cat => {
         const mods = cat.modules || [], count = mods.length, isBonus = cat.slug === "ressources";
         const pct = count === 0 ? 0 : Math.round(mods.reduce((acc, m) => acc + calcModulePercent(getModuleProgress(prog, m.id)), 0) / count);
@@ -1323,7 +927,6 @@
           : `<div class="pack-foot"><div class="progress-meta"><span>${count} ${count > 1 ? "modules disponibles" : "module disponible"}</span><span>${pct}%</span></div><div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div></div>`;
         return `<div class="pack-card" data-cat="${cat.slug}"><div class="pack-head">${renderCategoryIcon(cat.slug)}<div style="flex:1;min-width:0;"><div class="pack-title-row"><span class="pack-title">${cat.nom}</span>${unseenInCat > 0 ? `<span class="new-icon-badge" aria-label="Nouveau">${NEW_BADGE_ICON}</span>` : ""}</div><p class="pack-keywords">${kwText}</p></div></div>${footHtml}</div>`;
       }).join("");
-
       const reservedCfg = state.manifest?.accesReserve || state.manifest?.acces_reserve || {};
       const reservedSections = Array.isArray(reservedCfg.sections) ? reservedCfg.sections : [], reservedItems = Array.isArray(reservedCfg.items) ? reservedCfg.items : [];
       const reservedCount = reservedSections.length > 0 ? reservedSections.length : reservedItems.length;
@@ -1370,19 +973,61 @@
       if (isConge) rowClass += " kind-conge"; else if (isAutonomie) rowClass += " kind-autonomie"; else if (isNext) rowClass += " is-next"; else if (hasMilestone) rowClass += " is-milestone"; else if (isPast) rowClass += " is-past";
       if (hasModif) rowClass += " has-modif";
       const modKey = (item.modalite || "").toLowerCase();
-      return `<div class="${rowClass}"><div class="agenda-main"><span class="agenda-date">${item.date}</span><div style="min-width:0;"><div class="agenda-type">${item.type || ""}</div>${item.professeur ? `<div class="agenda-prof">${formatProfName(item.professeur)}</div>` : ""}</div></div><div class="agenda-meta">${hasModif ? `<span class="agenda-badge modif-tag ${isAnnule ? "is-annule" : ""}">⚠ ${item.modifLabel || "Attention modif"}</span>` : ""}${isConge ? `<span class="agenda-badge kind-tag-conge">Congé</span>` : (isAutonomie ? `<span class="agenda-badge kind-tag-autonomie">Autonomie</span>` : "")}${isNext ? `<span class="agenda-badge status-next">${item._timeStatus === "today" ? "En cours" : "Next one"}</span>` : ""}${hasMilestone ? `<span class="agenda-badge milestone-tag">★ ${MILESTONE_LABELS[item.milestone] || item.milestone}</span>` : ""}${MODALITE_LABELS[modKey] || item.modalite ? `<span class="agenda-badge mod-${modKey}">${MODALITE_ICONS[modKey] || ""}<span>${MODALITE_LABELS[modKey] || item.modalite}</span></span>` : ""}</div></div>`;
+      const profTxt = item.professeur ? formatProfName(item.professeur) : "";
+      return `
+        <div class="${rowClass}">
+          <div class="agenda-main">
+            <span class="agenda-date"><span class="label-desktop">${item.date}</span><span class="label-mobile">${formatCompactDate(item.date)}</span></span>
+            <div style="min-width:0;flex:1;">
+              <div class="agenda-type">${item.type || ""}</div>
+              ${profTxt ? `<div class="agenda-prof">${profTxt}</div>` : ""}
+            </div>
+          </div>
+          <div class="agenda-meta">
+            ${hasModif ? `<span class="agenda-badge modif-tag ${isAnnule ? "is-annule" : ""}">⚠ ${item.modifLabel || "Modif"}</span>` : ""}
+            ${isConge ? `<span class="agenda-badge kind-tag-conge">Congé</span>` : (isAutonomie ? `<span class="agenda-badge kind-tag-autonomie">Autonomie</span>` : "")}
+            ${isNext ? `<span class="agenda-badge status-next">${item._timeStatus === "today" ? "En cours" : "Next"}</span>` : ""}
+            ${hasMilestone ? `<span class="agenda-badge milestone-tag">★ ${MILESTONE_LABELS[item.milestone] || item.milestone}</span>` : ""}
+            ${MODALITE_LABELS[modKey] || item.modalite ? `<span class="agenda-badge mod-${modKey}" title="${MODALITE_LABELS[modKey] || item.modalite}">${MODALITE_ICONS[modKey] || ""}<span>${MODALITE_LABELS[modKey] || item.modalite}</span></span>` : ""}
+          </div>
+        </div>
+      `;
     }
     function renderAgendaPage() {
       hideHoverPopover();
       const allItems = getEnrichedAgenda(), filter = state.agendaFilter || "all";
       const filtered = allItems.filter(it => filter === "upcoming" ? it._timeStatus !== "past" : filter === "past" ? it._timeStatus === "past" : filter === "milestones" ? Boolean(it.milestone) : filter === "modifs" ? Boolean(it.modif || it.modifLabel) : true);
       const upcomingItems = filtered.filter(it => it._timeStatus !== "past"), pastItems = filtered.filter(it => it._timeStatus === "past").reverse();
+      const legendHtml = `
+        <div class="agenda-legend-bar" aria-label="Légende des couleurs">
+          <span class="legend-dot-item"><span class="legend-dot" style="background:var(--warn);"></span>Modif</span>
+          <span class="legend-dot-item"><span class="legend-dot" style="background:var(--conge-accent);"></span>Congé</span>
+          <span class="legend-dot-item"><span class="legend-dot" style="background:var(--autonomie-accent);"></span>Autonomie</span>
+          <span class="legend-dot-item"><span class="legend-dot" style="background:#facc15;"></span>Jalon</span>
+          <span class="legend-dot-item"><span class="legend-dot" style="background:var(--ok);"></span>En cours / Next</span>
+          <span class="legend-dot-item"><span class="legend-dot" style="background:#64748b;"></span>Passé</span>
+        </div>
+      `;
       let sectionsHtml = filter === "milestones"
-        ? (filtered.length === 0 ? `<div class="empty-state">Aucun jalon (milestone) trouvé.</div>` : `<div class="agenda-section"><div class="agenda-section-title">Jalons (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`)
+        ? (filtered.length === 0 ? `<div class="empty-state">Aucun jalon trouvé.</div>` : `<div class="agenda-section"><div class="agenda-section-title">Jalons (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>${legendHtml}`)
         : filter === "modifs"
-          ? (filtered.length === 0 ? `<div class="empty-state">Aucune modification d'agenda signalée.</div>` : `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--warn);">Modifications récentes (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>`)
-          : `${(filter === "all" || filter === "upcoming") ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--ok);">À venir / En cours (${upcomingItems.length})</div>${upcomingItems.length === 0 ? `<div class="empty-state">Aucune séance à venir.</div>` : `<div class="agenda-list">${upcomingItems.map(renderAgendaItemHtml).join("")}</div>`}</div>` : ""}${(filter === "all" || filter === "past") ? `<details class="agenda-past-details" ${filter === "past" ? "open" : ""}><summary class="agenda-past-summary"><span>Séances passées (${pastItems.length})</span><span class="agenda-past-summary-right"><span>Afficher / masquer</span><span class="agenda-past-chevron">▾</span></span></summary><div class="agenda-past-body">${pastItems.length === 0 ? `<div class="empty-state">Aucune séance passée.</div>` : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`}</div></details>` : ""}`;
-      document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button><span class="pill">Agenda • <strong>${allItems.length}</strong> entrées</span></div><div class="section-card" style="margin-bottom:1rem;"><h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Agenda de formation</h2><p style="font-size:0.85rem;color:var(--text-muted);margin-bottom:0.85rem;">Repères permanents : <span style="color:var(--warn);">ambre</span> = modif · <span style="color:var(--conge-text);">rose</span> = congé · <span style="color:var(--autonomie-text);">turquoise</span> = autonomie · <span style="color:var(--milestone-text);">jaune</span> = milestone · <span style="color:var(--ok);">vert</span> = en cours / next one · <span style="color:#9ab0cf;">bleuté grisé</span> = passé.</p><div class="agenda-filters"><button class="action-btn ${filter === "all" ? "active" : ""}" data-agf="all">Tout (${allItems.length})</button><button class="action-btn ${filter === "modifs" ? "active" : ""}" data-agf="modifs">Modifications (${allItems.filter(i => Boolean(i.modif || i.modifLabel)).length})</button><button class="action-btn ${filter === "upcoming" ? "active" : ""}" data-agf="upcoming">À venir (${allItems.filter(i => i._timeStatus !== "past").length})</button><button class="action-btn ${filter === "past" ? "active" : ""}" data-agf="past">Passés (${allItems.filter(i => i._timeStatus === "past").length})</button><button class="action-btn ${filter === "milestones" ? "active" : ""}" data-agf="milestones">Milestones (${allItems.filter(i => Boolean(i.milestone)).length})</button></div></div>${sectionsHtml}`;
+          ? (filtered.length === 0 ? `<div class="empty-state">Aucune modification signalée.</div>` : `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--warn);">Modifications (${filtered.length})</div><div class="agenda-list">${filtered.map(renderAgendaItemHtml).join("")}</div></div>${legendHtml}`)
+          : `${(filter === "all" || filter === "upcoming") ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--ok);">À venir / En cours (${upcomingItems.length})</div>${upcomingItems.length === 0 ? `<div class="empty-state">Aucune séance à venir.</div>` : `<div class="agenda-list">${upcomingItems.map(renderAgendaItemHtml).join("")}</div>`}</div>` : ""}${filter === "all" ? legendHtml : ""}${(filter === "all" || filter === "past") ? `<details class="agenda-past-details" ${filter === "past" ? "open" : ""}><summary class="agenda-past-summary"><span>Séances passées (${pastItems.length})</span><span class="agenda-past-summary-right"><span>Afficher / masquer</span><span class="agenda-past-chevron">▾</span></span></summary><div class="agenda-past-body">${pastItems.length === 0 ? `<div class="empty-state">Aucune séance passée.</div>` : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`}</div></details>` : ""}${filter !== "all" ? legendHtml : ""}`;
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row"><button id="back-home">← Retour à l'accueil</button><span class="pill">Agenda • <strong>${allItems.length}</strong> entrées</span></div>
+        <div class="section-card agenda-header-card" style="margin-bottom:1rem;">
+          <h2 style="font-size:1.35rem;margin-bottom:0.75rem;">Agenda de formation</h2>
+          <div class="agenda-filters" style="margin-bottom:0;">
+            <button class="action-btn ${filter === "all" ? "active" : ""}" data-agf="all">Tout (${allItems.length})</button>
+            <button class="action-btn ${filter === "upcoming" ? "active" : ""}" data-agf="upcoming">À venir (${allItems.filter(i => i._timeStatus !== "past").length})</button>
+            <button class="action-btn ${filter === "modifs" ? "active" : ""}" data-agf="modifs">Modifs (${allItems.filter(i => Boolean(i.modif || i.modifLabel)).length})</button>
+            <button class="action-btn ${filter === "milestones" ? "active" : ""}" data-agf="milestones">Jalons (${allItems.filter(i => Boolean(i.milestone)).length})</button>
+            <button class="action-btn ${filter === "past" ? "active" : ""}" data-agf="past">Passés (${allItems.filter(i => i._timeStatus === "past").length})</button>
+          </div>
+        </div>
+        ${sectionsHtml}
+      `;
       triggerViewEnter();
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       document.querySelectorAll("[data-agf]").forEach(btn => btn.addEventListener("click", () => { state.agendaFilter = btn.dataset.agf; render(); }));
@@ -1403,17 +1048,11 @@
       } catch (err) { openModal(`<h3>Erreur de chargement</h3><p style="margin-top:0.5rem;">${err.message}</p>`); }
     }
 
-    function isModuleReviewed(m) {
-      if (m.reviewed) return true;
-      const cached = state.cache[m.file];
-      return Boolean(cached && Array.isArray(cached.supports) && cached.supports.length > 0);
-    }
+    function isModuleReviewed(m) { if (m.reviewed) return true; const c = state.cache[m.file]; return Boolean(c && Array.isArray(c.supports) && c.supports.length > 0); }
     function getModuleRefSlides(m) {
       if (m.ref_slides) return m.ref_slides;
-      const cached = state.cache[m.file];
-      if (cached && Array.isArray(cached.supports) && cached.supports.length > 0) {
-        const first = cached.supports[0]; return typeof first === "string" ? first : (first.titre || "");
-      }
+      const c = state.cache[m.file];
+      if (c && Array.isArray(c.supports) && c.supports.length > 0) { const f = c.supports[0]; return typeof f === "string" ? f : (f.titre || ""); }
       return "";
     }
 
@@ -1422,7 +1061,6 @@
       const cat = state.manifest.categories.find(c => c.slug === state.categorySlug);
       const mods = cat.modules || [], prog = loadProgress();
       const hasCatProgress = mods.some(m => { const mp = getModuleProgress(prog, m.id); return mp.read || mp.fcMastered.length > 0 || mp.quizBest !== null; });
-
       const reviewedCount = mods.filter(isModuleReviewed).length;
       const todoCount = mods.filter(m => calcModulePercent(getModuleProgress(prog, m.id)) === 0).length;
       const inProgressCount = mods.filter(m => { const p = calcModulePercent(getModuleProgress(prog, m.id)); return p > 0 && p < 100; }).length;
@@ -1448,42 +1086,37 @@
         </div>
       ` : "";
 
-      const listHtml = visibleMods.length === 0
-        ? `<div class="empty-state">Aucun module ne correspond à ce filtre.</div>`
-        : visibleMods.map(m => {
-            const mp = getModuleProgress(prog, m.id), pct = calcModulePercent(mp);
-            const isNew = !prog.seenModules.includes(m.id), reviewed = isModuleReviewed(m), refSlides = getModuleRefSlides(m);
-            return `
-              <div class="module-row" data-id="${m.id}">
-                <div class="module-left">
-                  <div class="num-badge">${m.numero}${reviewed ? `<span class="reviewed-corner" title="Reviewed : contenu audité et aligné sur les slides">R</span>` : ""}</div>
-                  <div>
-                    <div class="module-title">${m.titre}</div>
-                    <div class="module-badges">
-                      ${isNew ? `<span class="mini-tag new" style="display:inline-flex;align-items:center;">${NEW_BADGE_ICON}</span>` : ""}
-                      ${refSlides ? `<span class="mini-tag ref-slide" title="Référence slides du cours">📄 ${refSlides}</span>` : ""}
-                      <span class="mini-tag hide-mobile ${mp.read ? "done" : ""}">${mp.read ? "Module lu" : "À lire"}</span>
-                      <span class="mini-tag hide-mobile">${mp.fcMastered.length}/${mp.fcTotal || "?"} flashcards</span>
-                      <span class="mini-tag hide-mobile">${mp.quizBest !== null ? `Quiz : ${mp.quizBest}/${mp.quizTotal}` : "Quiz non fait"}</span>
-                    </div>
-                  </div>
-                </div>
-                <div class="module-progress-col">
-                  <div class="module-pct-label" style="font-size:0.85rem;font-weight:700;margin-bottom:0.3rem;">${pct}%</div>
-                  <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
-                  <span class="module-chevron" aria-hidden="true">›</span>
+      const listHtml = visibleMods.length === 0 ? `<div class="empty-state">Aucun module ne correspond à ce filtre.</div>` : visibleMods.map(m => {
+        const mp = getModuleProgress(prog, m.id), pct = calcModulePercent(mp);
+        const isNew = !prog.seenModules.includes(m.id), reviewed = isModuleReviewed(m), refSlides = getModuleRefSlides(m);
+        return `
+          <div class="module-row" data-id="${m.id}">
+            <div class="module-left">
+              <div class="num-badge">${m.numero}${reviewed ? `<span class="reviewed-corner" title="Reviewed">R</span>` : ""}</div>
+              <div>
+                <div class="module-title">${m.titre}</div>
+                <div class="module-badges">
+                  ${isNew ? `<span class="mini-tag new" style="display:inline-flex;align-items:center;">${NEW_BADGE_ICON}</span>` : ""}
+                  ${refSlides ? `<span class="mini-tag ref-slide">📄 ${refSlides}</span>` : ""}
+                  <span class="mini-tag hide-mobile ${mp.read ? "done" : ""}">${mp.read ? "Module lu" : "À lire"}</span>
+                  <span class="mini-tag hide-mobile">${mp.fcMastered.length}/${mp.fcTotal || "?"} flashcards</span>
+                  <span class="mini-tag hide-mobile">${mp.quizBest !== null ? `Quiz : ${mp.quizBest}/${mp.quizTotal}` : "Quiz non fait"}</span>
                 </div>
               </div>
-            `;
-          }).join("");
+            </div>
+            <div class="module-progress-col">
+              <div class="module-pct-label" style="font-size:0.85rem;font-weight:700;margin-bottom:0.3rem;">${pct}%</div>
+              <div class="progress-track"><div class="progress-fill" style="width:${pct}%"></div></div>
+              <span class="module-chevron" aria-hidden="true">›</span>
+            </div>
+          </div>
+        `;
+      }).join("");
 
       document.getElementById("app").innerHTML = `
         <div class="nav-row" id="cat-sticky-bar">
           <button id="back-home"><span class="label-desktop">${cat.slug === "ressources" ? "← Retour à l'accueil" : "← Retour aux 6 thématiques"}</span><span class="label-mobile">← Thématiques</span></button>
-          <div class="nav-actions">
-            ${hasCatProgress ? `<button class="ghost-warn hide-mobile" id="reset-cat-btn">Réinitialiser la thématique</button>` : ""}
-            <span class="pill">${mods.length} ${mods.length > 1 ? "modules" : "module"}</span>
-          </div>
+          <div class="nav-actions">${hasCatProgress ? `<button class="ghost-warn hide-mobile" id="reset-cat-btn">Réinitialiser la thématique</button>` : ""}<span class="pill">${mods.length} ${mods.length > 1 ? "modules" : "module"}</span></div>
         </div>
         <div class="cat-header-block" style="display:flex;align-items:center;gap:0.85rem;margin-bottom:1.1rem;">
           ${renderCategoryIcon(cat.slug)}
@@ -1496,27 +1129,21 @@
         ${filtersHtml}
         <div class="modules-list">${listHtml}</div>
       `;
-
       triggerViewEnter(); bindTileImageFallbacks();
       document.getElementById("back-home").addEventListener("click", (e) => { e.stopPropagation(); state.view = "home"; state.catFilter = "all"; render(); });
       document.getElementById("cat-sticky-bar").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
       document.querySelectorAll("[data-catf]").forEach(btn => btn.addEventListener("click", () => { state.catFilter = btn.dataset.catf; render(); }));
-      const resetCatBtn = document.getElementById("reset-cat-btn");
-      if (resetCatBtn) resetCatBtn.addEventListener("click", () => confirmResetCategory(cat));
-      document.querySelectorAll(".module-row").forEach(row => row.addEventListener("click", () => {
-        const meta = mods.find(m => m.id === row.dataset.id);
-        if (meta) openModuleByMeta(meta, cat.nom);
-      }));
+      const resetCatBtn = document.getElementById("reset-cat-btn"); if (resetCatBtn) resetCatBtn.addEventListener("click", () => confirmResetCategory(cat));
+      document.querySelectorAll(".module-row").forEach(row => row.addEventListener("click", () => { const meta = mods.find(m => m.id === row.dataset.id); if (meta) openModuleByMeta(meta, cat.nom); }));
     }
 
     function normalizeVisualItem(item, fallbackSection = "") {
-      if (!item) return null;
-      const src = item.image || item.src || item.url || "";
+      if (!item) return null; const src = item.image || item.src || item.url || "";
       return src ? { image: src, titre: item.titre || item.title || "Support visuel", legende: item.legende || item.description || item.alt || "", section: item.section || fallbackSection } : null;
     }
     function getModuleVisuals(data) {
       const d = data || {}, globalVisual = normalizeVisualItem(d.visuel_global || d.visual_global || null, "global"), sectionItems = [];
-      const pushIfValid = (v, secKey) => { const norm = normalizeVisualItem(v, secKey); if (norm) sectionItems.push(norm); };
+      const pushIfValid = (v, secKey) => { const n = normalizeVisualItem(v, secKey); if (n) sectionItems.push(n); };
       (d.sketchnotes || []).forEach(s => pushIfValid(s, s.section || ""));
       ["tldr", "concepts", "methodologie_et_outils", "exemples_et_cas", "points_de_vigilance", "actions_pratiques"].forEach(key => {
         const sv = d[`visuel_${key}`] || d.resume?.[`visuel_${key}`]; if (sv) pushIfValid(sv, key);
@@ -1551,13 +1178,13 @@
     }
     function renderVisuelsTab() {
       const { globalVisual, sectionVisuals } = getModuleVisuals(state.moduleData);
-      if (!globalVisual && sectionVisuals.length === 0) return `<div class="empty-state">Aucun support visuel ajouté pour ce chapitre pour le moment.</div>`;
+      if (!globalVisual && sectionVisuals.length === 0) return `<div class="empty-state">Aucun support visuel ajouté pour ce chapitre.</div>`;
       const globalHtml = globalVisual ? `<div class="visual-hero-card"><div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.5rem;"><span class="visual-thumb-sec">Vue globale du chapitre</span><span class="zoom-hint">🔍 Cliquer pour agrandir</span></div><h3 style="font-size:1.12rem;margin-top:0.25rem;">${globalVisual.titre}</h3><img class="js-lightbox-img" src="${globalVisual.image}" alt="${globalVisual.titre.replace(/"/g, "&quot;")}" data-title="${globalVisual.titre.replace(/"/g, "&quot;")}" loading="lazy" />${globalVisual.legende ? `<p style="font-size:0.88rem;color:var(--text-muted);">${globalVisual.legende}</p>` : ""}</div>` : "";
       const gridHtml = sectionVisuals.length > 0 ? `<div style="margin-bottom:0.65rem;font-size:0.88rem;color:var(--text-muted);">Vignettes par notion clé (${sectionVisuals.length}) :</div><div class="visual-grid">${sectionVisuals.map(v => `<div class="visual-thumb-card js-lightbox-img" data-src="${v.image}" data-title="${(v.titre || "Support visuel").replace(/"/g, "&quot;")}"><span class="visual-thumb-sec">${SECTION_LABELS[v.section] || v.section || "Notion clé"}</span><img src="${v.image}" alt="${(v.titre || "Support visuel").replace(/"/g, "&quot;")}" loading="lazy" /><div class="visual-thumb-title">${v.titre}</div>${v.legende ? `<div class="visual-thumb-leg">${v.legende}</div>` : ""}</div>`).join("")}</div>` : "";
       return `${globalHtml}${gridHtml}`;
     }
     function renderFlashcardsTab() {
-      const cards = state.moduleData.flashcards || []; if (cards.length === 0) return `<div class="empty-state">Aucune flashcard disponible pour ce module.</div>`;
+      const cards = state.moduleData.flashcards || []; if (cards.length === 0) return `<div class="empty-state">Aucune flashcard disponible.</div>`;
       const mp = getModuleProgress(loadProgress(), state.moduleMeta.id);
       const ordered = [...cards.filter(c => !mp.fcMastered.includes(c.id)), ...cards.filter(c => mp.fcMastered.includes(c.id))];
       if (state.fcIndex >= ordered.length) state.fcIndex = 0;
@@ -1569,7 +1196,7 @@
     }
     function getCurrentModuleShuffledQuiz() { const salt = state.quizAttemptSalt || 0; return (state.moduleData.quiz || []).map((q, qi) => getShuffledQuizQuestion(q, `${state.moduleMeta.id}::${qi}::${salt}`)); }
     function renderQuizTab() {
-      const questions = getCurrentModuleShuffledQuiz(); if (questions.length === 0) return `<div class="empty-state">Aucun quiz disponible pour ce module.</div>`;
+      const questions = getCurrentModuleShuffledQuiz(); if (questions.length === 0) return `<div class="empty-state">Aucun quiz disponible.</div>`;
       const mp = getModuleProgress(loadProgress(), state.moduleMeta.id);
       const qHtml = questions.map((q, qi) => {
         const chosen = state.quizAnswers[qi], answered = chosen !== undefined;
@@ -1583,7 +1210,7 @@
       return `<div style="display:flex;justify-content:space-between;align-items:center;gap:0.6rem;margin-bottom:1rem;"><span class="pill">Meilleur score : <strong>${mp.quizBest !== null ? `${mp.quizBest}/${questions.length}` : "—"}</strong></span><button id="quiz-reset">Recommencer</button></div>${qHtml}${allAnswered ? `<div class="section-card" style="text-align:center;border-color:var(--accent);"><h3>Résultat : ${score} / ${questions.length}</h3><p style="color:var(--text-muted);margin-top:0.35rem;">Votre meilleur score est enregistré localement.</p></div>` : ""}`;
     }
     function renderCasTab() {
-      const cas = state.moduleData.etude_de_cas; if (!cas) return `<div class="empty-state">Aucune étude de cas disponible pour ce module.</div>`;
+      const cas = state.moduleData.etude_de_cas; if (!cas) return `<div class="empty-state">Aucune étude de cas disponible.</div>`;
       return `<div class="section-card"><h3>Étude de cas : ${cas.titre}</h3><p style="margin-bottom:0.9rem;">${cas.contexte}</p><strong style="display:block;margin-bottom:0.4rem;">Questions de réflexion :</strong><ul style="margin-bottom:1rem;">${(cas.questions || []).map(q => `<li>${q}</li>`).join("")}</ul><details><summary style="cursor:pointer;color:var(--accent);font-weight:600;">Afficher les pistes d'analyse</summary><ul style="margin-top:0.65rem;">${(cas.pistes_analyse || []).map(p => `<li>${p}</li>`).join("")}</ul></details></div>`;
     }
 
@@ -1593,7 +1220,6 @@
       const hasModProgress = mp.read || mp.fcMastered.length > 0 || mp.quizBest !== null;
       const visualsInfo = getModuleVisuals(d);
       let tabContent = state.tab === "cours" ? renderCoursTab() : state.tab === "visuels" ? renderVisuelsTab() : state.tab === "flashcards" ? renderFlashcardsTab() : state.tab === "quiz" ? renderQuizTab() : renderCasTab();
-
       const supportsList = Array.isArray(d.supports) && d.supports.length > 0 ? d.supports : (m.ref_slides ? [m.ref_slides] : []);
       const firstRefText = supportsList.length > 0 ? (typeof supportsList[0] === "string" ? supportsList[0] : (supportsList[0].titre || supportsList[0].fichier || "")) : "";
       const supportsBarHtml = supportsList.length > 0 ? `<div class="ref-slides-bar">${supportsList.map(s => { if (typeof s === "string") return `<span class="ref-slide-pill">📄 ${s}</span>`; const lbl = s.titre || s.fichier || "Support"; return s.url ? `<a class="ref-slide-pill" href="${s.url}" target="_blank" rel="noopener noreferrer">📄 ${lbl} ↗</a>` : `<span class="ref-slide-pill">📄 ${lbl}</span>`; }).join("")}</div>` : "";
@@ -1607,69 +1233,39 @@
             <span class="label-mobile">← ${d.categorie.nom.split(" (")[0]} <span class="sticky-mod-num">· ${m.numero}</span></span>
           </button>
           <div class="nav-actions">
-            ${state.tab === "cours" && hasOralContent ? `<button class="action-btn ${state.examMode ? "active" : ""}" id="toggle-exam-mode-btn" title="Atténuer les compléments oraux"><span class="label-desktop">🎯 Mode Examen</span><span class="label-mobile">🎯 Examen</span></button>` : ""}
+            ${state.tab === "cours" && hasOralContent ? `<button class="action-btn ${state.examMode ? "active" : ""}" id="toggle-exam-mode-btn"><span class="label-desktop">🎯 Mode Examen</span><span class="label-mobile">🎯 Examen</span></button>` : ""}
             ${hasModProgress ? `<button class="ghost-warn" id="reset-mod-btn">Recommencer ce module</button>` : ""}
             <span class="pill">Thématique : <strong>${d.categorie.nom}</strong></span>
           </div>
         </div>
-
         <div class="module-header-desktop" style="display:flex;align-items:center;gap:1rem;margin-bottom:1.25rem;min-width:0;">
-          <div class="num-badge">${m.numero}${reviewed ? `<span class="reviewed-corner" title="Reviewed : contenu audité et aligné sur les slides">R</span>` : ""}</div>
+          <div class="num-badge">${m.numero}${reviewed ? `<span class="reviewed-corner">R</span>` : ""}</div>
           <h2 style="font-size:1.3rem;line-height:1.3;min-width:0;overflow-wrap:anywhere;">${d.titre}</h2>
         </div>
         ${supportsBarHtml}
-
         <div class="module-header-mobile">
-          <div class="module-meta-line">
-            <span class="module-num-pill">${m.numero}${reviewed ? `<span class="r-dot">· R</span>` : ""}</span>
-            ${firstRefText ? `<span class="module-ref-inline">${firstRefText}</span>` : ""}
-          </div>
+          <div class="module-meta-line"><span class="module-num-pill">${m.numero}${reviewed ? `<span class="r-dot">· R</span>` : ""}</span>${firstRefText ? `<span class="module-ref-inline">${firstRefText}</span>` : ""}</div>
           <h2 class="module-title-full">${d.titre}</h2>
         </div>
-
         <div class="tabs">
-          <button class="action-btn ${state.tab === "cours" ? "active" : ""}" data-tab="cours">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg>
-            <span>Résumé</span>
-          </button>
-          ${visualsInfo.totalCount > 0 ? `
-            <button class="action-btn ${state.tab === "visuels" ? "active" : ""}" data-tab="visuels">
-              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg>
-              <span class="label-desktop">Le module en image (${visualsInfo.totalCount})</span>
-              <span class="label-mobile">Images</span>
-            </button>
-          ` : ""}
-          <button class="action-btn ${state.tab === "flashcards" ? "active" : ""}" data-tab="flashcards">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg>
-            <span>Flashcards<span class="tab-count"> (${(d.flashcards || []).length})</span></span>
-          </button>
-          <button class="action-btn ${state.tab === "quiz" ? "active" : ""}" data-tab="quiz">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg>
-            <span>Quiz<span class="tab-count"> (${(d.quiz || []).length})</span></span>
-          </button>
-          <button class="action-btn ${state.tab === "cas" ? "active" : ""}" data-tab="cas">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg>
-            <span class="label-desktop">Étude de cas</span>
-            <span class="label-mobile">Cas</span>
-          </button>
+          <button class="action-btn ${state.tab === "cours" ? "active" : ""}" data-tab="cours"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="8" y1="13" x2="16" y2="13"/><line x1="8" y1="17" x2="13" y2="17"/></svg><span>Résumé</span></button>
+          ${visualsInfo.totalCount > 0 ? `<button class="action-btn ${state.tab === "visuels" ? "active" : ""}" data-tab="visuels"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8.5" cy="8.5" r="1.5"/><polyline points="21 15 16 10 5 21"/></svg><span class="label-desktop">Le module en image (${visualsInfo.totalCount})</span><span class="label-mobile">Images</span></button>` : ""}
+          <button class="action-btn ${state.tab === "flashcards" ? "active" : ""}" data-tab="flashcards"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><rect x="3" y="5" width="14" height="14" rx="2"/><path d="M7 3h12a2 2 0 0 1 2 2v12"/></svg><span>Flashcards<span class="tab-count"> (${(d.flashcards || []).length})</span></span></button>
+          <button class="action-btn ${state.tab === "quiz" ? "active" : ""}" data-tab="quiz"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><polygon points="13 2 3 14 12 14 11 22 21 10 12 10 13 2"/></svg><span>Quiz<span class="tab-count"> (${(d.quiz || []).length})</span></span></button>
+          <button class="action-btn ${state.tab === "cas" ? "active" : ""}" data-tab="cas"><svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9"><circle cx="12" cy="12" r="9"/><polygon points="15.5 8.5 13.5 13.5 8.5 15.5 10.5 10.5 15.5 8.5"/></svg><span class="label-desktop">Étude de cas</span><span class="label-mobile">Cas</span></button>
         </div>
-
         <div class="${state.examMode ? "exam-mode" : ""}">${tabContent}</div>
       `;
-
       document.getElementById("back-cat").addEventListener("click", (e) => { e.stopPropagation(); state.categorySlug = state.categorySlug || d.categorie.slug; state.view = "category"; render(); });
       document.getElementById("mod-sticky-bar").addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
-      const examBtn = document.getElementById("toggle-exam-mode-btn");
-      if (examBtn) examBtn.addEventListener("click", (e) => { e.stopPropagation(); state.examMode = !state.examMode; render(); });
-      const resetModBtn = document.getElementById("reset-mod-btn");
-      if (resetModBtn) resetModBtn.addEventListener("click", (e) => { e.stopPropagation(); confirmResetModule(m); });
+      const examBtn = document.getElementById("toggle-exam-mode-btn"); if (examBtn) examBtn.addEventListener("click", (e) => { e.stopPropagation(); state.examMode = !state.examMode; render(); });
+      const resetModBtn = document.getElementById("reset-mod-btn"); if (resetModBtn) resetModBtn.addEventListener("click", (e) => { e.stopPropagation(); confirmResetModule(m); });
       document.querySelectorAll(".tabs .action-btn").forEach(btn => btn.addEventListener("click", () => { state.tab = btn.dataset.tab; render(); }));
 
       if (state.tab === "cours" || state.tab === "visuels") {
         if (state.tab === "cours") attachCourseHoverHandlers();
         document.querySelectorAll(".js-lightbox-img").forEach(el => el.addEventListener("click", (e) => {
-          e.stopPropagation();
-          const imgEl = el.tagName === "IMG" ? el : el.querySelector("img");
+          e.stopPropagation(); const imgEl = el.tagName === "IMG" ? el : el.querySelector("img");
           const src = el.dataset.src || (imgEl ? imgEl.src : ""), title = el.dataset.title || (imgEl ? imgEl.alt : "");
           if (src) openLightbox(src, title);
         }));
@@ -1683,8 +1279,7 @@
           const ordered = [...cards.filter(c => !mprog.fcMastered.includes(c.id)), ...cards.filter(c => mprog.fcMastered.includes(c.id))];
           const current = ordered[state.fcIndex % ordered.length];
           const flip = () => { state.fcRevealed = !state.fcRevealed; render(); };
-          document.getElementById("fc-card-box").addEventListener("click", flip);
-          document.getElementById("fc-toggle").addEventListener("click", flip);
+          document.getElementById("fc-card-box").addEventListener("click", flip); document.getElementById("fc-toggle").addEventListener("click", flip);
           document.getElementById("fc-prev").addEventListener("click", () => { state.fcIndex = (state.fcIndex - 1 + ordered.length) % ordered.length; state.fcRevealed = false; render(); });
           document.getElementById("fc-review").addEventListener("click", () => { mprog.fcMastered = mprog.fcMastered.filter(id => id !== current.id); p.modules[m.id] = mprog; saveProgress(p); state.fcIndex = (state.fcIndex + 1) % ordered.length; state.fcRevealed = false; render(); });
           document.getElementById("fc-master").addEventListener("click", () => { if (!mprog.fcMastered.includes(current.id)) mprog.fcMastered.push(current.id); p.modules[m.id] = mprog; saveProgress(p); state.fcRevealed = false; render(); });
@@ -1696,8 +1291,7 @@
           state.quizAnswers[Number(btn.dataset.qi)] = Number(btn.dataset.oi);
           if (Object.keys(state.quizAnswers).length === questions.length) {
             const score = questions.reduce((acc, q, idx) => acc + (state.quizAnswers[idx] === q.bonne_reponse ? 1 : 0), 0);
-            const p = loadProgress(), mprog = getModuleProgress(p, m.id);
-            mprog.quizTotal = questions.length;
+            const p = loadProgress(), mprog = getModuleProgress(p, m.id); mprog.quizTotal = questions.length;
             if (mprog.quizBest === null || score > mprog.quizBest) mprog.quizBest = score;
             p.modules[m.id] = mprog; saveProgress(p);
           }
@@ -1708,29 +1302,120 @@
       }
     }
 
+    /* === DÉFI QUIZ : 1 question à la fois + barre de progression + podium === */
     async function startChallenge() {
       hideHoverPopover(); await preloadAllModules(); const pool = [];
       state.manifest.categories.flatMap(c => c.modules || []).forEach(m => { const data = state.cache[m.file]; if (data) (data.quiz || []).forEach(q => pool.push({ ...q, moduleTitre: `${m.numero} — ${m.titre}` })); });
       state.challengeSeed = (state.challengeSeed || 0) + 1;
       state.challengePool = pool.sort(() => Math.random() - 0.5).slice(0, 10).map((q, qi) => getShuffledQuizQuestion(q, `challenge::${state.challengeSeed}::${qi}`));
-      state.challengeAnswers = {}; state.view = "challenge"; render();
+      state.challengeAnswers = {}; state.challengeIndex = 0; state.challengeShowSummary = false; state.challengeReviewMode = false;
+      state.view = "challenge"; render();
     }
     function renderChallenge() {
       hideHoverPopover();
-      const pool = state.challengePool, allAnswered = pool.length > 0 && Object.keys(state.challengeAnswers).length === pool.length;
+      const pool = state.challengePool, total = pool.length;
+      if (total === 0) {
+        document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button></div><div class="empty-state">Aucune question disponible pour le défi transverse.</div>`;
+        document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
+        return;
+      }
+
+      const answeredCount = Object.keys(state.challengeAnswers).length;
       const score = pool.reduce((acc, q, qi) => acc + (state.challengeAnswers[qi] === q.bonne_reponse ? 1 : 0), 0);
-      const qHtml = pool.length === 0 ? `<div class="empty-state">Aucune question disponible.</div>` : pool.map((q, qi) => {
-        const chosen = state.challengeAnswers[qi], answered = chosen !== undefined;
-        return `<div class="quiz-q"><div style="font-size:0.78rem;color:var(--accent);margin-bottom:0.3rem;">${q.moduleTitre}</div><div style="font-weight:700;">${qi + 1}. ${q.question}</div><div class="quiz-options">${q.options.map((opt, oi) => {
-          let cls = "opt-btn"; if (answered) { if (oi === q.bonne_reponse) cls += " correct"; else if (oi === chosen) cls += " wrong"; }
-          return `<button class="${cls}" data-qi="${qi}" data-oi="${oi}" ${answered ? "disabled" : ""}>${opt}</button>${answered && (oi === q.bonne_reponse || oi === chosen) ? `<div class="opt-exp">${q.explications[oi] || ""}</div>` : ""}`;
-        }).join("")}</div></div>`;
-      }).join("");
-      document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button><button id="reroll-challenge">Nouveau tirage</button></div><h2 style="margin-bottom:1rem;">Défi Quiz transverse</h2>${qHtml}${allAnswered ? `<div class="section-card" style="text-align:center;border-color:var(--accent);"><h3>Résultat du défi : ${score} / ${pool.length}</h3></div>` : ""}`;
+
+      let bodyHtml = "";
+      if (state.challengeShowSummary && !state.challengeReviewMode) {
+        const pct = Math.round((score / total) * 100);
+        let emoji = "🧭", tier = "Cap à ajuster", tierCls = "", msg = "Continuez à explorer les fiches et relancez un tirage pour ancrer les notions.";
+        if (pct >= 90) { emoji = "🏆"; tier = "Or · Maître CDP"; tierCls = "gold"; msg = "Maîtrise remarquable ! Vous êtes prêt à aborder l'évaluation en confiance."; }
+        else if (pct >= 70) { emoji = "🥈"; tier = "Argent · Pilote confirmé"; tierCls = "silver"; msg = "Très solide ! Quelques révisions ciblées vous feront passer au niveau Or."; }
+        else if (pct >= 50) { emoji = "🥉"; tier = "Bronze · En bonne voie"; tierCls = "bronze"; msg = "Les bases sont là. Un petit tour sur les modules ci-dessous fera toute la différence."; }
+
+        const missedMods = Array.from(new Set(pool.filter((q, qi) => state.challengeAnswers[qi] !== q.bonne_reponse).map(q => q.moduleTitre))).slice(0, 4);
+        bodyHtml = `
+          <div class="podium-card">
+            <div class="podium-emoji">${emoji}</div>
+            <span class="podium-tier ${tierCls}">${tier}</span>
+            <div class="podium-score">${score} / ${total} <span style="font-size:1.1rem;color:var(--text-muted);font-weight:600;">(${pct}%)</span></div>
+            <p class="podium-msg">${msg}</p>
+            ${missedMods.length > 0 ? `<div class="podium-review-box"><strong>Modules à revoir en priorité :</strong><ul>${missedMods.map(m => `<li>${m}</li>`).join("")}</ul></div>` : ""}
+            <div class="podium-actions">
+              <button class="primary" id="podium-reroll">↻ Relancer un nouveau tirage</button>
+              <button id="podium-review">Revoir mes réponses</button>
+            </div>
+          </div>
+        `;
+      } else if (state.challengeReviewMode) {
+        const listHtml = pool.map((q, qi) => {
+          const chosen = state.challengeAnswers[qi];
+          return `
+            <div class="quiz-q">
+              <div style="font-size:0.76rem;color:var(--accent);margin-bottom:0.3rem;">${q.moduleTitre}</div>
+              <div style="font-weight:700;">${qi + 1}. ${q.question}</div>
+              <div class="quiz-options">
+                ${q.options.map((opt, oi) => {
+                  let cls = "opt-btn"; if (oi === q.bonne_reponse) cls += " correct"; else if (oi === chosen) cls += " wrong";
+                  return `<button class="${cls}" disabled>${opt}</button>${(oi === q.bonne_reponse || oi === chosen) ? `<div class="opt-exp">${q.explications[oi] || ""}</div>` : ""}`;
+                }).join("")}
+              </div>
+            </div>
+          `;
+        }).join("");
+        bodyHtml = `
+          <div style="display:flex;justify-content:space-between;align-items:center;margin-bottom:0.85rem;gap:0.5rem;">
+            <span class="pill">Score final : <strong>${score}/${total}</strong></span>
+            <button id="back-to-podium">← Podium</button>
+          </div>
+          ${listHtml}
+          <div class="podium-actions" style="margin-top:1rem;"><button class="primary" id="podium-reroll">↻ Relancer un nouveau tirage</button></div>
+        `;
+      } else {
+        const qi = state.challengeIndex, q = pool[qi], chosen = state.challengeAnswers[qi], answered = chosen !== undefined;
+        const pctBar = Math.round(((qi + (answered ? 1 : 0)) / total) * 100);
+        bodyHtml = `
+          <div class="challenge-progress-meta"><span>Question <strong>${qi + 1} / ${total}</strong></span><span>Score : <strong>${score}/${answeredCount}</strong></span></div>
+          <div class="challenge-progress-bar"><div class="challenge-progress-fill" style="width:${pctBar}%"></div></div>
+          <div class="quiz-q" style="margin-bottom:0;">
+            <div style="font-size:0.76rem;color:var(--accent);margin-bottom:0.3rem;">${q.moduleTitre}</div>
+            <div style="font-weight:700;font-size:1.03rem;line-height:1.35;">${q.question}</div>
+            <div class="quiz-options">
+              ${q.options.map((opt, oi) => {
+                let cls = "opt-btn"; if (answered) { if (oi === q.bonne_reponse) cls += " correct"; else if (oi === chosen) cls += " wrong"; }
+                return `<button class="${cls}" data-qi="${qi}" data-oi="${oi}" ${answered ? "disabled" : ""}>${opt}</button>${answered && (oi === q.bonne_reponse || oi === chosen) ? `<div class="opt-exp">${q.explications[oi] || ""}</div>` : ""}`;
+              }).join("")}
+            </div>
+            ${answered ? `<div class="challenge-next-row"><button class="primary" id="challenge-next-btn">${qi + 1 < total ? "Question suivante →" : "Voir mon score 🏆"}</button></div>` : ""}
+          </div>
+        `;
+      }
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row"><button id="back-home">← Retour à l'accueil</button></div>
+        <div class="challenge-shell">
+          <div class="challenge-header">
+            <h2>Défi Quiz</h2>
+            <button class="challenge-reroll-btn" id="reroll-challenge" title="Nouveau tirage">↻ Tirage</button>
+          </div>
+          ${bodyHtml}
+        </div>
+      `;
       triggerViewEnter();
-      document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
+      const backBtn = document.getElementById("back-home"); if (backBtn) backBtn.addEventListener("click", () => { state.view = "home"; render(); });
       document.getElementById("reroll-challenge").addEventListener("click", startChallenge);
-      document.querySelectorAll(".opt-btn").forEach(btn => btn.addEventListener("click", () => { state.challengeAnswers[Number(btn.dataset.qi)] = Number(btn.dataset.oi); render(); }));
+      const pReroll = document.getElementById("podium-reroll"); if (pReroll) pReroll.addEventListener("click", startChallenge);
+      const pReview = document.getElementById("podium-review"); if (pReview) pReview.addEventListener("click", () => { state.challengeReviewMode = true; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      const bPodium = document.getElementById("back-to-podium"); if (bPodium) bPodium.addEventListener("click", () => { state.challengeReviewMode = false; render(); window.scrollTo({ top: 0, behavior: "smooth" }); });
+      const nextBtn = document.getElementById("challenge-next-btn");
+      if (nextBtn) nextBtn.addEventListener("click", () => {
+        if (state.challengeIndex + 1 < total) state.challengeIndex += 1;
+        else state.challengeShowSummary = true;
+        render(); window.scrollTo({ top: 0, behavior: "smooth" });
+      });
+      document.querySelectorAll(".opt-btn").forEach(btn => btn.addEventListener("click", () => {
+        if (btn.disabled) return;
+        state.challengeAnswers[Number(btn.dataset.qi)] = Number(btn.dataset.oi);
+        render();
+      }));
     }
 
     function buildAggregatedLexique() {
@@ -1747,13 +1432,30 @@
     async function renderLexiquePage() {
       hideHoverPopover(); await preloadAllModules();
       const entries = buildAggregatedLexique(), cats = state.manifest?.categories || [];
+      const catCounts = {};
+      entries.forEach(e => { catCounts[e.categorieSlug] = (catCounts[e.categorieSlug] || 0) + 1; });
+
       const renderLexiqueList = (queryText, catFilter) => {
         const q = (queryText || "").trim().toLowerCase();
         const filtered = entries.filter(item => (!catFilter || catFilter === "all" || item.categorieSlug === catFilter) && (!q || item.terme.toLowerCase().includes(q) || item.definition.toLowerCase().includes(q) || item.moduleSource.toLowerCase().includes(q)));
         if (filtered.length === 0) return `<div class="empty-state" style="padding:1.2rem;">Aucun concept ne correspond à votre filtre.</div>`;
         return filtered.map(item => `<div class="section-card" style="margin-bottom:0.65rem;padding:0.9rem 1rem;"><div class="lex-card-head"><strong class="lex-card-term">${item.terme}</strong><span class="mini-tag lex-loc-badge">${item.categorieNom} • ${item.moduleSource}</span></div><p style="font-size:0.9rem;color:var(--text);">${formatPlainConceptBrackets(item.definition)}</p></div>`).join("");
       };
-      document.getElementById("app").innerHTML = `<div class="nav-row"><button id="back-home">← Retour à l'accueil</button><span class="pill">Lexique • <strong>${entries.length}</strong> concepts</span></div><div class="section-card" style="margin-bottom:1rem;"><h2 style="font-size:1.35rem;margin-bottom:0.25rem;">Lexique complet</h2><div style="display:flex;flex-wrap:wrap;gap:0.6rem;"><input type="search" id="lexique-search" class="search-input" style="flex:1 1 220px;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme..." value="${state.lexiqueQuery.replace(/"/g, "&quot;")}" /><select id="lexique-cat-filter" style="flex:1 1 180px;background:var(--bg-elev);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;"><option value="all" ${state.lexiqueCat === "all" ? "selected" : ""}>Toutes les thématiques</option>${cats.map(c => `<option value="${c.slug}" ${state.lexiqueCat === c.slug ? "selected" : ""}>${c.nom}</option>`).join("")}</select></div></div><div id="lexique-results">${renderLexiqueList(state.lexiqueQuery, state.lexiqueCat)}</div>`;
+
+      document.getElementById("app").innerHTML = `
+        <div class="nav-row"><button id="back-home">← Retour à l'accueil</button></div>
+        <div class="section-card lex-header-card" style="margin-bottom:1rem;">
+          <h2 style="font-size:1.35rem;margin-bottom:0.65rem;">Lexique complet</h2>
+          <div style="display:flex;flex-wrap:wrap;gap:0.6rem;">
+            <input type="search" id="lexique-search" class="search-input" style="flex:1 1 220px;border-radius:var(--radius-sm);padding:0.5rem 0.85rem;" placeholder="Rechercher un terme..." value="${state.lexiqueQuery.replace(/"/g, "&quot;")}" />
+            <select id="lexique-cat-filter" style="flex:1 1 200px;background:var(--bg-elev);border:1px solid var(--border);color:var(--text);border-radius:var(--radius-sm);padding:0.5rem 0.75rem;font:inherit;font-size:0.88rem;">
+              <option value="all" ${state.lexiqueCat === "all" ? "selected" : ""}>Toutes les thématiques (${entries.length})</option>
+              ${cats.filter(c => (catCounts[c.slug] || 0) > 0).map(c => `<option value="${c.slug}" ${state.lexiqueCat === c.slug ? "selected" : ""}>${c.nom} (${catCounts[c.slug]})</option>`).join("")}
+            </select>
+          </div>
+        </div>
+        <div id="lexique-results">${renderLexiqueList(state.lexiqueQuery, state.lexiqueCat)}</div>
+      `;
       triggerViewEnter();
       document.getElementById("back-home").addEventListener("click", () => { state.view = "home"; render(); });
       const searchEl = document.getElementById("lexique-search"), filterEl = document.getElementById("lexique-cat-filter"), resultsEl = document.getElementById("lexique-results");
