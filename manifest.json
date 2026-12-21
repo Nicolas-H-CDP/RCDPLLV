@@ -486,104 +486,104 @@
     {
       "date": "23-11-26",
       "type": "Accueil et team building · GEOP introduction et concept",
-      "professeur": "Caroline Gondry · Johan Parisse",
+      "professeur": "Caroline G. · Johan P.",
       "modalite": "presentiel",
       "milestone": "start"
     },
     {
       "date": "24-11-26",
       "type": "GEOP J1: les fondamentaux",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "presentiel"
     },
     {
       "date": "25-11-26",
       "type": "Méthode agile J1: Outils; méthode; timing et rôles",
-      "professeur": "Stacy Buys",
+      "professeur": "Stacy B.",
       "modalite": "presentiel"
     },
     {
       "date": "26-11-26",
       "type": "GEOP J2: Cadrage phase de préparation du projet",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "presentiel"
     },
     {
       "date": "27-11-26",
       "type": "Créativité Creative Problem Solving 1",
-      "professeur": "Sophie Racquez",
+      "professeur": "Sophie R.",
       "modalite": "presentiel"
     },
     {
       "date": "30-11-26",
       "type": "Méthode agile - J 2 mise en place des outils",
-      "professeur": "Stacy Buys",
+      "professeur": "Stacy B.",
       "modalite": "presentiel"
     },
     {
       "date": "01-12-26",
       "type": "Créativité Creative Problem Solving 2",
-      "professeur": "Sophie Racquez",
+      "professeur": "Sophie R.",
       "modalite": "presentiel"
     },
     {
       "date": "02-12-26",
       "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J1",
-      "professeur": "Carine Dujardin",
+      "professeur": "Carine D.",
       "modalite": "presentiel"
     },
     {
       "date": "03-12-26",
       "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J2",
-      "professeur": "Carine Dujardin",
+      "professeur": "Carine D.",
       "modalite": "presentiel"
     },
     {
       "date": "04-12-26",
       "type": "GOP3 constitution équipe projet planification",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "presentiel"
     },
     {
       "date": "07-12-26",
       "type": "Méthode agile - JOUR 3 purge des idées",
-      "professeur": "Stacy Buys",
+      "professeur": "Stacy B.",
       "modalite": "presentiel"
     },
     {
       "date": "08-12-26",
       "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J3",
-      "professeur": "Carine Dujardin",
+      "professeur": "Carine D.",
       "modalite": "presentiel"
     },
     {
       "date": "09-12-26",
       "type": "GOP4 Gantt",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "distanciel"
     },
     {
       "date": "10-12-26",
       "type": "GOP5 gestion du changement",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "presentiel"
     },
     {
       "date": "11-12-26",
       "type": "Animer une réunion ou une séance de travail",
-      "professeur": "Christelle Messiant",
+      "professeur": "Christelle M.",
       "modalite": "presentiel"
     },
     {
       "date": "14-12-26",
       "type": "Animer une réunion ou une séance de travail",
-      "professeur": "Christelle Messiant",
+      "professeur": "Christelle M.",
       "modalite": "presentiel"
     },
     {
       "date": "15-12-26",
       "type": "Assertivité — Journée annulée",
-      "professeur": "Caroline Gondry",
+      "professeur": "Caroline G.",
       "modalite": "presentiel",
       "modif": "annule",
       "modifLabel": "Attention modif · Annulé"
@@ -591,19 +591,19 @@
     {
       "date": "16-12-26",
       "type": "GOP6 budgétisation",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "presentiel"
     },
     {
       "date": "17-12-26",
       "type": "Méthode agile - JOUR 4 suivi du projet mise en place des outils",
-      "professeur": "Stacy Buys",
+      "professeur": "Stacy B.",
       "modalite": "presentiel"
     },
     {
       "date": "18-12-26",
       "type": "Assertivité — Changement de formatrice",
-      "professeur": "Isabelle s'heeren",
+      "professeur": "Isabelle S.",
       "modalite": "presentiel",
       "modif": "formateur",
       "modifLabel": "Attention modif · Changement formateur"
@@ -611,7 +611,7 @@
     {
       "date": "21-12-26",
       "type": "Outils financiers J1",
-      "professeur": "Philippe Desoleil",
+      "professeur": "Philippe D.",
       "modalite": "presentiel"
     },
     {
@@ -623,13 +623,13 @@
     {
       "date": "04-01-27",
       "type": "GOP 7 contractualisation",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "distanciel"
     },
     {
       "date": "05-01-27",
       "type": "Initiation à la gestion de conflits — Nouvelle date",
-      "professeur": "Isabelle s'heeren",
+      "professeur": "Isabelle S.",
       "modalite": "presentiel",
       "modif": "date",
       "modifLabel": "Attention modif · Nouvelle date"
@@ -637,7 +637,7 @@
     {
       "date": "06-01-27",
       "type": "Initiation à la gestion de conflits — Nouvelle date",
-      "professeur": "Isabelle s'heeren",
+      "professeur": "Isabelle S.",
       "modalite": "presentiel",
       "modif": "date",
       "modifLabel": "Attention modif · Nouvelle date"
@@ -645,37 +645,37 @@
     {
       "date": "07-01-27",
       "type": "Méthode agile JOUR 5",
-      "professeur": "Stacy Buys",
+      "professeur": "Stacy B.",
       "modalite": "presentiel"
     },
     {
       "date": "08-01-27",
       "type": "Négociation",
-      "professeur": "Jan Melsen",
+      "professeur": "Jan M.",
       "modalite": "presentiel"
     },
     {
       "date": "11-01-27",
       "type": "Outils financiers J2",
-      "professeur": "Philippe Desoleil",
+      "professeur": "Philippe D.",
       "modalite": "presentiel"
     },
     {
       "date": "12-01-27",
       "type": "Méthode agile J6: les livrables",
-      "professeur": "Stacy Buys",
+      "professeur": "Stacy B.",
       "modalite": "presentiel"
     },
     {
       "date": "13-01-27",
       "type": "GOP8",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "presentiel"
     },
     {
       "date": "14-01-27",
       "type": "Évaluation mi-parcours — Nouvelle date",
-      "professeur": "Caroline Gondry",
+      "professeur": "Caroline G.",
       "modalite": "presentiel",
       "milestone": "evaluation",
       "modif": "date",
@@ -684,62 +684,62 @@
     {
       "date": "15-01-27",
       "type": "Négociation",
-      "professeur": "Jan Melsen",
+      "professeur": "Jan M.",
       "modalite": "presentiel"
     },
     {
       "date": "18-01-27",
       "type": "Outils et méthodes de conception centrées utilisateurs Design thinking J4",
-      "professeur": "Carine Dujardin",
+      "professeur": "Carine D.",
       "modalite": "presentiel"
     },
     {
       "date": "19-01-27",
       "type": "GOP 9 - Examen en ligne",
-      "professeur": "Johan Parisse",
+      "professeur": "Johan P.",
       "modalite": "distanciel",
       "milestone": "evaluation"
     },
     {
       "date": "20-01-27",
       "type": "IA et métier",
-      "professeur": "François Meulemans",
+      "professeur": "François M.",
       "modalite": "presentiel"
     },
     {
       "date": "21-01-27",
       "type": "Prise de parole en public posture",
-      "professeur": "Caroline Gondry",
+      "professeur": "Caroline G.",
       "modalite": "presentiel"
     },
     {
       "date": "22-01-27",
       "type": "Mon Profil · Coaching recherche d'emploi",
-      "professeur": "Yves Dulieu",
+      "professeur": "Yves D.",
       "modalite": "presentiel"
     },
     {
       "date": "26-01-27",
       "type": "Prise de parole en public posture",
-      "professeur": "Caroline Gondry",
+      "professeur": "Caroline G.",
       "modalite": "presentiel"
     },
     {
       "date": "27-01-27",
       "type": "Mon Profil · Coaching recherche d'emploi",
-      "professeur": "Yves Dulieu",
+      "professeur": "Yves D.",
       "modalite": "presentiel"
     },
     {
       "date": "28-01-27",
       "type": "Prise de parole en public posture",
-      "professeur": "Caroline Gondry",
+      "professeur": "Caroline G.",
       "modalite": "presentiel"
     },
     {
       "date": "29-01-27",
       "type": "Recherche d'emploi",
-      "professeur": "Isabelle s'heeren · Yves Dulieu",
+      "professeur": "Isabelle S. · Yves D.",
       "modalite": "presentiel"
     },
     {
@@ -781,7 +781,7 @@
     {
       "date": "09-02-27",
       "type": "Présentation jury · Évaluation finale et clôture administrative de formation",
-      "professeur": "Johan Parisse · Stacy Buys · Caroline Gondry",
+      "professeur": "Johan P. · Stacy B. · Caroline G.",
       "modalite": "presentiel",
       "milestone": "jury"
     }

@@ -386,6 +386,56 @@
 
     .agenda-filters { display: flex; flex-wrap: wrap; gap: 0.5rem; margin-bottom: 1.1rem; width: 100%; }
     .agenda-section { margin-bottom: 1.4rem; width: 100%; }
+    .agenda-past-details {
+      background: var(--bg-elev);
+      border: 1px solid var(--past-border);
+      border-radius: var(--radius);
+      padding: 0.9rem 1.05rem;
+      margin-bottom: 1.4rem;
+      width: 100%;
+    }
+    .agenda-past-details[open] {
+      border-color: #3b4760;
+    }
+    .agenda-past-summary {
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 0.75rem;
+      font-size: 1.02rem;
+      font-weight: 700;
+      color: var(--past-text);
+      user-select: none;
+    }
+    .agenda-past-summary::-webkit-details-marker { display: none; }
+    .agenda-past-summary-right {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.8rem;
+      font-weight: 600;
+      color: var(--text-muted);
+    }
+    .agenda-past-chevron {
+      display: inline-grid;
+      place-items: center;
+      width: 24px;
+      height: 24px;
+      border-radius: 999px;
+      background: var(--bg-card);
+      border: 1px solid var(--border);
+      transition: transform 0.2s ease;
+    }
+    .agenda-past-details[open] .agenda-past-chevron {
+      transform: rotate(180deg);
+    }
+    .agenda-past-body {
+      margin-top: 0.85rem;
+      padding-top: 0.85rem;
+      border-top: 1px solid var(--past-border);
+    }
     .agenda-section-title { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.65rem; display: flex; align-items: center; gap: 0.5rem; }
     .agenda-list { display: flex; flex-direction: column; gap: 0.55rem; width: 100%; }
     .agenda-item {
@@ -1406,6 +1456,19 @@
       document.getElementById("open-agenda-btn").addEventListener("click", () => { state.view = "agenda"; render(); });
     }
 
+    function formatProfName(profStr) {
+      if (!profStr || typeof profStr !== "string") return "";
+      return profStr
+        .split("·")
+        .map(part => {
+          const tokens = part.trim().split(/\s+/).filter(Boolean);
+          if (tokens.length <= 1) return tokens[0] || "";
+          return `${tokens[0]} ${tokens[1].charAt(0).toUpperCase()}.`;
+        })
+        .filter(Boolean)
+        .join(" · ");
+    }
+
     function renderAgendaItemHtml(item) {
       const typeNorm = (item.type || "").trim().toLowerCase();
       const modNorm = (item.modalite || "").trim().toLowerCase();
@@ -1451,7 +1514,7 @@
             <span class="agenda-date">${item.date}</span>
             <div style="min-width:0;">
               <div class="agenda-type">${item.type || ""}</div>
-              ${item.professeur ? `<div class="agenda-prof">${item.professeur}</div>` : ""}
+              ${item.professeur ? `<div class="agenda-prof">${formatProfName(item.professeur)}</div>` : ""}
             </div>
           </div>
           <div class="agenda-meta">
@@ -1494,8 +1557,20 @@
         const upBlock = (filter === "all" || filter === "upcoming")
           ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--ok);">À venir / En cours (${upcomingItems.length})</div>${upcomingItems.length === 0 ? `<div class="empty-state">Aucune séance à venir.</div>` : `<div class="agenda-list">${upcomingItems.map(renderAgendaItemHtml).join("")}</div>`}</div>`
           : "";
+        const pastInner = pastItems.length === 0
+          ? `<div class="empty-state">Aucune séance passée.</div>`
+          : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`;
         const pastBlock = (filter === "all" || filter === "past")
-          ? `<div class="agenda-section"><div class="agenda-section-title" style="color:var(--past-text);">Passés (${pastItems.length})</div>${pastItems.length === 0 ? `<div class="empty-state">Aucune séance passée.</div>` : `<div class="agenda-list">${pastItems.map(renderAgendaItemHtml).join("")}</div>`}</div>`
+          ? `<details class="agenda-past-details" ${filter === "past" ? "open" : ""}>
+              <summary class="agenda-past-summary">
+                <span>Séances passées (${pastItems.length})</span>
+                <span class="agenda-past-summary-right">
+                  <span>Afficher / masquer</span>
+                  <span class="agenda-past-chevron" aria-hidden="true">▾</span>
+                </span>
+              </summary>
+              <div class="agenda-past-body">${pastInner}</div>
+            </details>`
           : "";
         sectionsHtml = `${upBlock}${pastBlock}`;
       }
