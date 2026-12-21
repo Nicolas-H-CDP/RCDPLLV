@@ -1,0 +1,280 @@
+{
+  "id": "fin-02",
+  "numero": "02",
+  "titre": "Fonctions de l'entreprise et initiation au bilan comptable",
+  "categorie": {
+    "id": "finance-budget",
+    "nom": "Finance & Budget",
+    "slug": "outils-financiers"
+  },
+  "resume": {
+    "tldr": [
+      "Le « plateau de jeu » de l'entreprise : la production (core business) ne fonctionne qu'avec l'appui de fonctions supports interdépendantes (Finance, Juridique, IT/[[ERP]], [[QSE]], RH, Achats, Logistique, R&D, Commerce) qui consomment de la trésorerie dès le premier jour du mois, bien avant l'encaissement des factures clients.",
+      "Fiabiliser avant de décider : la direction financière supervise et fiabilise les données du comptable (inventaires, factures à recevoir, imputations) et pilote un tableau de bord vital : qui nous doit combien depuis combien de temps / à qui devons-nous combien depuis combien de temps.",
+      "Le [[Bilan comptable]] (photo) vs le [[Compte de résultat]] (film) : le bilan photographie le patrimoine à un instant T en deux colonnes toujours équilibrées — l'[[Actif]] (ce que l'on possède, classé du moins liquide au plus liquide) et le [[Passif]] (d'où vient l'argent, classé du long terme au court terme) — modulés dans le temps par l'[[Amortissement]]."
+    ],
+    "concepts": [
+      {
+        "terme": "Bilan comptable",
+        "definition": "Photographie du patrimoine d'une société à une date précise (ex. 31 décembre), structurée en deux colonnes strictement égales : l'[[Actif]] et le [[Passif]]."
+      },
+      {
+        "terme": "Compte de résultat",
+        "definition": "« Film » de l'activité sur une période donnée retraçant les produits et les charges pour déterminer le bénéfice ou la perte."
+      },
+      {
+        "terme": "Actif",
+        "definition": "Colonne de gauche du [[Bilan comptable]] listant tout ce que l'organisation possède (biens tangibles, droits immatériels, stocks, [[Encours]], créances et trésorerie), classé du moins liquide (haut) au plus liquide/volatil (bas)."
+      },
+      {
+        "terme": "Passif",
+        "definition": "Colonne de droite du [[Bilan comptable]] expliquant l'origine des ressources financières (fonds propres, emprunts, dettes) qui ont permis de financer l'[[Actif]], classé du long terme (haut) au court terme (bas)."
+      },
+      {
+        "terme": "Amortissement",
+        "definition": "Constatation comptable de la perte de valeur progressive d'un bien immobilisé sur sa durée d'utilisation technique (IT : 3 ans, véhicules : 5 à 7 ans, bâtiments : 15 à 20 ans et plus)."
+      },
+      {
+        "terme": "Créance client",
+        "definition": "Montant facturé à un acheteur pour une prestation réalisée mais non encore encaissé ; inscrite à l'[[Actif]] dès la date de facture."
+      },
+      {
+        "terme": "Encours",
+        "definition": "Prestations ou travaux déjà réalisés (matérialisés par une fiche de travail, un métré journalier ou un CMR) qui ne sont pas encore facturés mais vont le devenir."
+      },
+      {
+        "terme": "Code NACE",
+        "definition": "Code d'activité officiel attribué lors de l'enregistrement à la TVA, utilisé par l'État (ex. Statbel) pour analyser la rentabilité sectorielle et identifier les réglementations applicables."
+      },
+      {
+        "terme": "ERP",
+        "definition": "Enterprise Resource Planning : progiciel de gestion intégré (ex. SAP, Odoo, JDE) reliant les bases de données (clients, ressources, tarifs, matériel, agenda) pour piloter les flux de bout en bout."
+      },
+      {
+        "terme": "QSE",
+        "definition": "Qualité, Sécurité, Santé, Environnement : fonction de conseil interne, d'audit et d'analyse de risque garantissant la conformité aux normes, la sécurité et la gestion des déviations."
+      },
+      {
+        "terme": "Avantage de toute nature",
+        "definition": "ATN : impôt payé sur l'usage privé d'un bien professionnel mis à disposition par l'employeur (ordinateur, GSM, véhicule)."
+      },
+      {
+        "terme": "CPPT",
+        "definition": "Comité pour la Prévention et la Protection au Travail : organe officiel de concertation sur la sécurité et le bien-être au travail, obligatoire dès 50 travailleurs (ou requis pour certaines certifications sécurité en dessous)."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Cartographie des fonctions supports (« Le plateau de jeu ») — Direction financière & Compta : le comptable encode ; la direction financière supervise, fiabilise les chiffres (inventaire, factures à recevoir, imputations), gère les flux et plans de paiement, fournit le tableau de bord des paiements clients/fournisseurs et valide la capacité budgétaire des projets.",
+      "Administration & Juridique : permis d'exploiter/environnement, assurances, car policy, relecture des contrats, veille réglementaire (ex. NIS 2, directive packaging) via le [[Code NACE]] afin d'éviter les blocages légaux et les sanctions d'audit en anticipant les normes à 3 ans.",
+      "IT, [[ERP]] & Cybersécurité : disponibilité hardware/software, exploitation de l'[[ERP]] (planification ressources, gestion du matériel contrôlé comme les élingues), cybersécurité et politique d'usage de l'IA pour extraire des tableaux de bord fiables et éviter la fuite de données sur des IA gratuites.",
+      "Commerce & Marketing : analyse du potentiel commercial, positionnement prix, prospection, validation des offres et management des équipes de vente ; génère les bons de commande qui alimentent l'activité et valide la viabilité prix/marché.",
+      "[[QSE]] : gestion documentaire, audits, conseil interne (normes post-2015), analyse de risque et gestion des déviations ; vérifie les causes profondes (ex. vérifier en compta si un fournisseur est payé avant de le sanctionner).",
+      "RH & Environnement : recrutement (savoir-être, profils type MBTI), cohérence salariale, [[Avantage de toute nature|ATN]], payroll, formations, relations sociales ([[CPPT]]) et climat psychosocial.",
+      "R&D : recherche fondamentale, prototypage, essais cliniques/techniques et transfert bureau d'études vers industrialisation ; définit les spécifications techniques et la faisabilité avant la mise en production.",
+      "Achats, Appro & Logistique : l'acheteur qualifie les fournisseurs capables puis négocie ; l'approvisionneur commande et suit les livraisons ; la logistique gère les flux internes (atelier/chantier) et externes (transport amont/aval) pour sécuriser la supply chain et les stocks/DLC courtes.",
+      "Lire et construire un [[Bilan comptable]] (méthode des deux chaises) : équilibre permanent Total [[Actif]] = Total [[Passif]]. Chaque bien détenu à gauche doit être expliqué par une source de financement à droite.",
+      "Colonne de gauche — L'[[Actif]] (du moins liquide au plus liquide) : 1) Immobilisations (bâtiments, machines, engins, matériel IT, brevets, propriété intellectuelle, licences achetées) ; 2) Stocks et [[Encours]] (matières premières, produits, fiches de travail signées, métrés journaliers, CMR) ; 3) [[Créance client|Créances clients]] (factures émises en attente de paiement) ; 4) Valeurs disponibles / trésorerie (compte à vue, le plus volatil).",
+      "Colonne de droite — Le [[Passif]] (du long terme au court terme) : 1) Capital et réserves (fonds propres : apports initiaux et bénéfices mis de côté) ; 2) Emprunts (crédits bancaires et financements long terme) ; 3) Dettes fournisseurs (factures reçues non encore payées) ; 4) Dettes sociales et fiscales (salaires à verser, cotisations sociales et impôts dus à la date de clôture).",
+      "Dynamique de l'[[Amortissement]] et valeur réelle : un bien perd comptablement une fraction de sa valeur chaque année (ex. bâtiment à 1 M€ amorti sur 20 ans = 1/20e par an) en parallèle du remboursement de l'emprunt. Totalement amorti (0 € comptable), un bien entretenu conserve une valeur commerciale servant de garantie bancaire et libère de la capacité d'épargne. Sa revente (ex. véhicule amorti revendu 5 000 €) génère de la trésorerie et un bénéfice exceptionnel taxable."
+    ],
+    "exemples_et_cas": [
+      "Gestion du budget familial (rentrée de septembre) : face à l'accumulation des factures (vêtements, voyages scolaires), le rôle financier consiste à négocier un plan de paiement là où c'est possible (l'école) plutôt que là où c'est impossible (Zara).",
+      "[[QSE]] et fournisseur « défaillant » : avant d'auditer ou de réprimander un fournisseur jugé mauvais, vérifier en comptabilité si ses factures ont bien été payées ou pourquoi elles sont bloquées en interne.",
+      "[[ERP]] sur chantier vs organisme de formation : relier les tables (clients, formateurs/sous-traitants, tarifs, agenda, matériel contrôlé comme les élingues) permet de transformer automatiquement une fiche de travail ou une feuille de présence en facture et d'anticiper les besoins RH.",
+      "Positionnement prix automobile : une Fiat 500 thermique à 18 000 € trouve son marché, alors qu'une version électrique à 35 000 € se heurte au pouvoir d'achat des acheteurs.",
+      "R&D du bouchon solidaire : passer d'un bouchon vissé classique à un bouchon solidaire sur bouteille en PET recyclé implique des budgets massifs et des tolérances au micron pour garantir l'étanchéité.",
+      "Gestion des DLC courtes en agroalimentaire : plutôt que de jeter des stocks invendus, les orienter en cascade vers des filières dédiées — marchés publics (cantines), alimentation animale, puis biométhanisation.",
+      "Faux [[Actif]] dans un garage : un calculateur automobile commandé par erreur dans les années 1990, toujours valorisé à plus de 1 000 € dans le stock en 2013 alors que sa valeur réelle était nulle."
+    ],
+    "points_de_vigilance": [
+      "Ne jamais personnaliser un [[ERP]] à outrance : l'entreprise doit s'adapter au fonctionnement standard de l'[[ERP]], et non l'inverse, sous peine de coûts exorbitants et de ruptures à chaque mise à jour.",
+      "Fuite de données sur les IA gratuites : utiliser un compte gratuit par précipitation avant une réunion expose les données confidentielles ; imposer des comptes professionnels payants.",
+      "Acheter au prix le plus bas : commencer par négocier le prix sans avoir qualifié la capacité technique et réglementaire du fournisseur garantit des problèmes opérationnels majeurs.",
+      "Incohérence salariale : recruter un profil externe nettement mieux payé (salaire + voiture) qu'un collaborateur interne expérimenté sur le même poste détruit l'engagement et provoque des blocages (absentéisme, certificats médicaux).",
+      "Se fier aveuglément à l'[[Actif]] : un actif peut contenir du « faux actif » (stocks morts surévalués, créances clients litigieuses irrécouvrables) que les analystes financiers et le fisc remettent en cause.",
+      "Décalage de trésorerie : travailler pour un acheteur qui passe beaucoup de commandes mais ne paie pas met la trésorerie en péril."
+    ],
+    "actions_pratiques": [
+      "Consulter les comptes publiés avant un entretien d'embauche : analyser le [[Bilan comptable]], le [[Compte de résultat]] et leurs annexes pour évaluer la santé financière d'un futur employeur.",
+      "Exploiter le tableau de bord paiements : suivre systématiquement les balances âgées clients et fournisseurs (qui doit combien depuis combien de temps).",
+      "S'approprier l'[[ERP]] de son employeur : apprendre à en extraire les données utiles au pilotage de projet (planification des ressources, suivi des coûts et du matériel).",
+      "Sécuriser la veille réglementaire : utiliser son [[Code NACE]] et faire réaliser une première cartographie par un prestataire/avocat (pour couvrir la responsabilité), puis maintenir la veille à jour."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-01",
+      "titre": "Le plateau de jeu de l'entreprise",
+      "image": "assets/images/outils-financiers/02-sketchnote-1.webp",
+      "legende": "Cartographie visuelle des grandes fonctions supports interdépendantes autour de la production (core business).",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "ERP",
+        "Code NACE",
+        "QSE",
+        "CPPT",
+        "Avantage de toute nature"
+      ]
+    },
+    {
+      "id": "sk-02",
+      "titre": "Le bilan comptable : Actif = Passif",
+      "image": "assets/images/outils-financiers/02-sketchnote-2.webp",
+      "legende": "Schéma comparatif des deux colonnes du bilan (photo à un instant T vs film du compte de résultat), règles de classement par liquidité/échéance et durées d'amortissement.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Bilan comptable",
+        "Compte de résultat",
+        "Actif",
+        "Passif",
+        "Encours",
+        "Créance client",
+        "Amortissement"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "fc-01",
+      "type": "qa",
+      "question": "Quelle est la différence fondamentale entre le Bilan comptable et le Compte de résultat ?",
+      "reponse": "Le Bilan comptable est une photographie du patrimoine à un instant T (Actif = Passif), tandis que le Compte de résultat est le « film » de l'activité sur une période donnée retraçant produits et charges."
+    },
+    {
+      "id": "fc-02",
+      "type": "cloze",
+      "texte": "Dans la colonne de gauche du bilan, l'Actif est classé du ==moins liquide== (en haut) au ==plus liquide== (en bas, la trésorerie)."
+    },
+    {
+      "id": "fc-03",
+      "type": "cloze",
+      "texte": "Dans la colonne de droite du bilan, le Passif explique l'origine des financements et est classé du ==long terme== (fonds propres, emprunts) au ==court terme== (dettes fournisseurs, sociales et fiscales)."
+    },
+    {
+      "id": "fc-04",
+      "type": "qa",
+      "question": "Quel est le tableau de bord vital piloté par la direction financière ?",
+      "reponse": "Les balances âgées clients et fournisseurs : savoir qui nous doit combien depuis combien de temps, et à qui nous devons combien depuis combien de temps."
+    },
+    {
+      "id": "fc-05",
+      "type": "qa",
+      "question": "Quelle est la distinction entre un « encours » et une « créance client » à l'Actif ?",
+      "reponse": "Un encours correspond à une prestation déjà réalisée mais pas encore facturée (fiche de travail, métré, CMR) ; une créance client est déjà facturée mais pas encore encaissée."
+    },
+    {
+      "id": "fc-06",
+      "type": "qa",
+      "question": "Quelles sont les durées typiques d'amortissement pour le matériel IT, les véhicules et les bâtiments ?",
+      "reponse": "Matériel IT : 3 ans ; véhicules : 5 à 7 ans ; bâtiments : 15 à 20 ans et plus."
+    },
+    {
+      "id": "fc-07",
+      "type": "qa",
+      "question": "Que se passe-t-il comptablement lorsqu'on revend 5 000 € un véhicule totalement amorti à 0 € ?",
+      "reponse": "Les 5 000 € entrent en trésorerie (Actif) et constituent un bénéfice exceptionnel taxable."
+    },
+    {
+      "id": "fc-08",
+      "type": "cloze",
+      "texte": "Dans la fonction Achats, l'==acheteur== qualifie les fournisseurs capables puis négocie, tandis que l'==approvisionneur== passe les commandes et suit les livraisons."
+    },
+    {
+      "id": "fc-09",
+      "type": "qa",
+      "question": "À quoi sert le Code NACE pour le service juridique et la direction ?",
+      "reponse": "Attribuer l'activité officielle à la TVA, permettre à l'État d'analyser la rentabilité sectorielle et identifier les réglementations applicables (veille réglementaire à 3 ans, ex. NIS 2)."
+    },
+    {
+      "id": "fc-10",
+      "type": "qa",
+      "question": "Pourquoi ne faut-il jamais personnaliser un ERP à outrance ?",
+      "reponse": "Parce que cela engendre des coûts exorbitants et des ruptures à chaque mise à jour : c'est à l'entreprise de s'adapter au fonctionnement standard de l'ERP."
+    }
+  ],
+  "quiz": [
+    {
+      "id": "q-01",
+      "question": "Dans quel ordre sont classés les éléments de l'Actif (de haut en bas) dans un bilan comptable ?",
+      "options": [
+        "Du plus rentable au moins rentable",
+        "Du moins liquide (immobilisations) au plus liquide (trésorerie)",
+        "Du court terme au long terme",
+        "Par ordre alphabétique des comptes"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Incorrect : la rentabilité se lit dans le compte de résultat, pas dans l'ordre du bilan.",
+        "Exact : on part des immobilisations (difficilement réalisables) pour descendre vers les stocks/encours, les créances clients et enfin le compte à vue (le plus volatil).",
+        "Incorrect : le classement long terme vers court terme concerne le Passif (colonne de droite).",
+        "Incorrect : le bilan suit une logique financière stricte de liquidité et d'exigibilité."
+      ]
+    },
+    {
+      "id": "q-02",
+      "question": "Une entreprise constate qu'un fournisseur clé accumule des retards de livraison et envisage de le sanctionner via le service QSE. Quel réflexe préalable est indispensable ?",
+      "options": [
+        "Résilier immédiatement le contrat et chercher le fournisseur le moins cher du marché",
+        "Vérifier en comptabilité si ses factures ont bien été payées ou si elles sont bloquées en interne",
+        "Personnaliser l'ERP pour bloquer automatiquement ses bons de commande",
+        "Inscrire une provision pour amortissement exceptionnel au bilan"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Incorrect : acheter uniquement au prix le plus bas sans qualification technique crée des risques opérationnels majeurs.",
+        "Exact : le QSE doit toujours vérifier les causes profondes ; un fournisseur « défaillant » est parfois simplement un fournisseur impayé.",
+        "Incorrect : personnaliser l'ERP à outrance est un piège coûteux et ne résout pas la cause racine.",
+        "Incorrect : l'amortissement concerne la perte de valeur d'un bien immobilisé, pas un litige fournisseur."
+      ]
+    },
+    {
+      "id": "q-03",
+      "question": "Un bâtiment acheté 1 M€ et amorti sur 20 ans arrive au terme de son amortissement. Quelle affirmation est exacte ?",
+      "options": [
+        "Il n'a plus aucune valeur commerciale et doit être détruit ou sorti du patrimoine",
+        "Sa valeur comptable est de 0 €, mais entretenu il garde une valeur réelle utilisable comme garantie bancaire",
+        "L'entreprise doit obligatoirement contracter un nouvel emprunt pour rééquilibrer le Passif",
+        "Sa valeur est automatiquement transférée en créances clients"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Incorrect : la valeur comptable nulle ne signifie pas que le bien physique ne vaut plus rien sur le marché.",
+        "Exact : le crédit étant soldé, l'équilibre Actif = Passif est maintenu à 0 € comptable, tandis que la valeur réelle libère de la capacité d'épargne et sert de garantie pour réemprunter.",
+        "Incorrect : l'équilibre Actif = Passif reste respecté naturellement sans nouvel emprunt.",
+        "Incorrect : un bâtiment reste une immobilisation et ne devient jamais une créance client."
+      ]
+    },
+    {
+      "id": "q-04",
+      "question": "Pourquoi un analyste financier ou le fisc peut-il remettre en cause le montant affiché à l'Actif d'une entreprise ?",
+      "options": [
+        "Parce que l'Actif ne peut jamais être égal au Passif en fin d'exercice",
+        "Parce que l'Actif peut contenir du « faux actif » comme des stocks morts surévalués ou des créances irrécouvrables",
+        "Parce que les salaires du mois en cours doivent être comptabilisés dans les immobilisations",
+        "Parce que les encours de chantier sont interdits au bilan"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Incorrect : par construction, Total Actif est toujours strictement égal à Total Passif.",
+        "Exact : comme un vieux stock obsolète valorisé à 1 000 € ou une facture litigieuse impayée, le faux actif gonfle artificiellement le patrimoine.",
+        "Incorrect : les salaires à verser figurent au Passif dans les dettes sociales et fiscales.",
+        "Incorrect : les encours (travaux réalisés non encore facturés) figurent légitimement à l'Actif avec les stocks."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Audit express avant lancement d'un projet d'industrialisation",
+    "contexte": "Vous prenez la direction d'un projet d'industrialisation dans une PME de 65 personnes. Le carnet de commandes est plein, mais le directeur financier alerte sur une tension de trésorerie dès le 5 du mois. En parallèle, l'atelier se plaint d'un fournisseur critique qui livre en retard, le stock affiche 180 000 € de pièces dont certaines dorment depuis 8 ans, et l'équipe projet souhaite personnaliser l'ERP en profondeur pour suivre un nouveau flux spécifique.",
+    "questions": [
+      "Quels indicateurs du tableau de bord financier devez-vous consulter en priorité pour comprendre la tension de trésorerie ?",
+      "Comment analyser la fiabilité de l'Actif de cette PME au regard du stock de 180 000 € ?",
+      "Quelle démarche adopter face au fournisseur critique et à la demande de personnalisation de l'ERP ?"
+    ],
+    "pistes_analyse": [
+      "Analyser les balances âgées clients et fournisseurs (qui doit combien depuis combien de temps) : un carnet de commandes plein avec des clients qui paient en retard crée un décalage de trésorerie alors que les fonctions supports consomment du cash dès le jour 1.",
+      "Challenger les 180 000 € de stock pour identifier le « faux actif » (stocks morts ou obsolètes surévalués) qui fausse la lecture de la santé financière au bilan.",
+      "Avant de sanctionner le fournisseur via le QSE, vérifier en comptabilité si ses factures ont bien été payées. Pour l'ERP, refuser la personnalisation à outrance et adapter le processus projet au fonctionnement standard de l'outil afin d'éviter coûts cachés et ruptures lors des mises à jour."
+    ]
+  }
+}

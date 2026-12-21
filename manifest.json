@@ -425,6 +425,12 @@
           "numero": "01",
           "titre": "Anatomie de l'entreprise, gouvernance et structures juridiques",
           "file": "data/outils-financiers/01-anatomie-entreprise-gouvernance-et-structures-juridiques.json"
+        },
+        {
+          "id": "fin-02",
+          "numero": "02",
+          "titre": "Fonctions de l'entreprise et initiation au bilan comptable",
+          "file": "data/outils-financiers/02-fonctions-de-lentreprise-et-initiation-au-bilan-comptable.json"
         }
       ]
     },
