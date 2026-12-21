@@ -431,6 +431,12 @@
           "numero": "02",
           "titre": "Fonctions de l'entreprise et initiation au bilan comptable",
           "file": "data/outils-financiers/02-fonctions-de-lentreprise-et-initiation-au-bilan-comptable.json"
+        },
+        {
+          "id": "fin-03",
+          "numero": "03",
+          "titre": "Lecture du bilan, du compte de résultats et analyse pratique d'entreprise",
+          "file": "data/outils-financiers/03-lecture-du-bilan-compte-de-resultats-et-analyse-pratique-entreprise.json"
         }
       ]
     },
@@ -777,7 +783,7 @@
   "accesReserve": {
     "titre": "Accès réservé",
     "badge": "Privé",
-    "description": "Section protégée regroupant les documents d'évaluation, repères de soutenance et notes d'observation.",
+    "description": "Section protégée regroupant des notes d'observation.",
     "keywords": [
       "Grilles d'évaluation",
       "Repères de soutenance",

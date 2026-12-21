@@ -1,0 +1,262 @@
+{
+  "id": "fin-03",
+  "numero": "03",
+  "titre": "Lecture du bilan, du compte de résultats et analyse pratique d'entreprise",
+  "categorie": {
+    "id": "finance-budget",
+    "nom": "Finance & Budget",
+    "slug": "outils-financiers"
+  },
+  "resume": {
+    "tldr": [
+      "Deux outils complémentaires : le [[Bilan comptable]] est une photo du patrimoine à une date précise (du plus stable en haut au plus volatil en bas), tandis que le [[Compte de résultats]] est le film de l'activité quotidienne (recettes et dépenses sur l'exercice).",
+      "La cohérence avant tout : un responsable financier ou un banquier recherche la cohérence entre la durée de vie d'un investissement (long terme) et son financement, ainsi que la capacité du projet à rembourser la mise de départ.",
+      "L'enquête publique avant de s'engager : en Belgique, la [[Banque-Carrefour des Entreprises]] (BCE), le [[Moniteur belge]] et la [[Banque Nationale de Belgique]] (BNB) permettent d'analyser gratuitement la santé financière, la gouvernance et la culture interne (via le [[Bilan social]]) d'un futur employeur ou partenaire."
+    ],
+    "concepts": [
+      {
+        "terme": "Bilan comptable",
+        "definition": "État du patrimoine à un instant T (généralement le 31 décembre), divisé entre l'[[Actif]] (ce que l'on possède pour travailler) et le [[Passif]] (d'où vient l'argent), qui doivent impérativement s'équilibrer."
+      },
+      {
+        "terme": "Actif immobilisé",
+        "definition": "Éléments durables et peu mobiles en haut de l'actif : bâtiments, grosses machines, logiciels/brevets en [[Immobilisation incorporelle]], et cautionnements en [[Immobilisation financière]]."
+      },
+      {
+        "terme": "Actif circulant",
+        "definition": "Éléments volatils en bas de l'actif (stocks, [[Créance commerciale]], trésorerie disponible) qui tournent rapidement au fil de l'exploitation."
+      },
+      {
+        "terme": "Compte de résultats",
+        "definition": "Document retraçant le train de vie quotidien sur l'exercice (logique de recettes et de dépenses), permettant d'évaluer la rentabilité réelle et d'anticiper les dérapages budgétaires."
+      },
+      {
+        "terme": "Chiffre d'affaires",
+        "definition": "Total des ventes hors [[TVA]] (HTVA). Il ne correspond pas au bénéfice : la TVA est simplement collectée pour le compte de l'État."
+      },
+      {
+        "terme": "Marge brute",
+        "definition": "Différence entre les ventes et le coût des matières premières (ou des sous-traitants dans une activité de services). Elle doit couvrir tous les frais de fonctionnement (classe 6 : salaires, loyers, énergie, assurances)."
+      },
+      {
+        "terme": "Amortissement",
+        "definition": "Étaler comptablement le coût d'un investissement (machine, véhicule, ERP) sur sa durée d'utilisation. Un amortissement élevé réduit le bénéfice imposable et témoigne d'un renouvellement de l'outil de production."
+      },
+      {
+        "terme": "Réserve",
+        "definition": "Bénéfices des années précédentes laissés dans la société (épargne interne) plutôt que distribués en dividendes. Les réserves immunisées répondent à une logique d'optimisation fiscale et peuvent absorber d'éventuelles pertes."
+      },
+      {
+        "terme": "Créance douteuse",
+        "definition": "Facture client dont le paiement est fortement compromis (retard prolongé, client en difficulté). La passer en créance douteuse évite de payer de l'impôt sur de l'argent jamais encaissé."
+      },
+      {
+        "terme": "Bilan social",
+        "definition": "Volet des comptes annuels détaillant la réalité humaine : effectifs en ETP, répartition hommes/femmes, types de contrats (CDI/CDD), recours à l'intérim, niveaux de diplômes et mouvements du personnel."
+      },
+      {
+        "terme": "Administrateur délégué",
+        "definition": "Dirigeant chargé de la gestion journalière. Lorsqu'une [[Holding]] est nommée administratrice d'une société d'exploitation, elle désigne une personne physique comme [[Représentant permanent]] pour agir en son nom."
+      }
+    ],
+    "methodologie_et_outils": [
+      "Lire la structure du [[Bilan comptable]] selon la logique de risque et de durée : en haut (long terme : bâtiment, grosses machines financés par [[Fonds propres]] ou prêt hypothécaire — risque faible et taux bas), au milieu (moyen terme : véhicules/outillage — risque moyen, taux 6 à 8 %), en bas (court terme : stocks, créances clients, [[Crédit de caisse]] — risque élevé et taux très élevés).",
+      "Suivre la cascade du [[Compte de résultats]] : 1. [[Chiffre d'affaires]] HTVA (à segmenter par activité) → 2. (-) Matières premières / sous-traitance = [[Marge brute]] → 3. (-) Frais de fonctionnement classe 6 (services et biens divers, rémunérations, [[Amortissement]]) = Bénéfice d'exploitation → 4. (+/-) Résultats financiers et non récurrents → 5. (-) Impôts = Bénéfice net → 6. Affectations ([[Réserve]], provisions ou dividendes).",
+      "Étape 1 d'enquête — [[Banque-Carrefour des Entreprises]] (Public Search) : rechercher par numéro de TVA ou par nom pour identifier la structure juridique (découpage en entités/holdings), les administrateurs, les [[Code NACE]] (activité réelle), le capital et la date de clôture.",
+      "Étape 2 d'enquête — [[Moniteur belge]] : consulter gratuitement les statuts, les nominations/démissions et les délégations de pouvoir (qui peut signer les appels d'offres).",
+      "Étape 3 d'enquête — [[Banque Nationale de Belgique]] (Centrale des bilans) : télécharger les 2 derniers PDF de comptes annuels (pour couvrir 3 exercices comparables) et vérifier s'il s'agit d'un modèle complet (avec CA) ou abrégé (démarre à la marge brute).",
+      "Étape 4 d'enquête — [[Rapport de gestion]], [[Rapport du commissaire]] et [[Bilan social]] : lire les explications sur les variations chiffrées, l'analyse des risques (équivalent d'un [[SWOT]] interne) et la culture RH (CDI vs intérim, turnover, pénibilité)."
+    ],
+    "exemples_et_cas": [
+      "Cas Depairon SA (blanchisserie industrielle, Verviers) : entreprise familiale découpée en plusieurs entités (Invest, Bâtiment, Distribution, SA) pour la transmission patrimoniale, avec publication métronomique des comptes entre fin juin et mi-juillet.",
+      "Solidité financière de Depairon SA : faible capital (61,5 k€) mais réserves massives permettant l'autofinancement sans dette bancaire à long terme, créances clients (~4,4 M€) bien supérieures aux dettes fournisseurs (~1 M€), et 5,37 M€ d'amortissements sur 23 M€ de CA suite à la reconstruction post-inondations de 2021 (parc machines, ERP amorti sur 3 ans, station d'épuration).",
+      "Bilan social de Depairon SA : ~160 ETP (8 M€ de masse salariale), forte dominante ouvrière, très peu d'intérimaires (10 en moyenne, utilisés pour les pics ou en période de test), mais métier physique (chaleur, humidité, port de charges) expliquant les difficultés de recrutement et de fidélisation.",
+      "Le garagiste luxembourgeois (segmentation du CA) : concessionnaire à la frontière allemande dont l'analyse détaillée du CA révélait que la vente de voitures n'était qu'un prétexte face à sa véritable cash machine (vente de tabac et d'alcool en station-service).",
+      "Le chantier de construction (suivi budgétaire) : en cas de dépassement d'une enveloppe forfaitaire (1,6 M€ dépensés pour un contrat signé à 1,5 M€), le client refuse le supplément, forçant des arbitrages risqués (rogner sur les matériaux) si le prévisionnel n'est pas suivi facture par facture.",
+      "Les boulangers de quartier : illustration de l'impact direct de la hausse des matières premières (farine) et de l'énergie sur la rentabilité face à la grande distribution."
+    ],
+    "points_de_vigilance": [
+      "Ne pas confondre chiffre d'affaires, trésorerie et rentabilité : une forte trésorerie historique peut masquer des chantiers déficitaires ; à l'inverse, une activité très rentable peut manquer de cash à court terme si les clients paient en retard.",
+      "Ne jamais intégrer la [[TVA]] dans ses calculs de rentabilité : un ordinateur vendu 1 210 € TVAC ne représente que 1 000 € de chiffre d'affaires réel (les 210 € appartiennent à l'État).",
+      "Surveiller les rubriques fourre-tout (« Autres créances » et « Autres dettes ») : les banquiers se méfient de ces postes peu transparents ; une forte hausse des autres dettes à court terme impose de vérifier la capacité de paiement immédiate.",
+      "Valorisation des stocks et fiscalité : la méthode de valorisation (coût moyen pondéré vs dernier prix d'achat) doit rester constante d'une année à l'autre. Vouloir payer zéro impôt est contre-productif : payer un peu d'impôt rassure les banquiers et permet de distribuer des dividendes.",
+      "Tenir compte du décalage temporel (12 à 18 mois entre la clôture et la publication BNB) et du fait que le [[Bilan social]] n'inclut pas les prestataires indépendants (externes)."
+    ],
+    "actions_pratiques": [
+      "En gestion de projet : encoder et suivre les factures au jour le jour face au budget prévisionnel (notamment la ligne Services et biens divers) et vérifier que tout investissement (ERP, machine, extension) présente une contrepartie opérationnelle rentable.",
+      "En recherche d'emploi : adopter le réflexe BCE + BNB avant tout entretien pour vérifier la pérennité de l'employeur, comprendre ses risques stratégiques (rapport de gestion) et évaluer sa politique RH (bilan social).",
+      "Astuce de lecture : utiliser une règle (latte) lors de la lecture des tableaux PDF de la BNB pour ne pas confondre les colonnes de l'exercice en cours (gauche) et de l'exercice précédent (droite)."
+    ]
+  },
+  "sketchnotes": [
+    {
+      "id": "sk-03-01",
+      "titre": "Bilan vs Compte de résultats : la cohérence financière",
+      "image": "assets/images/outils-financiers/03-sketchnote-1.webp",
+      "legende": "Comparaison visuelle entre la photo du bilan (Actif/Passif du plus stable au plus volatil) et le film du compte de résultats (cascade du CA HTVA jusqu'aux affectations).",
+      "section": "concepts",
+      "concepts_lies": [
+        "Bilan comptable",
+        "Compte de résultats",
+        "Actif immobilisé",
+        "Actif circulant",
+        "Marge brute",
+        "Réserve"
+      ]
+    },
+    {
+      "id": "sk-03-02",
+      "titre": "Analyser une entreprise : BCE, BNB & Bilan social",
+      "image": "assets/images/outils-financiers/03-sketchnote-2.webp",
+      "legende": "Parcours d'enquête en 4 étapes sur une société belge (BCE, Moniteur belge, BNB, Bilan social) accompagné des signes de santé (cas Depairon SA) et des points de vigilance.",
+      "section": "methodologie_et_outils",
+      "concepts_lies": [
+        "Banque-Carrefour des Entreprises",
+        "Moniteur belge",
+        "Banque Nationale de Belgique",
+        "Bilan social",
+        "Rapport de gestion",
+        "Amortissement"
+      ]
+    }
+  ],
+  "supports": [],
+  "flashcards": [
+    {
+      "id": "fc-fin-03-01",
+      "type": "cloze",
+      "texte": "Le bilan comptable est une ==photo== du patrimoine à une date précise, tandis que le compte de résultats est le ==film== de l'activité sur l'exercice."
+    },
+    {
+      "id": "fc-fin-03-02",
+      "type": "qa",
+      "question": "Comment évoluent la volatilité, le risque et les taux d'intérêt quand on descend du haut vers le bas du bilan ?",
+      "reponse": "Plus on descend dans le bilan, plus les éléments sont volatils, plus le risque augmente et plus les taux d'intérêt de financement sont élevés (ex. prêt hypothécaire bas vs crédit de caisse très élevé)."
+    },
+    {
+      "id": "fc-fin-03-03",
+      "type": "cloze",
+      "texte": "Dans ses calculs de rentabilité et son business plan, une entreprise doit toujours raisonner sur son chiffre d'affaires ==hors TVA (HTVA)== car la TVA est collectée pour l'État."
+    },
+    {
+      "id": "fc-fin-03-04",
+      "type": "qa",
+      "question": "Comment se calcule la marge brute et à quoi sert-elle ?",
+      "reponse": "Marge brute = Chiffre d'affaires HTVA moins achats de matières premières (ou sous-traitants). Elle sert à couvrir tous les frais de fonctionnement de classe 6 (salaires, loyers, énergie, assurances, amortissements)."
+    },
+    {
+      "id": "fc-fin-03-05",
+      "type": "qa",
+      "question": "Que révèle un montant élevé d'amortissements dans le compte de résultats ?",
+      "reponse": "Cela indique que l'entreprise investit activement pour renouveler et moderniser son outil de production, tout en réduisant légalement sa base imposable."
+    },
+    {
+      "id": "fc-fin-03-06",
+      "type": "cloze",
+      "texte": "Passer une facture impayée en ==créance douteuse== permet d'éviter de payer de l'impôt sur un chiffre d'affaires qui ne sera probablement jamais encaissé."
+    },
+    {
+      "id": "fc-fin-03-07",
+      "type": "qa",
+      "question": "Quelle est la différence entre un modèle complet et un modèle abrégé sur la Centrale des bilans (BNB) ?",
+      "reponse": "Le modèle complet publie le chiffre d'affaires détaillé, alors que le modèle abrégé ne publie pas le chiffre d'affaires et commence directement à la marge brute."
+    },
+    {
+      "id": "fc-fin-03-08",
+      "type": "qa",
+      "question": "Quelles informations clés un candidat peut-il tirer du bilan social d'une entreprise ?",
+      "reponse": "Le nombre d'ETP, la répartition hommes/femmes, les niveaux de diplômes, la proportion de CDI vs CDD et intérimaires, le turnover (entrées/sorties) et les heures de formation."
+    },
+    {
+      "id": "fc-fin-03-09",
+      "type": "cloze",
+      "texte": "Lorsqu'une holding est nommée administratrice d'une société d'exploitation, la personne physique qui agit en son nom porte le titre de ==représentant permanent==."
+    },
+    {
+      "id": "fc-fin-03-10",
+      "type": "qa",
+      "question": "Pourquoi les banquiers se méfient-ils des rubriques « Autres créances » et « Autres dettes » ?",
+      "reponse": "Parce que ce sont des rubriques fourre-tout peu transparentes (ex. prêts aux dirigeants ou dettes exigibles immédiatement) qui nécessitent une justification claire pour évaluer le risque réel."
+    }
+  ],
+  "quiz": [
+    {
+      "question": "Quelle est la règle d'or de cohérence financière recherchée par un banquier ou un directeur financier lors d'un projet d'investissement ?",
+      "options": [
+        "Financer les investissements long terme par des ressources long terme et vérifier leur capacité de remboursement",
+        "Financer les bâtiments et machines par un crédit de caisse à court terme pour garder des réserves",
+        "Maintenir le capital social au niveau le plus élevé possible, quitte à ne pas constituer de réserves",
+        "Viser zéro impôt sur les sociétés chaque année afin de maximiser la trésorerie"
+      ],
+      "bonne_reponse": 0,
+      "explications": [
+        "Exact : la cohérence impose d'aligner la durée du financement sur la durée de vie de l'actif et de prouver que le projet générera de quoi rembourser la mise de départ.",
+        "Faux : financer du long terme avec du crédit de caisse court terme crée un déséquilibre dangereux et coûte très cher en intérêts.",
+        "Faux : un faible capital associé à de solides réserves (comme chez Depairon SA) est très sain et facilite même la transmission.",
+        "Faux : payer zéro impôt inquiète les banquiers et peut bloquer la distribution de dividendes."
+      ]
+    },
+    {
+      "question": "Un commerçant vend un ordinateur 1 210 € TVAC (taux de TVA 21 %). Quel montant entre réellement dans son chiffre d'affaires ?",
+      "options": [
+        "1 210 €, car c'est le montant encaissé sur le compte bancaire",
+        "1 000 €, car les 210 € de TVA sont collectés pour le compte de l'État",
+        "955,90 €, après déduction de 21 % sur 1 210 €",
+        "210 €, qui constituent la marge brute de l'opération"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : le montant encaissé inclut la TVA, qui n'appartient jamais à l'entreprise.",
+        "Exact : le chiffre d'affaires se calcule toujours HTVA (1 210 / 1,21 = 1 000 €). Les 210 € doivent être reversés à l'État.",
+        "Faux : on ne retire pas 21 % du prix TVAC, on divise par 1,21 pour retrouver le prix HTVA.",
+        "Faux : 210 € correspond à la TVA due à l'État, pas à la marge brute."
+      ]
+    },
+    {
+      "question": "Lors d'une enquête sur un futur employeur en Belgique, quel outil public permet de vérifier gratuitement qui a le pouvoir légal de signer les appels d'offres ?",
+      "options": [
+        "Le bilan social uniquement",
+        "Le Moniteur belge (statuts et actes publiés)",
+        "La ligne Services et biens divers du compte de résultats",
+        "Le tableau des amortissements de la BNB"
+      ],
+      "bonne_reponse": 1,
+      "explications": [
+        "Faux : le bilan social informe sur les effectifs, les contrats et les formations, pas sur les délégations de signature.",
+        "Exact : les annexes du Moniteur belge (accessibles via la fiche BCE) publient les statuts, nominations et délégations de pouvoir.",
+        "Faux : cette ligne regroupe les frais de fonctionnement (honoraires, IT, loyers, assurances).",
+        "Faux : le tableau des amortissements renseigne sur le renouvellement du matériel."
+      ]
+    },
+    {
+      "question": "Quelle limite importante faut-il garder en tête lorsqu'on analyse les comptes annuels et le bilan social d'une entreprise sur la BNB ?",
+      "options": [
+        "Les comptes publiés ne contiennent jamais les dettes fournisseurs",
+        "Le bilan social inclut tous les sous-traitants indépendants, ce qui gonfle les effectifs",
+        "Il peut exister un décalage de 12 à 18 mois avec la réalité actuelle et les externes indépendants n'apparaissent pas dans le bilan social",
+        "Les modèles complets cachent le chiffre d'affaires pour protéger la confidentialité"
+      ],
+      "bonne_reponse": 2,
+      "explications": [
+        "Faux : les dettes fournisseurs figurent bien au passif du bilan.",
+        "Faux : c'est précisément l'inverse, les indépendants externes n'apparaissent pas dans le bilan social.",
+        "Exact : entre la clôture de l'exercice et la publication, jusqu'à 18 mois peuvent s'écouler, et seuls les travailleurs salariés (DIMONA) figurent au bilan social.",
+        "Faux : c'est le modèle abrégé qui ne publie pas le chiffre d'affaires, pas le modèle complet."
+      ]
+    }
+  ],
+  "etude_de_cas": {
+    "titre": "Audit express d'un futur employeur industriel avant entretien",
+    "contexte": "Vous postulez comme chef de projet amélioration continue dans une PME industrielle belge. Avant l'entretien, vous téléchargez ses deux derniers comptes annuels (modèle complet) sur la BNB. Vous constatez : un chiffre d'affaires en hausse de 7 %, zéro dette bancaire à long terme, des réserves très élevées, de gros amortissements (renouvellement du parc machines), une hausse brutale des « autres dettes » à court terme (+1,2 M€), ainsi qu'un bilan social montrant une majorité de recrutements en CDD et un rapport de gestion évoquant des difficultés de fidélisation du personnel.",
+    "questions": [
+      "Comment interprétez-vous la combinaison « zéro dette bancaire + réserves élevées + gros amortissements » ?",
+      "Pourquoi la hausse des « autres dettes » à court terme doit-elle attirer votre attention et comment la vérifier ?",
+      "Quels enseignements tirez-vous du bilan social et du rapport de gestion pour préparer vos questions d'entretien ?"
+    ],
+    "pistes_analyse": [
+      "L'entreprise présente une très forte autonomie financière : elle s'autofinance grâce à ses bénéfices passés (réserves) et investit massivement dans son outil de production (amortissements élevés), ce qui est un excellent signal de pérennité.",
+      "Les « autres dettes » à court terme sont théoriquement exigibles rapidement. Il faut vérifier dans les annexes (relations avec les entreprises liées) s'il s'agit d'une dette intra-groupe (ex. envers la holding familiale, peu risquée) ou d'un réel problème de trésorerie, et comparer avec les créances clients à encaisser.",
+      "La forte proportion de CDD à l'embauche et les difficultés de fidélisation indiquent un environnement opérationnel exigeant. En entretien, il est pertinent d'interroger la direction sur la politique de passage en CDI, les projets d'amélioration des conditions de travail et les chantiers prioritaires (ERP, énergie, logistique)."
+    ]
+  }
+}
